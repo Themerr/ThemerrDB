@@ -1,0 +1,72 @@
+{
+    "backdrop_path": "/trlzfJap4hSnqQwLO0yL3hous1X.jpg",
+    "id": 743824,
+    "name": "The Christmas Chronicles Collection",
+    "original_language": "en",
+    "original_name": "The Christmas Chronicles Collection",
+    "overview": "The magical adventures of Santa Claus, Mrs. Claus and the Pierce siblings.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/mxVpkHclXPgWxo62SJ0a0YcUzgC.jpg",
+            "genre_ids": [
+                10751,
+                14,
+                12,
+                35
+            ],
+            "id": 654028,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Christmas Chronicles: Part Two",
+            "overview": "Kate Pierce is reluctantly spending Christmas with her mom\u2019s new boyfriend and his son Jack. But when the North Pole and Christmas are threatened to be destroyed, Kate and Jack are unexpectedly pulled into a new adventure with Santa Claus.",
+            "popularity": 8.5813,
+            "poster_path": "/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+            "release_date": "2020-11-18",
+            "softcore": false,
+            "title": "The Christmas Chronicles: Part Two",
+            "video": false,
+            "vote_average": 6.497,
+            "vote_count": 1236
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
+            "genre_ids": [
+                35,
+                12,
+                10751,
+                14
+            ],
+            "id": 527435,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Christmas Chronicles",
+            "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
+            "popularity": 12.5827,
+            "poster_path": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+            "release_date": "2018-11-22",
+            "softcore": false,
+            "title": "The Christmas Chronicles",
+            "video": false,
+            "vote_average": 7.149,
+            "vote_count": 2508
+        }
+    ],
+    "poster_path": "/k3LJrMujUHa2PmasQIcYKE5f2BD.jpg",
+    "youtube_theme_added": 1797241139,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Blbcc5mS0DI"
+    },
+    "youtube_theme_edited": 1797241139,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Blbcc5mS0DI"
+}

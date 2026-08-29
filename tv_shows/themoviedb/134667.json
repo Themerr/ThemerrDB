@@ -1,0 +1,222 @@
+{
+    "adult": false,
+    "backdrop_path": "/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+    "created_by": [
+        {
+            "credit_id": "6b11fb4b8b5af46c37f8c181",
+            "gender": 2,
+            "id": 5112657,
+            "name": "Yuu Tanaka",
+            "original_name": "\u68da\u67b6\u30e6\u30a6",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2022-10-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://tenken-anime.com",
+    "id": 134667,
+    "in_production": true,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-12-17",
+    "last_episode_to_air": {
+        "air_date": "2026-12-17",
+        "episode_number": 11,
+        "episode_type": "standard",
+        "id": 7894809,
+        "name": "Teacher Gets Outsworded",
+        "overview": "They've finally breached the palace. Now, the final battles await.",
+        "production_code": null,
+        "runtime": 24,
+        "season_number": 2,
+        "show_id": 134667,
+        "still_path": "/zBv3fIFLts4b0aO53rEQWhv9OSE.jpg",
+        "vote_average": 8.5,
+        "vote_count": 1
+    },
+    "name": "Reincarnated as a Sword",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7645,
+            "logo_path": "/9y3fe4QQnJChSeDLnUR9G7yhHHM.png",
+            "name": "HIDIVE",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-24",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7894810,
+        "name": "The Last Supper of Curry",
+        "overview": "The battle for Speedrun comes to a close. But, as always, when one adventure ends, another begins...",
+        "production_code": null,
+        "runtime": 24,
+        "season_number": 2,
+        "show_id": 134667,
+        "still_path": "/mP6MKKXGu3yRUdz2jmN4Rt1O8Io.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 24,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u5263\u3067\u3057\u305f",
+    "overview": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
+    "popularity": 21.4686,
+    "poster_path": "/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
+    "production_companies": [
+        {
+            "id": 87536,
+            "logo_path": "/59FqPKWsfCc4e1LmKoVfXeblaRK.png",
+            "name": "C2C",
+            "origin_country": "JP"
+        },
+        {
+            "id": 69968,
+            "logo_path": "/cN8Qhl29ZrmWYgkYTS6CDhPK0A5.png",
+            "name": "NBCUniversal Entertainment Japan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 162011,
+            "logo_path": "/bg6yrVhnmv6eNE8cMWehyE9wAeb.png",
+            "name": "GREE Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188143,
+            "logo_path": "/cyCV6C5EBG45hsVTQVjzwLVwkg1.png",
+            "name": "MICRO MAGAZINE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 8157,
+            "logo_path": "/pEqcMX1aG3JvtDgfh2wNZJLCcb4.png",
+            "name": "jeki",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188144,
+            "logo_path": "/tft4KzwjS3okGiN6duB3qwHkIX1.png",
+            "name": "BS Asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188145,
+            "logo_path": "/9XfbU3ZcnDzAgIJzAvDAxN3KXe5.png",
+            "name": "Shengqu Games",
+            "origin_country": "CN"
+        },
+        {
+            "id": 955,
+            "logo_path": "/5xnXD3PJI1HqOJceSAKZ3fDqO1V.png",
+            "name": "Nikkatsu Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188146,
+            "logo_path": null,
+            "name": "MICRO HOUSE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188147,
+            "logo_path": "/diM3x4QILRVfIZuCPV8A6yacUs8.png",
+            "name": "Gentosha Comics",
+            "origin_country": "JP"
+        },
+        {
+            "id": 258677,
+            "logo_path": null,
+            "name": "NK Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-10-05",
+            "episode_count": 12,
+            "id": 212654,
+            "name": "Season 1",
+            "overview": "A nameless sword wakes up to discover he has been reincarnated from his former life as a human. With his power of telekinesis, he moves around this new world, acquiring several skills and abilities. When the sword comes upon a forest filled with monsters, he meets a young girl fleeing from a beast. Grabbing the sword, the girl easily defeats the monster. After introducing herself as Fran, she names the sword \"Teacher\" and officially becomes his wielder.\n\nThe two set out to become adventurers, but unfortunately for Fran, she is a member of the Black Cat Tribe\u2014a Beastkin group with a bad reputation. No member of this tribe has ever evolved into a mightier beast, but Fran plans to be the first and achieve her parents' dream. As Teacher promises to remain her sword until she attains her goal, they form an unstoppable partnership of impressive strength.",
+            "poster_path": "/xP4dXoim0sOPrEDvQfKAwL2UOoO.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2026-10-08",
+            "episode_count": 12,
+            "id": 320917,
+            "name": "Season 2",
+            "overview": "Fran and her sentient sword companion, Teacher, embark on a new adventure filled with dangerous dungeons, powerful undead, and unexpected encounters. After exploring a mysterious floating island alongside the necromancer Jean, they face a formidable undead king in a battle that pushes their abilities to the limit. Their journey continues toward the coastal city of Bulbola, where they encounter slave traders, dangerous sea monsters, and growing trouble in the island kingdom of Seedrun. When a ruthless king seizes the throne, Fran becomes involved in a struggle to rescue those in danger and help restore the kingdom. With powerful enemies standing in their way, Fran and Teacher must fight together through their greatest challenges yet.",
+            "poster_path": "/hlRynaZrykkYA5fdYgZt0aGBnwB.jpg",
+            "season_number": 2,
+            "vote_average": 8.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.262,
+    "vote_count": 101,
+    "youtube_theme_added": 1780763208,
+    "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "A99OznDcZbU"
+    },
+    "youtube_theme_edited": 1780763208,
+    "youtube_theme_edited_by": "30657709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=A99OznDcZbU"
+}

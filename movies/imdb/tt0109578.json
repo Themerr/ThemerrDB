@@ -1,0 +1,93 @@
+{
+    "adult": false,
+    "backdrop_path": "/tZGsjeXFg0hRv0Uip2cQJ8fxX3Y.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ex6rCofTglfyuO0HQiKedIIq4pZ.jpg",
+        "id": 14377,
+        "name": "Death Wish Collection",
+        "poster_path": "/50cBWql6XEosx6ApJOJiAnqWbvN.jpg"
+    },
+    "budget": 5000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 34746,
+    "imdb_id": "tt0109578",
+    "origin_country": [
+        "CA",
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Death Wish V: The Face of Death",
+    "overview": "Paul Kersey is back at working vigilante justice when his fianc\u00e9e, Olivia, has her business threatened by mobsters.",
+    "popularity": 2.8775,
+    "poster_path": "/5gcpHxQh93M6CKTIMpngErxxq0D.jpg",
+    "production_companies": [
+        {
+            "id": 13282,
+            "logo_path": "/6Ok4uT3msxQMzAZ3jwxhVdqzeb6.png",
+            "name": "21st Century Film Corporation",
+            "origin_country": "US"
+        },
+        {
+            "id": 21335,
+            "logo_path": null,
+            "name": "Death Wish 5 Productions",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1994-01-14",
+    "revenue": 1702394,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "No judge. No jury. No appeals. No deals.",
+    "title": "Death Wish V: The Face of Death",
+    "video": false,
+    "vote_average": 5.6,
+    "vote_count": 337,
+    "youtube_theme_added": 1797611404,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qXFilVV5EXw"
+    },
+    "youtube_theme_edited": 1797611404,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qXFilVV5EXw"
+}

@@ -1,0 +1,79 @@
+{
+    "backdrop_path": "/vAyMNou7M2SOXjPIzLhltTvAqD1.jpg",
+    "id": 325470,
+    "name": "The Lego Movie Collection",
+    "original_language": "en",
+    "original_name": "The Lego Movie Collection",
+    "overview": "The Lego Movie Collection is a vibrant mix of adventure, comedy, and imagination inspired by the iconic toy brand. With fast-paced storytelling, quirky humor, and heartfelt themes, the series follows a group of unlikely heroes navigating creative worlds built from bricks. It celebrates individuality, teamwork, and the power of believing in yourself.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                12,
+                35,
+                14
+            ],
+            "id": 137106,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Lego Movie",
+            "overview": "An ordinary Lego mini-figure, mistakenly thought to be the extraordinary MasterBuilder, is recruited to join a quest to stop an evil Lego tyrant from conquering the universe.",
+            "popularity": 13.0823,
+            "poster_path": "/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+            "release_date": "2014-02-06",
+            "softcore": false,
+            "title": "The Lego Movie",
+            "video": false,
+            "vote_average": 7.434,
+            "vote_count": 8958
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2U2h8PpsaWn90jdtyG0tu9ZxttZ.jpg",
+            "genre_ids": [
+                28,
+                12,
+                16,
+                35,
+                10751
+            ],
+            "id": 280217,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Lego Movie 2: The Second Part",
+            "overview": "It's been five years since everything was awesome and the citizens are facing a huge new threat: LEGO DUPLO\u00ae invaders from outer space, wrecking everything faster than they can rebuild.",
+            "popularity": 7.0801,
+            "poster_path": "/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
+            "release_date": "2019-02-06",
+            "softcore": false,
+            "title": "The Lego Movie 2: The Second Part",
+            "video": false,
+            "vote_average": 6.635,
+            "vote_count": 2597
+        }
+    ],
+    "poster_path": "/h5QkbvuLl6R1g9ugn8QfL48Zj49.jpg",
+    "youtube_theme_added": 1797241042,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "s-ljCdhmBGc"
+    },
+    "youtube_theme_edited": 1797241042,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=s-ljCdhmBGc"
+}

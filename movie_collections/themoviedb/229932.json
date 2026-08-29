@@ -1,0 +1,94 @@
+{
+    "backdrop_path": "/kiugUedTheHifkqWyD55IF6I5Zp.jpg",
+    "id": 229932,
+    "name": "Rio Collection",
+    "original_language": "de",
+    "original_name": "Rio Collection",
+    "overview": "The adventure of Blu, a domesticated Macaw who never learned to fly.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 46195,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Rio",
+            "overview": "Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives a happily domesticated life in Minnesota with his human friend, Linda. Blu is thought to be the last of his kind, but when word comes that Jewel, a lone female, lives in Rio de Janeiro, Blu and Linda go to meet her. Animal smugglers kidnap Blu and Jewel, but the pair soon escape and begin a perilous adventure back to freedom -- and Linda.",
+            "popularity": 10.0148,
+            "poster_path": "/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+            "release_date": "2011-04-03",
+            "softcore": false,
+            "title": "Rio",
+            "video": false,
+            "vote_average": 6.776,
+            "vote_count": 7471
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 172385,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Rio 2",
+            "overview": "It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law.",
+            "popularity": 7.9007,
+            "poster_path": "/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg",
+            "release_date": "2014-03-19",
+            "softcore": false,
+            "title": "Rio 2",
+            "video": false,
+            "vote_average": 6.515,
+            "vote_count": 3933
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10751,
+                35
+            ],
+            "id": 1523207,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Rio 3",
+            "overview": "The third installment of the franchise. Plot TBA.",
+            "popularity": 0.4894,
+            "poster_path": null,
+            "release_date": "",
+            "softcore": false,
+            "title": "Rio 3",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        }
+    ],
+    "poster_path": "/vitohTkfkqhDn90rHfrlWHi3pP1.jpg",
+    "youtube_theme_added": 1797241409,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FRE-yvXslbU"
+    },
+    "youtube_theme_edited": 1797241409,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=FRE-yvXslbU"
+}

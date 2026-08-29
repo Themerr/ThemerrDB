@@ -1,0 +1,89 @@
+{
+    "adult": false,
+    "backdrop_path": "/wmwEjQpqNXEIadsQoqWUS1pVVBi.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/waNV7lQsnMzjQKelCgvF3T927LL.jpg",
+        "id": 43064,
+        "name": "Speed Collection",
+        "poster_path": "/o0eZDtoeMSxQbT3hjPtF0qSDJU0.jpg"
+    },
+    "budget": 160000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 1639,
+    "imdb_id": "tt0120179",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Speed 2: Cruise Control",
+    "overview": "A disgruntled former employee hijacks the Seabourn Legend cruise liner. Set on a fixed course, without any means of communication and at the mercy of the hijacker, it's up to the one cop on vacation and his soon to be fianc\u00e9 (hopefully) Annie to regain control of it before it kills the passengers and causes an environmental disaster. Insurmountable and daunting tasks await them on their perilous journey throughout the ship trying to fend off the hijacker and save the passengers.",
+    "popularity": 5.7445,
+    "poster_path": "/gnK1ocpwUTj24zAktzomOJsD2bu.jpg",
+    "production_companies": [
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        },
+        {
+            "id": 766,
+            "logo_path": null,
+            "name": "Blue Tulip Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1997-06-13",
+    "revenue": 164508066,
+    "runtime": 125,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Rush hour hits the water.",
+    "title": "Speed 2: Cruise Control",
+    "video": false,
+    "vote_average": 4.594,
+    "vote_count": 1926,
+    "youtube_theme_added": 1797546265,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QT1Ca8N7ZMM"
+    },
+    "youtube_theme_edited": 1797546265,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=QT1Ca8N7ZMM"
+}

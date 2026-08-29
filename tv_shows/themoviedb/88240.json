@@ -1,0 +1,154 @@
+{
+    "adult": false,
+    "backdrop_path": "/iQLu4RI4THpa15cF3qjOuwahoxZ.jpg",
+    "created_by": [
+        {
+            "credit_id": "5ca91c4bc3a3683f4c5fd5d1",
+            "gender": 2,
+            "id": 21013,
+            "name": "Predrag Antonijevi\u0107",
+            "original_name": "Predrag Antonijevi\u0107",
+            "profile_path": "/dpzRjghxa3rXfKcgFR115wmZmpZ.jpg"
+        }
+    ],
+    "episode_run_time": [
+        47
+    ],
+    "first_air_date": "2019-03-24",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://mts.rs/Privatni/Korisnicka-zona/Vesti/Promocije/a86308-Drzavni-sluzbenik-nova-domaca-serija-na-SUPERSTAR-TV.html",
+    "id": 88240,
+    "in_production": true,
+    "languages": [
+        "sr"
+    ],
+    "last_air_date": "2022-05-29",
+    "last_episode_to_air": {
+        "air_date": "2022-05-29",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 3751472,
+        "name": "Episode 12",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 3,
+        "show_id": 88240,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Civil Servant",
+    "networks": [
+        {
+            "id": 2955,
+            "logo_path": "/q5tYhsUO8j3VqdizLEGp8wjVcYO.png",
+            "name": "Superstar TV",
+            "origin_country": "RS"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 36,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "RS"
+    ],
+    "original_language": "sr",
+    "original_name": "Dr\u017eavni slu\u017ebenik",
+    "overview": "This is a modern and exciting story about BIA agents in Belgrade who eliminate the most dangerous threats to Serbia behind the eyes of the public on a daily basis and lead the struggle in the labyrinth of domestic and foreign intrigues.",
+    "popularity": 4.8309,
+    "poster_path": "/mNDj9aMVRmeyXEVoXFaGGtTxcwo.jpg",
+    "production_companies": [
+        {
+            "id": 28365,
+            "logo_path": null,
+            "name": "Film Danas",
+            "origin_country": "RS"
+        },
+        {
+            "id": 126747,
+            "logo_path": "/7DyXLUnWyMtKHzNThInTZnpdoWi.png",
+            "name": "Telekom Srbija",
+            "origin_country": "RS"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "RS",
+            "name": "Serbia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-03-24",
+            "episode_count": 12,
+            "id": 121795,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/mNDj9aMVRmeyXEVoXFaGGtTxcwo.jpg",
+            "season_number": 1,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "2020-10-17",
+            "episode_count": 12,
+            "id": 166539,
+            "name": "Season 2",
+            "overview": "This is a modern and exciting story about BIA agents in Belgrade who eliminate the most dangerous threats to Serbia behind the eyes of the public on a daily basis and lead the struggle in the labyrinth of domestic and foreign intrigues, the circumstances of the contemporary geopolitical situation.",
+            "poster_path": "/tL4SXi6Hrm6SbIcITKh5woqfasj.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2022-04-23",
+            "episode_count": 12,
+            "id": 295450,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/hy8mhcsow6ljGgOG8JOgh5geLaS.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Serbian",
+            "iso_639_1": "sr",
+            "name": "\u0441\u0440\u043f\u0441\u043a\u0438"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Video",
+    "vote_average": 4.3,
+    "vote_count": 8,
+    "youtube_theme_added": 1797198687,
+    "youtube_theme_added_by": "242273919",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bLk6BEDMdn4"
+    },
+    "youtube_theme_edited": 1797198687,
+    "youtube_theme_edited_by": "242273919",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bLk6BEDMdn4"
+}

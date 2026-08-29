@@ -1,0 +1,170 @@
+{
+    "adult": false,
+    "backdrop_path": "/pJ5jhOZmUycjnQxXIWFmCc6lx70.jpg",
+    "created_by": [
+        {
+            "credit_id": "58066afc92514170b7010d4b",
+            "gender": 2,
+            "id": 1320865,
+            "name": "Krzysztof Szmagier",
+            "original_name": "Krzysztof Szmagier",
+            "profile_path": "/RU3o6lRSbSaQbXzQ6TyOz3sKDh.jpg"
+        }
+    ],
+    "episode_run_time": [
+        60
+    ],
+    "first_air_date": "1976-11-25",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "http://www.tvp.pl/seriale/archiwalne/07-zglos-sie/o-serialu",
+    "id": 13703,
+    "in_production": false,
+    "languages": [
+        "pl"
+    ],
+    "last_air_date": "1987-04-26",
+    "last_episode_to_air": {
+        "air_date": "1987-04-26",
+        "episode_number": 3,
+        "episode_type": "finale",
+        "id": 504451,
+        "name": "Przerwany urlop",
+        "overview": "",
+        "production_code": "",
+        "runtime": 60,
+        "season_number": 5,
+        "show_id": 13703,
+        "still_path": "/uZZlKwKeVBy5bcQqKMhGFl91XKv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Calling 07",
+    "networks": [
+        {
+            "id": 555,
+            "logo_path": "/oq606JVmXAWtp6BeUqSSFdsp64O.png",
+            "name": "TVP",
+            "origin_country": "PL"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 21,
+    "number_of_seasons": 5,
+    "origin_country": [
+        "PL"
+    ],
+    "original_language": "pl",
+    "original_name": "07 zg\u0142o\u015b si\u0119",
+    "overview": "The series centres around the investigations of Police Lieutenant S\u0142awomir Borewicz. Each episode features a different case being solved by Borewicz.",
+    "popularity": 4.2001,
+    "poster_path": "/kBwSaQHV7k4xUCqB8bFTvx9Rlmp.jpg",
+    "production_companies": [
+        {
+            "id": 6480,
+            "logo_path": "/qJUUNzFYXNUDaisssBTV3Zdki9R.png",
+            "name": "Telewizja Polska",
+            "origin_country": "PL"
+        },
+        {
+            "id": 7926,
+            "logo_path": null,
+            "name": "Studio Filmowe Kadr",
+            "origin_country": "PL"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "PL",
+            "name": "Poland"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1976-11-25",
+            "episode_count": 4,
+            "id": 24808,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/aBvqQwVcarOX4qONeyPhcFfEqGy.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1978-04-26",
+            "episode_count": 5,
+            "id": 24809,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/v3bkJn4L84v3TwoJkmbm0gaP1xF.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1981-04-26",
+            "episode_count": 5,
+            "id": 24810,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/9a5c5YyUcX7Cpzv2HJjWHrTz3Iw.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1984-04-26",
+            "episode_count": 4,
+            "id": 24811,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/1MGduaHLOhTRxbbhDdTiFUBomds.jpg",
+            "season_number": 4,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1987-04-26",
+            "episode_count": 3,
+            "id": 24812,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/vnAv2tAQ0CvS4c4FtEBlW8QbtwM.jpg",
+            "season_number": 5,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 15,
+    "youtube_theme_added": 1797199143,
+    "youtube_theme_added_by": "140347",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gs54d-yPYQ4"
+    },
+    "youtube_theme_edited": 1797199143,
+    "youtube_theme_edited_by": "140347",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=gs54d-yPYQ4"
+}

@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/bW9fKeoIbq4bDclZ4h9D5BqSqmX.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 13188,
+    "imdb_id": "tt0044008",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Scrooge",
+    "overview": "Ebenezer Scrooge malcontentedly shuffles through life as a cruel, miserly businessman, until he is visited by three spirits on Christmas Eve who show him how his unhappy childhood and adult behavior has left him a selfish, lonely old man.",
+    "popularity": 6.8489,
+    "poster_path": "/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
+    "production_companies": [
+        {
+            "id": 19368,
+            "logo_path": null,
+            "name": "George Minter Productions",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1951-11-30",
+    "revenue": 0,
+    "runtime": 86,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Charles Dickens' Joyous Holliday Classic!",
+    "title": "Scrooge",
+    "video": false,
+    "vote_average": 7.4,
+    "vote_count": 398,
+    "youtube_theme_added": 1797197866,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ntxFds3mk6w"
+    },
+    "youtube_theme_edited": 1797197866,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ntxFds3mk6w"
+}

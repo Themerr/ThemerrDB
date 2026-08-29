@@ -1,0 +1,167 @@
+{
+    "adult": false,
+    "backdrop_path": "/4kMbAmqrl8RMLXtnSUCFh15ZF8p.jpg",
+    "created_by": [
+        {
+            "credit_id": "63c8384f7a97ab00b67134c4",
+            "gender": 2,
+            "id": 3879736,
+            "name": "Christian Tremblay",
+            "original_name": "Christian Tremblay",
+            "profile_path": null
+        },
+        {
+            "credit_id": "63c8385770b4440094a4fe32",
+            "gender": 2,
+            "id": 3879737,
+            "name": "Yvon Tremblay",
+            "original_name": "Yvon Tremblay",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "1993-09-11",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "",
+    "id": 590,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1994-12-24",
+    "last_episode_to_air": {
+        "air_date": "1994-12-24",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 33953,
+        "name": "Unlikely Alloys",
+        "overview": "The SWAT Kats and Commander Feral fight to stop the Metallikats from robbing Megakat Dollar.",
+        "production_code": "9408",
+        "runtime": 23,
+        "season_number": 2,
+        "show_id": 590,
+        "still_path": "/gAL5qgn9OsfKgwvSDNQAAbwo6s6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "SWAT Kats: The Radical Squadron",
+    "networks": [
+        {
+            "id": 68,
+            "logo_path": "/65r0kR6MfOBYF0gEQsJGM6v5fEG.png",
+            "name": "TBS",
+            "origin_country": "US"
+        },
+        {
+            "id": 184,
+            "logo_path": null,
+            "name": "Syndication",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 25,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "SWAT Kats: The Radical Squadron",
+    "overview": "In a world of anthropomorphic felines, two demoted fighter pilots battle evil as high flying masked vigilantes.",
+    "popularity": 13.1053,
+    "poster_path": "/5Tcu6lFuRtXkbdrhmqqta1x9Np.jpg",
+    "production_companies": [
+        {
+            "id": 1353,
+            "logo_path": "/yXhCcOFK5Fy3ZBQwhBYx8Zu9ZIw.png",
+            "name": "Hanna-Barbera Cartoons",
+            "origin_country": "US"
+        },
+        {
+            "id": 207144,
+            "logo_path": "/i5aBhjfsg4W1yPbWhRrO4DfeRyZ.png",
+            "name": "Turner Program Services",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "1994-12-24",
+            "episode_count": 1,
+            "id": 440623,
+            "name": "Specials",
+            "overview": "Kats Eye News! The SWAT Kats: A Special Report with famous reporter Ann Gora!",
+            "poster_path": "/5oE1jczzkCLKTFlHOTFCd26PyZS.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1993-09-11",
+            "episode_count": 13,
+            "id": 1799,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/5Tcu6lFuRtXkbdrhmqqta1x9Np.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1994-09-10",
+            "episode_count": 12,
+            "id": 1796,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/gq5nD5CJffSbTYmfKYvZWstUo1z.jpg",
+            "season_number": 2,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.1,
+    "vote_count": 120,
+    "youtube_theme_added": 1797393528,
+    "youtube_theme_added_by": "42012448",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_8bHm52evP8"
+    },
+    "youtube_theme_edited": 1797393528,
+    "youtube_theme_edited_by": "42012448",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_8bHm52evP8"
+}

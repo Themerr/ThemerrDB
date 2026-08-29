@@ -1,0 +1,115 @@
+{
+    "adult": false,
+    "backdrop_path": "/uzlGbsQkpK6C3ZiqRqKw9CwK0Do.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/gbzoe6GXgEP9c0RkSIPy0Oh6EIs.jpg",
+        "id": 348843,
+        "name": "Vampires Collection",
+        "poster_path": "/ylX1fhggeIe2VijLkTJXBy9KyLN.jpg"
+    },
+    "budget": 20000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "http://www.theofficialjohncarpenter.com/vampires",
+    "id": 9945,
+    "imdb_id": "tt0120877",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Vampires",
+    "overview": "The church enlists a team of vampire-hunters to hunt down and destroy a group of vampires searching for an ancient relic that will allow them to exist in sunlight.",
+    "popularity": 3.3743,
+    "poster_path": "/iBkoNEyjXNlruGxuiBbUS4iReeq.jpg",
+    "production_companies": [
+        {
+            "id": 1644,
+            "logo_path": "/l5JFudbLN3vr1sSkjRoqF7To8Ky.png",
+            "name": "Largo Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 23893,
+            "logo_path": null,
+            "name": "Film Office",
+            "origin_country": ""
+        },
+        {
+            "id": 23894,
+            "logo_path": null,
+            "name": "Spooky Tooth Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 23895,
+            "logo_path": "/stMX7Hs6BkyWRLRKfSYtzg46kAn.png",
+            "name": "Storm King Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1998-10-30",
+    "revenue": 20308772,
+    "runtime": 108,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Latin",
+            "iso_639_1": "la",
+            "name": "Latin"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Prepare for the dawn.",
+    "title": "Vampires",
+    "video": false,
+    "vote_average": 6.308,
+    "vote_count": 1457,
+    "youtube_theme_added": 1797611350,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JlsxaY6GIVo"
+    },
+    "youtube_theme_edited": 1797611350,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=JlsxaY6GIVo"
+}

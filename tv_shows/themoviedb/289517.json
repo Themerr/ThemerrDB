@@ -1,0 +1,122 @@
+{
+    "adult": false,
+    "backdrop_path": "/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
+    "created_by": [
+        {
+            "credit_id": "68108a5471dedcb8aceb774d",
+            "gender": 2,
+            "id": 1457187,
+            "name": "Han Jun-hee",
+            "original_name": "\ud55c\uc900\ud76c",
+            "profile_path": "/m6anJPIzwQoSHv84JOQRWMKADB6.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-30",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81997887",
+    "id": 289517,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-10-30",
+    "last_episode_to_air": {
+        "air_date": "2026-10-30",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7564059,
+        "name": "Last Carnival",
+        "overview": "A nightmarish carnival brings everyone together as Hyeok-jun faces a life-changing decision. Can he finally quit his dead-end job for good?",
+        "production_code": "",
+        "runtime": 36,
+        "season_number": 1,
+        "show_id": 289517,
+        "still_path": "/f0LN2ZtxqokcsVLrk2b4XrgURuT.jpg",
+        "vote_average": 9.063,
+        "vote_count": 8
+    },
+    "name": "Dead-End Job",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uafc0\uc54c\ubc14",
+    "overview": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency \u2014 only to find his hustle for more money turning nightmarish.",
+    "popularity": 15.4415,
+    "poster_path": "/wUvzMC7EToPgci31ZZRCeqCmQ6d.jpg",
+    "production_companies": [
+        {
+            "id": 196805,
+            "logo_path": null,
+            "name": "SHOTCAKE",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-10-30",
+            "episode_count": 8,
+            "id": 452833,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/4fdvT5ADEXxtTtsnRNanK0fynx5.jpg",
+            "season_number": 1,
+            "vote_average": 8.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Some overtime is eternal.",
+    "type": "Miniseries",
+    "vote_average": 7.584,
+    "vote_count": 160,
+    "youtube_theme_added": 1797128776,
+    "youtube_theme_added_by": "169986222",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "o10p2hVGAjw"
+    },
+    "youtube_theme_edited": 1797128776,
+    "youtube_theme_edited_by": "169986222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=o10p2hVGAjw"
+}

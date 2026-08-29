@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/p7YwBEvUdl7GUnhXkap3KmdZYUC.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 11670,
+    "imdb_id": "tt0072934",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "L'Emmerdeur",
+    "overview": "Ralf Milan, a hitman, arrives in Montpellier to kill an important witness. He checks in a hotel without knowing that his neighbour has become neurotic after his wife left him.",
+    "popularity": 1.2176,
+    "poster_path": "/gpiJSwmvFNrVvylqPCqVdxcI0G8.jpg",
+    "production_companies": [
+        {
+            "id": 7110,
+            "logo_path": "/3dPObjApcryXZ5G3YVitF9h9HNK.png",
+            "name": "Les Films Ariane",
+            "origin_country": "FR"
+        },
+        {
+            "id": 1772,
+            "logo_path": null,
+            "name": "Mondex Films",
+            "origin_country": ""
+        },
+        {
+            "id": 1798,
+            "logo_path": null,
+            "name": "Oceania Film",
+            "origin_country": "IT"
+        },
+        {
+            "id": 1131,
+            "logo_path": null,
+            "name": "Rizzoli Film",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "1973-09-20",
+    "revenue": 0,
+    "runtime": 85,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "A Pain in the Ass",
+    "video": false,
+    "vote_average": 7.007,
+    "vote_count": 271,
+    "youtube_theme_added": 1797033211,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bLtfqUHBO1M"
+    },
+    "youtube_theme_edited": 1797033211,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bLtfqUHBO1M"
+}

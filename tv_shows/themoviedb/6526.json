@@ -1,0 +1,263 @@
+{
+    "adult": false,
+    "backdrop_path": "/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        55
+    ],
+    "first_air_date": "1968-10-10",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "",
+    "id": 6526,
+    "in_production": false,
+    "languages": [
+        "pl",
+        "de",
+        "ru"
+    ],
+    "last_air_date": "1969-02-06",
+    "last_episode_to_air": {
+        "air_date": "1969-02-06",
+        "episode_number": 18,
+        "episode_type": "finale",
+        "id": 377100,
+        "name": "Episode 18",
+        "overview": "",
+        "production_code": "",
+        "runtime": 55,
+        "season_number": 1,
+        "show_id": 6526,
+        "still_path": "/8orHdXfdSzIVCl3yEdmUVsLKJB4.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
+    },
+    "name": "More Than Life At Stake",
+    "networks": [
+        {
+            "id": 483,
+            "logo_path": "/5XBLFR7RjHrWrK2MHIpfxpkGei9.png",
+            "name": "TVP1",
+            "origin_country": "PL"
+        },
+        {
+            "id": 926,
+            "logo_path": "/eMCbJfoNCBZlbDKQO6NrfFyfYng.png",
+            "name": "Central Television USSR",
+            "origin_country": "SU"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 18,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "PL"
+    ],
+    "original_language": "pl",
+    "original_name": "Stawka wi\u0119ksza ni\u017c \u017cycie",
+    "overview": "A series about the adventures of a Polish secret agent, Hans Kloss, who acts as a double agent in the Abwehr during Second World War in occupied Poland.",
+    "popularity": 5.8019,
+    "poster_path": "/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
+    "production_companies": [
+        {
+            "id": 9385,
+            "logo_path": null,
+            "name": "Zesp\u00f3\u0142 Filmowy \"Syrena\"",
+            "origin_country": "PL"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "PL",
+            "name": "Poland"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1968-10-10",
+            "episode_count": 18,
+            "id": 16728,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/vIIb8jc3gJQ6T3fMdJTX6b7GHvN.jpg",
+            "season_number": 1,
+            "vote_average": 9.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 32,
+    "youtube_theme_added": 1797199325,
+    "youtube_theme_added_by": "140347",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "RU",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "cjESLZdrwcY"
+    },
+    "youtube_theme_edited": 1797199325,
+    "youtube_theme_edited_by": "140347",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cjESLZdrwcY"
+}

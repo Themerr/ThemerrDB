@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/lOVKwI5TtcZMiB94Gkn9Tj1uu7k.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "1990-06-30",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 42713,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "1991-11-20",
+    "last_episode_to_air": {
+        "air_date": "1991-11-20",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 1160846,
+        "name": "Lodoss, the Burning Continent",
+        "overview": "The exciting conclusion! Can Parn save Deedlit and bring peace to Lodoss?",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 42713,
+        "still_path": "/s4ks3qMmYF811rrKfrJl7Mr47Q1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Record of Lodoss War",
+    "networks": [],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30ed\u30fc\u30c9\u30b9\u5cf6\u6226\u8a18",
+    "overview": "Born in battle, baptized in fire, it's kingdoms have been ravaged by war for thousands of years.  Now, an evil stirs, an ancient goddess of destruction awakened by an evil wizard.  A party of six is forged to defeat this threat, or die in the attempt.  Join Parn, the young fighter, as he leads his warriors into the heart of a land where dragons rule and evil holds sway over the earth.  Six swords are now drawn against this darkness.  The war for Lodoss has begun!",
+    "popularity": 9.4042,
+    "poster_path": "/4DmzoxYfS4A1eFA35QIEJCvZE4D.jpg",
+    "production_companies": [
+        {
+            "id": 1393,
+            "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
+            "name": "TBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1194,
+            "logo_path": "/dwkHaFLgtA7CUNbgKK0wB6bospu.png",
+            "name": "KADOKAWA Shoten",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3464,
+            "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
+            "name": "Madhouse",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4650,
+            "logo_path": "/wWivtVg7gG3uNALIE5Oav3Bsiuz.png",
+            "name": "Marubeni",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1990-06-30",
+            "episode_count": 13,
+            "id": 74105,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/7RN9KY3CcoZ5jmRzQo9YFJpZVKS.jpg",
+            "season_number": 1,
+            "vote_average": 8.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Video",
+    "vote_average": 7.568,
+    "vote_count": 81,
+    "youtube_theme_added": 1797589658,
+    "youtube_theme_added_by": "5497759",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RMu2_I2ozos"
+    },
+    "youtube_theme_edited": 1797589658,
+    "youtube_theme_edited_by": "5497759",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=RMu2_I2ozos"
+}

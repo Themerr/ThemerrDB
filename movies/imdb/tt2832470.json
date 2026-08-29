@@ -1,0 +1,247 @@
+{
+    "adult": false,
+    "backdrop_path": "/ydLUMIrtvNbkGVOgZmzCh2gWuAQ.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/nV090IHp1kG5oMgDCmGSYAwkN8D.jpg",
+        "id": 286038,
+        "name": "Dead Snow Collection",
+        "poster_path": "/qhvXYMyPWcFeOsoO4EqOS8T9lwI.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.deadsnow.com/",
+    "id": 241842,
+    "imdb_id": "tt2832470",
+    "origin_country": [
+        "NO"
+    ],
+    "original_language": "no",
+    "original_title": "D\u00f8d Sn\u00f8 2",
+    "overview": "The gruesome Nazi Zombies are back to finish their mission, but our hero is not willing to die. He is gathering his own army to give them a final fight.",
+    "popularity": 2.0844,
+    "poster_path": "/raKPvj9Jw1f5KuEXa1xi3pa2omW.jpg",
+    "production_companies": [
+        {
+            "id": 36109,
+            "logo_path": "/wca0Jcidf2N1KAPicYMjGoKOmYu.png",
+            "name": "The Fyzz",
+            "origin_country": "GB"
+        },
+        {
+            "id": 91291,
+            "logo_path": "/xy2KPzjdztf17Bwrp3ZuQqpxPax.png",
+            "name": "Sagafilm",
+            "origin_country": "IS"
+        },
+        {
+            "id": 7941,
+            "logo_path": null,
+            "name": "Tappeluft Pictures",
+            "origin_country": "NO"
+        },
+        {
+            "id": 12142,
+            "logo_path": "/rPnEeMwxjI6rYMGqkWqIWwIJXxi.png",
+            "name": "XYZ Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IS",
+            "name": "Iceland"
+        },
+        {
+            "iso_3166_1": "NO",
+            "name": "Norway"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2014-02-12",
+    "revenue": 37473,
+    "runtime": 100,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Norwegian",
+            "iso_639_1": "no",
+            "name": "Norsk"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The Sequel You Did Nazi Coming.",
+    "title": "Dead Snow 2: Red vs. Dead",
+    "video": false,
+    "vote_average": 6.548,
+    "vote_count": 758,
+    "youtube_theme_added": 1797046541,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "pwdYlyBPHD0"
+    },
+    "youtube_theme_edited": 1797046541,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pwdYlyBPHD0"
+}

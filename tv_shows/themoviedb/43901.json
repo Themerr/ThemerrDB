@@ -1,0 +1,323 @@
+{
+    "adult": false,
+    "backdrop_path": "/rhYgYFWcH13gDUSf523ftltWH72.jpg",
+    "created_by": [
+        {
+            "credit_id": "5259662d760ee346619b63ac",
+            "gender": 2,
+            "id": 1256072,
+            "name": "John Coveny",
+            "original_name": "John Coveny",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5259662e760ee346619b63b5",
+            "gender": 2,
+            "id": 1256073,
+            "name": "Hunt Baldwin",
+            "original_name": "Hunt Baldwin",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2012-06-03",
+    "genres": [
+        {
+            "id": 37,
+            "name": "Western"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/70269479",
+    "id": 43901,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2017-11-17",
+    "last_episode_to_air": {
+        "air_date": "2017-11-17",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 1391417,
+        "name": "Goodbye Is Always Implied",
+        "overview": "Jacob's troubles escalate at the casino. Walt gets an unexpected visitor. An inevitable confrontation leads to changed lives.",
+        "production_code": "",
+        "runtime": 63,
+        "season_number": 6,
+        "show_id": 43901,
+        "still_path": "/lw1Un49D5iQupkQ9EoQcfbAjlPI.jpg",
+        "vote_average": 6.6,
+        "vote_count": 5
+    },
+    "name": "Longmire",
+    "networks": [
+        {
+            "id": 129,
+            "logo_path": "/ptSTdU4GPNJ1M8UVEOtA0KgtuNk.png",
+            "name": "A&E",
+            "origin_country": "US"
+        },
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 63,
+    "number_of_seasons": 6,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Longmire",
+    "overview": "A Wyoming sheriff rebuilds his life and career following the death of his wife. Based on the \u201cWalt Longmire\u201d series of mystery novels written by best-selling author Craig Johnson.",
+    "popularity": 38.8709,
+    "poster_path": "/yrdt5lscyJ5j5GSbhl99x3SRN66.jpg",
+    "production_companies": [
+        {
+            "id": 117171,
+            "logo_path": null,
+            "name": "Two Boomerang",
+            "origin_country": ""
+        },
+        {
+            "id": 29347,
+            "logo_path": "/eJjnf008uDj3LZ3Fu8M8FKCkl6N.png",
+            "name": "Warner Horizon Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 117172,
+            "logo_path": "/qM7YJckNe1GBCcw42tV8FFvd7DG.png",
+            "name": "The Shephard/Robin Company",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-06-03",
+            "episode_count": 10,
+            "id": 53157,
+            "name": "Season 1",
+            "overview": "Still mourning the death of his wife a year earlier, Sheriff Walt Longmire resolves to focus on rebuilding his career and cleaning up his life.",
+            "poster_path": "/pi75TOImoUdpLNibfFL4ULEY5XV.jpg",
+            "season_number": 1,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2013-05-27",
+            "episode_count": 13,
+            "id": 53158,
+            "name": "Season 2",
+            "overview": "Sheriff Walt Longmire and deputy Vic Moretti face a truck stop prostitution ring, a cattle theft and more.",
+            "poster_path": "/jeFihxM3VKOGVlSERsisLdOkILh.jpg",
+            "season_number": 2,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2014-06-02",
+            "episode_count": 10,
+            "id": 60894,
+            "name": "Season 3",
+            "overview": "Separate investigations into the murder of Walt's wife and the shooting of Branch converge on a suspect who was thought to be dead.",
+            "poster_path": "/a35efbrzy5ZGemuTANpohxrxNU6.jpg",
+            "season_number": 3,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "2015-09-10",
+            "episode_count": 10,
+            "id": 69425,
+            "name": "Season 4",
+            "overview": "Walt sets off in pursuit of his wife's murderer, Branch's fate is revealed, and everyone seeks a second chance.",
+            "poster_path": "/sWpUuUrPsfcYWojDN5y7l0TGptD.jpg",
+            "season_number": 4,
+            "vote_average": 8.7
+        },
+        {
+            "air_date": "2016-09-23",
+            "episode_count": 10,
+            "id": 78642,
+            "name": "Season 5",
+            "overview": "Walt, Vic, Henry and Cady deal with new dynamics as ramifications from a shooting and the actions of a vigilante complicate life in Absaroka County.",
+            "poster_path": "/rb6ZQSZXrtdENDhfSAUxmJtvoqU.jpg",
+            "season_number": 5,
+            "vote_average": 8.6
+        },
+        {
+            "air_date": "2017-11-17",
+            "episode_count": 10,
+            "id": 90399,
+            "name": "Season 6",
+            "overview": "Walt faces legal troubles that jeopardize his career and home as he, Vic and Henry fight to keep the peace.",
+            "poster_path": "/stjeolhR10j7U0gxRQW2QFK1mtV.jpg",
+            "season_number": 6,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Loyalty is a dying breed.",
+    "type": "Scripted",
+    "vote_average": 7.722,
+    "vote_count": 344,
+    "youtube_theme_added": 1797198377,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "RU",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "gGQUI4EteBc"
+    },
+    "youtube_theme_edited": 1797198377,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=gGQUI4EteBc"
+}

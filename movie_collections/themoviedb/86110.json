@@ -1,0 +1,111 @@
+{
+    "backdrop_path": "/7kp9e6sR07es0BNDz9VzpL8XhJa.jpg",
+    "id": 86110,
+    "name": "Diary of a Wimpy Kid Collection",
+    "original_language": "en",
+    "original_name": "Diary of a Wimpy Kid Collection",
+    "overview": "Diary of a Wimpy Kid is a series of films based on the series of books, Diary of a Wimpy Kid by Jeff Kinney. The series consists of four films: Diary of a Wimpy Kid (2010), Diary of a Wimpy Kid: Rodrick Rules (2011), Diary of a Wimpy Kid: Dog Days (2012) and the latest, fourth, film Diary of a Wimpy Kid: The Long Haul (2017), as well as a short film entitled, Diary of a Wimpy Kid: Class Clown (2012).",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/hCjoIDVSxR2j1qEXKso385v9JgS.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 33217,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Diary of a Wimpy Kid",
+            "overview": "Greg Heffley is headed for big things, but first he has to survive the scariest, most humiliating experience of any kid\u2019s life \u2013 middle school! That won\u2019t be easy, considering he\u2019s surrounded by hairy-freckled morons, wedgie-loving bullies and a moldy slice of cheese with nuclear cooties!",
+            "popularity": 7.2604,
+            "poster_path": "/iLAGiPnSuODt9cn332bkFElrRig.jpg",
+            "release_date": "2010-03-19",
+            "softcore": false,
+            "title": "Diary of a Wimpy Kid",
+            "video": false,
+            "vote_average": 6.297,
+            "vote_count": 1891
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9BwGL0nsjCdvhe6V9q42NG11Pyq.jpg",
+            "genre_ids": [
+                10751,
+                35
+            ],
+            "id": 60307,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Diary of a Wimpy Kid: Rodrick Rules",
+            "overview": "Wimpy Greg Heffley, now in seventh grade, thinks he has it all together. He has mastered middle school and gotten rid of the Cheese Touch. However, Greg's older brother, Rodrick, is itching to cut him down to size. He gets the perfect opportunity when their mother tries to force the boys to bond. Rodrick may be Greg's chief tormentor, but he feels his constant pranks are just what his little brother needs to prepare him for life's hard knocks.",
+            "popularity": 4.3125,
+            "poster_path": "/w77ZoDmHNf6lnk8NWsXqWYOQqnp.jpg",
+            "release_date": "2011-03-25",
+            "softcore": false,
+            "title": "Diary of a Wimpy Kid: Rodrick Rules",
+            "video": false,
+            "vote_average": 6.752,
+            "vote_count": 1339
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aHgB7hNyw84TdjVF2ek66VSGG3e.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 82650,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Diary of a Wimpy Kid: Dog Days",
+            "overview": "It's summertime, and Greg Heffley is looking forward to playing video games and spending time with his friends. However, Greg's dad has other plans: He's decided that some father-son bonding time is in order. Desperate to prevent his dad from ruining summer vacation, Greg pretends he has a job at a ritzy country club. But Greg's plan backfires, leaving him in the middle of embarrassing mishaps and a camping trip gone wrong.",
+            "popularity": 3.7149,
+            "poster_path": "/7pTvjELxw0f0E6sUPGtPEl4WD0S.jpg",
+            "release_date": "2012-08-02",
+            "softcore": false,
+            "title": "Diary of a Wimpy Kid: Dog Days",
+            "video": false,
+            "vote_average": 6.378,
+            "vote_count": 1133
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dT48bnZP1HVNUjiOEfThNzq4qlZ.jpg",
+            "genre_ids": [
+                12,
+                35,
+                10751
+            ],
+            "id": 417830,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Diary of a Wimpy Kid: The Long Haul",
+            "overview": "A Heffley family road trip to attend Meemaw's 90th birthday party goes hilariously off course thanks to Greg's newest scheme to get to a video gaming convention.",
+            "popularity": 4.4211,
+            "poster_path": "/iKivDWmzPdiAnkCQEWlCoMHqp0z.jpg",
+            "release_date": "2017-05-19",
+            "softcore": false,
+            "title": "Diary of a Wimpy Kid: The Long Haul",
+            "video": false,
+            "vote_average": 5.287,
+            "vote_count": 557
+        }
+    ],
+    "poster_path": "/4Miizfzuds4ldROTff9vB0Z3EId.jpg",
+    "youtube_theme_added": 1797480634,
+    "youtube_theme_added_by": "328907071",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tUwbhuTU7RY"
+    },
+    "youtube_theme_edited": 1797480634,
+    "youtube_theme_edited_by": "328907071",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=tUwbhuTU7RY"
+}

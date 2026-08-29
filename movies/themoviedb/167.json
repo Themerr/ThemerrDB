@@ -1,0 +1,198 @@
+{
+    "adult": false,
+    "backdrop_path": "/v8xav2JYqqn3O14s0PR4UgWBz95.jpg",
+    "belongs_to_collection": null,
+    "budget": 48000000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "http://www.k-pax.com/",
+    "id": 167,
+    "imdb_id": "tt0272152",
+    "origin_country": [
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "K-PAX",
+    "overview": "Prot is a patient at a mental hospital who claims to be from a far away planet. His psychiatrist tries to help him, only to begin to doubt his own explanations.",
+    "popularity": 4.6419,
+    "poster_path": "/tafXZX0I6rso7EyoEzfygfTqxq6.jpg",
+    "production_companies": [
+        {
+            "id": 763,
+            "logo_path": "/mCnIVkImjm8rUxIpGR5NgrGlIYL.png",
+            "name": "Intermedia Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 840,
+            "logo_path": "/42Rupt78Y10MciIFnBnRzrRZzGN.png",
+            "name": "Lawrence Gordon Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 19116,
+            "logo_path": null,
+            "name": "IMF Internationale Medien und Film 3 & Produktions",
+            "origin_country": "DE"
+        },
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 830,
+            "logo_path": "/mYga54mrt5n4GUUcJxE6DmR2FKv.png",
+            "name": "Senator International",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2001-10-26",
+    "revenue": 50315140,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Change the way you look at the world.",
+    "title": "K-PAX",
+    "video": false,
+    "vote_average": 7.207,
+    "vote_count": 2971,
+    "youtube_theme_added": 1711329796,
+    "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AT",
+                "AU",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BO",
+                "BR",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GR",
+                "GT",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IS",
+                "IT",
+                "JO",
+                "JP",
+                "KR",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "MK",
+                "MT",
+                "MX",
+                "MY",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PH",
+                "PL",
+                "PT",
+                "PY",
+                "QA",
+                "RO",
+                "RU",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SV",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "UA",
+                "US",
+                "VE",
+                "VN",
+                "YE",
+                "ZA"
+            ]
+        },
+        "status": "available",
+        "video_id": "68TAnIT-c2c"
+    },
+    "youtube_theme_edited": 1711329796,
+    "youtube_theme_edited_by": "112841659",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=68TAnIT-c2c"
+}
