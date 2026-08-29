@@ -1,0 +1,155 @@
+{
+    "adult": false,
+    "backdrop_path": "/tm9SWCnozojGuHHIysXVfFcUoE1.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2016-10-06",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://w-witch.jp/brave_witches",
+    "id": 68102,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2016-12-29",
+    "last_episode_to_air": {
+        "air_date": "2016-12-29",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 1251399,
+        "name": "Shining with Light...",
+        "overview": "The twin rail guns have been destroyed and the Neuroi nest continues its advance towards Petersburg. With Takami having exhausted her power, there's only one shot left: for Hikari and Kanno to take the AP shell directly into the core itself.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 68102,
+        "still_path": "/gyMz0S4BImQhxd698COUNYSTFi1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Brave Witches",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30d6\u30ec\u30a4\u30d6\u30a6\u30a3\u30c3\u30c1\u30fc\u30ba",
+    "overview": "The Neuroi, an enemy of mankind, suddenly appeared mainly in Europe in the 1930s. Only girls with special magical powers called Witches could confront the Neuroi who were difficult to destroy with ordinary weapons. In 1944, the Neuroi nest above the republic of Gallia was eradicated, and safety of western Europe has been ensured. The allied forces earnestly began planning for an oppositional operation towards central and eastern Europe. An order to scramble is given to the 502nd Joint Fighter Wing \"Brave Witches\" whose base is in Peterburg within the Orussian Empire.",
+    "popularity": 5.106,
+    "poster_path": "/tBhdfjoT8Co0ogfjuKSQgLrcaTy.jpg",
+    "production_companies": [
+        {
+            "id": 34525,
+            "logo_path": "/j9D2XIsKOSu6DHQCDd4Jue5gl00.png",
+            "name": "SILVER LINK.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 13066,
+            "logo_path": "/2fgqTGBeaKaGer4vDUXmYaUIR5o.png",
+            "name": "Nippon Columbia",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6681,
+            "logo_path": "/s4RElEnQyM2VrHZCQ3jYemPdxML.png",
+            "name": "THE KLOCKWORX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9067,
+            "logo_path": null,
+            "name": "Glovision",
+            "origin_country": "JP"
+        },
+        {
+            "id": 55494,
+            "logo_path": "/uv66bkVQgPMekYAzspgZr5Zp72V.png",
+            "name": "Sony PCL",
+            "origin_country": "JP"
+        },
+        {
+            "id": 157001,
+            "logo_path": "/vDBycpPRLKBf7T0RQbQtU49BQO6.png",
+            "name": "KADOKAWA Media House",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2017-05-13",
+            "episode_count": 1,
+            "id": 105580,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/m0FNrCJpXshndJG1Pj20SqYDslK.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2016-10-06",
+            "episode_count": 12,
+            "id": 80749,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/bd9H0QJFCs9DTfOKhVNYa3Cf3Ha.jpg",
+            "season_number": 1,
+            "vote_average": 1.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.6,
+    "vote_count": 24,
+    "youtube_theme_added": 1797043731,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797043731,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jm6Ten5eKYo"
+}

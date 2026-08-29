@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/nJ0jz1J3zNja31UEMeklhgFeMw5.jpg",
+    "belongs_to_collection": null,
+    "budget": 16000000,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 1090,
+    "imdb_id": "tt0139809",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Thirteenth Floor",
+    "overview": "In Los Angeles, a wealthy man, known as Mr. Fuller, discovers a shocking secret about the world he lives in. Fearing for his life, he leaves a desperate message for a friend of his in the most unexpected place.",
+    "popularity": 6.9961,
+    "poster_path": "/7oaie3ZBc9UuWZLF24crro1pone.jpg",
+    "production_companies": [
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 347,
+            "logo_path": "/1wpVtAaWLqvFJVVbyzTAf7U4JPX.png",
+            "name": "Centropolis Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1999-04-16",
+    "revenue": 18564088,
+    "runtime": 100,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Question reality.",
+    "title": "The Thirteenth Floor",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 1682,
+    "youtube_theme_added": 1797046278,
+    "youtube_theme_added_by": "50837748",
+    "youtube_theme_edited": 1797046278,
+    "youtube_theme_edited_by": "50837748",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=C4g4p8Vi-H4"
+}

@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/xOxXrSBkxYl9Zcch5YBa0vDPer0.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/jkM6Vsnl4WjPLBjz4do5oZnyEfA.jpg",
+        "id": 168182,
+        "name": "Philo & Clyde Collection",
+        "poster_path": "/jjMvFDA1m6XdcxyT5exzshMidEP.jpg"
+    },
+    "budget": 15000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 17169,
+    "imdb_id": "tt0080377",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Any Which Way You Can",
+    "overview": "Philo takes part in a bare knuckle fight \u2013 as he does \u2013 to make more money than he can earn from his car repair business. He decides to retire, but when the Mafia come along and arrange another fight, he's pushed into it. A motorcycle gang and an orangutan called Clyde all add to the 'fun'.",
+    "popularity": 3.435,
+    "poster_path": "/cjqS8TXTy0GvqPBfdB4CAbFCYW6.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 171,
+            "logo_path": "/4kkNA3JQivhAh4dPtQwyWf7HRGy.png",
+            "name": "Malpaso Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1980-12-17",
+    "revenue": 70687344,
+    "runtime": 115,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Get it with Clint and Clyde",
+    "title": "Any Which Way You Can",
+    "video": false,
+    "vote_average": 5.815,
+    "vote_count": 400,
+    "youtube_theme_added": 1797050201,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050201,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=1N1NPBzFL6k"
+}

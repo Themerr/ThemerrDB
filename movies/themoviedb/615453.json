@@ -1,0 +1,90 @@
+{
+    "adult": false,
+    "backdrop_path": "/k1pJslKr4aDayw9kWwWnlC3MIP3.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/kazABXcuhF5AdpdjlWQQCH8iUyR.jpg",
+        "id": 1449595,
+        "name": "Ne Zha Collection",
+        "poster_path": "/t4TTe2hGFIVr6D0UJBWajCD78IB.jpg"
+    },
+    "budget": 22000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "https://www.wellgousa.com/films/ne-zha",
+    "id": 615453,
+    "imdb_id": "tt10627720",
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_title": "\u54ea\u5412\u4e4b\u9b54\u7ae5\u964d\u4e16",
+    "overview": "A young boy is born as the reincarnation of a demonic power, into a society that hates and fears him. Destined by prophecy to bring destruction to the world, Nezha must choose between good and evil to see if he can change his fate.",
+    "popularity": 8.1172,
+    "poster_path": "/phM9bb6s9c60LA8qwsdk7U1N2cS.jpg",
+    "production_companies": [
+        {
+            "id": 17818,
+            "logo_path": "/tqImejhMUsOuuKCX2cySzaO7QTj.png",
+            "name": "Beijing Enlight Pictures",
+            "origin_country": "CN"
+        },
+        {
+            "id": 121042,
+            "logo_path": "/c8y6syie4YoN4Pzz62Lvu11UNz0.png",
+            "name": "Horgos Coloroom Pictures",
+            "origin_country": "CN"
+        },
+        {
+            "id": 153486,
+            "logo_path": "/389mBiWxOR04XM8233qcRFfx9TN.png",
+            "name": "October Media",
+            "origin_country": "CN"
+        },
+        {
+            "id": 167789,
+            "logo_path": null,
+            "name": "Chengdu Coco Cartoon",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "release_date": "2019-07-26",
+    "revenue": 742718496,
+    "runtime": 110,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Fight your fate",
+    "title": "Ne Zha",
+    "video": false,
+    "vote_average": 7.905,
+    "vote_count": 1011,
+    "youtube_theme_added": 1797039010,
+    "youtube_theme_added_by": "70479098",
+    "youtube_theme_edited": 1797039010,
+    "youtube_theme_edited_by": "70479098",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Sb7g0_glbwM"
+}

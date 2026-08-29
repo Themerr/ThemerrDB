@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/rmhhTF2fr8w6iNh8KHNi6EqWLZv.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 21453,
+    "imdb_id": "tt0098692",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u5996\u7363\u90fd\u5e02",
+    "overview": "A peace treaty between the Earth and the Black World, a parallel universe of demons, is coming to an end. Two cops, Taki, a human male, and Maki, a female demon, are assigned to protect a diplomat who will help secure another treaty. A radical group of demons from the Black World are out to assassinate the diplomat and prevent the treaty; only the bond that forms between the two cops can save the Earth from destruction.",
+    "popularity": 3.5694,
+    "poster_path": "/aFtLwGv6pcqO72M1v5iQYZOCkZ5.jpg",
+    "production_companies": [
+        {
+            "id": 3464,
+            "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
+            "name": "Madhouse",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12267,
+            "logo_path": "/5XVWaGSBmgxB5y33EtvJxpvlIaS.png",
+            "name": "Japan Home Video",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1987-04-19",
+    "revenue": 0,
+    "runtime": 82,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "For centuries a treaty has existed between the human world and the realm of the demons.",
+    "title": "Wicked City",
+    "video": false,
+    "vote_average": 6.707,
+    "vote_count": 309,
+    "youtube_theme_added": 1797039705,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797039705,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=E7LMsz2O61w"
+}

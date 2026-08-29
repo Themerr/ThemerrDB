@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/qtZYZeE9Ijx8bvWSBy5dI9Y3Wkg.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://gkids.com/films/100-meters",
+    "id": 1295026,
+    "imdb_id": "tt32600395",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u3072\u3083\u304f\u3048\u3080\u3002",
+    "overview": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come.",
+    "popularity": 10.5195,
+    "poster_path": "/kQyS2UrSbkd5AF0seuTSvRqWIdh.jpg",
+    "production_companies": [
+        {
+            "id": 9148,
+            "logo_path": "/rtW3NadfF4kR5mTW00ahiFxw6k7.png",
+            "name": "Pony Canyon",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3033,
+            "logo_path": "/AwgX2FHGJd54aSWfWJqptFvT1h.png",
+            "name": "Asmik Ace",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1393,
+            "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
+            "name": "TBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 127004,
+            "logo_path": "/lkUrxQulawZJhSfMOwa7P1BegE7.png",
+            "name": "Rock'n Roll Mountain",
+            "origin_country": "JP"
+        },
+        {
+            "id": 32853,
+            "logo_path": "/y1CUzdA8WOdKzikxTYL4xqCDlqF.png",
+            "name": "GKIDS",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-09-19",
+    "revenue": 3611916,
+    "runtime": 107,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Mark the distance.",
+    "title": "100 METERS",
+    "video": false,
+    "vote_average": 7.8,
+    "vote_count": 171,
+    "youtube_theme_added": 1797026245,
+    "youtube_theme_added_by": "181850865",
+    "youtube_theme_edited": 1797026245,
+    "youtube_theme_edited_by": "181850865",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MizuH2nfwaI"
+}

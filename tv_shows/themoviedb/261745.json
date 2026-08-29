@@ -1,0 +1,147 @@
+{
+    "adult": false,
+    "backdrop_path": "/tcNah6yo0hwChrI77NT4KvdGsC4.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-09",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://arafo-tsuhan.com",
+    "id": 261745,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2025-04-03",
+    "last_episode_to_air": {
+        "air_date": "2025-04-03",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 5912737,
+        "name": "To Sa-Kura",
+        "overview": "Forced to fight, Kenichi threatens the nation before Princess Lilith offers him a way to back down.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 261745,
+        "still_path": "/2K57J6iZBoMzETHC6BnHbK78PYO.jpg",
+        "vote_average": 7.2,
+        "vote_count": 4
+    },
+    "name": "The Daily Life of a Middle-Aged Online Shopper in Another World",
+    "networks": [
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30a2\u30e9\u30d5\u30a9\u30fc\u7537\u306e\u7570\u4e16\u754c\u901a\u8ca9",
+    "overview": "Kenichi Hamada is just a regular, middle-aged man working as an illustrator in Japan. One day, he is transported to another world and wakes to find himself in the middle of a dangerous forest filled with ravenous monsters. He quickly discovers a massive online shopping site that can deliver him exactly what he needs. Join Kenichi on his search for relaxation in a new world!",
+    "popularity": 9.058,
+    "poster_path": "/rr079GvB0pgzkGnKFTSk7519dDR.jpg",
+    "production_companies": [
+        {
+            "id": 162598,
+            "logo_path": "/rxfZnsRirXAYA3P52gyaKXv9N5u.png",
+            "name": "East Fish Studio",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 10038,
+            "logo_path": "/nCueXKwYIEXrZ5ofqSJBO1YcmRr.png",
+            "name": "Square Enix",
+            "origin_country": "JP"
+        },
+        {
+            "id": 249711,
+            "logo_path": "/kI5JoO0LBc3d0q71eu1WiHvEtXa.png",
+            "name": "AniTone",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7549,
+            "logo_path": "/bXc1vp0lER6PDHtsVe12pSPwNkv.png",
+            "name": "Kansai Television",
+            "origin_country": "JP"
+        },
+        {
+            "id": 60195,
+            "logo_path": "/wR7YDBvNzdJRkmxOTgJobOpUG8X.png",
+            "name": "Docomo Anime Store",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-01-09",
+            "episode_count": 13,
+            "id": 406737,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/rr079GvB0pgzkGnKFTSk7519dDR.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.684,
+    "vote_count": 49,
+    "youtube_theme_added": 1797033077,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_edited": 1797033077,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=PdPaTR_Ohfk"
+}

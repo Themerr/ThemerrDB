@@ -1,0 +1,111 @@
+{
+    "adult": false,
+    "backdrop_path": "/urzflyf41uySpgciGHdQzpcaMOY.jpg",
+    "belongs_to_collection": null,
+    "budget": 5000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        }
+    ],
+    "homepage": "",
+    "id": 71,
+    "imdb_id": "tt0249462",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Billy Elliot",
+    "overview": "County Durham, England, 1984. The miners' strike has started and the police have started coming up from Bethnal Green, starting a class war with the lower classes suffering. Caught in the middle of the conflict is 11-year old Billy Elliot, who, after leaving his boxing club for the day, stumbles upon a ballet class and finds out that he's naturally talented. He practices with his teacher Mrs. Wilkinson for an upcoming audition in Newcastle-upon Tyne for the royal Ballet school in London.",
+    "popularity": 6.8836,
+    "poster_path": "/mYtqgWCJiXpDeZwjVcC3OQGD8IR.jpg",
+    "production_companies": [
+        {
+            "id": 694,
+            "logo_path": "/5LEHONGkZBIoWvp1ygHOF8iyi1M.png",
+            "name": "StudioCanal",
+            "origin_country": "FR"
+        },
+        {
+            "id": 288,
+            "logo_path": "/aW0IpM9d4Zjj978EqgDVSxXXhTj.png",
+            "name": "BBC Film",
+            "origin_country": "GB"
+        },
+        {
+            "id": 686,
+            "logo_path": "/jO409wwJV76vCdR747BixkfaFbR.png",
+            "name": "Tiger Aspect",
+            "origin_country": "GB"
+        },
+        {
+            "id": 718,
+            "logo_path": "/fnLOZ8Eufk81K0pSI547IrcTHKQ.png",
+            "name": "Arts Council of England",
+            "origin_country": "GB"
+        },
+        {
+            "id": 10163,
+            "logo_path": "/16KWBMmfPX0aJzDExDrPxSLj0Pg.png",
+            "name": "Working Title",
+            "origin_country": "GB"
+        },
+        {
+            "id": 442,
+            "logo_path": null,
+            "name": "WT\u00b2 Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2000-09-28",
+    "revenue": 109280263,
+    "runtime": 111,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Inside every one of us is a special talent waiting to come out. The trick is finding it.",
+    "title": "Billy Elliot",
+    "video": false,
+    "vote_average": 7.602,
+    "vote_count": 4261,
+    "youtube_theme_added": 1797053819,
+    "youtube_theme_added_by": "4533568",
+    "youtube_theme_edited": 1797053819,
+    "youtube_theme_edited_by": "4533568",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=GuIOfvAFQqs"
+}

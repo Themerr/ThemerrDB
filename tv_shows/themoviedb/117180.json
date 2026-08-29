@@ -1,0 +1,188 @@
+{
+    "adult": false,
+    "backdrop_path": "/fBZEtFwjvdmp1oOQb1SOnqV8LCm.jpg",
+    "created_by": [
+        {
+            "credit_id": "6595c217d7a70a122e697ce7",
+            "gender": 2,
+            "id": 1515813,
+            "name": "Carles Porta",
+            "original_name": "Carles Porta",
+            "profile_path": "/dWZWvZxOMbRvumlZtZpbP7P2wsE.jpg"
+        }
+    ],
+    "episode_run_time": [
+        55
+    ],
+    "first_air_date": "2020-02-03",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 99,
+            "name": "Documentary"
+        }
+    ],
+    "homepage": "https://www.ccma.cat/tv3/crims/",
+    "id": 117180,
+    "in_production": true,
+    "languages": [
+        "ca",
+        "es"
+    ],
+    "last_air_date": "2026-05-11",
+    "last_episode_to_air": {
+        "air_date": "2026-05-11",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7227364,
+        "name": "Family secret",
+        "overview": "",
+        "production_code": "",
+        "runtime": 40,
+        "season_number": 6,
+        "show_id": 117180,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Crims",
+    "networks": [
+        {
+            "id": 406,
+            "logo_path": "/bvjlXF06a7hR3vJ4IoFkGVLaBFo.png",
+            "name": "TV3",
+            "origin_country": "ES"
+        },
+        {
+            "id": 7167,
+            "logo_path": "/gUbU5TAWRQ7rV58zk1llnneaMMj.png",
+            "name": "3Cat",
+            "origin_country": "ES"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 62,
+    "number_of_seasons": 6,
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "ca",
+    "original_name": "Crims",
+    "overview": "This is a series about true crimes that happened in Catalonia. Carles Porta presents the cases from the Catalunya R\u00e0dio studio with a brief introduction before giving way to each chapter. Her voice over accompanies the whole chapter, with a tone and style to captivate and connect with the viewer.",
+    "popularity": 7.3988,
+    "poster_path": "/g6gR5rAIiGtWa7JzYIeDduB4df6.jpg",
+    "production_companies": [
+        {
+            "id": 5085,
+            "logo_path": "/mPuVc7m1Ki7OQQvAYwYfIlEI3vu.png",
+            "name": "TV3",
+            "origin_country": "ES"
+        },
+        {
+            "id": 188890,
+            "logo_path": "/2zTgnZeDQciS2ZIckHpv9FKd3fG.png",
+            "name": "True Crime Factory",
+            "origin_country": "ES"
+        },
+        {
+            "id": 112541,
+            "logo_path": "/2QVrBoipUWR1FoGI83Flq2zyZ3J.png",
+            "name": "Goroka",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-02-03",
+            "episode_count": 11,
+            "id": 177666,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 7.9
+        },
+        {
+            "air_date": "2021-02-22",
+            "episode_count": 14,
+            "id": 181954,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 8.6
+        },
+        {
+            "air_date": "2022-05-02",
+            "episode_count": 12,
+            "id": 292231,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2023-03-20",
+            "episode_count": 6,
+            "id": 334387,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 4,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2025-01-27",
+            "episode_count": 11,
+            "id": 417388,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/g6gR5rAIiGtWa7JzYIeDduB4df6.jpg",
+            "season_number": 5,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2026-03-16",
+            "episode_count": 8,
+            "id": 484452,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 6,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Documentary",
+    "vote_average": 8.3,
+    "vote_count": 27,
+    "youtube_theme_added": 1797045655,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797045655,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=WfBcZoLYg0s"
+}

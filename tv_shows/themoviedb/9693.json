@@ -1,0 +1,145 @@
+{
+    "adult": false,
+    "backdrop_path": "/lOtqhEeng0lBjsYU2AJ1t6GssV3.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        76
+    ],
+    "first_air_date": "1990-09-23",
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "http://www.pbs.org/civilwar/",
+    "id": 9693,
+    "in_production": false,
+    "languages": [
+        "de",
+        "en"
+    ],
+    "last_air_date": "1990-09-27",
+    "last_episode_to_air": {
+        "air_date": "1990-09-27",
+        "episode_number": 9,
+        "episode_type": "finale",
+        "id": 409612,
+        "name": "The Better Angels of Our Nature: 1865",
+        "overview": "This extraordinary final episode of The Civil War begins in the bittersweet aftermath of Lee's surrender and then goes on to narrate the horrendous events of five days later when, on April 14, Lincoln is assassinated. After chronicling Lincoln's poignant funeral, the series recounts the final days of the war, the capture of John Wilkes Booth and the fates of the Civil War's major protagonists. The episode then considers the consequences and meaning of a war that transformed the country from a collection of states to the nation we are today.",
+        "production_code": "",
+        "runtime": 70,
+        "season_number": 1,
+        "show_id": 9693,
+        "still_path": "/cQaSfFX02Wq7zM4f8iZqfER0H2r.jpg",
+        "vote_average": 6.7,
+        "vote_count": 12
+    },
+    "name": "The Civil War",
+    "networks": [
+        {
+            "id": 14,
+            "logo_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png",
+            "name": "PBS",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 9,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Civil War",
+    "overview": "A documentary on the American Civil War narrated by Ken Burns, covering the secession of the Confederacy to the assassination of Abraham Lincoln.",
+    "popularity": 12.3583,
+    "poster_path": "/qs6J3T0mfAlmoOOUt0B2d4zd6je.jpg",
+    "production_companies": [
+        {
+            "id": 10722,
+            "logo_path": "/mPJs7G32jMVmgUlcuobZelsjkhv.png",
+            "name": "Florentine Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 10723,
+            "logo_path": null,
+            "name": "American Documentary Films Inc.",
+            "origin_country": "US"
+        },
+        {
+            "id": 10724,
+            "logo_path": null,
+            "name": "Kenneth Lauren Burns",
+            "origin_country": ""
+        },
+        {
+            "id": 10725,
+            "logo_path": "/rLfwt5kPoXfJweOsEDgJhhBnN7Q.png",
+            "name": "WETA",
+            "origin_country": "US"
+        },
+        {
+            "id": 10726,
+            "logo_path": "/gzG5OWvwJEzSd8EJuXbB60bc5R0.png",
+            "name": "Time-Life Video",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 15,
+            "id": 19504,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1990-09-23",
+            "episode_count": 9,
+            "id": 19503,
+            "name": "Miniseries",
+            "overview": "Photographs, period paintings, lithographs and headlines of the Civil War are combined with moving newsreel footage of Civil War veterans, interviews with distinguished historians and first-person accounts in this award-winning documentary by filmmaker Ken Burns. The miniseries vividly embraces the entire sweep of the war: the complex causes and lasting effects of America's greatest and most moving calamity, the battles and the homefronts, the generals and the private soldiers, the anguish of death in battle and the grief of families at home.",
+            "poster_path": "/rmeO2hqIjkaSisN0uAoLVPY2Kkf.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.965,
+    "vote_count": 142,
+    "youtube_theme_added": 1797042730,
+    "youtube_theme_added_by": "49214838",
+    "youtube_theme_edited": 1797042730,
+    "youtube_theme_edited_by": "49214838",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uZmxZThb084"
+}

@@ -1,0 +1,163 @@
+{
+    "adult": false,
+    "backdrop_path": "/dgnbZKJbqx6RPRK3C5vCMoNwkJ4.jpg",
+    "created_by": [
+        {
+            "credit_id": "56b6963d925141566f000bb8",
+            "gender": 2,
+            "id": 1573791,
+            "name": "Jan van Rijsselberge",
+            "original_name": "Jan van Rijsselberge",
+            "profile_path": "/t7oJpdVpN3JygGpcit1ecsuuopa.jpg"
+        }
+    ],
+    "episode_run_time": [
+        13
+    ],
+    "first_air_date": "2005-11-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "http://www.cartoonnetwork.co.uk/show/robotboy",
+    "id": 1534,
+    "in_production": false,
+    "languages": [
+        "ar",
+        "it",
+        "en"
+    ],
+    "last_air_date": "2008-09-27",
+    "last_episode_to_air": {
+        "air_date": "2008-09-27",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 78585,
+        "name": "The Return of Robotgirl / Momma's Boy",
+        "overview": "",
+        "production_code": "",
+        "runtime": 13,
+        "season_number": 4,
+        "show_id": 1534,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Robotboy",
+    "networks": [
+        {
+            "id": 217,
+            "logo_path": "/nDFWFbAHEZ8Towq7fsVCgv4U245.png",
+            "name": "Cartoon Network",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 130,
+    "number_of_seasons": 4,
+    "origin_country": [
+        "FR",
+        "CA",
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Robotboy",
+    "overview": "Robotboy is the latest creation of the world renowned scientist Professor Moshimo. Due to fears that Robotboy would be stolen by his arch-enemy Dr. Kamikazi and his main henchman Constantine to be used to take over the world, Professor Moshimo entrusts Robotboy to 10-year-old Tommy Turnbull, his biggest fan. While being protected by Tommy and his two friends Lola and Gus, or \"G-man\" as he calls himself, Robotboy learns how to behave and act as if he were a real boy.",
+    "popularity": 18.0951,
+    "poster_path": "/iHhpCW2xCKnIgCJxfobcrvYiDMA.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "2005-11-01",
+            "episode_count": 52,
+            "id": 4206,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2006-02-27",
+            "episode_count": 52,
+            "id": 4207,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-10-29",
+            "episode_count": 13,
+            "id": 4208,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2008-07-05",
+            "episode_count": 13,
+            "id": 4209,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 4,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.478,
+    "vote_count": 69,
+    "youtube_theme_added": 1797081109,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797081109,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=u2q90ydslrk"
+}

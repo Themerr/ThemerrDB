@@ -1,0 +1,109 @@
+{
+    "adult": false,
+    "backdrop_path": "/4fqNfF7Z5zsMqxHZOXBbZtqSJki.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2007-10-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "http://www.fujimishobo.co.jp/sp/ninomiya/",
+    "id": 35472,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2007-12-20",
+    "last_episode_to_air": {
+        "air_date": "2007-12-20",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 801689,
+        "name": "Let's Walk Forward!",
+        "overview": "Shungo races to find Mayu before she runs out of energy, only to run up against Hosaka. Mayu sacrifices herself to save him, only to be accidentally revived by the now complete Reika.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 35472,
+        "still_path": "/jFbHYOX5JsQUN1jgDRhJsA5djdI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Good Luck! Ninomiya-kun",
+    "networks": [
+        {
+            "id": 663,
+            "logo_path": "/8XNtModCxAwtvLy86b3phkE1jge.png",
+            "name": "Chiba TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3054\u6101\u50b7\u3055\u307e\u4e8c\u30ce\u5bae\u304f\u3093",
+    "overview": "Ninomiya is an ordinary high school student who lives at home with his older sister Ryoko. However, Ninomiya's life ceases to be normal the moment a cute girl named Mayu descends into the middle of his school's campus in a military-grade helicopter. It turns out Ryoko sent this girl, along with her older brother Mikihiro, to live at the Ninomiya household.",
+    "popularity": 8.4385,
+    "poster_path": "/fPSXKKviDFFD2DD2cMvPaoCePRN.jpg",
+    "production_companies": [
+        {
+            "id": 110471,
+            "logo_path": null,
+            "name": "AIC Spirits",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2007-10-04",
+            "episode_count": 12,
+            "id": 46179,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/dE6rjNj4lYG6DqH2JhnuFfrxBkW.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.6,
+    "vote_count": 11,
+    "youtube_theme_added": 1797050621,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797050621,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=JyCZGvl4peg"
+}

@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/6LdtSbUL0vZ6Ydhzjzy6vq0piCp.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 134446,
+    "imdb_id": "tt0233422",
+    "origin_country": [
+        "IN"
+    ],
+    "original_language": "hi",
+    "original_title": "\u091a\u093e\u091a\u0940 \u096a\u0968\u0966",
+    "overview": "In order to see his little girl more often, a divorcee disguises himself as an old lady and gets a job as his own daughter's caretaker. A Hindi remake of the 1996 Tamil film \"Avvai Shanmugi,\" which is itself a remake of the Hollywood film \"Mrs. Doubtfire.\"",
+    "popularity": 1.2098,
+    "poster_path": "/45i934IvoLvuCvhus13n8MxGBV4.jpg",
+    "production_companies": [
+        {
+            "id": 10822,
+            "logo_path": null,
+            "name": "Jhamu Sughand Productions",
+            "origin_country": "IN"
+        },
+        {
+            "id": 7202,
+            "logo_path": "/tanmRcGlEgtAZhdcU7kMGZvYFbr.png",
+            "name": "Raajkamal Films International",
+            "origin_country": "IN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IN",
+            "name": "India"
+        }
+    ],
+    "release_date": "1997-12-19",
+    "revenue": 0,
+    "runtime": 165,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Hindi",
+            "iso_639_1": "hi",
+            "name": "\u0939\u093f\u0902\u0926\u0940"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Chachi 420",
+    "video": false,
+    "vote_average": 7.006,
+    "vote_count": 85,
+    "youtube_theme_added": 1797045112,
+    "youtube_theme_added_by": "174748124",
+    "youtube_theme_edited": 1797045112,
+    "youtube_theme_edited_by": "174748124",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bctdcefJFIQ"
+}

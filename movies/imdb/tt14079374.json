@@ -1,0 +1,74 @@
+{
+    "adult": false,
+    "backdrop_path": "/lRCAcwJeh93YHO3ghFBDf0Pj3w3.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        }
+    ],
+    "homepage": "",
+    "id": 890825,
+    "imdb_id": "tt14079374",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "14 Peaks: Nothing Is Impossible",
+    "overview": "In 2019, Nepalese mountain climber Nirmal \u201cNims\u201d Purja set out to do the unthinkable by climbing the world\u2019s fourteen highest summits in less than seven months. (The previous record was eight years). He called the effort \u201cProject Possible 14/7\u201d and saw it as a way to inspire others to strive for greater heights in any pursuit. The film follows his team as they seek to defy naysayers and push the limits of human endurance.",
+    "popularity": 2.5456,
+    "poster_path": "/8YS9oRn9rcAyBhYELFbGKk1TpFs.jpg",
+    "production_companies": [
+        {
+            "id": 116323,
+            "logo_path": "/2cjJeC2MQMPwT2INRpqRxH8Xuz1.png",
+            "name": "Little Monster Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 104105,
+            "logo_path": "/gxskJIQt1wKj1hOUC2q53OJ246G.png",
+            "name": "Noah Media Group",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "2021-11-12",
+    "revenue": 0,
+    "runtime": 101,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Nepali",
+            "iso_639_1": "ne",
+            "name": ""
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "14 Peaks: Nothing Is Impossible",
+    "video": false,
+    "vote_average": 7.344,
+    "vote_count": 425,
+    "youtube_theme_added": 1796244166,
+    "youtube_theme_added_by": "37671266",
+    "youtube_theme_edited": 1796244166,
+    "youtube_theme_edited_by": "37671266",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=15zzjtgTryY"
+}

@@ -1,0 +1,111 @@
+{
+    "adult": false,
+    "backdrop_path": "/ksryUSn2iuvZjtgDlQ0uhcVQYbR.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2024-03-31",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.amc.com/shows/parish--1061774",
+    "id": 194741,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2024-05-05",
+    "last_episode_to_air": {
+        "air_date": "2024-05-05",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 4920427,
+        "name": "A Good Man",
+        "overview": "Gray discovers unlikely allies as he risks it all for revenge. The Tongais level up their operation, but face an unforeseen obstacle.",
+        "production_code": "",
+        "runtime": 46,
+        "season_number": 1,
+        "show_id": 194741,
+        "still_path": "/jWet7hAoBP5Ypjqs1U1EPqeQrb2.jpg",
+        "vote_average": 4.6,
+        "vote_count": 7
+    },
+    "name": "Parish",
+    "networks": [
+        {
+            "id": 174,
+            "logo_path": "/pmvRmATOCaDykE6JrVoeYxlFHw3.png",
+            "name": "AMC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Parish",
+    "overview": "Gray Parish is a good man with a troubled past who gave up his life of crime for life as a family man. But when his son is violently murdered, old habits return, sending him on a relentless quest with moral intentions and dangerous consequences.",
+    "popularity": 9.594,
+    "poster_path": "/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg",
+    "production_companies": [
+        {
+            "id": 23242,
+            "logo_path": "/ucE6dN6pUPfZHH5JlXkq44TDUMS.png",
+            "name": "AMC Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 18441,
+            "logo_path": "/rJmXT9sgCKG8uSUO1T93kOTfAzm.png",
+            "name": "A+E Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 89985,
+            "logo_path": "/p5XmfqrGhVWwASWOu0ro9RVzni6.png",
+            "name": "Thruline Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-03-31",
+            "episode_count": 6,
+            "id": 298515,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/iV1YDLXuJHwhxF85zwaTxXyrzN6.jpg",
+            "season_number": 1,
+            "vote_average": 5.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "The wrong way is the only way out.",
+    "type": "Scripted",
+    "vote_average": 6.3,
+    "vote_count": 74,
+    "youtube_theme_added": 1797028360,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028360,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IfIJZZjCYmM"
+}

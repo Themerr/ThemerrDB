@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/5bkxQ4fXDMhfF8CAToNxmz0gC7O.jpg",
+    "created_by": [
+        {
+            "credit_id": "67276a55398c9043f80d1bdf",
+            "gender": 2,
+            "id": 1182722,
+            "name": "Jon Brown",
+            "original_name": "Jon Brown",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-10-06",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.hbo.com/the-franchise",
+    "id": 216619,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2024-11-24",
+    "last_episode_to_air": {
+        "air_date": "2024-11-24",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 5659987,
+        "name": "Scene 117: The Death of Eye",
+        "overview": "After Anita uncovers some troubling news about Tecto, Dan works on a plan, while Dag tries to dodge the Armenian authorities. Later, an on-set incident overshadows Peter's final day of shooting.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 1,
+        "show_id": 216619,
+        "still_path": "/wM9aIgcEIksyyghLDCbf1lNXr5i.jpg",
+        "vote_average": 5.0,
+        "vote_count": 6
+    },
+    "name": "The Franchise",
+    "networks": [
+        {
+            "id": 49,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Franchise",
+    "overview": "The crew of an unloved franchise movie fight for their place in a savage and unruly cinematic universe. The series shines a light on the secret chaos inside the world of superhero moviemaking, to ask the question \u2014 how exactly does the cinematic sausage get made? Because every f*ck-up has an origin story.",
+    "popularity": 7.7283,
+    "poster_path": "/kWitzLQnweAcYFyjzVblkoByQDO.jpg",
+    "production_companies": [
+        {
+            "id": 1522,
+            "logo_path": "/8uaoEVgNxFH0R94O53gUiByahVr.png",
+            "name": "Neal Street Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 182294,
+            "logo_path": null,
+            "name": "Dundee Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 3268,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-10-06",
+            "episode_count": 8,
+            "id": 320625,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/cDXWLGh6UVf00HgBGCyxpqqFVOb.jpg",
+            "season_number": 1,
+            "vote_average": 6.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Lights. Camera. Anxiety.",
+    "type": "Scripted",
+    "vote_average": 6.326,
+    "vote_count": 89,
+    "youtube_theme_added": 1797037281,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037281,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=YvXmrh-p29U"
+}

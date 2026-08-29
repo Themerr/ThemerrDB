@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/g4uH9acht2dhW2rUCxmzLO1s3Fi.jpg",
+        "id": 1504372,
+        "name": "Lilo & Stitch (Live-Action) Collection",
+        "poster_path": "/ircyMQMWf2crlsIykVoBUpeo3B.jpg"
+    },
+    "budget": 100000000,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://movies.disney.com/lilo-and-stitch-2025",
+    "id": 552524,
+    "imdb_id": "tt11655566",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Lilo & Stitch",
+    "overview": "The wildly funny and touching story of a lonely Hawaiian girl and the fugitive alien who helps to mend her broken family.",
+    "popularity": 13.9702,
+    "poster_path": "/ckQzKpQJO4ZQDCN5evdpKcfm7Ys.jpg",
+    "production_companies": [
+        {
+            "id": 2,
+            "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+            "name": "Walt Disney Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 118854,
+            "logo_path": "/g9LPNlQFoDcHjfnvrEqFmeIaDrZ.png",
+            "name": "Rideback",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-05-17",
+    "revenue": 1038027526,
+    "runtime": 108,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Hold on to your coconuts.",
+    "title": "Lilo & Stitch",
+    "video": false,
+    "vote_average": 7.166,
+    "vote_count": 2385,
+    "youtube_theme_added": 1797049844,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049844,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7BIPlZP7HGU"
+}

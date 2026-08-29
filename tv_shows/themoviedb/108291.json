@@ -1,0 +1,120 @@
+{
+    "adult": false,
+    "backdrop_path": "/dyBkTBcRIw5BC78zCauyrRm5EhJ.jpg",
+    "created_by": [
+        {
+            "credit_id": "615c4d18dbf14423df79c114",
+            "gender": 0,
+            "id": 2214912,
+            "name": "Yoo Hyun-mi",
+            "original_name": "Yoo Hyun-mi",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        86
+    ],
+    "first_air_date": "2021-12-18",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://tv.jtbc.joins.com/snowdrop",
+    "id": 108291,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2022-01-30",
+    "last_episode_to_air": {
+        "air_date": "2022-01-30",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 3260712,
+        "name": "Episode 16",
+        "overview": "Soo-ho, who left Yeong-ro, stands at the crossroads of fate just before returning to his hometown.",
+        "production_code": "",
+        "runtime": 100,
+        "season_number": 1,
+        "show_id": 108291,
+        "still_path": "/irlJ2PCyKYM6vi3zVcfqNueJpnc.jpg",
+        "vote_average": 8.8,
+        "vote_count": 4
+    },
+    "name": "Snowdrop",
+    "networks": [
+        {
+            "id": 885,
+            "logo_path": "/44I4aVlasm8Blb8WPGXTkMYuZJF.png",
+            "name": "JTBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc124\uac15\ud654 : snowdrop",
+    "overview": "An enduring love story in 1987 Seoul; Young-ro, a female university student, treats the bleeding Soo-ho, a student attending a prestigious university, who one day jumps into a women's university dormitory despite the dangerous situation.",
+    "popularity": 17.8585,
+    "poster_path": "/3AhTqNJVr1v7Jfplg8Y1YOzzdWE.jpg",
+    "production_companies": [
+        {
+            "id": 75153,
+            "logo_path": "/c1bxm2BUK7rJAVChNzJr8iyWarx.png",
+            "name": "Drama House",
+            "origin_country": "KR"
+        },
+        {
+            "id": 86981,
+            "logo_path": "/bS5ofUgzygOa5BE8sY3of7v8RmP.png",
+            "name": "JTBC Studios",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-12-18",
+            "episode_count": 16,
+            "id": 160448,
+            "name": "Season 1",
+            "overview": "When a blood-soaked man bursts into the dormitory of a women\u2019s university in Seoul, Eun Yeong-ro will go against her better judgement and risk being expelled to hide the man from his attackers and tend to his wounds. Unbeknownst to Yeong-ro, the man has a harrowing secret that threatens to put her friends\u2019 and family\u2019s safety at risk, and the two young lovers will have to work together to overcome the obstacles.",
+            "poster_path": "/xjpUY3OEDf2YBdNgedlew9Uj1z5.jpg",
+            "season_number": 1,
+            "vote_average": 8.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "The blooming of radiant first love.",
+    "type": "Scripted",
+    "vote_average": 8.486,
+    "vote_count": 323,
+    "youtube_theme_added": 1797027742,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797027742,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mBKwd1Oh6x0"
+}

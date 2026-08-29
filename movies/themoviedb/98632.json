@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/mFhE21AsMJoLuuQWUkc6B4fhMrT.jpg",
+    "belongs_to_collection": null,
+    "budget": 1600000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        }
+    ],
+    "homepage": "",
+    "id": 98632,
+    "imdb_id": "tt0068920",
+    "origin_country": [
+        "US",
+        "GB",
+        "CH"
+    ],
+    "original_language": "en",
+    "original_title": "Antony and Cleopatra",
+    "overview": "Adaptation of Shakespeare's Antony and Cleopatra, a historical drama that attempts to bring an epic visual style to the Bard's original stage play. The story concerns Marc Antony's attempts to rule Rome while maintaining a relationship with the queen of Egypt (Hildegarde Neil), which began while Antony was still married. Now he is being forced to marry the sister of his Roman co-leader, and soon the conflict leads to war.",
+    "popularity": 1.5779,
+    "poster_path": "/bglNdy9hLIsrUvZlPxq6x1ltHAJ.jpg",
+    "production_companies": [
+        {
+            "id": 108863,
+            "logo_path": null,
+            "name": "Folio Films",
+            "origin_country": ""
+        },
+        {
+            "id": 364,
+            "logo_path": null,
+            "name": "The Rank Organisation",
+            "origin_country": "GB"
+        },
+        {
+            "id": 108864,
+            "logo_path": null,
+            "name": "Transac",
+            "origin_country": ""
+        },
+        {
+            "id": 1377,
+            "logo_path": "/u8x0iP8gaMALleG8l681d6RULI1.png",
+            "name": "\u00cdzaro Films",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        },
+        {
+            "iso_3166_1": "CH",
+            "name": "Switzerland"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1972-03-18",
+    "revenue": 0,
+    "runtime": 138,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Eternity Was in Our Lips and Eyes.",
+    "title": "Antony and Cleopatra",
+    "video": false,
+    "vote_average": 5.7,
+    "vote_count": 24,
+    "youtube_theme_added": 1797049512,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049512,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Mtze8V_IFPQ"
+}

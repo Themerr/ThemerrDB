@@ -1,0 +1,188 @@
+{
+    "adult": false,
+    "backdrop_path": "/6zzyWTu3p2Diztotbnb0kf128uo.jpg",
+    "created_by": [
+        {
+            "credit_id": "5253330b19c2957940023b50",
+            "gender": 2,
+            "id": 585982,
+            "name": "Roberto G\u00f3mez Bola\u00f1os",
+            "original_name": "Chespirito",
+            "profile_path": "/nMfp8FaOPCYLahgKY4gGf8rfU8g.jpg"
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "1973-02-26",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://chespirito.com",
+    "id": 47,
+    "in_production": false,
+    "languages": [
+        "es"
+    ],
+    "last_air_date": "1980-01-14",
+    "last_episode_to_air": {
+        "air_date": "1980-01-14",
+        "episode_number": 51,
+        "episode_type": "standard",
+        "id": 6822043,
+        "name": "-",
+        "overview": "",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 7,
+        "show_id": 47,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "El Chavo del Ocho",
+    "networks": [
+        {
+            "id": 487,
+            "logo_path": "/5Cc4MKZWQKDRRHVGVDvnYhSf3UR.png",
+            "name": "Las Estrellas",
+            "origin_country": "MX"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 314,
+    "number_of_seasons": 7,
+    "origin_country": [
+        "MX"
+    ],
+    "original_language": "es",
+    "original_name": "El Chavo del Ocho",
+    "overview": "The mishaps of Chavo, an 8-year-old Mestizo-Latino American orphan boy who lives in a village. Together with Quico, Chilindrina, \u00d1o\u00f1o and La Popis, Chavo experiences a series of humorous entanglements.",
+    "popularity": 46.4966,
+    "poster_path": "/1TdBpVOASafzfWlnecwW17UL6a5.jpg",
+    "production_companies": [
+        {
+            "id": 20911,
+            "logo_path": "/cpeCt1KrMkj2r27JPEx3SPgTCvJ.png",
+            "name": "Televisa",
+            "origin_country": "MX"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "MX",
+            "name": "Mexico"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1972-02-01",
+            "episode_count": 39,
+            "id": 121105,
+            "name": "Specials",
+            "overview": "Special episodes and all sketches of \"El Chavo\" that aired on others Chespirito's TV shows.",
+            "poster_path": "/uzeVi7qUUmcL9Wesgcf7kRttWk1.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1973-02-26",
+            "episode_count": 45,
+            "id": 73004,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/1oNnnaQq0N7cmv8y39XBrx377Ob.jpg",
+            "season_number": 1,
+            "vote_average": 9.2
+        },
+        {
+            "air_date": "1974-01-07",
+            "episode_count": 45,
+            "id": 90739,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/ex5w7nGrwu1xZIIOKUmlnWkhIJC.jpg",
+            "season_number": 2,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "1975-01-06",
+            "episode_count": 40,
+            "id": 90742,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/ujPrRriwGnWLaM8IUDaYSlcJjde.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1976-01-05",
+            "episode_count": 47,
+            "id": 90743,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/9gdiIaWYnSUgC2AWIxW8xjVi2QV.jpg",
+            "season_number": 4,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1977-01-31",
+            "episode_count": 45,
+            "id": 90744,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/onULSLsBOeqNuxdZllTF5cReTQ.jpg",
+            "season_number": 5,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1978-03-06",
+            "episode_count": 41,
+            "id": 90745,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": "/xVk9zpYjZgfobWc2MdttP4qvH1C.jpg",
+            "season_number": 6,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "1979-01-29",
+            "episode_count": 51,
+            "id": 90746,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": "/noOWsxW2GPDlPC66M69A8KCuc7c.jpg",
+            "season_number": 7,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.077,
+    "vote_count": 2102,
+    "youtube_theme_added": 1797036891,
+    "youtube_theme_added_by": "132591222",
+    "youtube_theme_edited": 1797036891,
+    "youtube_theme_edited_by": "132591222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=A5sQpwrqUo4"
+}

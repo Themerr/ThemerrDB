@@ -1,0 +1,142 @@
+{
+    "adult": false,
+    "backdrop_path": "/rey2eh6752C2UbGYRileKk1PVTo.jpg",
+    "created_by": [
+        {
+            "credit_id": "632f4409cede69007b878e27",
+            "gender": 2,
+            "id": 67855,
+            "name": "Alexi Hawley",
+            "original_name": "Alexi Hawley",
+            "profile_path": "/eIyGbyHTfsIxEOPlD5lByW9A80y.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-12-16",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81396545",
+    "id": 210916,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-01-30",
+    "last_episode_to_air": {
+        "air_date": "2025-01-30",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 5811970,
+        "name": "I.D.N.W.T.B.D.I.",
+        "overview": "Forced to pivot when an operation goes sideways, Owen must rely on new allies, old friends and his own resourcefulness to even the odds.",
+        "production_code": "",
+        "runtime": 63,
+        "season_number": 2,
+        "show_id": 210916,
+        "still_path": "/pilO9zm4aP7mI2Q1QnNb4NDqZSS.jpg",
+        "vote_average": 6.0,
+        "vote_count": 12
+    },
+    "name": "The Recruit",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 14,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Recruit",
+    "overview": "Recruited out of law school by the CIA, a daredevil young attorney leaps unprepared into the dangerous world of international espionage.",
+    "popularity": 16.1705,
+    "poster_path": "/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+    "production_companies": [
+        {
+            "id": 8147,
+            "logo_path": "/q6HOAdSNgCbeOqwoMVRc6REgbXF.png",
+            "name": "Entertainment One",
+            "origin_country": "CA"
+        },
+        {
+            "id": 7384,
+            "logo_path": null,
+            "name": "Hypnotic",
+            "origin_country": "US"
+        },
+        {
+            "id": 195749,
+            "logo_path": null,
+            "name": "Perfectman Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-12-16",
+            "episode_count": 8,
+            "id": 309967,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        },
+        {
+            "air_date": "2025-01-30",
+            "episode_count": 6,
+            "id": 431715,
+            "name": "Season 2",
+            "overview": "A new graymail case sends Owen to Seoul, where a spy threatens to leak U.S. secrets unless the CIA assists him on a dangerous personal mission.",
+            "poster_path": "/g0FqCge3S4e24cHI1LxiWNABnXL.jpg",
+            "season_number": 2,
+            "vote_average": 6.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Spy meets Seoul.",
+    "type": "Scripted",
+    "vote_average": 7.449,
+    "vote_count": 526,
+    "youtube_theme_added": 1797035162,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797035162,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cM7WsjugIvU"
+}

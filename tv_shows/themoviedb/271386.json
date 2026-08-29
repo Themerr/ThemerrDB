@@ -1,0 +1,114 @@
+{
+    "adult": false,
+    "backdrop_path": "/sFhramK72bU4DpiOxkW2sC3wmtS.jpg",
+    "created_by": [
+        {
+            "credit_id": "68e53d9da0f27065a525bf4a",
+            "gender": 0,
+            "id": 5735759,
+            "name": "Ole Ivanoff",
+            "original_name": "Ole Ivanoff",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        13
+    ],
+    "first_air_date": "2000-01-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "https://web.archive.org/web/20130920071345/http://www.magnusogmyggen.dk/mmsite/site_frontpage.aspx?languageid=3",
+    "id": 271386,
+    "in_production": false,
+    "languages": [
+        "da",
+        "de",
+        "en"
+    ],
+    "last_air_date": "2000-06-24",
+    "last_episode_to_air": {
+        "air_date": "2000-06-24",
+        "episode_number": 26,
+        "episode_type": "standard",
+        "id": 6584201,
+        "name": "Episode 26",
+        "overview": "",
+        "production_code": "",
+        "runtime": 13,
+        "season_number": 1,
+        "show_id": 271386,
+        "still_path": "/au1stYRaIOYAZO2WTovRrQk3hjw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Skipper and Skeeto",
+    "networks": [
+        {
+            "id": 391,
+            "logo_path": "/7xOoWHdhdfYE0Pn9ilYLB1lenpC.png",
+            "name": "DR1",
+            "origin_country": "DK"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "DK"
+    ],
+    "original_language": "da",
+    "original_name": "Magnus og Myggen",
+    "overview": "The fun, imaginative, and not least educational antics never end when the two friends \"Magnus and Myggen\" \u2013 known and loved by all children from the popular PC games \u2013 set off on adventures. Skipper and Skeeto have now, for the first time, been made into a proper animated series, and in every episode, the good-natured but not always so clever mole, Magnus, and his small, intelligent friend, Myggen, constantly encounter new, exciting experiences together with Konrad the Cat, Fungy the Frog, Molly the Mouse, Kalle the Rabbit, and all the other residents of Paradise Park.",
+    "popularity": 2.4895,
+    "poster_path": "/tjYM9vMBizO75dCXsweLwBytsbV.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "2000-01-01",
+            "episode_count": 26,
+            "id": 418468,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Danish",
+            "iso_639_1": "da",
+            "name": "dansk"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "youtube_theme_added": 1797081039,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797081039,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dftHNEXkpD4"
+}

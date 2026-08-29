@@ -1,0 +1,160 @@
+{
+    "adult": false,
+    "backdrop_path": "/3fPQATk8uzBlDbeqzvFXZk0ETNw.jpg",
+    "created_by": [
+        {
+            "credit_id": "525354c819c295794013c2f1",
+            "gender": 2,
+            "id": 28249,
+            "name": "Peter Chung",
+            "original_name": "Peter Chung",
+            "profile_path": "/r0WWewfDVpsVpnby26BI0nB1gx3.jpg"
+        }
+    ],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "1991-09-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "http://www.mtv.com/shows/aeon_flux/series.jhtml",
+    "id": 406,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1995-10-10",
+    "last_episode_to_air": {
+        "air_date": "1995-10-10",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 21138,
+        "name": "End Sinister",
+        "overview": "Trevor has designed a satellite, Aldis B  which will help speed up the evolution of humanity but could also kill off half the living population of the Earth. \u00c6on, determined to stop Trevor from using the satellite, steals and buries the remote. \u00c6on, avoiding the search parties, finds a hibernation pod holding a strange alien with removable eyes, psionic abilities. The alien does not  breathe, eat or have genitals. The Alien is captured by one of the search parties but saves \u00c6on when one of its captor throws a fire bomb. Trevor examines the Alien and sees signs of exposure to Aldis B.\n\nTrevor heads off to find the alien's ship. The Alien escapes and follows him, finding both Trevor and \u00c6on at the ship. Aldis B has killed off everyone on the ship leaving only the alien who had been awaiting rescue in its pod. \u00c6on and Trevor make love in the ship while the Alien watches. The next day, the Alien finds \u00c6on and offers her one of its own eyes but \u00c6on refuses.  \u00c6on offers to show the Alien human sexual pleasure ...",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 3,
+        "show_id": 406,
+        "still_path": "/3moVcAwPumbkRyySCKUYm2kIxFx.jpg",
+        "vote_average": 7.0,
+        "vote_count": 6
+    },
+    "name": "\u00c6on Flux",
+    "networks": [
+        {
+            "id": 33,
+            "logo_path": "/w4qtv7xBkSVsbOQdSzjUjlyOuSr.png",
+            "name": "MTV",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "\u00c6on Flux",
+    "overview": "\u00c6on Flux is set in a bizarre, dystopian future world. The title character is a tall, leather-clad secret agent from the nation of Monica, skilled in assassination and acrobatics. Her mission is to infiltrate the strongholds of the neighboring country of Bregna, which is led by her sometimes-nemesis and sometimes-lover Trevor Goodchild. Monica represents a dynamic anarchist society, while Bregna embodies a police state.",
+    "popularity": 10.6734,
+    "poster_path": "/3745n05zXNMfWwkXMcCiF64838s.jpg",
+    "production_companies": [
+        {
+            "id": 6041,
+            "logo_path": null,
+            "name": "Colossal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 6042,
+            "logo_path": "/wV4AvjSJVklguZhXzIe8u9idzA2.png",
+            "name": "MTV Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 8136,
+            "logo_path": "/zHS0wY1haJ3GOvkHFOf8Dfjkyt3.png",
+            "name": "MTV",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1991-08-31",
+            "episode_count": 7,
+            "id": 1204,
+            "name": "Specials",
+            "overview": "Review of the way they do the series and a review of the weapons and artifacts.",
+            "poster_path": "/zIy9W5hCPnvoQUkkjqwG1VPmdQ6.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1991-09-01",
+            "episode_count": 1,
+            "id": 1207,
+            "name": "Season 1",
+            "overview": "Stand alone single short episode.",
+            "poster_path": "/vmU3J5tVKMPFg4drpiBnpQwn4Kl.jpg",
+            "season_number": 1,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "1992-09-22",
+            "episode_count": 5,
+            "id": 1206,
+            "name": "Season 2",
+            "overview": "Stand alone short episodes with no coherent story line connecting them.",
+            "poster_path": "/9Z8cvGzzlsJVQ6AQKV4nFispNOF.jpg",
+            "season_number": 2,
+            "vote_average": 7.2
+        },
+        {
+            "air_date": "1995-08-08",
+            "episode_count": 10,
+            "id": 1205,
+            "name": "Season 3",
+            "overview": "Full length episodes with a continuing story.",
+            "poster_path": "/k5WpmVm3sObR0hnsetmVO9iT9gY.jpg",
+            "season_number": 3,
+            "vote_average": 7.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.533,
+    "vote_count": 183,
+    "youtube_theme_added": 1797048430,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797048430,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Y9Sph-4Jlgg"
+}

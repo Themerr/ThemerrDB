@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/5o5S6WOVKkGX1OSLuK2C56jGNQB.jpg",
+    "created_by": [
+        {
+            "credit_id": "5ff50b2008cf870041b33919",
+            "gender": 2,
+            "id": 1203969,
+            "name": "Simon Allen",
+            "original_name": "Simon Allen",
+            "profile_path": "/uxCIohL2tB4GCpJ2vXYqAVr4sWL.jpg"
+        }
+    ],
+    "episode_run_time": [
+        44
+    ],
+    "first_air_date": "2021-01-03",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.bbcamerica.com/shows/the-watch--51041",
+    "id": 94235,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2021-02-14",
+    "last_episode_to_air": {
+        "air_date": "2021-02-14",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 2715451,
+        "name": "Better to Light a Candle",
+        "overview": "Carcer's got everything he needs to control the Noble Dragon and destroy Ankh-Morpork.",
+        "production_code": "",
+        "runtime": 44,
+        "season_number": 1,
+        "show_id": 94235,
+        "still_path": "/gfqFVsee3gKKwCvUzwQTnY5Roj5.jpg",
+        "vote_average": 3.8,
+        "vote_count": 4
+    },
+    "name": "The Watch",
+    "networks": [
+        {
+            "id": 493,
+            "logo_path": "/5sFjaa1lYQgcrfYHScn2GaezmN.png",
+            "name": "BBC America",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Watch",
+    "overview": "A group of misfit cops rise up from decades of helplessness to save their corrupt city from catastrophe. Inspired by the characters created by Sir Terry Pratchett\u2019s famous \u201cDiscworld\u201d novels.",
+    "popularity": 4.9791,
+    "poster_path": "/8ZNamnEnExlzyEcbpg0tBviNEDc.jpg",
+    "production_companies": [
+        {
+            "id": 80893,
+            "logo_path": "/enAjeGPTtVw8pt7HSzZYBXPfbOY.png",
+            "name": "BBC Studios",
+            "origin_country": "GB"
+        },
+        {
+            "id": 90827,
+            "logo_path": "/3Nwg3n6Z2qbySnFFs64ghXpLN5L.png",
+            "name": "Narrativia",
+            "origin_country": "GB"
+        },
+        {
+            "id": 773,
+            "logo_path": "/qkcN6yZEyBw3cgO5DJu55LGEsf7.png",
+            "name": "Film Afrika",
+            "origin_country": "ZA"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-01-03",
+            "episode_count": 8,
+            "id": 133485,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/y1AWUlJUxsnwEiC0gTfP2nUZ9c5.jpg",
+            "season_number": 1,
+            "vote_average": 4.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Misfit together.",
+    "type": "Scripted",
+    "vote_average": 5.422,
+    "vote_count": 90,
+    "youtube_theme_added": 1797039324,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797039324,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=SFXppayU4cs"
+}

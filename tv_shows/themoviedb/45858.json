@@ -1,0 +1,139 @@
+{
+    "adult": false,
+    "backdrop_path": "/wffBRriPGAmFkdHZtmpLq47r27y.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2012-04-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.tv-tokyo.co.jp/anime/medakabox/index2.html",
+    "id": 45858,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2012-12-26",
+    "last_episode_to_air": {
+        "air_date": "2012-12-26",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 905032,
+        "name": "Good Loser Kumagawa, -12th Tank. Execute the Student Council",
+        "overview": "The story of Medaka continues but the writers are saving that for another time. Enjoy this bonus story of everyone\u2019s favorite loser.",
+        "production_code": null,
+        "runtime": 25,
+        "season_number": 2,
+        "show_id": 45858,
+        "still_path": "/kJNt47jU4nUiLA8j7zXBfK3J74g.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
+    },
+    "name": "Medaka Box",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 24,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3081\u3060\u304b\u30dc\u30c3\u30af\u30b9",
+    "overview": "Kurokami Medaka is an exceptional first year student at Hanokiwa Academy who got elected as president of the student council with a smashing 98% of the votes. Extremely intelligent, strong, and rich; she wants to help anyone in need. To do that, she introduces a suggestion box that allows any student to contact her. Later known as the Medaka Box, it will bring forth incredible challenges to Kurokami and her friends of the student council.",
+    "popularity": 14.7883,
+    "poster_path": "/7W0wmXZa8ZOgawGXvHD3Gv1vVQ6.jpg",
+    "production_companies": [
+        {
+            "id": 3041,
+            "logo_path": "/j9VqEdiNqIkMJKku1UTGMAvmuRr.png",
+            "name": "GAINAX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7967,
+            "logo_path": "/4W9ByL6mMDn9UOHh8oGD36l3BnN.png",
+            "name": "Media Factory",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6683,
+            "logo_path": "/reCkuk3GEomdx5gQpsm15Zl1sgX.png",
+            "name": "Lantis",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-04-04",
+            "episode_count": 12,
+            "id": 54301,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/rXTIzdYwtlej1f01cN6C1JIYdlE.jpg",
+            "season_number": 1,
+            "vote_average": 8.9
+        },
+        {
+            "air_date": "2012-10-10",
+            "episode_count": 12,
+            "id": 54300,
+            "name": "Abnormal",
+            "overview": "",
+            "poster_path": "/86MKGioKJczHIoSRRUHLTtnwpkP.jpg",
+            "season_number": 2,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.139,
+    "vote_count": 36,
+    "youtube_theme_added": 1797052368,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052368,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=CTcRxo0Laxc"
+}

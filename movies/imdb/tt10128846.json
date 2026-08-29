@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/1DHbZ1XRvdeXbD2P7W1OJbxqN9b.jpg",
+    "belongs_to_collection": null,
+    "budget": 120000000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://www.megalopolis.movie",
+    "id": 592831,
+    "imdb_id": "tt10128846",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Megalopolis",
+    "overview": "In a futuristic New York known as New Rome, visionary architect Cesar Catilina dreams of building \"Megalopolis,\" a utopian city that redefines society\u2019s limits. Opposing him is the corrupt Mayor Franklyn Cicero, who clings to power and profit. Between them stands Julia, the mayor\u2019s daughter, whose love for Cesar forces her to choose between loyalty, ambition, and the fate of humanity.",
+    "popularity": 7.423,
+    "poster_path": "/doVWgLdNyK36nEyyZgVsEWFCO1e.jpg",
+    "production_companies": [
+        {
+            "id": 70,
+            "logo_path": "/ueaENQkPcy8rlr5fGZVBXKOhlBh.png",
+            "name": "American Zoetrope",
+            "origin_country": "US"
+        },
+        {
+            "id": 236562,
+            "logo_path": null,
+            "name": "Caesar Film",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-09-25",
+    "revenue": 14387154,
+    "runtime": 138,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Latin",
+            "iso_639_1": "la",
+            "name": "Latin"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "If you can't see a better future, build one.",
+    "title": "Megalopolis",
+    "video": false,
+    "vote_average": 5.122,
+    "vote_count": 1113,
+    "youtube_theme_added": 1797049395,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049395,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IKWjQTv3wes"
+}

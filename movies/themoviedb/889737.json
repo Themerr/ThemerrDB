@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/AVWlQpVhpudyFsSh3OQIieHHYf.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/k1YC7mFLvxX4bbD7P8lkcML0Jek.jpg",
+        "id": 987044,
+        "name": "Joker Collection",
+        "poster_path": "/cI4Ng3oX0CEJiY3wMxcfszQZbcI.jpg"
+    },
+    "budget": 190000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.warnerbros.com/movies/joker-folie-a-deux",
+    "id": 889737,
+    "imdb_id": "tt11315808",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Joker: Folie \u00e0 Deux",
+    "overview": "While struggling with his dual identity, Arthur Fleck not only stumbles upon true love, but also finds the music that's always been inside him.",
+    "popularity": 14.8058,
+    "poster_path": "/aciP8Km0waTLXEYf5ybFK5CSUxl.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 83036,
+            "logo_path": null,
+            "name": "Joint Effort",
+            "origin_country": "US"
+        },
+        {
+            "id": 216687,
+            "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+            "name": "Domain Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-10-01",
+    "revenue": 207500287,
+    "runtime": 138,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The world is a stage.",
+    "title": "Joker: Folie \u00e0 Deux",
+    "video": false,
+    "vote_average": 5.396,
+    "vote_count": 3200,
+    "youtube_theme_added": 1797033040,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_edited": 1797033040,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=HCXn3iBn1hg"
+}

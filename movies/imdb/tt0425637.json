@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/xDuEjbVlPkXBNiu8Dd7lQyZiNEX.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/pkcW3uu862e41ol1JXEVP4RSo0N.jpg",
+        "id": 96677,
+        "name": "Red Cliff Collection",
+        "poster_path": "/oTjHE2R7sZvOEYOw8ewggpM41fX.jpg"
+    },
+    "budget": 80341000,
+    "genres": [
+        {
+            "id": 36,
+            "name": "History"
+        },
+        {
+            "id": 10752,
+            "name": "War"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "http://www.redclifffilm.com",
+    "id": 12289,
+    "imdb_id": "tt0425637",
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_title": "\u8d64\u58c1",
+    "overview": "In 208 A.D., in the final days of the Han Dynasty, shrewd Prime Minster Cao convinced the fickle Emperor Han the only way to unite all of China was to declare war on the kingdoms of Xu in the west and East Wu in the south. Thus began a military campaign of unprecedented scale. Left with no other hope for survival, the kingdoms of Xu and East Wu formed an unlikely alliance.",
+    "popularity": 5.6546,
+    "poster_path": "/eEelFTjUYJJDlwqd53VfSA8xMfj.jpg",
+    "production_companies": [
+        {
+            "id": 3491,
+            "logo_path": "/hXRKXi3M9qfP4Npi1kjAaH4eGnM.png",
+            "name": "Showbox",
+            "origin_country": "KR"
+        },
+        {
+            "id": 2788,
+            "logo_path": null,
+            "name": "Avex Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4713,
+            "logo_path": "/pdypzFmcHh5Uvd1u4X04NRXJNlp.png",
+            "name": "CMC Entertainment",
+            "origin_country": "TW"
+        },
+        {
+            "id": 198228,
+            "logo_path": null,
+            "name": "Red Cliff Korea Investment",
+            "origin_country": "KR"
+        },
+        {
+            "id": 11417,
+            "logo_path": null,
+            "name": "Chengtian Entertainment",
+            "origin_country": "CN"
+        },
+        {
+            "id": 2270,
+            "logo_path": "/7osqu50JpFIh0klZU0s1CrnNqcc.png",
+            "name": "China Film Group Corporation",
+            "origin_country": "CN"
+        },
+        {
+            "id": 311539,
+            "logo_path": null,
+            "name": "Lion Rock Productions",
+            "origin_country": "HK"
+        },
+        {
+            "id": 11422,
+            "logo_path": null,
+            "name": "Three Kingdoms",
+            "origin_country": "HK"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        },
+        {
+            "iso_3166_1": "HK",
+            "name": "Hong Kong SAR China"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        },
+        {
+            "iso_3166_1": "TW",
+            "name": "Taiwan"
+        }
+    ],
+    "release_date": "2008-07-10",
+    "revenue": 250100000,
+    "runtime": 145,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The future will be decided.",
+    "title": "Red Cliff",
+    "video": false,
+    "vote_average": 7.116,
+    "vote_count": 937,
+    "youtube_theme_added": 1797039935,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797039935,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=nvGnZye9Fvs"
+}

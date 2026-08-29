@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+    "created_by": [
+        {
+            "credit_id": "671a42375be9e8759da6f181",
+            "gender": 2,
+            "id": 1717096,
+            "name": "Nick Paley",
+            "original_name": "Nick Paley",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-20",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.hulu.com/series/phony-2840c159-ed3f-4aa2-954e-7bedf79efa45",
+    "id": 275139,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-12-01",
+    "last_episode_to_air": {
+        "air_date": "2026-12-01",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7982141,
+        "name": "You\u2019ve Got a Good Life",
+        "overview": "New revelations raise questions for Sonny, leading him to a pivotal discovery.",
+        "production_code": "1TRF08",
+        "runtime": 35,
+        "season_number": 1,
+        "show_id": 275139,
+        "still_path": "/vbzmYXAx5mKbilYA18njOVy6uE3.jpg",
+        "vote_average": 8.75,
+        "vote_count": 2
+    },
+    "name": "Phony",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Phony",
+    "overview": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+    "popularity": 11.139,
+    "poster_path": "/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+    "production_companies": [
+        {
+            "id": 51964,
+            "logo_path": null,
+            "name": "Goddard Textiles",
+            "origin_country": "US"
+        },
+        {
+            "id": 236166,
+            "logo_path": "/8rFlu5iytnjsciYXZDw90ktllCI.png",
+            "name": "20th Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 286239,
+            "logo_path": null,
+            "name": "Charlie's Production Company",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-10-20",
+            "episode_count": 8,
+            "id": 425115,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/n7k9VLqIXHLEx3Mhb1iWqmyPQxb.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "The mother of all mysteries.",
+    "type": "Scripted",
+    "vote_average": 6.871,
+    "vote_count": 35,
+    "youtube_theme_added": 1797028406,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028406,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=vI-YoARZRA0"
+}

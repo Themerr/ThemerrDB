@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/cLftTzGw40BlLw8IggKSWDjKOQo.jpg",
+    "belongs_to_collection": null,
+    "budget": 50000000,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 66,
+    "imdb_id": "tt0118548",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Absolute Power",
+    "overview": "A master thief coincidentally is robbing a house where a murder\u2014in which the President of the United States is involved\u2014occurs in front of his eyes. He is forced to run, while holding evidence that could convict the President.",
+    "popularity": 5.0317,
+    "poster_path": "/jiwy7YaPHLN8s1SuXWGgQLKKNKE.jpg",
+    "production_companies": [
+        {
+            "id": 97,
+            "logo_path": "/smyTD67uNsdaySnnjVDmh0kyotp.png",
+            "name": "Castle Rock Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 171,
+            "logo_path": "/4kkNA3JQivhAh4dPtQwyWf7HRGy.png",
+            "name": "Malpaso Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1997-02-14",
+    "revenue": 50100000,
+    "runtime": 121,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Corrupts absolutely.",
+    "title": "Absolute Power",
+    "video": false,
+    "vote_average": 6.662,
+    "vote_count": 1342,
+    "youtube_theme_added": 1797048953,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048953,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=1Yt1c30AYUw"
+}

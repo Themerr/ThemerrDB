@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/fCEKeONLr0tuWV5hT0iHeiRjYM4.jpg",
+    "created_by": [
+        {
+            "credit_id": "614dc5ef5f4b730026970ae4",
+            "gender": 2,
+            "id": 301577,
+            "name": "Kim Jin-min",
+            "original_name": "\uae40\uc9c4\ubbfc",
+            "profile_path": "/9rD6ZctNo7yWcc34aM5fbZeLAgP.jpg"
+        },
+        {
+            "credit_id": "64982f81955c6500ac8966d5",
+            "gender": 1,
+            "id": 1299213,
+            "name": "Kim Ba-da",
+            "original_name": "Kim Ba-da",
+            "profile_path": "/wTQoZmCuqVs7Qjy15okF1PDaTgx.jpg"
+        }
+    ],
+    "episode_run_time": [
+        50
+    ],
+    "first_air_date": "2021-10-15",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81011211",
+    "id": 110356,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2021-10-15",
+    "last_episode_to_air": {
+        "air_date": "2021-10-15",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 3215896,
+        "name": "Episode 8",
+        "overview": "Intent on changing Ji-woo's mind about carrying out her vengeance, Pil-do handcuffs himself to her. Mu-jin reacts to another act of betrayal.",
+        "production_code": "",
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 110356,
+        "still_path": "/gMd5kdYVf4QCXSbwWcSeAVwhfwb.jpg",
+        "vote_average": 7.8,
+        "vote_count": 17
+    },
+    "name": "My Name",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ub9c8\uc774 \ub124\uc784",
+    "overview": "Following her father's murder, a revenge-driven woman puts her trust in a powerful crime boss \u2014 and enters the police force under his direction.",
+    "popularity": 10.9823,
+    "poster_path": "/gHozOomiA24DvlgNfjkYCB5NBiO.jpg",
+    "production_companies": [
+        {
+            "id": 112824,
+            "logo_path": "/tw0gwdG6jIw3368hOvG5j4ojYiP.png",
+            "name": "LOA & CO HOLDINGS",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-10-15",
+            "episode_count": 8,
+            "id": 163581,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/aCWhhuvEBa4CP9y9kKLH0puiYN3.jpg",
+            "season_number": 1,
+            "vote_average": 8.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "No one can know. My enemy, my revenge.",
+    "type": "Miniseries",
+    "vote_average": 8.203,
+    "vote_count": 1117,
+    "youtube_theme_added": 1797043904,
+    "youtube_theme_added_by": "348155369",
+    "youtube_theme_edited": 1797043904,
+    "youtube_theme_edited_by": "348155369",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_Cu-5NzGfQA"
+}

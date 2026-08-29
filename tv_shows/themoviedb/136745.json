@@ -1,0 +1,158 @@
+{
+    "adult": false,
+    "backdrop_path": "/kWcIgX0CZd3Sg31mFS0zjZCo4Su.jpg",
+    "created_by": [
+        {
+            "credit_id": "62042e1687f3f200d81ff13b",
+            "gender": 2,
+            "id": 1236672,
+            "name": "Jeff Astrof",
+            "original_name": "Jeff Astrof",
+            "profile_path": null
+        },
+        {
+            "credit_id": "62042e6e3d43e000e0f4406c",
+            "gender": 1,
+            "id": 21676,
+            "name": "Sharon Horgan",
+            "original_name": "Sharon Horgan",
+            "profile_path": "/mNTtNGqdL8CzOBjCYCjOLRosOTM.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-03-06",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.starz.com/us/en/series/shining-vale/64078",
+    "id": 136745,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-12-01",
+    "last_episode_to_air": {
+        "air_date": "2023-12-01",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 4767808,
+        "name": "Chapter 16: Redemption",
+        "overview": "Pat struggles to find someone she can trust. Terry\u2019s mayoral ambitions seem to have overwhelmed his loyalty to her. Gaynor struggles with her own fate and Jake gets a second chance to defend his family.",
+        "production_code": "",
+        "runtime": 31,
+        "season_number": 2,
+        "show_id": 136745,
+        "still_path": "/mSHFCSR21MdqjdOn7Hjgrv2MNND.jpg",
+        "vote_average": 9.0,
+        "vote_count": 2
+    },
+    "name": "Shining Vale",
+    "networks": [
+        {
+            "id": 318,
+            "logo_path": "/qx3Y9LCaK4mq1ykFuDIfjshlo3U.png",
+            "name": "STARZ",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Shining Vale",
+    "overview": "A dysfunctional family moves from the city to a small town into a house in which terrible atrocities have taken place. But no one seems to notice except for Patricia \u201cPat\u201d Phelps, who\u2019s convinced she\u2019s either depressed or possessed \u2013 turns out, the symptoms are exactly the same.",
+    "popularity": 6.2071,
+    "poster_path": "/hp2W5D5rahuFsZbm4gkgUhpHLLr.jpg",
+    "production_companies": [
+        {
+            "id": 28523,
+            "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+            "name": "Lionsgate Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 1957,
+            "logo_path": "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+            "name": "Warner Bros. Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 33432,
+            "logo_path": "/spGFdO7ucwRq75zM2eXPJPzW1qW.png",
+            "name": "Kapital Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 164613,
+            "logo_path": null,
+            "name": "Other Shoe Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 81259,
+            "logo_path": "/qCokKkvUfRUoQWqwKdbNp6VHV16.png",
+            "name": "Merman",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-03-06",
+            "episode_count": 8,
+            "id": 216308,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/hp2W5D5rahuFsZbm4gkgUhpHLLr.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        },
+        {
+            "air_date": "2023-10-13",
+            "episode_count": 8,
+            "id": 352778,
+            "name": "Season 2",
+            "overview": "Season 2 kicks off four months after the events of season 1. Pat's insurance runs out and she is released from the psychiatric hospital early. She returns home, determined to pick up the pieces of her broken family, but she quickly finds out her children don't need her, Terry doesn't remember her, and to make matters worse, Pat's new neighbor Ruth looks exactly like Rosemary. As if that wasn't enough, the house starts to reveal the shocking secrets of its dark past.",
+            "poster_path": "/aou0x1XemWoRi0uQdCwozXJxzeH.jpg",
+            "season_number": 2,
+            "vote_average": 8.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Don\u2019t get hysterical.",
+    "type": "Scripted",
+    "vote_average": 7.43,
+    "vote_count": 79,
+    "youtube_theme_added": 1797028212,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028212,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=c_s1oSXPPcY"
+}

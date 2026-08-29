@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/lOje1iz4VYWELYWRkZAwI7oIJd0.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.amazon.com/gp/video/detail/B0F3SQQ3BH",
+    "id": 1239193,
+    "imdb_id": "tt31121295",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Deep Cover",
+    "overview": "Kat is an improv comedy teacher beginning to question if she\u2019s missed her shot at success. When an undercover cop offers her the role of a lifetime, she recruits two of her students to infiltrate London\u2019s gangland by impersonating dangerous criminals.",
+    "popularity": 6.3858,
+    "poster_path": "/yYfaChljpg6eo9ZlFyTmI81PMZC.jpg",
+    "production_companies": [
+        {
+            "id": 136158,
+            "logo_path": "/3UnDn896d5dGkn9t11Vip8oY6V.png",
+            "name": "Metronome Film Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 49325,
+            "logo_path": "/hzGYbyLwuLKPqtM194l3WmfasgQ.png",
+            "name": "Parkes+MacDonald Image Nation",
+            "origin_country": "US"
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-06-12",
+    "revenue": 0,
+    "runtime": 99,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "If you want to survive, improvise.",
+    "title": "Deep Cover",
+    "video": false,
+    "vote_average": 6.706,
+    "vote_count": 694,
+    "youtube_theme_added": 1797053500,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797053500,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZquPQsivlKU"
+}

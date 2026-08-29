@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/pmxqiqLAAMCNJ8ENbGFTdELD0sQ.jpg",
+    "created_by": [
+        {
+            "credit_id": "62ffc7f1dfe31d007b81f33a",
+            "gender": 0,
+            "id": 2138190,
+            "name": "Carlos Trillo",
+            "original_name": "Carlos Trillo",
+            "profile_path": null
+        },
+        {
+            "credit_id": "62ffc7fe5ab81a009631de07",
+            "gender": 0,
+            "id": 3669634,
+            "name": "Carlos Meglia",
+            "original_name": "Carlos Meglia",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "1999-09-06",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "https://tmsanime.com/project/cybersix",
+    "id": 22784,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1999-11-29",
+    "last_episode_to_air": {
+        "air_date": "1999-11-29",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 615735,
+        "name": "The Final Confrontation",
+        "overview": "A living island created by Dr Von Reichter begins making its way to Meridina harbour. It is programmed to explode once it arrives because he's tired of Jose's many failures and wants to wipe the slate clean.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 1,
+        "show_id": 22784,
+        "still_path": "/8djzigUaE6hZ6isju6emXyU45lH.jpg",
+        "vote_average": 8.5,
+        "vote_count": 2
+    },
+    "name": "Cybersix",
+    "networks": [
+        {
+            "id": 83,
+            "logo_path": "/mE2ElX5BSeUhiT3V8qUhLjd3Nbz.png",
+            "name": "Teletoon",
+            "origin_country": "CA"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "CA"
+    ],
+    "original_language": "en",
+    "original_name": "Cybersix",
+    "overview": "In the dark megalopolis of M\u00e9ridiana, the silhouette of a mysterious character named Cybersix emerges, having escaped her creator,\u00a0Doctor Von Reichter. By day, Cybersix, who adopted the male identity of Adrian Seidelman, is a literature teacher in a local high school and, by night, she 'transforms' back into Cybersix to fight Von Reichter's abominable creations and foil his plans. Soon, she's aided by her surviving brother, now named\u00a0Data 7, a black bioroid panther.",
+    "popularity": 5.7771,
+    "poster_path": "/fwA0TNjfGRZwQffHtm1WjQ1XWwG.jpg",
+    "production_companies": [
+        {
+            "id": 132763,
+            "logo_path": null,
+            "name": "Network of Animation",
+            "origin_country": "CA"
+        },
+        {
+            "id": 160520,
+            "logo_path": null,
+            "name": "Kyokuichi-Tokyo Movie",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1999-09-06",
+            "episode_count": 13,
+            "id": 32755,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/kKikVhl918oNMpUxPs8Ho7NVvtC.jpg",
+            "season_number": 1,
+            "vote_average": 6.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 16,
+    "youtube_theme_added": 1797055647,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797055647,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Oyv7YgNWP9s"
+}

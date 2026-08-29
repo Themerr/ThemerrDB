@@ -1,0 +1,81 @@
+{
+    "adult": false,
+    "backdrop_path": "/2jllAxMf7dTMt1fw9A1slsaj6Fv.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81284727",
+    "id": 1362608,
+    "imdb_id": "tt31828346",
+    "origin_country": [
+        "FI"
+    ],
+    "original_language": "fi",
+    "original_title": "Pikku Siperia",
+    "overview": "A pastor's faith turns upside down when a meteorite lands in his small Finnish town, its impact stirring up chaos and criminal intentions.",
+    "popularity": 1.5346,
+    "poster_path": "/hQuoiOMbkjGw3rjGnyXFAVjVIBH.jpg",
+    "production_companies": [
+        {
+            "id": 79811,
+            "logo_path": "/jSzhkuSGhdQtKulhYDGNS4Ig01E.png",
+            "name": "Bufo",
+            "origin_country": "FI"
+        },
+        {
+            "id": 6181,
+            "logo_path": "/gYyww91VI1jdH89xpZgFFc8zN3F.png",
+            "name": "SF Studios",
+            "origin_country": "SE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FI",
+            "name": "Finland"
+        },
+        {
+            "iso_3166_1": "SE",
+            "name": "Sweden"
+        }
+    ],
+    "release_date": "2025-03-20",
+    "revenue": 0,
+    "runtime": 105,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Finnish",
+            "iso_639_1": "fi",
+            "name": "suomi"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Little Siberia",
+    "video": false,
+    "vote_average": 5.919,
+    "vote_count": 86,
+    "youtube_theme_added": 1797053575,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797053575,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3PwU03hhZbk"
+}

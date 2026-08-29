@@ -1,0 +1,138 @@
+{
+    "adult": false,
+    "backdrop_path": "/xeP4M285FkAG4jkGHDu2cVMVxzf.jpg",
+    "created_by": [
+        {
+            "credit_id": "5fd5b63728723c0042a222d8",
+            "gender": 2,
+            "id": 6394,
+            "name": "John Lurie",
+            "original_name": "John Lurie",
+            "profile_path": "/ocxaaEEcdtKgQTIkkN55L7K1YGh.jpg"
+        }
+    ],
+    "episode_run_time": [
+        21
+    ],
+    "first_air_date": "2021-01-22",
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10764,
+            "name": "Reality"
+        }
+    ],
+    "homepage": "https://www.hbo.com/painting-with-john",
+    "id": 114564,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-07-07",
+    "last_episode_to_air": {
+        "air_date": "2023-07-07",
+        "episode_number": 6,
+        "episode_type": "standard",
+        "id": 4444787,
+        "name": "The Night Hunters",
+        "overview": "John shares his appreciation for his long-time assistant and friend Nesrin\u2026 and his epic collection of luminary toast.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 3,
+        "show_id": 114564,
+        "still_path": "/wUd2iq6E0Xyk2BfU70CoN2o5xu8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Painting With John",
+    "networks": [
+        {
+            "id": 49,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 18,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Painting With John",
+    "overview": "Part meditative tutorial, part fireside chat, each episode finds artist John Lurie ensconced at his worktable, where he hones his intricate watercolor techniques and shares his reflections on what he\u2019s learned about life.",
+    "popularity": 3.5234,
+    "poster_path": "/g142eT0rWlKw7NRMfS0zbBlorCm.jpg",
+    "production_companies": [
+        {
+            "id": 125055,
+            "logo_path": "/8iY66HqRqdQdwOjoS3sNvokcH9r.png",
+            "name": "Hyperobject Industries",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-01-22",
+            "episode_count": 6,
+            "id": 171976,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/sB6TRDRgJm6740kEb1obc9GOMxx.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2022-02-18",
+            "episode_count": 6,
+            "id": 241538,
+            "name": "Season 2",
+            "overview": "Season two introduces Cowboy Beckett and combines stunning images of Lurie\u2019s paintings, original music, and irreverent point-of-view on topics such as tapping into one\u2019s childlike artistic side, his overall ambivalence toward fame, and more.",
+            "poster_path": "/nrPHKgcYWJMfuWJo0Ko2PrWsiKF.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2023-06-02",
+            "episode_count": 6,
+            "id": 341041,
+            "name": "Season 3",
+            "overview": "A fireside chat that seems to constantly plummet into delightful mayhem, each of the half-hour episodes finds the artist enhancing his intricate watercolor techniques while reflecting on life lessons big and small. The series combines Lurie\u2019s irreverent point-of-view with dynamic captures of his paintings and original music, vivid retellings of his wildest memories, and even some of his luminary toast.",
+            "poster_path": "/g142eT0rWlKw7NRMfS0zbBlorCm.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Meditations and mischief.",
+    "type": "Documentary",
+    "vote_average": 7.6,
+    "vote_count": 14,
+    "youtube_theme_added": 1797045822,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797045822,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iiEcL6milAM"
+}

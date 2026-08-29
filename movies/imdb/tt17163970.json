@@ -1,0 +1,71 @@
+{
+    "adult": false,
+    "backdrop_path": "/kO8auxMzNXrs4YqHdD08lefXIUV.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/m0022179",
+    "id": 929204,
+    "imdb_id": "tt17163970",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Wallace & Gromit: Vengeance Most Fowl",
+    "overview": "Gromit\u2019s concern that Wallace is becoming too dependent on his inventions proves justified, when Wallace invents a \u201csmart\u201d gnome that seems to develop a mind of its own. When it emerges that a vengeful figure from the past might be masterminding things, it falls to Gromit to battle sinister forces and save his master\u2026 or Wallace may never be able to invent again!",
+    "popularity": 8.3207,
+    "poster_path": "/jUWFSBxTOiCinPdTOh3IDUXVemZ.jpg",
+    "production_companies": [
+        {
+            "id": 297,
+            "logo_path": "/8ixoR3cvroUqNDLjaX6AZmJIdRY.png",
+            "name": "Aardman",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "2024-12-18",
+    "revenue": 191452,
+    "runtime": 79,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "New friends. Old enemies.",
+    "title": "Wallace & Gromit: Vengeance Most Fowl",
+    "video": false,
+    "vote_average": 7.446,
+    "vote_count": 784,
+    "youtube_theme_added": 1797053332,
+    "youtube_theme_added_by": "144793400",
+    "youtube_theme_edited": 1797053332,
+    "youtube_theme_edited_by": "144793400",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_wTBGbg1ZZk"
+}

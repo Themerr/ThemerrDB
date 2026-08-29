@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/lmlsqpAfDZnZumcFhbsTrOy9uNZ.jpg",
+    "created_by": [
+        {
+            "credit_id": "5e1be39e0e29a20015f6fcbf",
+            "gender": 2,
+            "id": 2989,
+            "name": "Richard Price",
+            "original_name": "Richard Price",
+            "profile_path": "/nK2efymwH8qBPYR6YW7Nd0yyE9o.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2020-01-12",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.hbo.com/content/the-outsider",
+    "id": 84661,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2020-03-08",
+    "last_episode_to_air": {
+        "air_date": "2020-03-08",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 2008379,
+        "name": "Must/Can't",
+        "overview": "The group finds itself in a climactic showdown in their last-ditch, desperate attempt to root out El Coco.",
+        "production_code": "",
+        "runtime": 60,
+        "season_number": 1,
+        "show_id": 84661,
+        "still_path": "/8QKa0b5dnrDiayFKj0jpukFL6OI.jpg",
+        "vote_average": 6.756,
+        "vote_count": 45
+    },
+    "name": "The Outsider",
+    "networks": [
+        {
+            "id": 49,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Outsider",
+    "overview": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
+    "popularity": 18.823,
+    "poster_path": "/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
+    "production_companies": [
+        {
+            "id": 37361,
+            "logo_path": "/xpbUNXnrMeEK1ynbqVnHp8ZOVKW.png",
+            "name": "Aggregate Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 12292,
+            "logo_path": "/5J93SHsuvIV32AE9oSbMi02pqw9.png",
+            "name": "Temple Hill Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 2531,
+            "logo_path": "/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png",
+            "name": "MRC",
+            "origin_country": "US"
+        },
+        {
+            "id": 278874,
+            "logo_path": null,
+            "name": "Pieface",
+            "origin_country": ""
+        },
+        {
+            "id": 150893,
+            "logo_path": null,
+            "name": "Civic Center Media",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-01-12",
+            "episode_count": 10,
+            "id": 113758,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Fear has many faces.",
+    "type": "Scripted",
+    "vote_average": 7.364,
+    "vote_count": 1814,
+    "youtube_theme_added": 1797043103,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797043103,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Ilm1_V4-kNQ"
+}

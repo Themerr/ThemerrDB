@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/xw4ffBqSFPIolJx286psPVvr55P.jpg",
+    "belongs_to_collection": null,
+    "budget": 14000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "http://hdfilmizlet.top",
+    "id": 14550,
+    "imdb_id": "tt0097235",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Dream Team",
+    "overview": "Four mental patients on a field trip in New York City must save their caring chaperone, who ends up being taken to a hospital in a coma after accidentally witnessing a murder, before the killers can find him and finish the job.",
+    "popularity": 1.835,
+    "poster_path": "/lBVjTP8Cb66GBabUBQaBUtV6OqD.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 23,
+            "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+            "name": "Imagine Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "1989-04-07",
+    "revenue": 28890240,
+    "runtime": 113,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "This morning they were playing ping-pong in the hospital rec room. Now they're lost in New York and framed for murder. This was never covered in group therapy.",
+    "title": "The Dream Team",
+    "video": false,
+    "vote_average": 6.125,
+    "vote_count": 269,
+    "youtube_theme_added": 1797047070,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047070,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=sG5lCFSh-bs"
+}

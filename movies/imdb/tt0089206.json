@@ -1,0 +1,87 @@
+{
+    "adult": false,
+    "backdrop_path": "/oHroNlwL1bkxaw4I1uM3hL1ERsO.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 37585,
+    "imdb_id": "tt0089206",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u9280\u6cb3\u9244\u9053\u306e\u591c",
+    "overview": "Lonely and awkward, Giovanni struggles with his sick mother, absent father, and an afterschool job that isolates him from his peers. But on the night of the Festival of Stars, he is magically transported onto a celestial train with his only friend, Campanella. Together, they embark on an extraordinary journey through the galaxy, encountering mysterious characters and grappling with life's deepest questions.",
+    "popularity": 2.6255,
+    "poster_path": "/lhuPBTDmQzFCK7ZkWeIzrFY4dXL.jpg",
+    "production_companies": [
+        {
+            "id": 1598,
+            "logo_path": "/gP292g64yrL7wnNuPQdkTRz6JuK.png",
+            "name": "Nippon Herald Films",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3031,
+            "logo_path": "/2JcgVKZ1gEY5RsLJU1CGj1MaKFj.png",
+            "name": "The Asahi Shimbun",
+            "origin_country": "JP"
+        },
+        {
+            "id": 5397,
+            "logo_path": "/ufEcABqc3fK5ehfwueZ684svd4N.png",
+            "name": "Group TAC",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1985-07-13",
+    "revenue": 0,
+    "runtime": 108,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Japan's most beloved children's book is now a hauntingly beautiful feature film.",
+    "title": "Night on the Galactic Railroad",
+    "video": false,
+    "vote_average": 7.11,
+    "vote_count": 109,
+    "youtube_theme_added": 1797074117,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074117,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TMT6R1FeiSw"
+}

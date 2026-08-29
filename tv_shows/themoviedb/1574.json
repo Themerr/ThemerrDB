@@ -1,0 +1,134 @@
+{
+    "adult": false,
+    "backdrop_path": "/q2LkhJtYF4bXKLf1QwHNIAdHL4D.jpg",
+    "created_by": [
+        {
+            "credit_id": "6ae814abb75dcbc59cbaff30",
+            "gender": 2,
+            "id": 1320538,
+            "name": "Janusz Przymanowski",
+            "original_name": "Janusz Przymanowski",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        55
+    ],
+    "first_air_date": "1966-05-09",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://vod.tvp.pl/website/czterej-pancerni-i-pies,1667708#",
+    "id": 1574,
+    "in_production": false,
+    "languages": [
+        "pl"
+    ],
+    "last_air_date": "1970-05-06",
+    "last_episode_to_air": {
+        "air_date": "1970-05-06",
+        "episode_number": 5,
+        "episode_type": "finale",
+        "id": 80910,
+        "name": "Dom",
+        "overview": "",
+        "production_code": "",
+        "runtime": 55,
+        "season_number": 3,
+        "show_id": 1574,
+        "still_path": "/3DkjwOIGSMyOVTvlKcZIrACtudX.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Four Tank-Men and a Dog",
+    "networks": [
+        {
+            "id": 483,
+            "logo_path": "/5XBLFR7RjHrWrK2MHIpfxpkGei9.png",
+            "name": "TVP1",
+            "origin_country": "PL"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 21,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "PL"
+    ],
+    "original_language": "pl",
+    "original_name": "Czterej pancerni i pies",
+    "overview": "Czterej pancerni i pies was a Polish black and white TV series based on the book by Janusz Przymanowski. Made between 1966 and 1970, the series is composed of 21 episodes of 55 minutes each, divided into three seasons. It is set in 1944 and 1945, during World War II, and follows the adventures of a tank crew and their T-34 tank in the 1st Polish Army. Although both the book and the TV series contain elements of pro-Soviet propaganda, they have achieved and retain a cult series status in Poland, Soviet Union and other Eastern Bloc countries.\n\nThe T-34 tank Rudy with the identifying number \"102\", a German Shepherd dog from Siberia Szarik and to a lesser extent the crew Jan Kos, Gustaw Jele\u0144, Grigorij Saakaszwili, Tomasz Czere\u015bniak, and their commander and mentor Olgierd Jarosz, as well as other heroes of the series, have become icons in Polish popular culture.",
+    "popularity": 7.4982,
+    "poster_path": "/mP3CkGW34GhJZ3IEgjrV8zap9nP.jpg",
+    "production_companies": [
+        {
+            "id": 9385,
+            "logo_path": null,
+            "name": "Zesp\u00f3\u0142 Filmowy \"Syrena\"",
+            "origin_country": "PL"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "PL",
+            "name": "Poland"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1966-05-09",
+            "episode_count": 8,
+            "id": 4329,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/w2JhzywFBOKhhnjVwGWuzlEI58Z.jpg",
+            "season_number": 1,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "1970-02-08",
+            "episode_count": 8,
+            "id": 4330,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/qLGqcJCGoVh18ShODTXKafbrykB.jpg",
+            "season_number": 2,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "1970-04-08",
+            "episode_count": 5,
+            "id": 4331,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/u33IKfqsIHLGABZFOby6dVaOKxq.jpg",
+            "season_number": 3,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.815,
+    "vote_count": 54,
+    "youtube_theme_added": 1797044215,
+    "youtube_theme_added_by": "348155369",
+    "youtube_theme_edited": 1797044215,
+    "youtube_theme_edited_by": "348155369",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=F2lo8fsAOB4"
+}

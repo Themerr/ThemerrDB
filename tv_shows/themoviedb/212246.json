@@ -1,0 +1,134 @@
+{
+    "adult": false,
+    "backdrop_path": "/5y4cSOkBHoacJbymwldlDQtdN1W.jpg",
+    "created_by": [
+        {
+            "credit_id": "63485f7bbd3209007c4b90ff",
+            "gender": 2,
+            "id": 1715432,
+            "name": "Charles Yu",
+            "original_name": "Charles Yu",
+            "profile_path": "/vFddKun6TVxVclnvVlbvSFYxls2.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-11-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.hulu.com/series/52c074a7-5680-4f60-9b7e-a6008238207d",
+    "id": 212246,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2024-11-19",
+    "last_episode_to_air": {
+        "air_date": "2024-11-19",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 4734962,
+        "name": "Willis. Willis Wu.",
+        "overview": "Willis tries to write his own ending.",
+        "production_code": "",
+        "runtime": 36,
+        "season_number": 1,
+        "show_id": 212246,
+        "still_path": "/uRH5ZKVw4GEEidY7eGhr9ubgdBq.jpg",
+        "vote_average": 7.5,
+        "vote_count": 6
+    },
+    "name": "Interior Chinatown",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Interior Chinatown",
+    "overview": "Willis Wu, a background character trapped in a police procedural, tries to find his way into the larger story\u2013and along the way discovers secrets about the strange world he inhabits and his family's buried history.",
+    "popularity": 11.6851,
+    "poster_path": "/7lyvgPGYNNBt9EPyBotS7U1i1Kp.jpg",
+    "production_companies": [
+        {
+            "id": 118854,
+            "logo_path": "/g9LPNlQFoDcHjfnvrEqFmeIaDrZ.png",
+            "name": "Rideback",
+            "origin_country": "US"
+        },
+        {
+            "id": 6735,
+            "logo_path": "/pAQW38WU8ychBvYU2aGPTEbynEN.png",
+            "name": "Participant",
+            "origin_country": "US"
+        },
+        {
+            "id": 86722,
+            "logo_path": null,
+            "name": "DIVE",
+            "origin_country": "US"
+        },
+        {
+            "id": 236166,
+            "logo_path": "/8rFlu5iytnjsciYXZDw90ktllCI.png",
+            "name": "20th Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-11-19",
+            "episode_count": 10,
+            "id": 312462,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/7lyvgPGYNNBt9EPyBotS7U1i1Kp.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Break out of your role.",
+    "type": "Miniseries",
+    "vote_average": 7.237,
+    "vote_count": 95,
+    "youtube_theme_added": 1797029902,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029902,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=I_Mn_bCtLIE"
+}

@@ -1,0 +1,142 @@
+{
+    "adult": false,
+    "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+    "created_by": [
+        {
+            "credit_id": "67d3d6f1ec4ebd28a253b724",
+            "gender": 1,
+            "id": 2720614,
+            "name": "Silka Luisa",
+            "original_name": "Silka Luisa",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-24",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.amazon.com/gp/video/detail/B0H8MGR6PV",
+    "id": 171802,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-24",
+    "last_episode_to_air": {
+        "air_date": "2026-11-24",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7587524,
+        "name": "Share the Fantasy",
+        "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged.",
+        "production_code": "BLDR 108",
+        "runtime": 62,
+        "season_number": 1,
+        "show_id": 171802,
+        "still_path": "/z5fOJ6kjz5jq5qEp5LVsb0BOGz.jpg",
+        "vote_average": 4.8,
+        "vote_count": 27
+    },
+    "name": "Blade Runner 2099",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Blade Runner 2099",
+    "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+    "popularity": 60.1883,
+    "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+    "production_companies": [
+        {
+            "id": 221347,
+            "logo_path": "/3X9yhp3PbWts6uZ9KpUbWLFAfvl.png",
+            "name": "Scott Free Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 305451,
+            "logo_path": null,
+            "name": "Alcon Television Group",
+            "origin_country": "US"
+        },
+        {
+            "id": 321313,
+            "logo_path": null,
+            "name": "Noetic",
+            "origin_country": ""
+        },
+        {
+            "id": 212750,
+            "logo_path": null,
+            "name": "J.A. Green Construction Corp.",
+            "origin_country": "US"
+        },
+        {
+            "id": 321314,
+            "logo_path": null,
+            "name": "Cynthia Yorkin Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-11-24",
+            "episode_count": 8,
+            "id": 259438,
+            "name": "Miniseries",
+            "overview": "Cora, a fugitive turned Blade Runner, partners with Olwen, a dying Replicant, to hunt a runaway in a reborn Los Angeles. Together they uncover a truth threatening to destroy their fragile city.",
+            "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+            "season_number": 1,
+            "vote_average": 5.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Welcome to a future we no longer control.",
+    "type": "Miniseries",
+    "vote_average": 6.4,
+    "vote_count": 179,
+    "youtube_theme_added": 1797031579,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031579,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=oqnQA60b9Q8"
+}

@@ -1,0 +1,135 @@
+{
+    "adult": false,
+    "backdrop_path": "/6eSq2hwRgNxK4XQeKRlIPWNp2O4.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2002-04-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 12427,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2003-09-29",
+    "last_episode_to_air": {
+        "air_date": "2003-09-29",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 480793,
+        "name": "Wai Wai - Clamor - A Farewell Day",
+        "overview": "",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 2,
+        "show_id": 12427,
+        "still_path": "/xlOqkSPyfGVjhSSLoTwkGFTroSr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Happy Lesson",
+    "networks": [
+        {
+            "id": 171,
+            "logo_path": "/5S9xrNouNbaYlhDkaZopIpcmbp2.png",
+            "name": "ANIMAX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 792,
+            "logo_path": "/onniCKpgZl8VEVSS8oa08Oas9jT.png",
+            "name": "tvk",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "HAPPY\u2606LESSON",
+    "overview": "A 15-year-old Hitotose Chitose moves out of the orphanage back to his vacant parents' house and finds himself very alone and unhappy. But when five of his female high school teachers decide to move in with him to become his new mamas, he learns that the chaos of their constant attention and concern change his life for the better, if only to teach him about the very special meaning of being part of a family and enjoying a quiet moment.\n\nEach of his new mothers has something special to share with him; an artistic cosplay princess, a nurturing supportive homeroom mother, a rowdy athletic sports fanatic, a priestess (sword miko) high school nurse mother, and a quiet secretive (possibly mad) science teacher/mother. These five adoptive mothers accept not only Chi-kun, but also his two sisters...",
+    "popularity": 9.58,
+    "poster_path": "/6SZojMO78M3nBTaeiIyh3BShPBe.jpg",
+    "production_companies": [
+        {
+            "id": 87011,
+            "logo_path": null,
+            "name": "Media Works",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2002-12-13",
+            "episode_count": 10,
+            "id": 23242,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/e13S2rT9SKyII2ngsew1BTrQzTX.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2002-04-01",
+            "episode_count": 13,
+            "id": 23237,
+            "name": "Happy Lesson",
+            "overview": "",
+            "poster_path": "/cGKnsBGPr0T4IxLgTns65nNt6PP.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2003-07-07",
+            "episode_count": 13,
+            "id": 23238,
+            "name": "Happy Lesson Advance",
+            "overview": "",
+            "poster_path": "/nd4Z93wkVSh7ZGcPgyr5YiJGan3.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.1,
+    "vote_count": 7,
+    "youtube_theme_added": 1797050503,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797050503,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cItVqDAP7W8"
+}

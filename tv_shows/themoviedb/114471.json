@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/vno2LrEQr3lTOk3U1G1ihZsy64b.jpg",
+    "created_by": [
+        {
+            "credit_id": "60b8181ec8a5ac0041abc382",
+            "gender": 1,
+            "id": 1989316,
+            "name": "Chinaka Hodge",
+            "original_name": "Chinaka Hodge",
+            "profile_path": "/8YPk2ykj5TD9vs9GxTcwq5bq7Nh.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-06-24",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/browse/entity-b2b50b9a-a055-4b31-a609-8ec46f3add98",
+    "id": 114471,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-07-01",
+    "last_episode_to_air": {
+        "air_date": "2025-07-01",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 3658802,
+        "name": "The Past Is the Past",
+        "overview": "Riri builds her most powerful suit yet, but she's unsure if it's enough to beat Parker and The Hood.",
+        "production_code": "",
+        "runtime": 42,
+        "season_number": 1,
+        "show_id": 114471,
+        "still_path": "/pZKGugiOziz9bxdAD1NrrGsjfzC.jpg",
+        "vote_average": 5.0,
+        "vote_count": 41
+    },
+    "name": "Ironheart",
+    "networks": [
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Ironheart",
+    "overview": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
+    "popularity": 16.3006,
+    "poster_path": "/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
+    "production_companies": [
+        {
+            "id": 420,
+            "logo_path": "/mIkZDuulwMPzESbzF9lg3rD8CcO.png",
+            "name": "Marvel Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 148495,
+            "logo_path": "/2fQRDickgp9vuDIxJTlDLEs7j0y.png",
+            "name": "Proximity Media",
+            "origin_country": "US"
+        },
+        {
+            "id": 176762,
+            "logo_path": null,
+            "name": "Kevin Feige Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-06-24",
+            "episode_count": 6,
+            "id": 171710,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/1V4rcxP9Dk0TKHkVAc2sigcdDXc.jpg",
+            "season_number": 1,
+            "vote_average": 4.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Every dream has a cost.",
+    "type": "Miniseries",
+    "vote_average": 5.263,
+    "vote_count": 537,
+    "youtube_theme_added": 1797025335,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797025335,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UzRCXV1U5jc"
+}

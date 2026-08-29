@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/ywJcUIMTCjstPLvvyIiPWP3G3m3.jpg",
+    "created_by": [
+        {
+            "credit_id": "66e3bfa19013fe872223dc99",
+            "gender": 2,
+            "id": 80602,
+            "name": "Tyler Perry",
+            "original_name": "Tyler Perry",
+            "profile_path": "/8KU0OizemVLrERXt5HJIa0PAkIN.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-10-24",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81764523",
+    "id": 246246,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-08-27",
+    "last_episode_to_air": {
+        "air_date": "2026-08-27",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7606573,
+        "name": "Dancing in the Rain",
+        "overview": "As the Bellarie empire teeters on the brink, Kimmie and Mallory struggle to contain the fallout while chaos and bloodshed close in from all sides.",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 3,
+        "show_id": 246246,
+        "still_path": "/lKyvddKbucMLXFXwqqirBhhawLN.jpg",
+        "vote_average": 7.2,
+        "vote_count": 8
+    },
+    "name": "Beauty in Black",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 40,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Beauty in Black",
+    "overview": "A stripper's fate takes a turn when she crosses paths with the wealthy, dysfunctional family behind a cosmetics dynasty and a devious trafficking scheme.",
+    "popularity": 21.6674,
+    "poster_path": "/i98Jl46WBpK7ymttNOakowtNuFF.jpg",
+    "production_companies": [
+        {
+            "id": 3096,
+            "logo_path": "/fkZTZ4veYYr3lwr2riVrVAOfeqD.png",
+            "name": "Tyler Perry Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-10-24",
+            "episode_count": 16,
+            "id": 378783,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/i98Jl46WBpK7ymttNOakowtNuFF.jpg",
+            "season_number": 1,
+            "vote_average": 4.4
+        },
+        {
+            "air_date": "2025-09-10",
+            "episode_count": 16,
+            "id": 446042,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/pkCoQMppzNMIrlOXbASStfQIUuJ.jpg",
+            "season_number": 2,
+            "vote_average": 3.8
+        },
+        {
+            "air_date": "2026-08-27",
+            "episode_count": 8,
+            "id": 533073,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/fLyPsmm6MYxIumGAfYHaTXi100B.jpg",
+            "season_number": 3,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Trust no one.",
+    "type": "Scripted",
+    "vote_average": 8.437,
+    "vote_count": 339,
+    "youtube_theme_added": 1797031537,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031537,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=QYe72zQ5cGw"
+}

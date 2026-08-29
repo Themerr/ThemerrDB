@@ -1,0 +1,67 @@
+{
+    "adult": false,
+    "backdrop_path": "/s7xmwFJQj99lICSGQkr8sQ7G9IA.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.gaumont.com/en/movie/how-to-make-a-killing",
+    "id": 1210732,
+    "imdb_id": "tt33984333",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Un ours dans le Jura",
+    "overview": "Michel and Cathy, wed for longer than they can remember, lead a quiet but monotonous life in the mountains. When a bear bursts out in front of Michel\u2019s car, accidentally killing two drug dealers and revealing a \u20ac2 million loot in the process, their life takes an unpredictable turn, especially when they decide to cover up the incident and keep the money! But their plan leads them to stumble upon an unexplained trail of dead bodies. More used to being honest than crooked, Michel and Cathy\u2019s clumsy cover-up efforts soon put an interfering inspector hot on their trail.",
+    "popularity": 4.6068,
+    "poster_path": "/oovadj4TsgCuAGfd5LhDP19ZCYD.jpg",
+    "production_companies": [
+        {
+            "id": 9,
+            "logo_path": "/h4zSRszvKHr1tjqEp8voJVahuza.png",
+            "name": "Gaumont",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2025-01-01",
+    "revenue": 11511605,
+    "runtime": 113,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Wild is the right word.",
+    "title": "How to Make a Killing",
+    "video": false,
+    "vote_average": 6.417,
+    "vote_count": 436,
+    "youtube_theme_added": 1797062943,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797062943,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=g1kKi8MlxsU"
+}

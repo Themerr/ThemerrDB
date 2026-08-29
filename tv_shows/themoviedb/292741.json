@@ -1,0 +1,154 @@
+{
+    "adult": false,
+    "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+    "created_by": [
+        {
+            "credit_id": "6abbbb52dbbdebb1ee43e277",
+            "gender": 2,
+            "id": 17608,
+            "name": "Rowan Joff\u00e9",
+            "original_name": "Rowan Joff\u00e9",
+            "profile_path": "/ltJx7a8nrSpnx0jZCUXvmy5cfj4.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-29",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://tv.apple.com/show/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+    "id": 292741,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-12-10",
+    "last_episode_to_air": {
+        "air_date": "2026-12-10",
+        "episode_number": 8,
+        "episode_type": "standard",
+        "id": 7480260,
+        "name": "Under and Alone",
+        "overview": "Saga strikes a dangerous deal with Jurek, while Ida's buried memories provide long-awaited answers.",
+        "production_code": null,
+        "runtime": 43,
+        "season_number": 1,
+        "show_id": 292741,
+        "still_path": "/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg",
+        "vote_average": 8.35,
+        "vote_count": 10
+    },
+    "name": "Nocturne",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-17",
+        "episode_number": 9,
+        "episode_type": "standard",
+        "id": 7480261,
+        "name": "Reunion",
+        "overview": "Jonah goes rogue to save Saga while Jurek closes in on unfinished business.",
+        "production_code": null,
+        "runtime": 42,
+        "season_number": 1,
+        "show_id": 292741,
+        "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Nocturne",
+    "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+    "popularity": 59.6644,
+    "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+    "production_companies": [
+        {
+            "id": 18441,
+            "logo_path": "/rJmXT9sgCKG8uSUO1T93kOTfAzm.png",
+            "name": "A+E Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 236263,
+            "logo_path": "/y17qPymSqFnCAsCQMF1VszHDl4h.png",
+            "name": "Range Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 316390,
+            "logo_path": null,
+            "name": "Degraw Street Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 316391,
+            "logo_path": null,
+            "name": "Fountain Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 316393,
+            "logo_path": null,
+            "name": "Strong & Dobbs",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-10-29",
+            "episode_count": 10,
+            "id": 458731,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+            "season_number": 1,
+            "vote_average": 6.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Outthink the killer. Outrun the lies.",
+    "type": "Scripted",
+    "vote_average": 7.593,
+    "vote_count": 86,
+    "youtube_theme_added": 1797028564,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028564,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=gFx1ajKPBss"
+}

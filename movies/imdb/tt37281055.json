@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+    "belongs_to_collection": null,
+    "budget": 3000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://roadsideattractions.com/filmography/Buddy/",
+    "id": 1514026,
+    "imdb_id": "tt37281055",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Buddy",
+    "overview": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+    "popularity": 20.1163,
+    "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "production_companies": [
+        {
+            "id": 18609,
+            "logo_path": "/pxtYCfl1DWzvizqZcYwE4NefOOF.png",
+            "name": "BoulderLight Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 28286,
+            "logo_path": "/m4zzuwJbTrqw5qZHoXpySkC87jE.png",
+            "name": "Low Spark Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 188458,
+            "logo_path": "/limNPrYGEOyKb4kjcZKdIk6K0Sh.png",
+            "name": "SIPUR",
+            "origin_country": "IL"
+        },
+        {
+            "id": 312527,
+            "logo_path": null,
+            "name": "Substance",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "IL",
+            "name": "Israel"
+        }
+    ],
+    "release_date": "2026-08-27",
+    "revenue": 26977845,
+    "runtime": 96,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's Buddy!",
+    "title": "Buddy",
+    "video": false,
+    "vote_average": 6.686,
+    "vote_count": 360,
+    "youtube_theme_added": 1796783115,
+    "youtube_theme_added_by": "91080272",
+    "youtube_theme_edited": 1796783115,
+    "youtube_theme_edited_by": "91080272",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Ioh4zWhj5BQ"
+}

@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/ju2i7Is6T4d6u4abdgXsHYkcg2d.jpg",
+    "belongs_to_collection": null,
+    "budget": 1987650,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "http://www.experienceburied.com/index.html",
+    "id": 26388,
+    "imdb_id": "tt1462758",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Buried",
+    "overview": "As an American civilian truck driver working in Iraq, Paul Conroy's convoy is attacked by a group of Iraqi insurgents. Some time later, Paul awakes in a coffin with only a lighter, a cell phone, and his ever-growing anxiety. Faced with a dwindling oxygen supply and a dying battery, he must fight panic, despair, and delirium as he races against time to escape the claustrophobic death trap.",
+    "popularity": 4.6494,
+    "poster_path": "/lQP2sZngXzjh3NDIWzo9OVK5YVh.jpg",
+    "production_companies": [
+        {
+            "id": 11564,
+            "logo_path": null,
+            "name": "Versus Entertainment",
+            "origin_country": "ES"
+        },
+        {
+            "id": 11565,
+            "logo_path": "/odU3l6csuBmXUrzFm6araUgEUHQ.png",
+            "name": "The Safran Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 11566,
+            "logo_path": null,
+            "name": "Dark Trick Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "2010-09-24",
+    "revenue": 19152480,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "170,000 sq miles of desert. 90 minutes of oxygen. No way out.",
+    "title": "Buried",
+    "video": false,
+    "vote_average": 6.636,
+    "vote_count": 3225,
+    "youtube_theme_added": 1797036083,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797036083,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TvZCtsmgVIQ"
+}

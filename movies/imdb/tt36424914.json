@@ -1,0 +1,89 @@
+{
+    "adult": false,
+    "backdrop_path": "/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://tatprod.com/falcon-express",
+    "id": 1107216,
+    "imdb_id": "tt36424914",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Falcon Express",
+    "overview": "When a train unexpectedly starts up, taking only pets with it, the animals discover that Hans, a badger with a grudge is behind it all. While the crash seems inevitable, the animals can count on Falcon, a roguish Raccoon who will do anything to save them.",
+    "popularity": 2.7761,
+    "poster_path": "/b10qy1KwrfmH0MGS2rBUJ0BxgYB.jpg",
+    "production_companies": [
+        {
+            "id": 28792,
+            "logo_path": "/v50Ht1JMylIOeMfjHGO9u4YU6iF.png",
+            "name": "TAT Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 49755,
+            "logo_path": "/iom7Z8e1dzoTfCvwq8F4bJvbeIJ.png",
+            "name": "Apollo Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 591,
+            "logo_path": "/q5I5RDwMEiqoNmfaJgd2LraEOJY.png",
+            "name": "France 3 Cin\u00e9ma",
+            "origin_country": "FR"
+        },
+        {
+            "id": 18626,
+            "logo_path": "/gb0xmYIKvNy2LnUOfLVglww7U0g.png",
+            "name": "Kinology",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2025-07-02",
+    "revenue": 13786871,
+    "runtime": 86,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Adventure off the rails.",
+    "title": "Pets on a Train",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 78,
+    "youtube_theme_added": 1797040824,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040824,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=zM_xy8R2QHc"
+}

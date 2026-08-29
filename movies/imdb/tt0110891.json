@@ -1,0 +1,98 @@
+{
+    "adult": false,
+    "backdrop_path": "/5zmdjwzuhE0aredp8KwNV6xFDWp.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "",
+    "id": 48791,
+    "imdb_id": "tt0110891",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Prince of Jutland",
+    "overview": "A Danish prince seeks revenge upon the villain who killed the king and his son to usurp the throne.",
+    "popularity": 1.6003,
+    "poster_path": "/qG90bxBkwfiqqSdmsWZWEjAvS2F.jpg",
+    "production_companies": [
+        {
+            "id": 53267,
+            "logo_path": null,
+            "name": "Kenneth Madsen Filmproduktion",
+            "origin_country": "DK"
+        },
+        {
+            "id": 7110,
+            "logo_path": null,
+            "name": "Les Films Ariane",
+            "origin_country": "FR"
+        },
+        {
+            "id": 53268,
+            "logo_path": null,
+            "name": "Woodline Films Ltd.",
+            "origin_country": "GB"
+        },
+        {
+            "id": 249983,
+            "logo_path": null,
+            "name": "Films Roses",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DK",
+            "name": "Denmark"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1994-02-23",
+    "revenue": 0,
+    "runtime": 107,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Danish",
+            "iso_639_1": "da",
+            "name": "dansk"
+        }
+    ],
+    "status": "Released",
+    "tagline": "His quest for vengeance... may cost him everything.",
+    "title": "Prince of Jutland",
+    "video": false,
+    "vote_average": 5.344,
+    "vote_count": 48,
+    "youtube_theme_added": 1797049996,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049996,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=V9m1zQg7iL8"
+}

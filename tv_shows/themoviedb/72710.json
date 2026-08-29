@@ -1,0 +1,180 @@
+{
+    "adult": false,
+    "backdrop_path": "/1gajPADcRyzmYvfAefbJwhCy4bk.jpg",
+    "created_by": [
+        {
+            "credit_id": "6421b538534661011307f2c3",
+            "gender": 2,
+            "id": 47364,
+            "name": "Greg Coolidge",
+            "original_name": "Greg Coolidge",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6421b53c534661011307f2ca",
+            "gender": 2,
+            "id": 154697,
+            "name": "Kirk Ward",
+            "original_name": "Kirk Ward",
+            "profile_path": "/hXSxerkaWyvGD3Jr6QKmj2E4XEL.jpg"
+        },
+        {
+            "credit_id": "64bc09c185c0a200c897a9f3",
+            "gender": 2,
+            "id": 1521958,
+            "name": "Shawn Simmons",
+            "original_name": "Shawn Simmons",
+            "profile_path": "/qTwOuCyksoIZyOSQbReVPM3CrOl.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2023-09-22",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.peacocktv.com/stream-movies/the-continental-from-the-world-of-john-wick",
+    "id": 72710,
+    "in_production": false,
+    "languages": [
+        "en",
+        "zh",
+        "es",
+        "vi"
+    ],
+    "last_air_date": "2023-10-06",
+    "last_episode_to_air": {
+        "air_date": "2023-10-06",
+        "episode_number": 3,
+        "episode_type": "finale",
+        "id": 3293655,
+        "name": "Theatre of Pain",
+        "overview": "Despite dissent and distrust, Winston's team wages an ingenious all-out assault on the hotel.",
+        "production_code": "",
+        "runtime": 98,
+        "season_number": 1,
+        "show_id": 72710,
+        "still_path": "/mnoOsWYJzURObqUYHs9Svut8aJf.jpg",
+        "vote_average": 7.3,
+        "vote_count": 49
+    },
+    "name": "The Continental: From the World of John Wick",
+    "networks": [
+        {
+            "id": 3353,
+            "logo_path": "/gIAcGTjKKr0KOHL5s4O36roJ8p7.png",
+            "name": "Peacock",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 3,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Continental: From the World of John Wick",
+    "overview": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
+    "popularity": 12.1407,
+    "poster_path": "/2urdwqEL9FRkGMKAkhfvWTALG00.jpg",
+    "production_companies": [
+        {
+            "id": 3528,
+            "logo_path": "/cCzCClIzIh81Fa79hpW5nXoUsHK.png",
+            "name": "Thunder Road",
+            "origin_country": "US"
+        },
+        {
+            "id": 28523,
+            "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+            "name": "Lionsgate Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 272033,
+            "logo_path": null,
+            "name": "Last Man Standing Films",
+            "origin_country": ""
+        },
+        {
+            "id": 272034,
+            "logo_path": null,
+            "name": "Cool-ish Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 114336,
+            "logo_path": null,
+            "name": "Reese Wernick Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 272035,
+            "logo_path": null,
+            "name": "King of Brockton",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-09-22",
+            "episode_count": 3,
+            "id": 90220,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/2urdwqEL9FRkGMKAkhfvWTALG00.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "Vietnamese",
+            "iso_639_1": "vi",
+            "name": "Ti\u1ebfng Vi\u1ec7t"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Prepare for check-in.",
+    "type": "Miniseries",
+    "vote_average": 7.368,
+    "vote_count": 750,
+    "youtube_theme_added": 1797070008,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797070008,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=t3s6VrRzJnw"
+}

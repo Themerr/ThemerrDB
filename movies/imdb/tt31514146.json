@@ -1,0 +1,69 @@
+{
+    "adult": false,
+    "backdrop_path": "/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
+    "belongs_to_collection": null,
+    "budget": 3730000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        }
+    ],
+    "homepage": "https://www.iswearfilm.com",
+    "id": 1317149,
+    "imdb_id": "tt31514146",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "I Swear",
+    "overview": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
+    "popularity": 15.1756,
+    "poster_path": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
+    "production_companies": [
+        {
+            "id": 233928,
+            "logo_path": null,
+            "name": "One Story High",
+            "origin_country": "IE"
+        },
+        {
+            "id": 3130,
+            "logo_path": "/b2blyz6adfykkLdLQId8SNHGfZk.png",
+            "name": "Tempo Productions",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "2025-09-22",
+    "revenue": 15564404,
+    "runtime": 121,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "I blink. I twitch. I jump. I click. I whistle. I shout.",
+    "title": "I Swear",
+    "video": false,
+    "vote_average": 8.289,
+    "vote_count": 729,
+    "youtube_theme_added": 1797039143,
+    "youtube_theme_added_by": "170107945",
+    "youtube_theme_edited": 1797039143,
+    "youtube_theme_edited_by": "170107945",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dhZUsNJ-LQU"
+}

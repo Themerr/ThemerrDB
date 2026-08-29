@@ -1,0 +1,105 @@
+{
+    "adult": false,
+    "backdrop_path": "/4ZZiOP4Imzv6ULF9QczvfQ1VdEO.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "https://scarlet.movie",
+    "id": 1406657,
+    "imdb_id": "tt35114460",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u679c\u3066\u3057\u306a\u304d\u30b9\u30ab\u30fc\u30ec\u30c3\u30c8",
+    "overview": "After failing to avenge her father's murder, Princess Scarlet, wakes up in the \"Land of the Dead.\" In this world filled with madness, if she does not achieve her revenge against her nemesis and reach the \"No End Place,\" she will become \"Void\" and cease to exist. Can Scarlet find a way to live at the end of her endless journey?",
+    "popularity": 5.024,
+    "poster_path": "/2O2tOyS4kvO9GtFPHpWmbXvfRQv.jpg",
+    "production_companies": [
+        {
+            "id": 15662,
+            "logo_path": "/onTO8FymA6J6puYznAjZDsXvHYf.png",
+            "name": "Studio Chizu",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6755,
+            "logo_path": "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+            "name": "Nippon Television Network Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 34,
+            "logo_path": "/xAb1o9HrSvKBo9mnXC8fJKDNu00.png",
+            "name": "Sony Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 82346,
+            "logo_path": "/jqgK6CSkPrEsIv6Nk390JaBcXYF.png",
+            "name": "Sony Pictures",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-11-21",
+    "revenue": 1730000,
+    "runtime": 112,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Scarlet",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 153,
+    "youtube_theme_added": 1797048230,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048230,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=37bCj7jcPQ8"
+}

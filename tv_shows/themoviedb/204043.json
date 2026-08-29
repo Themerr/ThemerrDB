@@ -1,0 +1,119 @@
+{
+    "adult": false,
+    "backdrop_path": "/r2sIDKCXpv2AkU06OoUNW6ZwcSy.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        54
+    ],
+    "first_air_date": "2023-02-14",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.fujitv.com/drama/ninja/",
+    "id": 204043,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2023-04-25",
+    "last_episode_to_air": {
+        "air_date": "2023-04-25",
+        "episode_number": 11,
+        "episode_type": "finale",
+        "id": 4289515,
+        "name": "Episode 11",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 204043,
+        "still_path": "/lz8M1GtJGp3k4hhdSrNMtnfg6HH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Marriage Is Difficult for a Ninja",
+    "networks": [
+        {
+            "id": 1,
+            "logo_path": "/4x4GsmRmSLLL0RVNKsoqAVH43tz.png",
+            "name": "Fuji TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 11,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u5fcd\u8005\u306b\u7d50\u5a5a\u306f\u96e3\u3057\u3044",
+    "overview": "Hotaru Kusakari is married to Gor\u014d Kusakari, and she works as a pharmacist. She holds a secret that she is really a ninja and part of the K\u014dka ninja clan. Her husband holds a routine job as a postal delivery man, but he has a secret as well. He is also a ninja and part of the Iga ninja clan. Even though Hotaru and Gor\u014d are a married couple, they are each unaware that their partner is a ninja.",
+    "popularity": 9.4039,
+    "poster_path": "/AltC2KXyK9msukvKam0XqpVQJmc.jpg",
+    "production_companies": [
+        {
+            "id": 3341,
+            "logo_path": "/dTG5dXE1kU2mpmL9BNnraffckLU.png",
+            "name": "Fuji Television Network",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 1,
+            "id": 297390,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/jBg0SYJOphLtzrmhY6uRQ4jE0Qc.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2023-02-14",
+            "episode_count": 11,
+            "id": 316488,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/AltC2KXyK9msukvKam0XqpVQJmc.jpg",
+            "season_number": 1,
+            "vote_average": 4.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 8.9,
+    "vote_count": 15,
+    "youtube_theme_added": 1797029221,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029221,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=0H84RlxmLMY"
+}

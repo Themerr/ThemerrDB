@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/fmd17jnQxHanXC6wqqXRLocm60O.jpg",
+    "belongs_to_collection": null,
+    "budget": 12000000,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 5924,
+    "imdb_id": "tt0070511",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Papillon",
+    "overview": "A man befriends a fellow criminal as the two of them begin serving their sentence on a dreadful prison island, which inspires the man to plot his escape.",
+    "popularity": 6.196,
+    "poster_path": "/356oqQpug682OERsWV0bGZ0YxwQ.jpg",
+    "production_companies": [
+        {
+            "id": 4928,
+            "logo_path": null,
+            "name": "Allied Artists Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 599,
+            "logo_path": null,
+            "name": "Solar Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 60832,
+            "logo_path": null,
+            "name": "Corona-General",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1973-12-16",
+    "revenue": 53267000,
+    "runtime": 151,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The greatest adventure of escape!",
+    "title": "Papillon",
+    "video": false,
+    "vote_average": 7.827,
+    "vote_count": 2252,
+    "youtube_theme_added": 1797040121,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040121,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Js69DkyaDVQ"
+}

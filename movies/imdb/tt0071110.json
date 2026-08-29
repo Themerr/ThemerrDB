@@ -1,0 +1,72 @@
+{
+    "adult": false,
+    "backdrop_path": "/83YI8dTK3t02c0kyY3SLWu1mSpx.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/aahejNK1UOMWT2FNGOjgQDvczE.jpg",
+        "id": 33938,
+        "name": "Airport Collection",
+        "poster_path": "/yDnEIOmCgPZJ55d8WeRjlgqgi78.jpg"
+    },
+    "budget": 3000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 27932,
+    "imdb_id": "tt0071110",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Airport 1975",
+    "overview": "When an in-flight collision incapacitates the pilots of an airplane bound for Los Angeles, stewardess Nancy Pryor is forced to take over the controls. From the ground, her boyfriend Alan Murdock, a retired test pilot, tries to talk her through piloting and landing the 747 aircraft. Worse yet, the anxious passengers \u2014 among which are a noisy nun and a cranky man \u2014 are aggravating the already tense atmosphere.",
+    "popularity": 3.2044,
+    "poster_path": "/etfUuwVCvywq8mGspT94CBeLpSz.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1974-10-18",
+    "revenue": 102985152,
+    "runtime": 107,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Something hit us... The crew is dead... Help us, please, please help us!",
+    "title": "Airport 1975",
+    "video": false,
+    "vote_average": 5.8,
+    "vote_count": 314,
+    "youtube_theme_added": 1797038963,
+    "youtube_theme_added_by": "291252574",
+    "youtube_theme_edited": 1797038963,
+    "youtube_theme_edited_by": "291252574",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=S7EODysEV0Y"
+}

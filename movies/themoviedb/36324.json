@@ -1,0 +1,52 @@
+{
+    "adult": false,
+    "backdrop_path": "/iy0eUwBRk1I7EUD1N9yjMryfr8G.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 36324,
+    "imdb_id": "tt0057422",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Pouic-Pouic",
+    "overview": "L\u00e9onard Monestier owns a large fortune, alas his wife Cynthia made a bad investment in a worthless oil concession. Far from letting this get him down, L\u00e9onard decides to find a sucker to buy this concession from him. Right on cue appears Antoine Br\u00e9vin, a befuddled billionaire who is very interested in L\u00e9onard's beautiful daughter Patricia and would do anything to win her hand...",
+    "popularity": 1.7939,
+    "poster_path": "/7715vX6RRrR6ArYFAYMYrkmAeY5.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1963-11-20",
+    "revenue": 0,
+    "runtime": 86,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Squeak-squeak",
+    "video": false,
+    "vote_average": 6.762,
+    "vote_count": 195,
+    "youtube_theme_added": 1797026979,
+    "youtube_theme_added_by": "49812856",
+    "youtube_theme_edited": 1797026979,
+    "youtube_theme_edited_by": "49812856",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZJdCo2Ato6k"
+}

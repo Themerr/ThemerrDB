@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/8ln6DSOJKJUSt1IETsfHkFj6rMY.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-08-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/browse/entity-921588f0-9a3b-4cd6-80d6-0a7cc9ed388a",
+    "id": 289324,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-08-05",
+    "last_episode_to_air": {
+        "air_date": "2026-08-05",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7463970,
+        "name": "The Ninth Jedi",
+        "overview": "Kara's belief in the ways of the Jedi are tested as she battles Nawaam for the fate of the galaxy.",
+        "production_code": "",
+        "runtime": 33,
+        "season_number": 1,
+        "show_id": 289324,
+        "still_path": "/njbXxyOreIkc1dpP3vlpsjDfD1i.jpg",
+        "vote_average": 8.0,
+        "vote_count": 3
+    },
+    "name": "Star Wars: Visions Presents - The Ninth Jedi",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        },
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP",
+        "US"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30b9\u30bf\u30fc\u30fb\u30a6\u30a9\u30fc\u30ba\uff1a\u30d3\u30b8\u30e7\u30f3\u30ba\uff0f\u4e5d\u4eba\u76ee\u306e\u30b8\u30a7\u30c0\u30a4",
+    "overview": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord.",
+    "popularity": 10.7957,
+    "poster_path": "/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
+    "production_companies": [
+        {
+            "id": 529,
+            "logo_path": "/rwB6w2aPENQbx756pBWSw44Ouk.png",
+            "name": "Production I.G",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1,
+            "logo_path": "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+            "name": "Lucasfilm Ltd.",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-08-05",
+            "episode_count": 8,
+            "id": 452481,
+            "name": "Miniseries",
+            "overview": "In the distant future \u2013 long after the Empire and the Rebel Alliance, when the Jedi have faded into legend \u2013 Lah Kara, the daughter of Lah Zhima, leaves her home alongside new Jedi allies to free her father from the clutches of Jedi Hunters. Kara's father is the only known sabersmith in the galaxy, making the lightsaber \u2013 and Zhima himself \u2013 an invaluable asset.",
+            "poster_path": "/wkcpOO4wyk7VY9Gn4ZrWM4BKs1D.jpg",
+            "season_number": 1,
+            "vote_average": 7.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Trust in the Force.",
+    "type": "Miniseries",
+    "vote_average": 7.404,
+    "vote_count": 47,
+    "youtube_theme_added": 1797046070,
+    "youtube_theme_added_by": "62379385",
+    "youtube_theme_edited": 1797046070,
+    "youtube_theme_edited_by": "62379385",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=BSzOlBiY9TE"
+}

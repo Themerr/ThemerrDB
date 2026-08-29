@@ -1,0 +1,214 @@
+{
+    "adult": false,
+    "backdrop_path": "/w0PRJ5uOsfSGVrwxUhPmc6qIO8t.jpg",
+    "created_by": [
+        {
+            "credit_id": "52575b01760ee36aaa2abf4e",
+            "gender": 2,
+            "id": 55408,
+            "name": "David Wolstencroft",
+            "original_name": "David Wolstencroft",
+            "profile_path": "/38CF9kIfCUbnHBgoOVhBG7r90ll.jpg"
+        }
+    ],
+    "episode_run_time": [
+        60
+    ],
+    "first_air_date": "2002-05-13",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "http://www.bbc.co.uk/programmes/b006mf4b",
+    "id": 4046,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2011-10-23",
+    "last_episode_to_air": {
+        "air_date": "2011-10-23",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 282644,
+        "name": "Deportation",
+        "overview": "Harry finds himself facing deportation to America following the death of CIA agent Jim Coaver. After some new evidence comes to light about the recent attacks on the United Kingdom and the government's proposed alliance with Russia, Ruth and her former colleagues in Section D free Harry from CIA custody. Harry's suspicions see him going to another of his former Cold War adversaries.",
+        "production_code": "",
+        "runtime": 59,
+        "season_number": 10,
+        "show_id": 4046,
+        "still_path": "/kVjIjNzm5y5apj5jv6ZiBHAH2yr.jpg",
+        "vote_average": 9.7,
+        "vote_count": 3
+    },
+    "name": "Spooks",
+    "networks": [
+        {
+            "id": 4,
+            "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+            "name": "BBC One",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 86,
+    "number_of_seasons": 10,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Spooks",
+    "overview": "Tense drama series about the different challenges faced by the British Security Service as they work against the clock to safeguard the nation. The title is a popular colloquialism for spies, and the series follows the work of a group of MI5 officers based at the service's Thames House headquarters, in a highly secure suite of offices known as The Grid.",
+    "popularity": 48.5268,
+    "poster_path": "/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+    "production_companies": [
+        {
+            "id": 3324,
+            "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+            "name": "BBC",
+            "origin_country": "GB"
+        },
+        {
+            "id": 3445,
+            "logo_path": "/7Jkq08LdnkxhK9M2LHuIOwHFfX8.png",
+            "name": "Kudos",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2002-05-13",
+            "episode_count": 6,
+            "id": 11992,
+            "name": "Series 1",
+            "overview": "Defending their country, deceiving their friends - it's all in a day's work for the agents at MI5, the Security Service. The elite team tackle organised crime, espionage and terrorist activities, as well as the conflicts and power struggles back in the office. There's a car bomb in Liverpool, a siege in the Turkish embassy and the murder of a double agent, not to mention the difficulty of having to lie to loved ones about who you are and what you do.",
+            "poster_path": "/funqIqGQUIBWqpFRqCCzCc5I3uI.jpg",
+            "season_number": 1,
+            "vote_average": 8.3
+        },
+        {
+            "air_date": "2003-06-02",
+            "episode_count": 10,
+            "id": 11993,
+            "name": "Series 2",
+            "overview": "The second series gets off to an explosive start, picking up at the exact moment the first one finished. MI5 agent Tom's girlfriend Ellie and her young daughter are trapped inside a securely sealed house in which a bomb is about to explode, and there's no way out. There's also organised crime, terrorist activities, embassy sieges, weapons proliferation, subversives, anarchists and drug traffickers, not to mention the conflicts and power struggles the elite team has to deal with back in the office.",
+            "poster_path": "/xSdpjUMbR7EGsgSYMdku17BnbjK.jpg",
+            "season_number": 2,
+            "vote_average": 8.5
+        },
+        {
+            "air_date": "2004-10-11",
+            "episode_count": 10,
+            "id": 11994,
+            "name": "Series 3",
+            "overview": "It is all change in the clandestine world of MI5 when new agent, Adam Carter, joins the team. Tom has been branded a traitor and has disappeared, while Harry is in hospital, seriously wounded, and there is dissension in the ranks. Danny and Zoe seek to clear Tom's name despite the fact he appears guilty and may even be dead. Will Tom, missing since shooting Harry, re-emerge to prove himself an innocent victim of a set-up? And will former MI6 agent Adam Carter, the new edition to the team, provide the drive and enthusiasm so apparently missing? If his track record and the reputation that precedes him are anything to go by, there are going to be plenty of fireworks.",
+            "poster_path": "/tX4wL7Jwpof2sgH9FSNPyOV338C.jpg",
+            "season_number": 3,
+            "vote_average": 8.6
+        },
+        {
+            "air_date": "2005-09-12",
+            "episode_count": 10,
+            "id": 11995,
+            "name": "Series 4",
+            "overview": "The group are still reeling after the shocking events at the end of the last series. Now rising star Zafar joins the team as they set out to become even stronger in their battle to safeguard the nation. When London comes under terrorist attack Adam is forced to make an impossible decision, Harry must deal with blackmail threats from an old flame, and Fiona faces her own demons when she goes undercover in Syria.",
+            "poster_path": "/aICHhRr8XIIwt3Wkd1vB56n0uW.jpg",
+            "season_number": 4,
+            "vote_average": 8.8
+        },
+        {
+            "air_date": "2006-09-17",
+            "episode_count": 10,
+            "id": 11996,
+            "name": "Series 5",
+            "overview": "Series 5 begins with Britain left reeling after a series of terrorist attacks. Our team believe the attacks cloak a conspiracy to destroy democracy and turn Britain into a 'police state'. Can the team protect the democratic way of life? Zafar goes undercover and infiltrates a home-grown Islamic terror group who are planning a massive attack against London. There could also be serious repercussions for Ruth when she finds out the deaths of seven terrorist suspects in a prison fire were in fact staged by British military intelligence.",
+            "poster_path": "/xeeDuypkFxVqp2OwK0nijgCNOMd.jpg",
+            "season_number": 5,
+            "vote_average": 8.8
+        },
+        {
+            "air_date": "2007-10-16",
+            "episode_count": 10,
+            "id": 11997,
+            "name": "Series 6",
+            "overview": "Adam and Ros recover to find London facing an even greater threat. While attempting to thwart an attack that could jeopardise a historic peace accord between Britain and Iran, the team unwittingly unleash a deadly killer. But with a virus that mimics the pneumonic plague, there can be no negotiation. And when Zaf is kidnapped by armed mercenaries, the team realises that in a game of the highest stakes they hold none of the cards. As the stuff of nightmares becomes increasingly real, London faces total devastation.",
+            "poster_path": "/y8rpxsMMJUeUPoxZXSldcmgCCMF.jpg",
+            "season_number": 6,
+            "vote_average": 8.8
+        },
+        {
+            "air_date": "2008-10-27",
+            "episode_count": 8,
+            "id": 11998,
+            "name": "Series 7",
+            "overview": "Series seven sees officer Lucas North joining MI5. Having spent the past eight years in a Russian prison, Lucas North is welcomed back by MI5 supremo and old friend Harry Pearce, who was instrumental in finally securing his release.",
+            "poster_path": "/gDcmGhliJtrtJdSXYYl6ZHWoVFU.jpg",
+            "season_number": 7,
+            "vote_average": 9.5
+        },
+        {
+            "air_date": "2009-11-04",
+            "episode_count": 8,
+            "id": 11999,
+            "name": "Series 8",
+            "overview": "The eighth action-packed series finds the team in a race against time to rescue Harry, who has been kidnapped by rogue Russian agents. But as they dig deeper into his disappearance, they find a trail that leads to Iraq, and a conspiracy that involves the CIA, MI6 and some missing weapons-grade uranium. Could Harry know where it is? And how is former team member Ruth Evershed, recently returned to the security of MI5 having fled her new life in Cyprus, connected to it all?",
+            "poster_path": "/f2ljGsPbnORgQezoNrYQW0Ejx3L.jpg",
+            "season_number": 8,
+            "vote_average": 9.4
+        },
+        {
+            "air_date": "2010-09-20",
+            "episode_count": 8,
+            "id": 12000,
+            "name": "Series 9",
+            "overview": "It\u2019s a new world for the Spooks team: Ros\u2019s death and a new coalition parliament herald in an era of re-assessment of the role of Britain, MI5 and even the life of a Spook. Faced with Ros\u2019s barely attended funeral, the team come to question what a person sacrifices when they become a spy, provoking Harry to make an unexpected offer to another member of the Team. Further challenges await Harry in the form of the new Government and colourful new Home Secretary, William Towers. Working for a government doing whatever it takes to stop the country from sinking into historic economic disaster in their first year in office, Harry\u2019s instincts are challenged as he is forced to bend to the will of those more powerful. There are some new faces on the Grid. Beth Bailey \u2013 an ex-mercenary who wants to hang up her boots in Iraq and find a more meaningful existence, defending the realm. Desperate to impress, she leaves some vital details about her past off her application form. Then there\u2019s Dimitri Levendis: ex-SBS (Special Boat Service) who proves how capable and heroic he is in an impossible situation.",
+            "poster_path": "/5r5ZO78j757h9U5Jm6CuhE7oIsU.jpg",
+            "season_number": 9,
+            "vote_average": 9.3
+        },
+        {
+            "air_date": "2011-09-18",
+            "episode_count": 6,
+            "id": 12001,
+            "name": "Series 10",
+            "overview": "In the tenth and final series, secrets tumble out when former foes of Harry Pearce during the Cold War fly into London to negotiate a partnership between Russia and the UK.",
+            "poster_path": "/o25Rv5jLbNZWLeZS0vQSnl2zZFA.jpg",
+            "season_number": 10,
+            "vote_average": 9.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "It's a fine line between safety and terror. Meet the rulers.",
+    "type": "Scripted",
+    "vote_average": 7.71,
+    "vote_count": 157,
+    "youtube_theme_added": 1795989232,
+    "youtube_theme_added_by": "63773570",
+    "youtube_theme_edited": 1795989232,
+    "youtube_theme_edited_by": "63773570",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=XQ0J-aynmoY"
+}

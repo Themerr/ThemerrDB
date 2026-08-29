@@ -1,0 +1,135 @@
+{
+    "adult": false,
+    "backdrop_path": "/A2d4FQhXbwTFwQwNNnIrHfLOLmf.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2025-01-02",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://anime.bang-dream.com/avemujica/",
+    "id": 274580,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2025-03-27",
+    "last_episode_to_air": {
+        "air_date": "2025-03-27",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 5842836,
+        "name": "Per aspera ad astra.",
+        "overview": "The path they have traveled, the scenery of where they are now. \"The seasons have changed...\"",
+        "production_code": "",
+        "runtime": 27,
+        "season_number": 1,
+        "show_id": 274580,
+        "still_path": "/F8n4YNk9x588zoPgPgbcfy2o9V.jpg",
+        "vote_average": 9.5,
+        "vote_count": 2
+    },
+    "name": "Ave Mujica - The Die Is Cast -",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "BanG Dream! Ave Mujica",
+    "overview": "After losing everything in a single night, Sakiko Togawa reaches out toward an even deeper abyss, one that will drag everyone around her down as well. Gathering the lives of girls burdened with their own troubles and desires, Sakiko raises the curtain on a perfect masquerade. On a stage where sorrow, death, fear, love\u2014even the solace of forgetting\u2014are stripped away, will their masks be torn off and shatter into oblivion?",
+    "popularity": 6.3751,
+    "poster_path": "/56u6DChw9wA6qbyyFmyhkvFXxit.jpg",
+    "production_companies": [
+        {
+            "id": 42196,
+            "logo_path": "/nQNmHvcmaT0zk1Rf0TYtLYO5MpI.png",
+            "name": "Bushiroad",
+            "origin_country": "JP"
+        },
+        {
+            "id": 60197,
+            "logo_path": "/D5B8l99tlFJGoMpYJk1kqxYdey.png",
+            "name": "Good Smile Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4330,
+            "logo_path": "/n8v5Ii8FCPHAg0KaIXviDRFSqhG.png",
+            "name": "Horipro",
+            "origin_country": "JP"
+        },
+        {
+            "id": 157002,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "Tokyo MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 50906,
+            "logo_path": "/b334NexgTgoJiKPaDxxoWPq0kd3.png",
+            "name": "Ultra Super Pictures",
+            "origin_country": "JP"
+        },
+        {
+            "id": 43363,
+            "logo_path": "/ua3hvrsryhmCGFFWJu9sEBXj92b.png",
+            "name": "Sanzigen",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-01-02",
+            "episode_count": 13,
+            "id": 424117,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/k67dZeojGBZKiirYLCA6IFVgdqn.jpg",
+            "season_number": 1,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Welcome to the world of Ave Mujica.",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 26,
+    "youtube_theme_added": 1797032000,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797032000,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=FWXkipC-vqs"
+}

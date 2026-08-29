@@ -1,0 +1,109 @@
+{
+    "adult": false,
+    "backdrop_path": "/pOGqAA6AOOKLRWOfYvRAdDP0vOl.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 1383519,
+    "imdb_id": "tt34431927",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "Playa de lobos",
+    "overview": "Manu works at a beach bar. Klaus won't leave the last beach chair. What seems like a clash between opposites turns suspicious when Manu doubts Klaus's presence is coincidental. Tension builds until Klaus makes a disturbing offer.",
+    "popularity": 0.812,
+    "poster_path": "/cBUeTWemlBG9b22TY2qMibtfgaA.jpg",
+    "production_companies": [
+        {
+            "id": 243987,
+            "logo_path": null,
+            "name": "MedioLim\u00f3n",
+            "origin_country": ""
+        },
+        {
+            "id": 18612,
+            "logo_path": "/gCpIhufPixXUFrQke5gri6ld5fb.png",
+            "name": "Zebra Producciones",
+            "origin_country": "ES"
+        },
+        {
+            "id": 243988,
+            "logo_path": null,
+            "name": "Epos Cine",
+            "origin_country": ""
+        },
+        {
+            "id": 34259,
+            "logo_path": "/qUcQmkCRJA3jjxqZBlJybWRmTsI.png",
+            "name": "Pampa Films",
+            "origin_country": "AR"
+        },
+        {
+            "id": 265749,
+            "logo_path": "/vFqHb0z4jNbA4h6iMQ52OaQRdEQ.png",
+            "name": "RTVE",
+            "origin_country": "ES"
+        },
+        {
+            "id": 208743,
+            "logo_path": null,
+            "name": "Comunidad de Madrid",
+            "origin_country": "ES"
+        },
+        {
+            "id": 1994,
+            "logo_path": "/mQmfVHOKd6BIt3PhjRDvlCsnhNe.png",
+            "name": "Tripictures",
+            "origin_country": "ES"
+        },
+        {
+            "id": 58393,
+            "logo_path": "/k6FTLja7xIF39fTNMXr2KhxbNot.png",
+            "name": "Gloriamundi Producciones",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AR",
+            "name": "Argentina"
+        },
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2025-10-24",
+    "revenue": 0,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Wolf Beach",
+    "video": false,
+    "vote_average": 5.8,
+    "vote_count": 33,
+    "youtube_theme_added": 1797049023,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049023,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=J_damjZFnE8"
+}

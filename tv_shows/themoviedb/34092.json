@@ -1,0 +1,113 @@
+{
+    "adult": false,
+    "backdrop_path": "/1d8ySNgfOCT5xz6lGKkqQxCyjkT.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2001-04-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "http://www.jcstaff.co.jp/sho-sai/ri-shokai/riui-syokai.htm",
+    "id": 34092,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2001-04-24",
+    "last_episode_to_air": {
+        "air_date": "2001-04-24",
+        "episode_number": 24,
+        "episode_type": "finale",
+        "id": 781642,
+        "name": "Louie Punch",
+        "overview": "Merrill, Genie, and Melissa break into the castle.  Fighting their way through, Genie holds off a crowd of soldiers while Melissa and Merrill go on to confront Lily.  However, the swordswoman isn't alone for long--Isabel and Jakinson come crashing through the gates to lend their support.\n\nDeep inside, Louie find an imprisoned Renard, whom h efrees before continuing on his mission to give Lord Dardanel a well-deserved punch in the face.  But Dardanel still has a trump card left to play.  Will Louie and the girls be able to bring justice for king and country?",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 34092,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Rune Soldier",
+    "networks": [
+        {
+            "id": 172,
+            "logo_path": "/dCN47YS5lugkwts5ellpW51cBzL.png",
+            "name": "WOWOW Prime",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u9b54\u6cd5\u6226\u58eb\u30ea\u30a6\u30a4",
+    "overview": "Louie, a brawny student at the mage's guild, is reluctantly accepted by three girls (Merrill-thief, Genie-fighter, and Melissa-priestess) as a companion for their adventuring party. As the foursome explore ruins, battle dark creatures, and make new friends, they also uncover a sinister plot within the kingdom.",
+    "popularity": 10.6138,
+    "poster_path": "/c780uibsLFDajqJn2EoV4mKNlYJ.jpg",
+    "production_companies": [
+        {
+            "id": 11884,
+            "logo_path": "/tHzHPSKdmLT5zCdqFbcmHzZvRIc.png",
+            "name": "J.C.STAFF",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2001-04-01",
+            "episode_count": 24,
+            "id": 44884,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/4lxZ7CvqkSOPMYKJENGkjolmWVl.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.6,
+    "vote_count": 12,
+    "youtube_theme_added": 1797028462,
+    "youtube_theme_added_by": "5497759",
+    "youtube_theme_edited": 1797028462,
+    "youtube_theme_edited_by": "5497759",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pUgkPaW7qlc"
+}

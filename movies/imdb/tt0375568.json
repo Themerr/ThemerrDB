@@ -1,0 +1,92 @@
+{
+    "adult": false,
+    "backdrop_path": "/t39jaNSYMVNecNPQSVVlW6I4opm.jpg",
+    "belongs_to_collection": null,
+    "budget": 10000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "http://www.astroboy-themovie.com/",
+    "id": 16577,
+    "imdb_id": "tt0375568",
+    "origin_country": [
+        "US",
+        "HK"
+    ],
+    "original_language": "en",
+    "original_title": "Astro Boy",
+    "overview": "Set in the futuristic Metro City, Astro Boy (Atom) is a young robot with incredible powers created by a brilliant scientist in the image of the son he had lost. Unable to fulfill his creator's expectations, Astro embarks on a journey in search of acceptance, experiencing betrayal and a netherworld of robot gladiators, before returning to save Metro City and reconcile with the father who rejected him.",
+    "popularity": 6.5407,
+    "poster_path": "/6AK3uOHaIbl6EDaytHYe4FinZMu.jpg",
+    "production_companies": [
+        {
+            "id": 491,
+            "logo_path": "/5LvDUt3KmvRnXQ4NrdWJYHeuA8J.png",
+            "name": "Summit Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 3463,
+            "logo_path": "/qaGJfosWnFh9Qs07iM6A5xcyYOt.png",
+            "name": "Imagi Animation Studios",
+            "origin_country": "HK"
+        },
+        {
+            "id": 4262,
+            "logo_path": "/K1m4DWOObFOKCJp6XGOskEKymE.png",
+            "name": "Tezuka Productions",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "HK",
+            "name": "Hong Kong SAR China"
+        }
+    ],
+    "release_date": "2009-10-15",
+    "revenue": 19551067,
+    "runtime": 94,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Have a blast.",
+    "title": "Astro Boy",
+    "video": false,
+    "vote_average": 6.341,
+    "vote_count": 1747,
+    "youtube_theme_added": 1797071502,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071502,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8bUVLresIwg"
+}

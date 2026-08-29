@@ -1,0 +1,144 @@
+{
+    "adult": false,
+    "backdrop_path": "/sDxHU2H98qa7DSpQ0mylVNlRj7X.jpg",
+    "created_by": [
+        {
+            "credit_id": "65f309ef6dea3a017c7c8fae",
+            "gender": 1,
+            "id": 2971702,
+            "name": "Stacey Aglok MacDonald",
+            "original_name": "Stacey Aglok MacDonald",
+            "profile_path": null
+        },
+        {
+            "credit_id": "65f309f9c49048018619f819",
+            "gender": 1,
+            "id": 1357328,
+            "name": "Alethea Arnaquq-Baril",
+            "original_name": "Alethea Arnaquq-Baril",
+            "profile_path": "/2qnfxx6JN0XEymM6sqLKicUs6on.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-07",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://gem.cbc.ca/north-of-north",
+    "id": 249023,
+    "in_production": true,
+    "languages": [
+        "en",
+        "iu"
+    ],
+    "last_air_date": "2026-09-29",
+    "last_episode_to_air": {
+        "air_date": "2026-09-29",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7682182,
+        "name": "Experrrrt",
+        "overview": "As the night of the Winter Ball arrives, so does a massive storm which threatens to derail the event. Siaja and her friends have to dig deep to keep the ball alive.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 2,
+        "show_id": 249023,
+        "still_path": "/dRwbjQpRbzB3QK2oMGpd1avVq1y.jpg",
+        "vote_average": 5.5,
+        "vote_count": 3
+    },
+    "name": "North of North",
+    "networks": [
+        {
+            "id": 23,
+            "logo_path": "/zjgqkIvBURbwoHbHhmnzaTFyZgR.png",
+            "name": "CBC Television",
+            "origin_country": "CA"
+        },
+        {
+            "id": 477,
+            "logo_path": "/qqTeEEAdCEfvYlTFXll8uu8Ld8K.png",
+            "name": "Aboriginal Peoples Television Network",
+            "origin_country": "CA"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "CA"
+    ],
+    "original_language": "en",
+    "original_name": "North of North",
+    "overview": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business.",
+    "popularity": 12.6414,
+    "poster_path": "/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
+    "production_companies": [
+        {
+            "id": 177664,
+            "logo_path": "/1BDguism7M4ao9N8lP1rTlxrgmL.png",
+            "name": "Red Marrow Media",
+            "origin_country": "CA"
+        },
+        {
+            "id": 88009,
+            "logo_path": null,
+            "name": "Northwood Entertainment",
+            "origin_country": "CA"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-01-07",
+            "episode_count": 8,
+            "id": 383646,
+            "name": "Season 1",
+            "overview": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business.",
+            "poster_path": "/yAtcsq5ciJ6TBfGzM0b6BzVCaPA.jpg",
+            "season_number": 1,
+            "vote_average": 5.8
+        },
+        {
+            "air_date": "2026-09-08",
+            "episode_count": 8,
+            "id": 454050,
+            "name": "Season 2",
+            "overview": "Nearly a year into her new life, Siaja is juggling motherhood, a full-time job, and dating\u2014while navigating complicated relationships with her mother, Neevee, and her estranged father, Alistair.",
+            "poster_path": "/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
+            "season_number": 2,
+            "vote_average": 4.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Inuktitut",
+            "iso_639_1": "iu",
+            "name": ""
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Cold town. Hot mess.",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 67,
+    "youtube_theme_added": 1797033303,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797033303,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Sx6aeYnLda4"
+}

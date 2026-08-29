@@ -1,0 +1,64 @@
+{
+    "adult": false,
+    "backdrop_path": "/vQymkoP9DpWEYFZcer55ZcrDzbY.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 40829,
+    "imdb_id": "tt0075201",
+    "origin_country": [
+        "HK"
+    ],
+    "original_language": "zh",
+    "original_title": "\u5c11\u6797\u6728\u4eba\u5df7",
+    "overview": "Little Mute is an orphan traumatized into silence by the death of his father at the hands of a vicious fighting master. Living at the Shaolin monastery, he befriends a dangerous prisoner who teaches him a secret form of deadly kung fu. Seeing his intense determination, other masters share the wisdom of the Gliding Snake and Drunken Master techniques. In one of the most exciting fight scenes ever filmed, Little Mute must run the gauntlet of the famous 108 wooden men in an extreme test of skill and endurance. But if he becomes a master, will he use his unmatched force for redemption or revenge?",
+    "popularity": 2.8097,
+    "poster_path": "/uFbYnHPb5YGgce3Un0bgBgbt8DI.jpg",
+    "production_companies": [
+        {
+            "id": 6378,
+            "logo_path": null,
+            "name": "Lo Wei Motion Picture Company",
+            "origin_country": "HK"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "HK",
+            "name": "Hong Kong SAR China"
+        }
+    ],
+    "release_date": "1976-10-10",
+    "revenue": 1013271,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Cantonese",
+            "iso_639_1": "cn",
+            "name": "\u5e7f\u5dde\u8bdd / \u5ee3\u5dde\u8a71"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Revenge is his destiny.",
+    "title": "Shaolin Wooden Men",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 151,
+    "youtube_theme_added": 1797050285,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050285,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=SztxVmlO4t8"
+}

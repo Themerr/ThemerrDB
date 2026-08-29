@@ -1,0 +1,136 @@
+{
+    "adult": false,
+    "backdrop_path": "/9g5Lv52RSZ36R3NzmiNeTJ9f2fU.jpg",
+    "created_by": [
+        {
+            "credit_id": "65df85cc35db450163cfa1e9",
+            "gender": 0,
+            "id": 4563258,
+            "name": "JJ Bailey",
+            "original_name": "JJ Bailey",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        43
+    ],
+    "first_air_date": "2025-01-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.nbc.com/the-hunting-party",
+    "id": 247723,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-05-07",
+    "last_episode_to_air": {
+        "air_date": "2026-05-07",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7033660,
+        "name": "Xander Wax",
+        "overview": "Bex and the team must hunt down escaped inmate Xander Wax, a killer with a knack for poisoning through unpredictable methods. Things back at the Command Center come to a head.",
+        "production_code": "",
+        "runtime": 43,
+        "season_number": 2,
+        "show_id": 247723,
+        "still_path": "/fAjsvV2V0SJ38f5XmBqFizaoBdH.jpg",
+        "vote_average": 8.3,
+        "vote_count": 7
+    },
+    "name": "The Hunting Party",
+    "networks": [
+        {
+            "id": 6,
+            "logo_path": "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+            "name": "NBC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 23,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Hunting Party",
+    "overview": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
+    "popularity": 23.4101,
+    "poster_path": "/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
+    "production_companies": [
+        {
+            "id": 26727,
+            "logo_path": "/jeTxdjXhzgKZyLr3l9MllkTn3fy.png",
+            "name": "Universal Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 234470,
+            "logo_path": null,
+            "name": "Jake Coburn Productions, Inc.",
+            "origin_country": ""
+        },
+        {
+            "id": 250792,
+            "logo_path": null,
+            "name": "All J Entertainment",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-01-19",
+            "episode_count": 10,
+            "id": 381463,
+            "name": "Season 1",
+            "overview": "When a secret prison suffers a mysterious explosion that allows the nation's most violent serial killers to escape, a former profiler is thrust back into a thrilling game of cat and mouse. Alongside a team of soldiers, spies and special agents, she has no choice but to track down and recapture these dangerous criminals\u2026 before they kill again.",
+            "poster_path": "/vbKxeQ69YTS3kcGgpsMmzogUfsk.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2026-01-08",
+            "episode_count": 13,
+            "id": 485127,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
+            "season_number": 2,
+            "vote_average": 8.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "A secret prison. A killer escape. The hunt is on.",
+    "type": "Scripted",
+    "vote_average": 7.109,
+    "vote_count": 115,
+    "youtube_theme_added": 1797037393,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037393,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=tGVgc2D5imQ"
+}

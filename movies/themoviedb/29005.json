@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/zaZVjkAwPsaBTsoyJMPWqnsPOM5.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        }
+    ],
+    "homepage": "",
+    "id": 29005,
+    "imdb_id": "tt0067411",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "McCabe & Mrs. Miller",
+    "overview": "A gambler and a prostitute become thriving business partners in a remote Old West mining town until a large corporation arrives on the scene.",
+    "popularity": 3.3793,
+    "poster_path": "/oR839yRsFAiQHwJ78hdKZYjEBg8.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 258632,
+            "logo_path": null,
+            "name": "Robert Altman-David Foster Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 496,
+            "logo_path": null,
+            "name": "David Foster Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1971-07-08",
+    "revenue": 0,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Cantonese",
+            "iso_639_1": "cn",
+            "name": "\u5e7f\u5dde\u8bdd / \u5ee3\u5dde\u8a71"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The story of a gambling man and a hustling lady and the empire they fashioned from the wilderness.",
+    "title": "McCabe & Mrs. Miller",
+    "video": false,
+    "vote_average": 7.196,
+    "vote_count": 495,
+    "youtube_theme_added": 1797073698,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797073698,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZqlR5D0y23s"
+}

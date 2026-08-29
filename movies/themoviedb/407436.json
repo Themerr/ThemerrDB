@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/pApaVlxJCp2o4mrzCAD3AaLjq77.jpg",
+    "belongs_to_collection": null,
+    "budget": 175000000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/80993105",
+    "id": 407436,
+    "imdb_id": "tt2388771",
+    "origin_country": [
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Mowgli: Legend of the Jungle",
+    "overview": "A human child raised by wolves, must face off against a menacing tiger named Shere Khan, as well as his own origins.",
+    "popularity": 7.4725,
+    "poster_path": "/clRnzMsFoMIdC7I5JsG6dnnHH8l.jpg",
+    "production_companies": [
+        {
+            "id": 85284,
+            "logo_path": "/7RvgzApnxYrdy9sqIAn1axTKuxu.png",
+            "name": "The Imaginarium",
+            "origin_country": "GB"
+        },
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2018-11-25",
+    "revenue": 0,
+    "runtime": 105,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Hindi",
+            "iso_639_1": "hi",
+            "name": "\u0939\u093f\u0902\u0926\u0940"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The greatest journey is finding where you belong.",
+    "title": "Mowgli: Legend of the Jungle",
+    "video": false,
+    "vote_average": 6.477,
+    "vote_count": 2696,
+    "youtube_theme_added": 1797040636,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040636,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7V9yGzay75c"
+}

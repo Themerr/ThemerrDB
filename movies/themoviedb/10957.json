@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/dQgzIGv3UjuZa52rH49gXKGS9pD.jpg",
+    "belongs_to_collection": null,
+    "budget": 25000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 10957,
+    "imdb_id": "tt0088814",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Black Cauldron",
+    "overview": "Taran is an assistant pigkeeper with boyish dreams of becoming a great warrior. However, he has to put the daydreaming aside when his charge, an oracular pig named Hen Wen, is kidnapped by an evil lord known as the Horned King. The villain hopes Hen will show him the way to The Black Cauldron, which has the power to create a giant army of unstoppable soldiers.",
+    "popularity": 6.8003,
+    "poster_path": "/act8vtlXVEizdsUf9FcKbzSERew.jpg",
+    "production_companies": [
+        {
+            "id": 10531,
+            "logo_path": null,
+            "name": "Silver Screen Partners II",
+            "origin_country": "US"
+        },
+        {
+            "id": 2,
+            "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+            "name": "Walt Disney Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1985-07-24",
+    "revenue": 21300000,
+    "runtime": 80,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Hidden by darkness. Guarded by witches. Discovered by a boy. Stolen by a king. Whoever owns it will rule the world. Or destroy it.",
+    "title": "The Black Cauldron",
+    "video": false,
+    "vote_average": 6.441,
+    "vote_count": 1515,
+    "youtube_theme_added": 1797047721,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047721,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=OHbWzv5nXf8"
+}

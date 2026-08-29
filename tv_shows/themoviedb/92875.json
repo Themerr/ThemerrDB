@@ -1,0 +1,153 @@
+{
+    "adult": false,
+    "backdrop_path": "/4gxTA1akaDjbOvPRXldemOmZGP8.jpg",
+    "created_by": [
+        {
+            "credit_id": "5da3b49dafe2240015ecb2ad",
+            "gender": 2,
+            "id": 9156,
+            "name": "Andrew Davies",
+            "original_name": "Andrew Davies",
+            "profile_path": "/gOxUTVdqNinS2KQvEyIAMKPKt6s.jpg"
+        }
+    ],
+    "episode_run_time": [
+        46
+    ],
+    "first_air_date": "2019-08-25",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.pbs.org/wgbh/masterpiece/shows/sanditon/",
+    "id": 92875,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-04-23",
+    "last_episode_to_air": {
+        "air_date": "2023-04-23",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 4186030,
+        "name": "Episode 6",
+        "overview": "Charlotte desperately wants to tell Colbourne the truth about her feelings, but a shocking revelation stops her in her tracks. Having opened her heart, Georgiana\u2019s worst fears are realized when she discovers she has been abandoned.",
+        "production_code": "",
+        "runtime": 52,
+        "season_number": 3,
+        "show_id": 92875,
+        "still_path": "/6ce64yFlj0bm5v22wlBDZZPPKP6.jpg",
+        "vote_average": 7.0,
+        "vote_count": 3
+    },
+    "name": "Sanditon",
+    "networks": [
+        {
+            "id": 9,
+            "logo_path": "/oz9pjTHnBUmlju8OkaTymhKbh6C.png",
+            "name": "ITV1",
+            "origin_country": "GB"
+        },
+        {
+            "id": 14,
+            "logo_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png",
+            "name": "PBS",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 20,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "GB",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Sanditon",
+    "overview": "The spirited and impulsive Charlotte Heywood moves from her rural home to Sanditon, a fishing village attempting to reinvent itself as a seaside resort.",
+    "popularity": 12.8736,
+    "poster_path": "/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg",
+    "production_companies": [
+        {
+            "id": 36740,
+            "logo_path": "/o8DuqYo6FSgxt4euhOntSByEMGh.png",
+            "name": "Red Planet Pictures",
+            "origin_country": "GB"
+        },
+        {
+            "id": 24790,
+            "logo_path": "/4nuVPYbtH7zRngO6TaC6TAdtgOG.png",
+            "name": "Masterpiece",
+            "origin_country": "US"
+        },
+        {
+            "id": 284312,
+            "logo_path": "/5XziM1Az2Lg3FVjeyMIwXvxktbe.png",
+            "name": "PBS Distribution",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-08-25",
+            "episode_count": 8,
+            "id": 130963,
+            "name": "Series 1",
+            "overview": "A spirited young woman moves to a sleepy seaside town, and it's not what she expected.",
+            "poster_path": "/idhSY86SJ6U6rGqMDGmnoZdp6NH.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        },
+        {
+            "air_date": "2022-03-20",
+            "episode_count": 6,
+            "id": 236306,
+            "name": "Series 2",
+            "overview": "The season picks up nine months after the events of season one, as Charlotte returns to the beautiful seaside resort and soon attracts the attention of not one, but two new men. And, in her last summer season before turning 21, Georgiana Lambe, keen to forge her own identity, gets up to mischief in the name of love \u2014 but will she run the risk of being lonelier than ever before? The Parkers are back, as Tom strives to rebuild Sanditon. But there are many unforeseen issues awaiting him, while the secrets and lies of the dysfunctional Denhams continue to rock the foundations of the sunny seaside town.",
+            "poster_path": "/54bckchqzzEtSaCuVp8PFqU41C9.jpg",
+            "season_number": 2,
+            "vote_average": 7.3
+        },
+        {
+            "air_date": "2023-03-19",
+            "episode_count": 6,
+            "id": 290613,
+            "name": "Series 3",
+            "overview": "Charlotte returns to Sanditon and is forced to confront her feelings for Colbourne. Georgiana, meanwhile, must fight in court to keep her inheritance while Edward tries to convince them that he is a changed man despite Augusta Markham's fortune that is making his head spin. Between marriages, plots and betrayals, will the inhabitants of Sanditon find peace, happiness and love?",
+            "poster_path": "/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg",
+            "season_number": 3,
+            "vote_average": 6.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "There\u2019s no better place to fall in love.",
+    "type": "Scripted",
+    "vote_average": 7.589,
+    "vote_count": 129,
+    "youtube_theme_added": 1797045701,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797045701,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=HRBCZL1o9uM"
+}

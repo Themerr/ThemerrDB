@@ -1,0 +1,137 @@
+{
+    "adult": false,
+    "backdrop_path": "/9Aig52VZWn8C1vOAU2aqqfpSso8.jpg",
+    "created_by": [
+        {
+            "credit_id": "57986283c3a3686442000fa5",
+            "gender": 2,
+            "id": 1255545,
+            "name": "Brian McGreevy",
+            "original_name": "Brian McGreevy",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5798627a9251411766000850",
+            "gender": 2,
+            "id": 1255546,
+            "name": "Lee Shipman",
+            "original_name": "Lee Shipman",
+            "profile_path": null
+        },
+        {
+            "credit_id": "618451ffcb6db50042be20d8",
+            "gender": 0,
+            "id": 2559476,
+            "name": "Philipp Meyer",
+            "original_name": "Philipp Meyer",
+            "profile_path": "/mm61ds6YYsDFmubCuSwiTEdKe57.jpg"
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2017-04-08",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.amc.com/shows/the-son",
+    "id": 67232,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2019-06-29",
+    "last_episode_to_air": {
+        "air_date": "2019-06-29",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 1774929,
+        "name": "Legend",
+        "overview": "In 1852, Young Eli is forced into a life-changing decision; in 1916, Eli wages a final war with Standard Oil, forcing a confrontation with Pete.",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 2,
+        "show_id": 67232,
+        "still_path": "/AvzTT4QFzUaG1J2iyRRPhY6WoMh.jpg",
+        "vote_average": 6.2,
+        "vote_count": 3
+    },
+    "name": "The Son",
+    "networks": [
+        {
+            "id": 174,
+            "logo_path": "/pmvRmATOCaDykE6JrVoeYxlFHw3.png",
+            "name": "AMC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 20,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Son",
+    "overview": "The multigenerational epic follows two concurrent time periods: One, the story of young Eli McCullough after he is kidnapped and indoctrinated into a tribe of Comanches in 1849. The other, 60 years later, when we see a grown Eli struggle to maintain his family\u2019s cattle empire during the turbulent Bandit Wars of South Texas. Based on Philipp Meyer\u2019s acclaimed novel.",
+    "popularity": 12.651,
+    "poster_path": "/eTlc7oTjL8R5sbHxiRbSSjMQyo2.jpg",
+    "production_companies": [
+        {
+            "id": 20154,
+            "logo_path": null,
+            "name": "Mad Hatter Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 23242,
+            "logo_path": "/ucE6dN6pUPfZHH5JlXkq44TDUMS.png",
+            "name": "AMC Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "2017-04-08",
+            "episode_count": 10,
+            "id": 78809,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/9C0fK0L1GE8vykevLaK2jbFDwnd.jpg",
+            "season_number": 1,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "2019-04-27",
+            "episode_count": 10,
+            "id": 119933,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/oAQKZSvUBGrlDYMkqEPEatZhSmr.jpg",
+            "season_number": 2,
+            "vote_average": 5.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.621,
+    "vote_count": 153,
+    "youtube_theme_added": 1797074263,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074263,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=oTwelgMJnAc"
+}

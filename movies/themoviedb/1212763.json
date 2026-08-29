@@ -1,0 +1,81 @@
+{
+    "adult": false,
+    "backdrop_path": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/2lZer92oANEEHhKvQ5715WkCKjB.jpg",
+        "id": 1826734,
+        "name": "Evil Dead (Reboot) Collection",
+        "poster_path": "/yStMjjRVrKSCpOFFPhaISmK2ZIq.jpg"
+    },
+    "budget": 20000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "https://www.warnerbros.com/movies/evil-dead-burn",
+    "id": 1212763,
+    "imdb_id": "tt31170389",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Evil Dead Burn",
+    "overview": "After her husband's abrupt death, Alice seeks solace with his remaining family \u2014 descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
+    "popularity": 18.3395,
+    "poster_path": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+    "production_companies": [
+        {
+            "id": 12,
+            "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+            "name": "New Line Cinema",
+            "origin_country": "US"
+        },
+        {
+            "id": 3287,
+            "logo_path": "/bz6GbCQQXGNE56LTW9dwgksW0Iw.png",
+            "name": "Screen Gems",
+            "origin_country": "US"
+        },
+        {
+            "id": 768,
+            "logo_path": "/mh0PD5vYwRIL5FoN9vgF2ULokSV.png",
+            "name": "Ghost House Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-07-07",
+    "revenue": 71491178,
+    "runtime": 110,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Every family has its demons.",
+    "title": "Evil Dead Burn",
+    "video": false,
+    "vote_average": 7.529,
+    "vote_count": 2024,
+    "youtube_theme_added": 1797050425,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050425,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=zrAq-KopaUw"
+}

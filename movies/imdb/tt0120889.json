@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/586n41CjDveXtwmQgP41YtyHKUV.jpg",
+    "belongs_to_collection": null,
+    "budget": 85000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 12159,
+    "imdb_id": "tt0120889",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "What Dreams May Come",
+    "overview": "After Chris Nielsen dies in a car accident, he is guided through the afterlife by his spirit guide, Albert. His new world is beautiful and can be whatever Chris imagines. Even his children are there. But, when his wife, Annie, commits suicide and is sent to hell, Chris ignores Albert's warnings and journeys there to save her. Upon arrival, Chris finds that rescuing Annie will be more difficult than he'd imagined.",
+    "popularity": 6.1412,
+    "poster_path": "/78wCdphUzeb528wLZw2W0fn7yGB.jpg",
+    "production_companies": [
+        {
+            "id": 1382,
+            "logo_path": "/8b5XGJ8YhZoEo9LgFP8KRQWHjYL.png",
+            "name": "PolyGram Filmed Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 10201,
+            "logo_path": "/cgmwywVZ9NvAidd6Pn7p0CBYQkW.png",
+            "name": "Interscope Communications",
+            "origin_country": "US"
+        },
+        {
+            "id": 115859,
+            "logo_path": null,
+            "name": "Metafilmics",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1998-10-02",
+    "revenue": 71485043,
+    "runtime": 113,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "After life there is more. The end is just the beginning.",
+    "title": "What Dreams May Come",
+    "video": false,
+    "vote_average": 7.256,
+    "vote_count": 2680,
+    "youtube_theme_added": 1797049181,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049181,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=m_EwuPrpj0o"
+}

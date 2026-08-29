@@ -1,0 +1,167 @@
+{
+    "adult": false,
+    "backdrop_path": "/htJef5Rp7z1vMEuCV3SRdVIHr2x.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2024-01-10",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://surgeon-elise.com",
+    "id": 221310,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2024-03-27",
+    "last_episode_to_air": {
+        "air_date": "2024-03-27",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 5056178,
+        "name": "A Path",
+        "overview": "Elise knows that tragedy is nearly upon them. She devotes everything she has to one final, desperate effort. Then, the physician's exam finally begins. After everything is done, Elise's convictions about how she wants to live her life only grow stronger.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 221310,
+        "still_path": "/nToyjgXL0SKE7JexjI4XBGairK7.jpg",
+        "vote_average": 6.2,
+        "vote_count": 5
+    },
+    "name": "Doctor Elise: The Royal Lady with the Lamp",
+    "networks": [
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u5916\u79d1\u533b\u30a8\u30ea\u30fc\u30bc",
+    "overview": "Making up for her sins in a past life as the evil princess Elise, Aoi Takamoto dedicates her life to saving people as a doctor. But a fatal accident cuts her atonement short, and suddenly, she's back to her previous life, 10 years before her death! Will her foresight and medical brilliance help her change her past ways and heal an ailing empire, or is fate doomed to repeat itself?",
+    "popularity": 16.3913,
+    "poster_path": "/dYqcim8IjD8TNoae9SAcYrRmVXi.jpg",
+    "production_companies": [
+        {
+            "id": 120332,
+            "logo_path": "/yH2UqiQ77X4BkEsl1TdlLknzmrm.png",
+            "name": "MAHO FILM",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7549,
+            "logo_path": "/bXc1vp0lER6PDHtsVe12pSPwNkv.png",
+            "name": "Kansai Television",
+            "origin_country": "JP"
+        },
+        {
+            "id": 60195,
+            "logo_path": "/wR7YDBvNzdJRkmxOTgJobOpUG8X.png",
+            "name": "Docomo Anime Store",
+            "origin_country": "JP"
+        },
+        {
+            "id": 173133,
+            "logo_path": "/pB59XO7veWGZjzK4MLGKWxYecD.png",
+            "name": "Bandai Namco Music Live",
+            "origin_country": "JP"
+        },
+        {
+            "id": 192573,
+            "logo_path": "/naTpOY8AjRtgBw0JXafrhAD8ZBT.png",
+            "name": "BS Nippon Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 187931,
+            "logo_path": "/3KD7UMxXsHz1H8PJ8RqKlExLMv1.png",
+            "name": "Simplicity",
+            "origin_country": "JP"
+        },
+        {
+            "id": 139214,
+            "logo_path": "/1aHsO2tVEdJfIBYCy0G4VpWYDY8.png",
+            "name": "Kakao Entertainment",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-01-05",
+            "episode_count": 20,
+            "id": 373142,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/ik0Jy0Yd2b8PtquO1bEPInrsm71.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2024-01-10",
+            "episode_count": 12,
+            "id": 330623,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/dYqcim8IjD8TNoae9SAcYrRmVXi.jpg",
+            "season_number": 1,
+            "vote_average": 6.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 44,
+    "youtube_theme_added": 1797051251,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051251,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Q30bO15GV4w"
+}

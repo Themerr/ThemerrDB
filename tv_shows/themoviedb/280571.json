@@ -1,0 +1,134 @@
+{
+    "adult": false,
+    "backdrop_path": "/yGUbGli2M3UKnEPpeLaqH6ewhqa.jpg",
+    "created_by": [
+        {
+            "credit_id": "68da47aa9001c5f06de1bec1",
+            "gender": 0,
+            "id": 3623079,
+            "name": "David Moore",
+            "original_name": "David Moore",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-29",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 280571,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-11-03",
+    "last_episode_to_air": {
+        "air_date": "2025-11-03",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 6485556,
+        "name": "Episode 6",
+        "overview": "Clement extracts a dark confession from Kath, but before he or Vanloo can act, another double homicide occurs; as the parish reels, Audrey sides with her son, and Clement realizes that the deadliest secrets may still be left buried.",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 1,
+        "show_id": 280571,
+        "still_path": "/9YeWIZJAJHKzOIusi392ySEkY3a.jpg",
+        "vote_average": 6.0,
+        "vote_count": 4
+    },
+    "name": "Murder Before Evensong",
+    "networks": [
+        {
+            "id": 2697,
+            "logo_path": "/dwHtgdgA2G69Anoq1zWxcrzYUGi.png",
+            "name": "Acorn TV",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Murder Before Evensong",
+    "overview": "In 1980s England, Canon Daniel Clement, the Rector of Champton, finds himself unexpectedly entangled in a murder case when a dead body turns up in the church. When Daniel announces a plan to modernize the church, the parish is suddenly divided. And then a body is found dead at the back of the church. As the police move in and the bodies start piling up, Daniel is the only one who can try and keep his fractured community together... and catch a killer.",
+    "popularity": 4.4296,
+    "poster_path": "/xn7TFZnR9U2KpJovIg5F1WZ1qs2.jpg",
+    "production_companies": [
+        {
+            "id": 192801,
+            "logo_path": "/d0KI2qXN79CoXexD3Il8v7SmggH.png",
+            "name": "The Lighthouse",
+            "origin_country": "GB"
+        },
+        {
+            "id": 212651,
+            "logo_path": "/xzrHiDSO2IlFrBZZ6aKnSjxIwIJ.png",
+            "name": "Acorn TV",
+            "origin_country": "US"
+        },
+        {
+            "id": 84098,
+            "logo_path": null,
+            "name": "Acorn Media Enterprises",
+            "origin_country": "GB"
+        },
+        {
+            "id": 135346,
+            "logo_path": "/hIwjhVdOOQ1fpdebwOuDQD7bnw0.png",
+            "name": "Sky Studios",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-09-29",
+            "episode_count": 6,
+            "id": 435179,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/yySuJMdMjaqX7g0WK5MZTOzuAqV.jpg",
+            "season_number": 1,
+            "vote_average": 5.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.0,
+    "vote_count": 23,
+    "youtube_theme_added": 1797073525,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797073525,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=evir1RTbSMs"
+}

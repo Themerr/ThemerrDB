@@ -1,0 +1,157 @@
+{
+    "adult": false,
+    "backdrop_path": "/vkQwvT3VoN14LVabCkjUNxliVhW.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2013-07-12",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://nep-anime.tv",
+    "id": 63525,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2013-09-27",
+    "last_episode_to_air": {
+        "air_date": "2013-09-27",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 1094997,
+        "name": "The Ties (Bifrosts) of Tomorrow",
+        "overview": "It's the final battle, and the fate of Gamindustri is on the line!",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 63525,
+        "still_path": "/yrdy4t3sszpux9dpCBHjHWbAUDz.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
+    },
+    "name": "Hyperdimension Neptunia",
+    "networks": [
+        {
+            "id": 171,
+            "logo_path": "/5S9xrNouNbaYlhDkaZopIpcmbp2.png",
+            "name": "ANIMAX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u8d85\u6b21\u5143\u30b2\u30a4\u30e0 \u30cd\u30d7\u30c6\u30e5\u30fc\u30cc The Animation",
+    "overview": "This is Gameindustri. Beings called Goddesses rule the countries of this unreal world. The four goddesses govern four states: Planeptune, Lastation, Lowee and Leanbox. For many long years these countries fought each other over the Share, the source of the Goddesses' power. However, fearful that the conflict would pointlessly erode their strength, the goddesses signed a Friendship Treaty forbidding them from taking the Share by force. Under the treaty, the Goddesses and their younger sisters took a step forward to a new stage in their relations. It is the dawn of a new, dynamic era marked occasionally by shared laughter, disputes as well as cooperation. But what does the future hold in store for Gameindustri...?",
+    "popularity": 12.5897,
+    "poster_path": "/rDM3a18dtkJjg0ReuQy2bO1zcho.jpg",
+    "production_companies": [
+        {
+            "id": 18764,
+            "logo_path": "/zZ4eevGP7hU3vsbwoKTyv72G2sB.png",
+            "name": "Cinema Sunshine",
+            "origin_country": "JP"
+        },
+        {
+            "id": 5809,
+            "logo_path": "/bViN2LqqtONjOTkYmPtnMNaVOtD.png",
+            "name": "Frontier Works",
+            "origin_country": "JP"
+        },
+        {
+            "id": 85401,
+            "logo_path": "/80JSFPNHVfLGEjYmIUv85WiMiFi.png",
+            "name": "MAGES.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7967,
+            "logo_path": "/4W9ByL6mMDn9UOHh8oGD36l3BnN.png",
+            "name": "Media Factory",
+            "origin_country": "JP"
+        },
+        {
+            "id": 173908,
+            "logo_path": "/ozIYsP32g0ckOd7e2EqUTNpTwUE.png",
+            "name": "Animax Broadcast Japan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 45188,
+            "logo_path": "/aPH68PzQDtz7QorAU369IlxwgnU.png",
+            "name": "David Production",
+            "origin_country": "JP"
+        },
+        {
+            "id": 133501,
+            "logo_path": "/sLuyHvpLctHcBytC23M7a3TK6Ar.png",
+            "name": "Okuruto Noboru",
+            "origin_country": "JP"
+        },
+        {
+            "id": 85403,
+            "logo_path": "/j9qQn2gcigFUjlb6zpGwU9J2d30.png",
+            "name": "5pb.",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-03-26",
+            "episode_count": 6,
+            "id": 69314,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/5LY7socoCOS9zfGQW4ZFaeJNIoF.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2013-07-12",
+            "episode_count": 12,
+            "id": 69313,
+            "name": "Season 1",
+            "overview": "After having fought over Share energy for many years, the Goddesses signed a treaty which forbids each from taking Share energy from the other using forceful means. As a result of Neptune's laziness, Planeptune's shares steadily decline, and Histoire sends Neptune off to find a way to remedy the situation.",
+            "poster_path": "/5LY7socoCOS9zfGQW4ZFaeJNIoF.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 24,
+    "youtube_theme_added": 1797052857,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052857,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bfiZ88d7S0s"
+}

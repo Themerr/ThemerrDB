@@ -1,0 +1,96 @@
+{
+    "adult": false,
+    "backdrop_path": "/6Ohfk6UG6BstEQbwqJ0JHSjHl3O.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-05-30",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.nautiljon.com/images/more/07/68/609686.webp",
+    "id": 233219,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-06-13",
+    "last_episode_to_air": {
+        "air_date": "2025-06-13",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 4674307,
+        "name": "Episode 8",
+        "overview": "",
+        "production_code": "",
+        "runtime": 49,
+        "season_number": 1,
+        "show_id": 233219,
+        "still_path": "/8srgpaGBpfi2IUg7vkKJ0xPZm3u.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "ONE: High School Heroes",
+    "networks": [
+        {
+            "id": 3357,
+            "logo_path": "/13a2E9fbpRtQrQgfb9UCNWZcM2O.png",
+            "name": "wavve",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "ONE: \ud558\uc774\uc2a4\ucfe8 \ud788\uc5b4\ub85c\uc988",
+    "overview": "A former model student, pushed by domestic abuse and bullying, joins a group that stands up to school violence and defends its victims.",
+    "popularity": 11.8628,
+    "poster_path": "/uWK4QcYrLGITRNDvhLelm66j4Er.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-05-30",
+            "episode_count": 8,
+            "id": 353765,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lQl9aIfO25MYux2GsUFRw78cOze.jpg",
+            "season_number": 1,
+            "vote_average": 8.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.1,
+    "vote_count": 76,
+    "youtube_theme_added": 1797028506,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028506,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NlN6T8U6_Tc"
+}

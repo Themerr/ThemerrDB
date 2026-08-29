@@ -1,0 +1,125 @@
+{
+    "adult": false,
+    "backdrop_path": "/AurNyartTzjWs2fek0juUIVG2yr.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2009-07-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.ponican.jp/canaan",
+    "id": 43418,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2009-09-26",
+    "last_episode_to_air": {
+        "air_date": "2009-09-26",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 887995,
+        "name": "The Promised Land",
+        "overview": "After saving Maria and Yun Yun from Alphard's trap, Canaan decides to end their rivalry once and for all. And when Alphard finds out Canaan's inner truth, her own existence is shattered--as is her perception of their mentor and what he meant to them both.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 43418,
+        "still_path": "/AeP5ASSGkPteKTfVho3asKpAVZn.jpg",
+        "vote_average": 7.5,
+        "vote_count": 2
+    },
+    "name": "Canaan",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "CANAAN",
+    "overview": "Two years ago, Shibuya was ravaged by a biological terrorist  attack using the deadly Ua virus. Maria Osawa was saved when her father  inoculated her against the virus, but is left with partial amnesia from  the shock. She works as a cameraman when she reunites with a girl named  Canaan in Shanghai, China. A gifted assassin with synesthesia, she is  under orders from an unknown organization for a yet unspecified mission",
+    "popularity": 9.8301,
+    "poster_path": "/pz6F0f9gmXOVH9IprXDm3XONad4.jpg",
+    "production_companies": [
+        {
+            "id": 20867,
+            "logo_path": "/8xKcaZSIRdsR616LQ7nMptjkUvg.png",
+            "name": "P.A.WORKS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7122,
+            "logo_path": "/ymxxE2kupVDLM6zCZ2Z3QAXOdJ0.png",
+            "name": "Emotion",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2010-02-26",
+            "episode_count": 1,
+            "id": 52831,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2009-07-04",
+            "episode_count": 13,
+            "id": 52832,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/3YJefPPrk4Aumqs0XkVwPedGDYy.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.7,
+    "vote_count": 51,
+    "youtube_theme_added": 1797051588,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051588,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=QIQ-Rc5B21o"
+}

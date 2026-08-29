@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/uHFvwXGhchNOUFj3LLM0gQZ8m4z.jpg",
+    "created_by": [
+        {
+            "credit_id": "66b5261a93a69c4daaf3282c",
+            "gender": 2,
+            "id": 1778035,
+            "name": "Jeffrey Addiss",
+            "original_name": "Jeffrey Addiss",
+            "profile_path": null
+        },
+        {
+            "credit_id": "66b52620384370b44de9397b",
+            "gender": 2,
+            "id": 1235711,
+            "name": "Will Matthews",
+            "original_name": "Will Matthews",
+            "profile_path": "/lZGFcCvcSzjZS12ondxK9oqw4ro.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2019-08-30",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/80148535",
+    "id": 71809,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2019-08-30",
+    "last_episode_to_air": {
+        "air_date": "2019-08-30",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 1796401,
+        "name": "A Single Piece Was Lost",
+        "overview": "As the Gelfling and the Skeksis prepare for a fateful battle, the Scientist starts work on a new secret weapon.",
+        "production_code": "",
+        "runtime": 50,
+        "season_number": 1,
+        "show_id": 71809,
+        "still_path": "/fZxXwFXszURWrLpN5XCWL6p0RH4.jpg",
+        "vote_average": 8.733,
+        "vote_count": 15
+    },
+    "name": "The Dark Crystal: Age of Resistance",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Dark Crystal: Age of Resistance",
+    "overview": "Return to the world of Thra, where three Gelfling discover the horrifying secret behind the Skeksis' power and set out to ignite the fires of rebellion and save their world.",
+    "popularity": 13.5064,
+    "poster_path": "/xnMJ7mBC8Jx4emaj7TE4TU0Qm92.jpg",
+    "production_companies": [
+        {
+            "id": 6254,
+            "logo_path": "/dHfP8fUyykmTsMXbtXO0kSsYz5E.png",
+            "name": "The Jim Henson Company",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-08-30",
+            "episode_count": 10,
+            "id": 88536,
+            "name": "Season 1",
+            "overview": "As power-hungry overlords drain life from the planet Thra, a group of brave Gelfling unite on a quest to save their world and fight off the darkness.",
+            "poster_path": "/rG6bC26xi10i8Mx0ZTyJ7nBkeWv.jpg",
+            "season_number": 1,
+            "vote_average": 8.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.832,
+    "vote_count": 468,
+    "youtube_theme_added": 1797034453,
+    "youtube_theme_added_by": "9823805",
+    "youtube_theme_edited": 1797034453,
+    "youtube_theme_edited_by": "9823805",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=j1YD_H1-czM"
+}

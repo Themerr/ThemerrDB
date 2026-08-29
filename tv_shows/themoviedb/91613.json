@@ -1,0 +1,114 @@
+{
+    "adult": false,
+    "backdrop_path": "/fQs1GlpkJV9T17YlgIMPxzhZU7i.jpg",
+    "created_by": [
+        {
+            "credit_id": "6704b1f25f95892488c00264",
+            "gender": 2,
+            "id": 1346600,
+            "name": "Yoshihiro Takahashi",
+            "original_name": "\u9ad8\u6a4b\u3088\u3057\u3072\u308d",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2005-11-03",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "",
+    "id": 91613,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2006-05-11",
+    "last_episode_to_air": {
+        "air_date": "2006-05-11",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 1865064,
+        "name": "The True Ginga Legend",
+        "overview": "",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 91613,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Silver Fang Legend Weed",
+    "networks": [
+        {
+            "id": 171,
+            "logo_path": "/5S9xrNouNbaYlhDkaZopIpcmbp2.png",
+            "name": "ANIMAX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u9280\u7259\u4f1d\u8aac\u30a6\u30a3\u30fc\u30c9",
+    "overview": "After finding out he is the son of the great leader of Ohu, Gin, Weed sets out on a journey to find his father. However, with many friends to find, there are many enemies.",
+    "popularity": 8.878,
+    "poster_path": "/yFNMtC5jP5mVUdDVyMLvJztWejd.jpg",
+    "production_companies": [
+        {
+            "id": 6075,
+            "logo_path": "/vlfJrLVL1TeNrCeeLBAwJXNv65M.png",
+            "name": "Studio Deen",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2005-11-03",
+            "episode_count": 26,
+            "id": 128513,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/y4gFXfUUn0teZ2xD8tJtYofRoVD.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.8,
+    "vote_count": 5,
+    "youtube_theme_added": 1797074337,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074337,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_ABXlVxiMb4"
+}

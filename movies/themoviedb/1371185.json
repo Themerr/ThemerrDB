@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/8dlna8rRcf5gDCRzEsjtHizpj1X.jpg",
+    "belongs_to_collection": null,
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.focusfeatures.com/song-sung-blue",
+    "id": 1371185,
+    "imdb_id": "tt30343021",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Song Sung Blue",
+    "overview": "Based on a true story, two down-on-their-luck musicians form a joyous Neil Diamond tribute band, proving it's never too late to find love and follow your dreams.",
+    "popularity": 4.9285,
+    "poster_path": "/xStmzLprgzqjzfvpBI7uTbcRpwQ.jpg",
+    "production_companies": [
+        {
+            "id": 10146,
+            "logo_path": "/xnFIOeq5cKw09kCWqV7foWDe4AA.png",
+            "name": "Focus Features",
+            "origin_country": "US"
+        },
+        {
+            "id": 1302,
+            "logo_path": "/zC3b70ixHh89qJIikLQPEvLqbPM.png",
+            "name": "Davis Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-12-15",
+    "revenue": 57889762,
+    "runtime": 133,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Inspired by a legend. Bound by a dream.",
+    "title": "Song Sung Blue",
+    "video": false,
+    "vote_average": 7.319,
+    "vote_count": 372,
+    "youtube_theme_added": 1797027471,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797027471,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=KQ9pb_0x5CI"
+}

@@ -1,0 +1,136 @@
+{
+    "adult": false,
+    "backdrop_path": "/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+    "created_by": [
+        {
+            "credit_id": "6449e829f794ad02fb3cc67d",
+            "gender": 2,
+            "id": 226587,
+            "name": "Joe Barton",
+            "original_name": "Joe Barton",
+            "profile_path": "/tWeZkL0zVWeAI5moTAlDJSUVCOA.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-12-05",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81682935",
+    "id": 225385,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-05",
+    "last_episode_to_air": {
+        "air_date": "2026-11-05",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 7849434,
+        "name": "Peace Summit",
+        "overview": "Kestrel enacts its plan ahead of Wallace's peace summit \u2014 forcing Sam to decide where his loyalties lie, and pushing Helen to admit a dangerous truth.",
+        "production_code": "",
+        "runtime": 54,
+        "season_number": 2,
+        "show_id": 225385,
+        "still_path": "/3miVXRkKFLDYBQd9sej2xn2R1EI.jpg",
+        "vote_average": 8.423,
+        "vote_count": 13
+    },
+    "name": "Black Doves",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Black Doves",
+    "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth \u2014 and vengeance.",
+    "popularity": 29.8371,
+    "poster_path": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+    "production_companies": [
+        {
+            "id": 112447,
+            "logo_path": "/kL6jD0jB836NqSfBusvjmYX1wAB.png",
+            "name": "SISTER",
+            "origin_country": "GB"
+        },
+        {
+            "id": 246483,
+            "logo_path": null,
+            "name": "Noisy Bear (GB)",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-12-05",
+            "episode_count": 6,
+            "id": 338742,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/eEE6aSVBl0VWGVczbEniaH5Nlj1.jpg",
+            "season_number": 1,
+            "vote_average": 7.2
+        },
+        {
+            "air_date": "2026-11-05",
+            "episode_count": 6,
+            "id": 539082,
+            "name": "Season 2",
+            "overview": "Helen is still betraying her nation's secrets to the covert organization she serves: the Black Doves. But after the misadventures of last Christmas, and with her husband Wallace, preparing to become Prime Minister, she is walking a more treacherous line than ever.",
+            "poster_path": "/qPtkGZfXkwkacR2oH3zbvdvFfH9.jpg",
+            "season_number": 2,
+            "vote_average": 8.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.06,
+    "vote_count": 526,
+    "youtube_theme_added": 1797031456,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031456,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=JRB8r2TjU7s"
+}

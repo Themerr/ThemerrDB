@@ -1,0 +1,135 @@
+{
+    "adult": false,
+    "backdrop_path": "/51BIpXLgtquLTblKyjCIG0mPfW7.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2012-04-29",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "http://akb0048.jp",
+    "id": 45982,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2013-03-30",
+    "last_episode_to_air": {
+        "air_date": "2013-03-30",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 1348910,
+        "name": "No Name...",
+        "overview": "",
+        "production_code": null,
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 45982,
+        "still_path": "/63uMCd0W2qS2Dbzf0dRldxo9tMX.jpg",
+        "vote_average": 5.0,
+        "vote_count": 1
+    },
+    "name": "AKB0048",
+    "networks": [
+        {
+            "id": 792,
+            "logo_path": "/onniCKpgZl8VEVSS8oa08Oas9jT.png",
+            "name": "tvk",
+            "origin_country": "JP"
+        },
+        {
+            "id": 715,
+            "logo_path": "/yhFNPfWqQTOj8olwR4Gk2H5397X.png",
+            "name": "Teletama",
+            "origin_country": "JP"
+        },
+        {
+            "id": 817,
+            "logo_path": "/wkyNhgg9DDtQMFBGXpAaHilE99N.png",
+            "name": "Sun TV",
+            "origin_country": "JP"
+        },
+        {
+            "id": 343,
+            "logo_path": "/9rNqtDYAnD6yTOutvHI3synSEs2.png",
+            "name": "Gunma TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "AKB0048",
+    "overview": "AKB0048, sometimes stylized AKB\u221e48, is a 2012 Japanese anime television series based on the popular AKB48 idol group. The anime is produced by Satelight, with Sh\u014dji Kawamori as chief director and writer. The first season aired in Japan between April and July 2012 whilst the second season aired between January and March 2013.",
+    "popularity": 12.1595,
+    "poster_path": "/lRTmEAerrjdBEqGzRA8y1lp8BoF.jpg",
+    "production_companies": [
+        {
+            "id": 28045,
+            "logo_path": null,
+            "name": "GANSIS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 30293,
+            "logo_path": "/uXK0FJB6rlX6kegyZl8uGOeiwHd.png",
+            "name": "SATELIGHT",
+            "origin_country": "JP"
+        },
+        {
+            "id": 14899,
+            "logo_path": null,
+            "name": "Starchild Records",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-04-29",
+            "episode_count": 26,
+            "id": 54389,
+            "name": "Season 1",
+            "overview": "After an interplanetary war at the beginning of the 21st century, planet Earth has been left in ruins, with much of its ecosystem completely destroyed. Because it was no longer possible to live a normal life on this planet, the inhabitants are forced to move on to other planets where life will, hopefully, be more comfortable.",
+            "poster_path": "/lRTmEAerrjdBEqGzRA8y1lp8BoF.jpg",
+            "season_number": 1,
+            "vote_average": 5.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.0,
+    "vote_count": 22,
+    "youtube_theme_added": 1797036753,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797036753,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dqKLgcPOf4Y"
+}

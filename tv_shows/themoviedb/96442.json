@@ -1,0 +1,105 @@
+{
+    "adult": false,
+    "backdrop_path": "/py5DjCbDekHpQkauSJToeO2FWjS.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2021-07-06",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://uramichi-anime.com/",
+    "id": 96442,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2021-09-28",
+    "last_episode_to_air": {
+        "air_date": "2021-09-28",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 3056595,
+        "name": "Together with Maman Forever",
+        "overview": "The cast of Together with Maman are feeling like a final-episode-esque incident might happen today. Will something happen?",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 96442,
+        "still_path": "/j99VihA8uvTdOzvsiGlQvYC9DJx.jpg",
+        "vote_average": 6.0,
+        "vote_count": 4
+    },
+    "name": "Life Lessons with Uramichi Oniisan",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3046\u3089\u307f\u3061\u304a\u5144\u3055\u3093",
+    "overview": "Being an adult is hard, and for Uramichi Omota, that truth weighs on him. While on TV, he\u2019s the upbeat exercise instructor for a children\u2019s show, but he and his coworkers keep revealing the plight of adulthood on air. At least they\u2019re working through it.",
+    "popularity": 13.9223,
+    "poster_path": "/8D7QUo2w4TwfLXsC6Riy7TMhyje.jpg",
+    "production_companies": [
+        {
+            "id": 120818,
+            "logo_path": "/trwh7fwDyrVrDT6P30VFWAFDyCA.png",
+            "name": "Studio Blanc.",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-07-06",
+            "episode_count": 13,
+            "id": 138082,
+            "name": "Season 1",
+            "overview": "Uramichi maintains a fiercely positive attitude for his job on a kids\u2019 educational show, but he has trouble hiding his bleak outlook and dour emotions.",
+            "poster_path": "/bh3yjvHZodeVMtI8NitZIcbrIUK.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.107,
+    "vote_count": 42,
+    "youtube_theme_added": 1797053861,
+    "youtube_theme_added_by": "5497759",
+    "youtube_theme_edited": 1797053861,
+    "youtube_theme_edited_by": "5497759",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=r1vynRah0Lk"
+}

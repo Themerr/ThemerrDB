@@ -1,0 +1,71 @@
+{
+    "adult": false,
+    "backdrop_path": "/fey7Bj8CULtpAeuF76O17txzJ3z.jpg",
+    "belongs_to_collection": null,
+    "budget": 20000000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 2612,
+    "imdb_id": "tt0100201",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Mr. Destiny",
+    "overview": "Larry Burrows is unhappy and feels powerless over his life. He believes his entire life could have turned out differently had he not missed that shot in a baseball game when was a kid. One night he meets this mysterious man, who could change his fate by offering him that alternative life he always dreamed of. But as Burrows embarks on this journey of self discovery he realises that even this new life has its problems and drawbacks..",
+    "popularity": 2.6055,
+    "poster_path": "/zlYxDFP9l1YcUnspNzuIa8KVo4N.jpg",
+    "production_companies": [
+        {
+            "id": 9195,
+            "logo_path": "/geK5QOBsXIPGHutKwXtYjMUyYSG.png",
+            "name": "Touchstone Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1990-10-12",
+    "revenue": 15379253,
+    "runtime": 110,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Larry Burrows Wished For It All... Until All That He Wished For Came True!",
+    "title": "Mr. Destiny",
+    "video": false,
+    "vote_average": 6.32,
+    "vote_count": 247,
+    "youtube_theme_added": 1797047280,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047280,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=P-L0zgEOTJ0"
+}

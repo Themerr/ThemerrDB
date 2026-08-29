@@ -1,0 +1,67 @@
+{
+    "adult": false,
+    "backdrop_path": "/Ma7mQsldFCaQpsZbm8zolgLfmV.jpg",
+    "belongs_to_collection": null,
+    "budget": 1500000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "https://www.charliechaplin.com/en/films/5-City-Lights",
+    "id": 901,
+    "imdb_id": "tt0021749",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "City Lights",
+    "overview": "A tramp falls in love with a beautiful blind flower girl. His on-and-off friendship with a wealthy man allows him to be the girl's benefactor and suitor.",
+    "popularity": 6.6952,
+    "poster_path": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg",
+    "production_companies": [
+        {
+            "id": 1315,
+            "logo_path": null,
+            "name": "Charles Chaplin Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1931-02-06",
+    "revenue": 4250000,
+    "runtime": 87,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "No Language",
+            "iso_639_1": "xx",
+            "name": "No Language"
+        }
+    ],
+    "status": "Released",
+    "tagline": "True Blind Love",
+    "title": "City Lights",
+    "video": false,
+    "vote_average": 8.246,
+    "vote_count": 2622,
+    "youtube_theme_added": 1797033970,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797033970,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-62gGol7leA"
+}

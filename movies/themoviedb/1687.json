@@ -1,0 +1,74 @@
+{
+    "adult": false,
+    "backdrop_path": "/7GVWNxz7fN0yK61NGSPjBWZPt1J.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/wBiFfCAuYzuSOl0sFnkQMB5BEZx.jpg",
+        "id": 1709,
+        "name": "Planet of the Apes (Original) Collection",
+        "poster_path": "/keo1Vvsh1gbY7G7QqCzFGy4DVTP.jpg"
+    },
+    "budget": 2500000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "",
+    "id": 1687,
+    "imdb_id": "tt0067065",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Escape from the Planet of the Apes",
+    "overview": "The world is shocked by the appearance of three talking chimpanzees, who arrived mysteriously in a spacecraft. Intrigued by their intelligence, humans use them for research - until the apes attempt to escape.",
+    "popularity": 5.3304,
+    "poster_path": "/vqD7qjBRizY7sPVIHbFRUZwgEXL.jpg",
+    "production_companies": [
+        {
+            "id": 12943,
+            "logo_path": null,
+            "name": "APJAC Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1971-05-20",
+    "revenue": 12348905,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Meet baby Milo who has Washington terrified.",
+    "title": "Escape from the Planet of the Apes",
+    "video": false,
+    "vote_average": 6.386,
+    "vote_count": 1315,
+    "youtube_theme_added": 1797050965,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797050965,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=nhhVE-rYBVA"
+}

@@ -1,0 +1,75 @@
+{
+    "adult": false,
+    "backdrop_path": "/1HiZLxlZdLNviwXdBGe6L77fIWm.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 36940,
+    "imdb_id": "tt1467273",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "La prima cosa bella",
+    "overview": "The film tells the story of the Michelucci family, from the nineteen-seventies to the present day: the central character is the stunningly beautiful Anna, the lively, frivolous and sometimes embarrassing mother of Bruno and Valeria. Everything begins in the Summer of 1971, at the annual Summer beauty pageant held at Livorno\u2019s most popular bathing establishment. Anna is unexpectedly crowned \u201cMost Beautiful Mother\u201d, unwittingly stirring the violent jealousy of her husband. From then on, chaos strikes the family and for Anna, Bruno and his sister Valeria, it is the start of an adventure that will only end thirty years later.",
+    "popularity": 1.458,
+    "poster_path": "/7h4BbIGigxaECJFQWEaQ9ih3INp.jpg",
+    "production_companies": [
+        {
+            "id": 6246,
+            "logo_path": "/7X6pfxldTiOD7MLo2EQqUQlmOUw.png",
+            "name": "Medusa Film",
+            "origin_country": "IT"
+        },
+        {
+            "id": 50915,
+            "logo_path": "/5yvAL8Fs3y1QIfqh6t7ks7auKVL.png",
+            "name": "Motorino Amaranto",
+            "origin_country": "IT"
+        },
+        {
+            "id": 18156,
+            "logo_path": "/3nAuYcaWdpW0ULMvMz6V5HIJmCO.png",
+            "name": "Indiana Production",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "2010-01-15",
+    "revenue": 0,
+    "runtime": 122,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The First Beautiful Thing",
+    "video": false,
+    "vote_average": 7.238,
+    "vote_count": 533,
+    "youtube_theme_added": 1797050039,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050039,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=kkqFwsrbhjc"
+}

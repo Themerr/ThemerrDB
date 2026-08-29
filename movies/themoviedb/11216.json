@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+    "belongs_to_collection": null,
+    "budget": 5000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 11216,
+    "imdb_id": "tt0095765",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Nuovo Cinema Paradiso",
+    "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+    "popularity": 13.0934,
+    "poster_path": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+    "production_companies": [
+        {
+            "id": 45693,
+            "logo_path": null,
+            "name": "Cristaldifilm",
+            "origin_country": "IT"
+        },
+        {
+            "id": 7110,
+            "logo_path": null,
+            "name": "Les Films Ariane",
+            "origin_country": "FR"
+        },
+        {
+            "id": 155418,
+            "logo_path": "/heXoK24E57zJiXZvp76Ous4C5cR.png",
+            "name": "Rai 3",
+            "origin_country": "IT"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        },
+        {
+            "id": 185850,
+            "logo_path": null,
+            "name": "Forum Picture",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1988-11-17",
+    "revenue": 35962062,
+    "runtime": 124,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "An enchanted village. A wonderful friendship. Star-crossed lovers. And the magic of the movies.",
+    "title": "Cinema Paradiso",
+    "video": false,
+    "vote_average": 8.4,
+    "vote_count": 5095,
+    "youtube_theme_added": 1797042128,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797042128,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TbDE2Rpi4ik"
+}

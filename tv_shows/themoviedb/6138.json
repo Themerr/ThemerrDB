@@ -1,0 +1,154 @@
+{
+    "adult": false,
+    "backdrop_path": "/k9WRcdsMUFbjpsppxpuIvvDyuIO.jpg",
+    "created_by": [
+        {
+            "credit_id": "525784e1760ee36aaa623aca",
+            "gender": 2,
+            "id": 1627825,
+            "name": "Arkadiy Khayt",
+            "original_name": "\u0410\u0440\u043a\u0430\u0434\u0438\u0439 \u0425\u0430\u0439\u0442",
+            "profile_path": "/6pt9bQH9yj1Ym45GKITl0zlDTza.jpg"
+        },
+        {
+            "credit_id": "525784e2760ee36aaa623ad3",
+            "gender": 2,
+            "id": 1239748,
+            "name": "Aleksandr Kurlyandskiy",
+            "original_name": "\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u041a\u0443\u0440\u043b\u044f\u043d\u0434\u0441\u043a\u0438\u0439",
+            "profile_path": "/5LqycXB9VkJw4IzVAFuYPUjX7On.jpg"
+        },
+        {
+            "credit_id": "5a68383a0e0a2653ac007212",
+            "gender": 2,
+            "id": 1239746,
+            "name": "Felix Kandel",
+            "original_name": "\u0424\u0435\u043b\u0438\u043a\u0441 \u041a\u0430\u043d\u0434\u0435\u043b\u044c",
+            "profile_path": "/rBlcgn1OWIxSHxzBqad1KGgJ2EC.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1969-06-14",
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.archive.org/details/nu-pogodi-complete",
+    "id": 6138,
+    "in_production": false,
+    "languages": [
+        "ru"
+    ],
+    "last_air_date": "2006-06-07",
+    "last_episode_to_air": {
+        "air_date": "2006-06-07",
+        "episode_number": 20,
+        "episode_type": "standard",
+        "id": 370889,
+        "name": "Episode 20",
+        "overview": "",
+        "production_code": "",
+        "runtime": 10,
+        "season_number": 1,
+        "show_id": 6138,
+        "still_path": "/qTxCqG6TjeRQzrWrp982XCro2eK.jpg",
+        "vote_average": 5.5,
+        "vote_count": 2
+    },
+    "name": "Well, Just You Wait!",
+    "networks": [
+        {
+            "id": 926,
+            "logo_path": "/eMCbJfoNCBZlbDKQO6NrfFyfYng.png",
+            "name": "Central Television USSR",
+            "origin_country": "SU"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "SU"
+    ],
+    "original_language": "ru",
+    "original_name": "\u041d\u0443, \u043f\u043e\u0433\u043e\u0434\u0438!",
+    "overview": "Follows the comical adventures of a mischievous yet artistic wolf [Volk], trying to catch a hare [Zayats]. The series has additional characters that usually either help the hare or interfere with the wolf's plans",
+    "popularity": 7.4623,
+    "poster_path": "/evPwhhd8nnlLEaKlj35HtWDPOLk.jpg",
+    "production_companies": [
+        {
+            "id": 14599,
+            "logo_path": "/hz8piJ9Np1MswUyav0JDNGf42pO.png",
+            "name": "Soyuzmultfilm",
+            "origin_country": "SU"
+        },
+        {
+            "id": 203246,
+            "logo_path": null,
+            "name": "\u0421\u0442\u0443\u0434\u0438\u044f 13",
+            "origin_country": ""
+        },
+        {
+            "id": 203305,
+            "logo_path": null,
+            "name": "Kristmas Films",
+            "origin_country": "RU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "SU",
+            "name": "Soviet Union"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1969-01-01",
+            "episode_count": 19,
+            "id": 16223,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/gZYnm43SlhE6oSgwx6eBIsSMwNu.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1969-06-14",
+            "episode_count": 20,
+            "id": 16222,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/rdzSFYRAhN4I0QaAqTlrzcQwAdv.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Well, Zayats\u2026 Just you wait!",
+    "type": "Scripted",
+    "vote_average": 8.059,
+    "vote_count": 162,
+    "youtube_theme_added": 1797028821,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797028821,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Q0o1wrwZ_EY"
+}

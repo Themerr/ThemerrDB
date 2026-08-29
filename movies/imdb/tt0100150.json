@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/p5rzxEZmzKc20ofvKbiMoerq8wc.jpg",
+    "belongs_to_collection": null,
+    "budget": 14000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 379,
+    "imdb_id": "tt0100150",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Miller's Crossing",
+    "overview": "Set in 1929, a political boss and his advisor have a parting of the ways when they both fall for the same woman.",
+    "popularity": 5.1508,
+    "poster_path": "/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
+    "production_companies": [
+        {
+            "id": 11273,
+            "logo_path": null,
+            "name": "Circle Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1990-09-21",
+    "revenue": 5080409,
+    "runtime": 115,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Irish",
+            "iso_639_1": "ga",
+            "name": "Gaeilge"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Yiddish",
+            "iso_639_1": "yi",
+            "name": ""
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Miller's Crossing",
+    "video": false,
+    "vote_average": 7.449,
+    "vote_count": 1976,
+    "youtube_theme_added": 1797074593,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074593,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=G0KXDuPFVdw"
+}

@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/bGGjyPqtNc8hhGkPo8W8D8t90bW.jpg",
+    "belongs_to_collection": null,
+    "budget": 130000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.sonypictures.com/movies/kraventhehunter",
+    "id": 539972,
+    "imdb_id": "tt8790086",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Kraven the Hunter",
+    "overview": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
+    "popularity": 12.8085,
+    "poster_path": "/1GvBhRxY6MELDfxFrete6BNhBB5.jpg",
+    "production_companies": [
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 53462,
+            "logo_path": "/nx8B3Phlcse02w86RW4CJqzCnfL.png",
+            "name": "Matt Tolmach Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 14439,
+            "logo_path": null,
+            "name": "Arad Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 207837,
+            "logo_path": "/7BlXnMNjX5jwo4AsxNW0gsejrGz.png",
+            "name": "TSG Entertainment II",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-12-11",
+    "revenue": 62076533,
+    "runtime": 127,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        },
+        {
+            "english_name": "Turkish",
+            "iso_639_1": "tr",
+            "name": "T\u00fcrk\u00e7e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Villains aren't born. They're made.",
+    "title": "Kraven the Hunter",
+    "video": false,
+    "vote_average": 6.396,
+    "vote_count": 2634,
+    "youtube_theme_added": 1797039061,
+    "youtube_theme_added_by": "70479098",
+    "youtube_theme_edited": 1797039061,
+    "youtube_theme_edited_by": "70479098",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=kVgOyqfv_rY"
+}

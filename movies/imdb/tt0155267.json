@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/iDGfPcu2CV66BCRk31uOcfB3IvU.jpg",
+    "belongs_to_collection": null,
+    "budget": 48000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 913,
+    "imdb_id": "tt0155267",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Thomas Crown Affair",
+    "overview": "Bored billionaire executive Thomas Crown decides to plan a robbery and assigns a professional agent with the right information to the job. However, Crown is soon betrayed yet cannot blow his cover as he\u2019s fallen in love.",
+    "popularity": 8.9394,
+    "poster_path": "/5yqs1MVlqdIg1DY5adC5jFx3d7j.jpg",
+    "production_companies": [
+        {
+            "id": 60,
+            "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+            "name": "United Artists",
+            "origin_country": "US"
+        },
+        {
+            "id": 597,
+            "logo_path": null,
+            "name": "Irish Dreamtime",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1999-08-06",
+    "revenue": 124305181,
+    "runtime": 113,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "How do you get the man who has everything?",
+    "title": "The Thomas Crown Affair",
+    "video": false,
+    "vote_average": 6.768,
+    "vote_count": 1494,
+    "youtube_theme_added": 1797041629,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041629,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=nBBDg2OGsDI"
+}

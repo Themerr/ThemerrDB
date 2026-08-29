@@ -1,0 +1,43 @@
+{
+  "title": "TV Shows",
+  "categories": [
+    "tv_shows"
+  ],
+  "contributors": [
+    {
+      "user_id": "30657709",
+      "login": "LuckyNoS7evin",
+      "name": "LuckyNoS7evin",
+      "avatar_url": "https://github.com/LuckyNoS7evin.png?size=96",
+      "contributions": 403
+    },
+    {
+      "user_id": "7787007",
+      "login": "dan2804",
+      "name": "dan2804",
+      "avatar_url": "https://github.com/dan2804.png?size=96",
+      "contributions": 146
+    },
+    {
+      "user_id": "220218854",
+      "login": "supervo87",
+      "name": "supervo87",
+      "avatar_url": "https://github.com/supervo87.png?size=96",
+      "contributions": 117
+    },
+    {
+      "user_id": "175335713",
+      "login": "sebrilax",
+      "name": "sebrilax",
+      "avatar_url": "https://github.com/sebrilax.png?size=96",
+      "contributions": 98
+    },
+    {
+      "user_id": "34431195",
+      "login": "LurkingNinja",
+      "name": "Lurking Ninja",
+      "avatar_url": "https://github.com/LurkingNinja.png?size=96",
+      "contributions": 75
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+    "adult": false,
+    "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+    "created_by": [
+        {
+            "credit_id": "6889863cdf2f95228dd022db",
+            "gender": 1,
+            "id": 1100726,
+            "name": "Rebecca Perry Cutter",
+            "original_name": "Rebecca Perry Cutter",
+            "profile_path": "/eMQtY3GrmWthnLTP3lolkz75nd6.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-07-21",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/82013700",
+    "id": 244447,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-26",
+    "last_episode_to_air": {
+        "air_date": "2026-11-26",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7463751,
+        "name": "Good Luck, Babe",
+        "overview": "Justice, betrayal and self-preservation collide as the police close in on their prime suspects and Margo and Sophie plot a high-stakes move.",
+        "production_code": null,
+        "runtime": 53,
+        "season_number": 2,
+        "show_id": 244447,
+        "still_path": "/4pIc9J1Pa8O0q60hsgOkP0EBPON.jpg",
+        "vote_average": 7.0,
+        "vote_count": 2
+    },
+    "name": "The Hunting Wives",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Hunting Wives",
+    "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit \u2014 where a clique of housewives hide deadly secrets.",
+    "popularity": 58.5038,
+    "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+    "production_companies": [
+        {
+            "id": 787,
+            "logo_path": "/xx7T872JDo6NOdwq5IeG0cyD9jS.png",
+            "name": "3 Arts Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 28523,
+            "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+            "name": "Lionsgate Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 269548,
+            "logo_path": null,
+            "name": "Pleasingly Pulp",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-07-21",
+            "episode_count": 8,
+            "id": 375706,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/mtpM2eh6fgvYUwwmgFow1EHr0lX.jpg",
+            "season_number": 1,
+            "vote_average": 6.7
+        },
+        {
+            "air_date": "2026-11-26",
+            "episode_count": 8,
+            "id": 526876,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/5T7ux4YdyZPK3wLf2sBwoTlspek.jpg",
+            "season_number": 2,
+            "vote_average": 6.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Someone's going down.",
+    "type": "Scripted",
+    "vote_average": 6.9,
+    "vote_count": 136,
+    "youtube_theme_added": 1797037438,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037438,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jGo6NzvHv9U"
+}

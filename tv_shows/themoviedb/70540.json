@@ -1,0 +1,144 @@
+{
+    "adult": false,
+    "backdrop_path": "/n4x0Rub4MaEW0d0YOBnbjzfESw.jpg",
+    "created_by": [
+        {
+            "credit_id": "58b9510c925141609e009600",
+            "gender": 1,
+            "id": 1213172,
+            "name": "Terri Minsky",
+            "original_name": "Terri Minsky",
+            "profile_path": "/iJAzjZIGgsWU7BkvKyBWUAp19dm.jpg"
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2017-04-07",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://disneynow.go.com/shows/andi-mack",
+    "id": 70540,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2019-07-26",
+    "last_episode_to_air": {
+        "air_date": "2019-07-26",
+        "episode_number": 20,
+        "episode_type": "finale",
+        "id": 1831019,
+        "name": "We Were Here",
+        "overview": "When Celia leaves town, Andi and Bex throw another party; Buffy and Cyrus share relationship woes; Andi shares a secret.",
+        "production_code": "",
+        "runtime": 29,
+        "season_number": 3,
+        "show_id": 70540,
+        "still_path": "/piOM5qRDfYHseqD7TfWZ0BFHA6V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Andi Mack",
+    "networks": [
+        {
+            "id": 54,
+            "logo_path": "/9AxUB1RdRnm0r5ki8Thb69Jo9Ma.png",
+            "name": "Disney Channel",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 57,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Andi Mack",
+    "overview": "Andi is contemplative and artistic and sheltered by overprotective parents. But on the eve of her 13th birthday, Andi's free-spirited older sister Bex returns home with a revelation that changes everything and sends Andi on an uncharted course of self-discovery.",
+    "popularity": 17.5728,
+    "poster_path": "/wP0zaZVBNhZIoHgnZfv86rM0YUh.jpg",
+    "production_companies": [
+        {
+            "id": 88264,
+            "logo_path": null,
+            "name": "Horizon Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 3812,
+            "logo_path": "/aIIbOefJ6Ah3pQBmfS8y8K9mj46.png",
+            "name": "It's a Laugh Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2017-04-06",
+            "episode_count": 12,
+            "id": 85754,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/g1uNfwnvOKnAC9nR0EFionjPGAM.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        },
+        {
+            "air_date": "2017-10-26",
+            "episode_count": 25,
+            "id": 92673,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/1clnabgAhd72vpxjCPdt0On9Lbe.jpg",
+            "season_number": 2,
+            "vote_average": 6.8
+        },
+        {
+            "air_date": "2018-10-07",
+            "episode_count": 20,
+            "id": 110621,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/wP0zaZVBNhZIoHgnZfv86rM0YUh.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.994,
+    "vote_count": 270,
+    "youtube_theme_added": 1797054842,
+    "youtube_theme_added_by": "91444298",
+    "youtube_theme_edited": 1797054842,
+    "youtube_theme_edited_by": "91444298",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=rvrE19o_C7M"
+}

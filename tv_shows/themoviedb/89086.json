@@ -1,0 +1,115 @@
+{
+    "adult": false,
+    "backdrop_path": "/hgMrjpO2JKY0AaHiUd8Je9u4h6T.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2005-07-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.paniponi-dash.com/",
+    "id": 89086,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2005-12-26",
+    "last_episode_to_air": {
+        "air_date": "2005-12-26",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 1781764,
+        "name": "No One Knows What May Happen Tomorrow",
+        "overview": "It\u2019s December, it\u2019s unseasonably hot, and the headmaster just cancelled afternoon classes so the students can splash around in the school\u2019s amazing waterpark!",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 89086,
+        "still_path": "/ycx8NNVFQroDuIHf2yG78QVxnEz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Pani Poni Dash!",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3071\u306b\u307d\u306b\u3060\u3063\u3057\u3085\uff01",
+    "overview": "The girls of Class 1-C are starting their tenth-grade year with a new teacher: Becky Miyamoto, an 11-year-old MIT grad! She\u2019s an intellectual titan\u2014but can she handle the temperamental teens and idiotic aliens that await her instruction?",
+    "popularity": 8.8446,
+    "poster_path": "/fVxyoXXK4PiJVnQzaPJhENZzbbD.jpg",
+    "production_companies": [
+        {
+            "id": 6689,
+            "logo_path": "/l96PFbGQ8kUs030SrkYdK4LQklE.png",
+            "name": "SHAFT",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2009-04-15",
+            "episode_count": 1,
+            "id": 180997,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/2YI3KuUjkExZX26KMaXaoxFIMtm.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2005-07-04",
+            "episode_count": 26,
+            "id": 123667,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/8j2TLTxbLW0jBmMzAxNq4irMPGI.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.071,
+    "vote_count": 14,
+    "youtube_theme_added": 1797043358,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797043358,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=B8oc5tRCVKY"
+}

@@ -1,0 +1,254 @@
+{
+    "adult": false,
+    "backdrop_path": "/d4fC62sS7AWu2ljaRHOQACbCSVd.jpg",
+    "created_by": [
+        {
+            "credit_id": "59b0f15ec3a3682e6402a0ac",
+            "gender": 2,
+            "id": 1014778,
+            "name": "Franck Thilliez",
+            "original_name": "Franck Thilliez",
+            "profile_path": "/r96sMI7f6uiXskjWQJm7UFYZOOq.jpg"
+        },
+        {
+            "credit_id": "59b0f171925141072f081308",
+            "gender": 0,
+            "id": 1674630,
+            "name": "Nicolas Tackian",
+            "original_name": "Nicolas Tackian",
+            "profile_path": "/nHjdJWeG9Ak8oFwlVUgiWjosZXt.jpg"
+        }
+    ],
+    "episode_run_time": [
+        90
+    ],
+    "first_air_date": "2015-09-02",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.france.tv/france-3/alex-hugo/",
+    "id": 67691,
+    "in_production": true,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "2026-08-11",
+    "last_episode_to_air": {
+        "air_date": "2026-08-11",
+        "episode_number": 5,
+        "episode_type": "finale",
+        "id": 7684376,
+        "name": "Episode 5",
+        "overview": "",
+        "production_code": "",
+        "runtime": 95,
+        "season_number": 11,
+        "show_id": 67691,
+        "still_path": "/tS9Fyi5CGvuHidayhuKbRrkUIEv.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Alex Hugo",
+    "networks": [
+        {
+            "id": 249,
+            "logo_path": "/1ePfTUHHvBlVQxa0Fltx5kWhIs5.png",
+            "name": "France 3",
+            "origin_country": "FR"
+        },
+        {
+            "id": 361,
+            "logo_path": "/b1cFa5FcHHnpejKiPybXSPcqKjT.png",
+            "name": "France 2",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 34,
+    "number_of_seasons": 12,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_name": "Alex Hugo",
+    "overview": "Fed-up with his violent daily life, former Marseilles police officer Alex Hugo leaves the city and the violence he can no longer bear.",
+    "popularity": 12.061,
+    "poster_path": "/3MdnyrdYJkLPcJNDize2rN1k3bt.jpg",
+    "production_companies": [
+        {
+            "id": 76733,
+            "logo_path": null,
+            "name": "M.F.P.",
+            "origin_country": ""
+        },
+        {
+            "id": 7131,
+            "logo_path": "/qpFsGoa96SytbWkhtkkpllu5Cch.png",
+            "name": "France T\u00e9l\u00e9visions",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-03-19",
+            "episode_count": 1,
+            "id": 108523,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/48pDa1L6owJsS6gXQv9pigArdS2.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2015-09-02",
+            "episode_count": 2,
+            "id": 79848,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/5FDnxIUk3BrCKhVwIWsKvjqpu8e.jpg",
+            "season_number": 1,
+            "vote_average": 7.2
+        },
+        {
+            "air_date": "2016-09-07",
+            "episode_count": 2,
+            "id": 92460,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/q4k5G4yGHIABuEz4EaLkOYSFhIK.jpg",
+            "season_number": 2,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2017-09-06",
+            "episode_count": 3,
+            "id": 108461,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/wHHU7E9hAPxF3wqOeHkmzFvHHVE.jpg",
+            "season_number": 3,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2018-08-29",
+            "episode_count": 3,
+            "id": 108521,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/mO55OORynueDRpCIG7afbq0Sto6.jpg",
+            "season_number": 4,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2019-08-28",
+            "episode_count": 3,
+            "id": 117210,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/6lPRH3UICc7VGM1tmhkXvMDPs2Y.jpg",
+            "season_number": 5,
+            "vote_average": 6.8
+        },
+        {
+            "air_date": "2020-03-09",
+            "episode_count": 4,
+            "id": 141204,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": "/hDoZppXM1YMzbmjqrkeSWkcxw7o.jpg",
+            "season_number": 6,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2021-09-21",
+            "episode_count": 4,
+            "id": 209483,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": "/3wVM5mRaU3G97XSYIZFVUC7HpUY.jpg",
+            "season_number": 7,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "2022-10-25",
+            "episode_count": 3,
+            "id": 210887,
+            "name": "Season 8",
+            "overview": "",
+            "poster_path": "/z028f6hMl3TYrHMNt4vZZOGwgwE.jpg",
+            "season_number": 8,
+            "vote_average": 7.0
+        },
+        {
+            "air_date": "2023-04-04",
+            "episode_count": 3,
+            "id": 310668,
+            "name": "Season 9",
+            "overview": "",
+            "poster_path": "/kQPVG9deOFt0Zh9Z2ip9XmyTAxm.jpg",
+            "season_number": 9,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2024-03-12",
+            "episode_count": 2,
+            "id": 369425,
+            "name": "Season 10",
+            "overview": "",
+            "poster_path": "/e0V0WoGTLjJOWHwjWHQaj2LIQCG.jpg",
+            "season_number": 10,
+            "vote_average": 8.3
+        },
+        {
+            "air_date": "2025-05-20",
+            "episode_count": 5,
+            "id": 441503,
+            "name": "Season 11",
+            "overview": "",
+            "poster_path": "/mMJsog79wcioTELUYXVdhu4Cpl9.jpg",
+            "season_number": 11,
+            "vote_average": 7.4
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 536689,
+            "name": "Season 12",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 12,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.921,
+    "vote_count": 19,
+    "youtube_theme_added": 1797030508,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797030508,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=4eFw9Ju4ok8"
+}

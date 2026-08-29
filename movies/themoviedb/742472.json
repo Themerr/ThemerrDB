@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/25JRyN6sdwYnW0pjNk6hRWQVT8V.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://brutalmedia.tv/brutalmedia/la-vampira-de-barcelona-eng",
+    "id": 742472,
+    "imdb_id": "tt10873438",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "ca",
+    "original_title": "La vampira de Barcelona",
+    "overview": "Barcelona, Spain, 1912. The disappearance of a girl from a wealthy family triggers a series of events that will shake the weak foundations of a hypocritical society.",
+    "popularity": 1.2842,
+    "poster_path": "/yQjdDlemoHJv1mKylGfnu6NyeBo.jpg",
+    "production_companies": [
+        {
+            "id": 72862,
+            "logo_path": "/uMxDko6HwgJnCClMwBWEk2INbzf.png",
+            "name": "Brutal Media",
+            "origin_country": "ES"
+        },
+        {
+            "id": 5085,
+            "logo_path": "/mPuVc7m1Ki7OQQvAYwYfIlEI3vu.png",
+            "name": "TV3",
+            "origin_country": "ES"
+        },
+        {
+            "id": 62170,
+            "logo_path": "/qkfOlIKPe4sy0L4uiEx14hXoU4p.png",
+            "name": "Castelao Pictures",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2020-09-28",
+    "revenue": 0,
+    "runtime": 106,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Based on the terrifying true story that shook the city to its core in the early 1900s",
+    "title": "The Barcelona Vampiress",
+    "video": false,
+    "vote_average": 5.9,
+    "vote_count": 44,
+    "youtube_theme_added": 1797041159,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041159,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ak4LCg8NJyM"
+}

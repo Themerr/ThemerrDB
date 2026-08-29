@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/usppBDmtfuDCXgotXbxEc3Uav2q.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.12special.com/erupcja",
+    "id": 1337592,
+    "imdb_id": "tt33712666",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Erupcja",
+    "overview": "A romantic vacation goes awry when a volcanic eruption strands Bethany and her boyfriend, Rob, in Warsaw, Poland. Taking the explosive event as a sign to ditch her baggage, Bethany reunites with her childhood friend, Nel, to traipse through lofts, clubs, and back alleys\u2014all while becoming entangled in an emotional web that challenges her sense of self.",
+    "popularity": 1.6394,
+    "poster_path": "/1OMiyrpkZvu5YmWbPBtwDQHZsu1.jpg",
+    "production_companies": [
+        {
+            "id": 264420,
+            "logo_path": null,
+            "name": "Forever Holiday",
+            "origin_country": "US"
+        },
+        {
+            "id": 161546,
+            "logo_path": null,
+            "name": "Spartan Media Acquisitions",
+            "origin_country": "US"
+        },
+        {
+            "id": 231927,
+            "logo_path": "/coSbyAlRbBOPzuBdtSe30y55Tni.png",
+            "name": "bb\u00b2",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-04-17",
+    "revenue": 135940,
+    "runtime": 71,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        }
+    ],
+    "status": "Released",
+    "tagline": "eh-roop-tsyah",
+    "title": "Erupcja",
+    "video": false,
+    "vote_average": 6.571,
+    "vote_count": 28,
+    "youtube_theme_added": 1797036581,
+    "youtube_theme_added_by": "53127687",
+    "youtube_theme_edited": 1797036581,
+    "youtube_theme_edited_by": "53127687",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Bs3KsiRQDeY"
+}

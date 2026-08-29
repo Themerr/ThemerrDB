@@ -1,0 +1,133 @@
+{
+    "adult": false,
+    "backdrop_path": "/99ZuLD82LYQlzODIE0mvvFDYf4M.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2025-10-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://sanda.red",
+    "id": 258901,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2025-12-20",
+    "last_episode_to_air": {
+        "air_date": "2025-12-20",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6587059,
+        "name": "Pale Blue Pall",
+        "overview": "Santa fights Oshibu before the students. The headmaster thrives on cheers, but Santa regains power by revealing his truth. The duel peaks on the roof.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 258901,
+        "still_path": "/bUDOFkSRC6iKVqpMBAbMUXrizhn.jpg",
+        "vote_average": 7.5,
+        "vote_count": 2
+    },
+    "name": "SANDA",
+    "networks": [
+        {
+            "id": 94,
+            "logo_path": "/7RNXnyiMbjgqtPAjja13wchcrGI.png",
+            "name": "MBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 160,
+            "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
+            "name": "TBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 201,
+            "logo_path": "/qNooLje0YQh1y3y9LUM2Y5QCtiF.png",
+            "name": "CBC",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "SANDA",
+    "overview": "In near-future Japan with ultra-low birthrates, children are treasured but monitored. Santa is banned as dangerous. One snowy December 25th, middle-schooler Kazushige Sanda, descendant of Santa, is attacked by classmate Fuyumura who wants him to find her missing friend, Ono. \"Santa, please find my friend.\" To protect children from adults, Sanda decides to become Santa and fight the adults.",
+    "popularity": 11.2861,
+    "poster_path": "/ab36zMKFexfl3ROR48UcJQ8AuY4.jpg",
+    "production_companies": [
+        {
+            "id": 99494,
+            "logo_path": "/fpUFQKvrWPWTA8lbLWtWX65miPS.png",
+            "name": "Science SARU",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4640,
+            "logo_path": "/9O6sT3CwMuTc43PQ6Km2KFkjgMT.png",
+            "name": "Akita Shoten",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-10-04",
+            "episode_count": 12,
+            "id": 401694,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/ab36zMKFexfl3ROR48UcJQ8AuY4.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 47,
+    "youtube_theme_added": 1797070338,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797070338,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=U1qcMPqzYN4"
+}

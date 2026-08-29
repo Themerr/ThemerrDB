@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/yf5I5VHllK4h5VdbxHfQ40RBTe8.jpg",
+    "belongs_to_collection": null,
+    "budget": 6000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.nextwavefilms.com/following/index.html",
+    "id": 11660,
+    "imdb_id": "tt0154506",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Following",
+    "overview": "Bill, an idle, unemployed aspiring writer, walks the crowded streets of London following randomly chosen strangers, a seemingly innocent entertainment that becomes dangerous when he crosses paths with a mysterious character.",
+    "popularity": 4.2603,
+    "poster_path": "/3bX6VVSMf0dvzk5pMT4ALG5A92d.jpg",
+    "production_companies": [
+        {
+            "id": 13028,
+            "logo_path": null,
+            "name": "Next Wave Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 9996,
+            "logo_path": "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+            "name": "Syncopy",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1999-04-02",
+    "revenue": 126052,
+    "runtime": 69,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "You're never alone.",
+    "title": "Following",
+    "video": false,
+    "vote_average": 7.108,
+    "vote_count": 2045,
+    "youtube_theme_added": 1797073809,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797073809,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=h03909SBg64"
+}

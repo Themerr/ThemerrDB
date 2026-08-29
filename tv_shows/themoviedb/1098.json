@@ -1,0 +1,125 @@
+{
+    "adult": false,
+    "backdrop_path": "/y9ETqHxMWc8IrDtVvRGST3IxafB.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2002-07-03",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.bandaivisual.co.jp/robin/",
+    "id": 1098,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2002-12-24",
+    "last_episode_to_air": {
+        "air_date": "2002-12-24",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 56642,
+        "name": "Time to Tell",
+        "overview": "Robin and Amon finally confront Zaizen and learn the truth about Robin's existence. To Zaizen's surprise, instead of being traumatized, Robin is instead strengthened with resolve. Now Robin and Amon must stop Zainzen's final solution for the sake of both Witches and Humans alike.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 1098,
+        "still_path": "/nUFRA7B0fkCRhRESTQFvytMUfdo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Witch Hunter Robin",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30a6\u30a3\u30c3\u30c1\u30cf\u30f3\u30bf\u30fc\u30ed\u30d3\u30f3",
+    "overview": "Solomon fights the harmful use of witchcraft using a database of witches, which includes those who have obtained the power of witchcraft through genetics and others who carry the gene in order to arrest or eliminate them should their powers \"awaken\". The series focuses on one STN-J member, Robin Sena.",
+    "popularity": 13.4991,
+    "poster_path": "/uqsoTTEzLVKUacVR9cqtjqEYEAb.jpg",
+    "production_companies": [
+        {
+            "id": 3153,
+            "logo_path": "/yKZ9UarLSu9Y4Gpw33nKRQOPM7z.png",
+            "name": "SUNRISE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 528,
+            "logo_path": "/fO3Aof3lXQclYpBByYC8aneTXwA.png",
+            "name": "Bandai Visual",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 3092,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2002-07-03",
+            "episode_count": 26,
+            "id": 3093,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/6QX9JML8ikHVPOehRae54I7JehP.jpg",
+            "season_number": 1,
+            "vote_average": 4.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.178,
+    "vote_count": 45,
+    "youtube_theme_added": 1797038519,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797038519,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=rK8Xr7wyRIg"
+}

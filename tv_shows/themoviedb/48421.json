@@ -1,0 +1,109 @@
+{
+    "adult": false,
+    "backdrop_path": "/e58tXChugpyCvdTFvsU3KtidF3z.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "1974-07-26",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://vod.tvp.pl/seriale,18/janosik-odcinki,277652",
+    "id": 48421,
+    "in_production": false,
+    "languages": [
+        "pl"
+    ],
+    "last_air_date": "1974-07-26",
+    "last_episode_to_air": {
+        "air_date": "1974-07-26",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 1263947,
+        "name": "Zdrada",
+        "overview": "",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 1,
+        "show_id": 48421,
+        "still_path": "/jGhXEgmHO7CoKUaUPXOBjhm0Dp2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Janosik",
+    "networks": [
+        {
+            "id": 555,
+            "logo_path": "/oq606JVmXAWtp6BeUqSSFdsp64O.png",
+            "name": "TVP",
+            "origin_country": "PL"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "PL"
+    ],
+    "original_language": "pl",
+    "original_name": "Janosik",
+    "overview": "Janosik was a television series that aired in Poland in 1974. It is about a famous Polish highlander outlaw who in folk legends steals money and goods from the rich and helps out the poor.\n\nThe series was directed by Jerzy Passendorfer.\n\nThere are 13 1-hour episodes.",
+    "popularity": 4.3002,
+    "poster_path": "/rMyqnp09ubgUVXeZd8ZojvcYmNX.jpg",
+    "production_companies": [
+        {
+            "id": 74089,
+            "logo_path": null,
+            "name": "Zesp\u00f3\u0142 Filmowy \"Panorama\"",
+            "origin_country": "PL"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CZ",
+            "name": "Czech Republic"
+        },
+        {
+            "iso_3166_1": "PL",
+            "name": "Poland"
+        },
+        {
+            "iso_3166_1": "SK",
+            "name": "Slovakia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1974-07-26",
+            "episode_count": 13,
+            "id": 84614,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/uZ2lzMJGRJNW5OP7jsWo4raqWhi.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.188,
+    "vote_count": 16,
+    "youtube_theme_added": 1797046413,
+    "youtube_theme_added_by": "42146233",
+    "youtube_theme_edited": 1797046413,
+    "youtube_theme_edited_by": "42146233",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=__deKxqaWhk"
+}

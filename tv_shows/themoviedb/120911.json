@@ -1,0 +1,158 @@
+{
+    "adult": false,
+    "backdrop_path": "/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+    "created_by": [
+        {
+            "credit_id": "6555983953866e00abab3c3e",
+            "gender": 2,
+            "id": 411398,
+            "name": "David DiGilio",
+            "original_name": "David DiGilio",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-06-30",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.amazon.com/dp/B09HZ4BV5X",
+    "id": 120911,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-10-21",
+    "last_episode_to_air": {
+        "air_date": "2026-10-21",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7264122,
+        "name": "FATHERS AND SONS",
+        "overview": "Returning to the U.S. as a free man is little solace to Reece who vows vengeance against the men responsible for the death and destruction in Odesa. But Reece's revenge only dredges up more questions about his role inside a broader plot reaching back generations.",
+        "production_code": "",
+        "runtime": 59,
+        "season_number": 2,
+        "show_id": 120911,
+        "still_path": "/btyMlEz54wrKK5piUomM0w4JXzA.jpg",
+        "vote_average": 8.381,
+        "vote_count": 21
+    },
+    "name": "The Terminal List",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Terminal List",
+    "overview": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible.",
+    "popularity": 51.0777,
+    "poster_path": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+    "production_companies": [
+        {
+            "id": 20580,
+            "logo_path": "/oRR9EXVoKP9szDkVKlze5HVJS7g.png",
+            "name": "Amazon Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 150893,
+            "logo_path": null,
+            "name": "Civic Center Media",
+            "origin_country": "US"
+        },
+        {
+            "id": 2531,
+            "logo_path": "/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png",
+            "name": "MRC",
+            "origin_country": "US"
+        },
+        {
+            "id": 8151,
+            "logo_path": null,
+            "name": "Fuqua Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 150894,
+            "logo_path": null,
+            "name": "Indivisible Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 213624,
+            "logo_path": null,
+            "name": "DiGilio Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-06-29",
+            "episode_count": 8,
+            "id": 186250,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/ujVz6YZxBkDsw3wanO2AKhl3A9y.jpg",
+            "season_number": 1,
+            "vote_average": 7.9
+        },
+        {
+            "air_date": "2026-10-21",
+            "episode_count": 8,
+            "id": 516049,
+            "name": "Season 2",
+            "overview": "Based on the book, True Believer, Season Two finds James Reece searching for a new purpose after finishing his list. But when the CIA corners him, Reece must clear his name by stopping a resurgent terrorist group that has turned an ally to their cause. In this globe-trotting espionage thriller, Reece will uncover a conspiracy that reaches from Moscow to Langley, even to his own family's history.",
+            "poster_path": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+            "season_number": 2,
+            "vote_average": 8.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "The mission isn't over.",
+    "type": "Scripted",
+    "vote_average": 7.987,
+    "vote_count": 1372,
+    "youtube_theme_added": 1797043064,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797043064,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=hIHRRIa2CB8"
+}

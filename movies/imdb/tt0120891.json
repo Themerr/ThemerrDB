@@ -1,0 +1,97 @@
+{
+    "adult": false,
+    "backdrop_path": "/tbzWgnaqhFwN5mCIiwbgN5oiw0V.jpg",
+    "belongs_to_collection": null,
+    "budget": 170000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        }
+    ],
+    "homepage": "",
+    "id": 8487,
+    "imdb_id": "tt0120891",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Wild Wild West",
+    "overview": "Legless Southern inventor Dr. Arliss Loveless plans to rekindle the Civil War by assassinating President Ulysses S. Grant. Only two men can stop him: gunfighter James West and master-of-disguise and inventor Artemus Gordon. The two must team up to thwart Loveless' plans.",
+    "popularity": 7.6206,
+    "poster_path": "/mCdo7nykEVCa25bjnkwgyX35fjm.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 16774,
+            "logo_path": "/uD6Ls0FSJwo13ekpz91s1TRpkGq.png",
+            "name": "Peters Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 57088,
+            "logo_path": null,
+            "name": "Sonnenfeld/Josephson Worldwide Entertainment",
+            "origin_country": ""
+        },
+        {
+            "id": 2507,
+            "logo_path": null,
+            "name": "Todman, Simon, LeMasters Productions",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "1999-06-30",
+    "revenue": 222104681,
+    "runtime": 106,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's a whole new west.",
+    "title": "Wild Wild West",
+    "video": false,
+    "vote_average": 5.319,
+    "vote_count": 3771,
+    "youtube_theme_added": 1797046666,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797046666,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cjntQDQ57uE"
+}

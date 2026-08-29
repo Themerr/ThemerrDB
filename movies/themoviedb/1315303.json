@@ -1,0 +1,75 @@
+{
+    "adult": false,
+    "backdrop_path": "/9uakM2woks0JV8HKIc4oatIVS88.jpg",
+    "belongs_to_collection": null,
+    "budget": 21000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "http://www.primatemovie.com",
+    "id": 1315303,
+    "imdb_id": "tt33028778",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Primate",
+    "overview": "College student Lucy and her friends spend their vacation at her family's home in Hawaii, which includes her pet chimpanzee, Ben. However, when Ben contracts rabies after being bitten by a rabid animal, the group must fight for their lives in order to avoid the now-violent chimp.",
+    "popularity": 7.0703,
+    "poster_path": "/rKleYiEj4pFqxedTRWfujLooi84.jpg",
+    "production_companies": [
+        {
+            "id": 225897,
+            "logo_path": "/27MdBWUI30G7TTcKIFRhZo1DvdE.png",
+            "name": "18Hz Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 216687,
+            "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+            "name": "Domain Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-01-01",
+    "revenue": 41235665,
+    "runtime": 89,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Something's wrong with Ben.",
+    "title": "Primate",
+    "video": false,
+    "vote_average": 6.422,
+    "vote_count": 993,
+    "youtube_theme_added": 1797048841,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048841,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=tB8wHlb9IMQ"
+}

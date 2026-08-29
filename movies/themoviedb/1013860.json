@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/kmzppWh7ljL6K9fXW72bPN3gKwu.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/qeEJNtRhT1YqLZtMSEOEtJkKvyd.jpg",
+        "id": 1041695,
+        "name": "R.I.P.D. Collection",
+        "poster_path": "/3T5sF3dyECdfXNSXcq3RsDhk6yu.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 1013860,
+    "imdb_id": "tt21094994",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "R.I.P.D. 2: Rise of the Damned",
+    "overview": "When Sheriff Roy Pulsipher finds himself in the afterlife, he joins a special police force and returns to Earth to save humanity from the undead.",
+    "popularity": 3.3855,
+    "poster_path": "/g4yJTzMtOBUTAR2Qnmj8TYIcFVq.jpg",
+    "production_companies": [
+        {
+            "id": 17009,
+            "logo_path": "/ssowAxOrrqsSR2CKeiytOXwLoCW.png",
+            "name": "Universal 1440 Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 552,
+            "logo_path": "/9dGdLfm3GteWeUDtD9c9tvlidUG.png",
+            "name": "Dark Horse Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2022-11-15",
+    "revenue": 0,
+    "runtime": 102,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Meet the new law of the Afterlife.",
+    "title": "R.I.P.D. 2: Rise of the Damned",
+    "video": false,
+    "vote_average": 6.239,
+    "vote_count": 697,
+    "youtube_theme_added": 1797048757,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048757,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3q1aPFJz-Iw"
+}

@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg",
+    "created_by": [
+        {
+            "credit_id": "5e1e010095c0af001312be15",
+            "gender": 2,
+            "id": 1286320,
+            "name": "Ben Chanan",
+            "original_name": "Ben Chanan",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2019-09-03",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/m00085sx",
+    "id": 93166,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-04-12",
+    "last_episode_to_air": {
+        "air_date": "2026-04-12",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 7022306,
+        "name": "Someone to Watch Over Me",
+        "overview": "Carey has regained control of SO15, but after Figgis makes a bold move, she faces an impossible choice - just how far is she willing to go to protect the truth?",
+        "production_code": "",
+        "runtime": 74,
+        "season_number": 3,
+        "show_id": 93166,
+        "still_path": "/axq9EgO4s8WhPBhy9gVf4wWfcPW.jpg",
+        "vote_average": 4.2,
+        "vote_count": 15
+    },
+    "name": "The Capture",
+    "networks": [
+        {
+            "id": 4,
+            "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+            "name": "BBC One",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 18,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Capture",
+    "overview": "When soldier Shaun Emery's conviction for a murder in Afghanistan is overturned due to flawed video evidence, he returns to life as a free man with his young daughter. But when damning CCTV footage from a night out in London comes to light, Shaun's life takes a shocking turn and he must soon fight for his freedom once again.",
+    "popularity": 21.0015,
+    "poster_path": "/6keUrgntgKt299a39UJCDYldb8b.jpg",
+    "production_companies": [
+        {
+            "id": 87455,
+            "logo_path": "/c9sx9cexshcEIyo0u1R3yoGsjzB.png",
+            "name": "Universal International Studios",
+            "origin_country": "GB"
+        },
+        {
+            "id": 437,
+            "logo_path": "/nu20mtwbEIhUNnQ5NXVhHsNknZj.png",
+            "name": "Heyday Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 108248,
+            "logo_path": null,
+            "name": "Heyday Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-09-03",
+            "episode_count": 6,
+            "id": 131521,
+            "name": "Series 1",
+            "overview": "When soldier Shaun Emery's conviction for a murder in Afghanistan is overturned due to flawed video evidence, he returns to life as a free man with his young daughter. But when damning CCTV footage from a night out in London comes to light, Shaun's life takes a shocking turn and he must soon fight for his freedom once again.",
+            "poster_path": "/ncKqPnLMKLoDr7IIZiCsjZzu0ou.jpg",
+            "season_number": 1,
+            "vote_average": 8.6
+        },
+        {
+            "air_date": "2022-08-28",
+            "episode_count": 6,
+            "id": 304469,
+            "name": "Series 2",
+            "overview": "Entrenched in the UK\u2019s own \u201cCorrection\u201d unit, DCI Rachel Carey finds herself in the middle of a new conspiracy \u2013 with a new target. But how can she solve this case when she can\u2019t even trust her closest colleagues? Series two features \u201cinvisible\u201d assassins, the terrifying rise of deepfake technology, the ever-growing tension between government and Big Tech, and corruption at the heart of the British media.",
+            "poster_path": "/7N7IPnMgbKtpRMbRaK0X1JdeMvg.jpg",
+            "season_number": 2,
+            "vote_average": 5.2
+        },
+        {
+            "air_date": "2026-03-08",
+            "episode_count": 6,
+            "id": 457940,
+            "name": "Series 3",
+            "overview": "",
+            "poster_path": "/7mwjxXyx2IghRVTi9Eu7FAJd34L.jpg",
+            "season_number": 3,
+            "vote_average": 4.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Seeing is deceiving.",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 371,
+    "youtube_theme_added": 1795903969,
+    "youtube_theme_added_by": "6615410",
+    "youtube_theme_edited": 1795903969,
+    "youtube_theme_edited_by": "6615410",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZglKnHoiYtQ"
+}

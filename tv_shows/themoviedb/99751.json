@@ -1,0 +1,141 @@
+{
+    "adult": false,
+    "backdrop_path": "/aolS3L610zBSNT7lnGkJZXvZkqh.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        21
+    ],
+    "first_air_date": "2020-02-23",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 99,
+            "name": "Documentary"
+        }
+    ],
+    "homepage": "https://www.investigationdiscovery.com/show/forensic-files-ii-investigation-discovery-atve-us",
+    "id": 99751,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-08-13",
+    "last_episode_to_air": {
+        "air_date": "2023-08-13",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 4630448,
+        "name": "Desperate Stakes",
+        "overview": "When the 20-year-old clerk of an Atlanta-area smoke shop is gunned down during a robbery, investigators use a videotaped confession to smoke out the killers.",
+        "production_code": "",
+        "runtime": 21,
+        "season_number": 4,
+        "show_id": 99751,
+        "still_path": "/yOT27srN7e92lDOQNPDPeQtGu7g.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Forensic Files II",
+    "networks": [
+        {
+            "id": 181,
+            "logo_path": "/5Gjx3BpBh0NRagEeuqPd0NFGRIz.png",
+            "name": "HLN",
+            "origin_country": "US"
+        },
+        {
+            "id": 244,
+            "logo_path": "/3s6YJSYXW9mtJwoszTVI1BHDNc6.png",
+            "name": "Investigation Discovery",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 58,
+    "number_of_seasons": 4,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Forensic Files II",
+    "overview": "Forensic experts and investigators piece together strange clues and microscopic evidence to solve the most puzzling criminal cases... proving there is no such thing as a perfect crime.",
+    "popularity": 6.7361,
+    "poster_path": "/cfuaCZzRcoWxQGwbUWsFUux7LGu.jpg",
+    "production_companies": [
+        {
+            "id": 75202,
+            "logo_path": null,
+            "name": "Medstar Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-02-23",
+            "episode_count": 16,
+            "id": 143957,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/n8UbbMQFDTw0XFoYcGvYKrCtQRk.jpg",
+            "season_number": 1,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "2021-07-12",
+            "episode_count": 14,
+            "id": 203017,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/rbORHO0HnVKlrJeoevqQGDY49W4.jpg",
+            "season_number": 2,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "2022-02-27",
+            "episode_count": 16,
+            "id": 243996,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/vlihJ8L2AlZxbBdmgQPLcuoahcj.jpg",
+            "season_number": 3,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "2023-07-09",
+            "episode_count": 12,
+            "id": 348396,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/cfuaCZzRcoWxQGwbUWsFUux7LGu.jpg",
+            "season_number": 4,
+            "vote_average": 8.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Gather the evidence, follow the trail.",
+    "type": "Documentary",
+    "vote_average": 7.808,
+    "vote_count": 13,
+    "youtube_theme_added": 1797030295,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030295,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=T2gJDsc6ATc"
+}

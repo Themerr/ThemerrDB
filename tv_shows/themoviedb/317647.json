@@ -1,0 +1,131 @@
+{
+    "adult": false,
+    "backdrop_path": "/qLumc3NuOqv2AtS2AzjKNFKL4To.jpg",
+    "created_by": [
+        {
+            "credit_id": "69c59e41b06479cdb4421af7",
+            "gender": 1,
+            "id": 5344611,
+            "name": "M\u00edriam Bonastre Tur",
+            "original_name": "M\u00edriam Bonastre Tur",
+            "profile_path": "/w2xlSZ21mPuLblZ6KZ0FLgvgg3h.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-04-23",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "https://www.3cat.cat/3cat/valentina-de-montblanc/",
+    "id": 317647,
+    "in_production": true,
+    "languages": [
+        "ca"
+    ],
+    "last_air_date": "2026-04-24",
+    "last_episode_to_air": {
+        "air_date": "2026-04-24",
+        "episode_number": 6,
+        "episode_type": "standard",
+        "id": 7154592,
+        "name": "Episode 6",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 317647,
+        "still_path": "/484tE2uFK6XsSiiYbgVyoB0vzAU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Valentina of Montblanc",
+    "networks": [
+        {
+            "id": 7167,
+            "logo_path": "/gUbU5TAWRQ7rV58zk1llnneaMMj.png",
+            "name": "3Cat",
+            "origin_country": "ES"
+        },
+        {
+            "id": 7296,
+            "logo_path": "/ahniTxMTbtEOUuXNfmMevlSoNN.png",
+            "name": "SX3",
+            "origin_country": "ES"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "ca",
+    "original_name": "Valentina de Montblanc",
+    "overview": "Princess Valentina embarks on an adventurous journey through different parts of the country. Along the way she meets mythical characters from catalan fairy tales and legends, such as Patufet, Sant Jordi, the giant Puigmal or the magician Soc.",
+    "popularity": 1.0364,
+    "poster_path": "/1YTZnvzy4ykP35JsWfH5JX5gsw0.jpg",
+    "production_companies": [
+        {
+            "id": 293382,
+            "logo_path": "/u54GPV3sPCHIeFsUwlZ9b5rUcEt.png",
+            "name": "Luee Animaci\u00f3",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "2026-12-06",
+            "episode_count": 1,
+            "id": 558638,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/eAek94o1roxyO5quPMhpyXlRYpk.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2026-04-23",
+            "episode_count": 6,
+            "id": 507144,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/cveV1fWaWtqj5jLBpNztzynp4yH.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "youtube_theme_added": 1797074228,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074228,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=CrkJCppshSI"
+}

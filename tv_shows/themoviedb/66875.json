@@ -1,0 +1,177 @@
+{
+    "adult": false,
+    "backdrop_path": "/bP8MlXJwtDQC7sovNmt0AaLAZTb.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2013-10-07",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://nonnontv.com/tvanime/",
+    "id": 66875,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2021-03-29",
+    "last_episode_to_air": {
+        "air_date": "2021-03-29",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 2614519,
+        "name": "The Cherry Blossoms Bloomed Again",
+        "overview": "Following a graduation ceremony, Renge and friends spend the day playing in the great outdoors. It\u2019s days like these you wish would never end\u2026",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 3,
+        "show_id": 66875,
+        "still_path": "/bNkWRpQKuIDtgnushW4yvpVvGKi.jpg",
+        "vote_average": 8.0,
+        "vote_count": 2
+    },
+    "name": "Non Non Biyori",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 36,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u306e\u3093\u306e\u3093\u3073\u3088\u308a",
+    "overview": "Elementary school student Hotaru Ichijou has moved with her parents from Tokyo to the middle of the country. Now she must adapt to her new school, where there are a total of 5 students in the same class who range through elementary and middle school ages. Join their everyday adventures in the countryside.",
+    "popularity": 29.5664,
+    "poster_path": "/uEFfrd2xBV2XEGkbNtMrHgLXFM1.jpg",
+    "production_companies": [
+        {
+            "id": 34525,
+            "logo_path": "/j9D2XIsKOSu6DHQCDd4Jue5gl00.png",
+            "name": "SILVER LINK.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6683,
+            "logo_path": "/reCkuk3GEomdx5gQpsm15Zl1sgX.png",
+            "name": "Lantis",
+            "origin_country": "JP"
+        },
+        {
+            "id": 87086,
+            "logo_path": "/eAjcgCH2cxuo0oEMqRwU3g0izTv.png",
+            "name": "Sony Music Communications",
+            "origin_country": "JP"
+        },
+        {
+            "id": 156047,
+            "logo_path": "/bR1IGv2EUNaLGPIA3jRgbATUaX8.png",
+            "name": "Bit grooove promotion",
+            "origin_country": "JP"
+        },
+        {
+            "id": 136217,
+            "logo_path": "/dBYuplhBgeOsGPQOI0LukWNbFWE.png",
+            "name": "Bandai Namco Arts",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-07-23",
+            "episode_count": 3,
+            "id": 104265,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/aaQCA1QXoaziHtMuZCXInmQ0vJ3.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2013-10-07",
+            "episode_count": 12,
+            "id": 78007,
+            "name": "Season 1",
+            "overview": "Asahigaoka might look like typical, boring countryside to most; however, no day in this village can ever be considered colorless thanks to five students of varying ages occupying the only class in the only school in town. The youngest student is first grader Renge Miyauchi, who brings an unadulterated wit, curiosity, and her characteristic catchphrase, \"Nyanpasu!\" Then there are the Koshigaya siblings consisting of the quiet ninth grader and elder brother Suguru, diminutive eighth grader Komari, and the mischievous seventh grader Natsumi. The recent arrival of Tokyo-raised fifth grader Hotaru Ichijou, who appears overdeveloped for her age and thus naturally holds an air of maturity, rounds out this lively and vibrant group of five classmates.",
+            "poster_path": "/5vgS9F0xOyqUIym0U94Rkg1w6bU.jpg",
+            "season_number": 1,
+            "vote_average": 8.7
+        },
+        {
+            "air_date": "2015-07-06",
+            "episode_count": 12,
+            "id": 83289,
+            "name": "Repeat",
+            "overview": "",
+            "poster_path": "/jSCtXFKIt22pWKRlPFNHlKFfumm.jpg",
+            "season_number": 2,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "2021-01-11",
+            "episode_count": 12,
+            "id": 152859,
+            "name": "Nonstop",
+            "overview": "The carefree journeys of the four girls continue! As their fleeting yet eventful summer becomes a distant memory, the arrival of fall signals a new school year with limitless opportunities. Even as the four girls return to their peaceful routine, the appearance of new faces enlivens the anything but exciting rural life of Asahigaoka.",
+            "poster_path": "/x6FWdCAr2Gnx3HRUxAsVLxm13HF.jpg",
+            "season_number": 3,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.896,
+    "vote_count": 111,
+    "youtube_theme_added": 1797043412,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797043412,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=j6WuUAuD8JU"
+}

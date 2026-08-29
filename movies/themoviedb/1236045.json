@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81757047",
+    "id": 1236045,
+    "imdb_id": "tt31049299",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Animals",
+    "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
+    "popularity": 11.0692,
+    "poster_path": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+    "production_companies": [
+        {
+            "id": 187968,
+            "logo_path": "/xdVAEg1biNrQw5nnMXKswPCRpkq.png",
+            "name": "Artists Equity",
+            "origin_country": "US"
+        },
+        {
+            "id": 106839,
+            "logo_path": "/uUIoRabgmUH5VYSXs02bgjO92no.png",
+            "name": "Makeready",
+            "origin_country": "US"
+        },
+        {
+            "id": 181874,
+            "logo_path": "/crrgXvLhDO9c57HYrbO4H58Vxmb.png",
+            "name": "Fifth Season",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-10-09",
+    "revenue": 0,
+    "runtime": 106,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Power can't protect you.",
+    "title": "Animals",
+    "video": false,
+    "vote_average": 6.775,
+    "vote_count": 832,
+    "youtube_theme_added": 1797046109,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797046109,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wvh0FEo8UGw"
+}

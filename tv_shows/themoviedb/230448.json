@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/7LmwKWqnd0sYLQvz0VvjdW5J8sN.jpg",
+    "created_by": [
+        {
+            "credit_id": "670cc824b15d97b1a93cebe2",
+            "gender": 2,
+            "id": 1856374,
+            "name": "Hong Jong-chan",
+            "original_name": "\ud64d\uc885\ucc2c",
+            "profile_path": "/uOFfEaWRxrlWcefcmZP1tBv15Mh.jpg"
+        },
+        {
+            "credit_id": "670cc8371ca4c39fdeeb7dc2",
+            "gender": 1,
+            "id": 2785157,
+            "name": "Jo Yong",
+            "original_name": "\uc870\uc6a9",
+            "profile_path": "/ehKIbO9FIALt5CF4JAlG5lIPNQs.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-11-08",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81506124",
+    "id": 230448,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2024-11-08",
+    "last_episode_to_air": {
+        "air_date": "2024-11-08",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 5734762,
+        "name": "Episode 10",
+        "overview": "Now alone with Heung, Hae Jo reflects on his unfortunate life. After a tense reunion at Kkari's workplace, Hae Jo decides to confront his painful past.",
+        "production_code": "",
+        "runtime": 77,
+        "season_number": 1,
+        "show_id": 230448,
+        "still_path": "/cAxOuJid4GamrTE2t8ohUtksgdB.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Mr. Plankton",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "Mr. \ud50c\ub791\ud06c\ud1a4",
+    "overview": "A man plagued by misfortune and his ex, the unluckiest bride-to-be, are forced to accompany one another on the final journey of his life.",
+    "popularity": 10.026,
+    "poster_path": "/ugWl7rqoJsJSOC410tzctQf2cYN.jpg",
+    "production_companies": [
+        {
+            "id": 204306,
+            "logo_path": "/mqvSnrv61T2P13kapP7dVxNPbXP.png",
+            "name": "Base Story",
+            "origin_country": "KR"
+        },
+        {
+            "id": 139166,
+            "logo_path": "/yBd9hNUQmh7LPMyM1RVazM3C9ki.png",
+            "name": "HighZium Studio",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-11-08",
+            "episode_count": 10,
+            "id": 348543,
+            "name": "Season 1",
+            "overview": "A man who should not have been born and the unhappiest woman in the world are forced to accompany one another on the final journey of his life. Hae Jo, a man born out of wedlock thrown into a wandering life without family. Jae-mi, Hae Jo's ex-girlfriend and the world's unhappiest bride-to-be.",
+            "poster_path": "/1xcprsk2zshrXWZzWSIxtm9bf2a.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "A drifting soul, a stole bride, and one last ride. Seriously, what could go wrong?",
+    "type": "Miniseries",
+    "vote_average": 8.2,
+    "vote_count": 136,
+    "youtube_theme_added": 1797028710,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028710,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=nsLzQPXoKQk"
+}

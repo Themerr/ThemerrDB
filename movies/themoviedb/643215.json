@@ -1,0 +1,116 @@
+{
+    "adult": false,
+    "backdrop_path": "/k2pIYrDQPxAuErkyXrGOOruf8Uv.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/qDuW7l81vwgFAtjISG6Y0m1Pv48.jpg",
+        "id": 2396,
+        "name": "Asterix & Obelix (Live Action) Collection",
+        "poster_path": "/AlUO83mpTu9OBOnEiwVgZJoeVvs.jpg"
+    },
+    "budget": 72000000,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81389022",
+    "id": 643215,
+    "imdb_id": "tt11210390",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Ast\u00e9rix & Ob\u00e9lix : L'Empire du Milieu",
+    "overview": "Gallic heroes and forever friends Asterix and Obelix journey to China to help Princess Sa See save the Empress and her land from a nefarious prince.",
+    "popularity": 7.6472,
+    "poster_path": "/ifOqT5SmA4ANjmyEacLw3KAFKUd.jpg",
+    "production_companies": [
+        {
+            "id": 20409,
+            "logo_path": "/4zc3s2aIeZQfUVxrhr2JJ7TyzFn.png",
+            "name": "Les \u00c9ditions Albert Ren\u00e9",
+            "origin_country": "FR"
+        },
+        {
+            "id": 83068,
+            "logo_path": null,
+            "name": "Les Enfants Terribles",
+            "origin_country": "FR"
+        },
+        {
+            "id": 7981,
+            "logo_path": "/6Yv1gIAuGkHS5Vis4UjnqHhCPWV.png",
+            "name": "Path\u00e9",
+            "origin_country": "FR"
+        },
+        {
+            "id": 120768,
+            "logo_path": "/ccHWgGgU03FvvhPNgGmdzddNLTN.png",
+            "name": "Tr\u00e9sor Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 11773,
+            "logo_path": "/8fCjsqh43LbPV6pm3SfR5Jx64GU.png",
+            "name": "Art\u00e9mis Productions",
+            "origin_country": "BE"
+        },
+        {
+            "id": 175064,
+            "logo_path": null,
+            "name": "White and Yellow Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        }
+    ],
+    "release_date": "2023-02-01",
+    "revenue": 46497678,
+    "runtime": 111,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Asterix & Obelix: The Middle Kingdom",
+    "video": false,
+    "vote_average": 4.825,
+    "vote_count": 1234,
+    "youtube_theme_added": 1797038844,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_edited": 1797038844,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=2gjkZecSqsU"
+}

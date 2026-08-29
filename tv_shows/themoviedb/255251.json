@@ -1,0 +1,115 @@
+{
+    "adult": false,
+    "backdrop_path": "/cxVywdc4vqU1dCG19FSg4t9nQgL.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2025-12-02",
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81906780",
+    "id": 255251,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-12-02",
+    "last_episode_to_air": {
+        "air_date": "2025-12-02",
+        "episode_number": 4,
+        "episode_type": "finale",
+        "id": 6717107,
+        "name": "Blink Again",
+        "overview": "Combs' accusers step forward with shocking claims of abuse, triggering a federal investigation that leads to his 2024 arrest and high-profile trial.",
+        "production_code": "",
+        "runtime": 68,
+        "season_number": 1,
+        "show_id": 255251,
+        "still_path": "/ndTOHfOzaDmuAwR6z7hI7xG2Qgt.jpg",
+        "vote_average": 8.0,
+        "vote_count": 13
+    },
+    "name": "Sean Combs: The Reckoning",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 4,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Sean Combs: The Reckoning",
+    "overview": "A revealing look at Sean 'Diddy' Combs' journey from music mogul to high-profile sexual offender, featuring footage and insider accounts that expose both his groundbreaking success with Bad Boy Entertainment and the troubling shadows behind his empire.",
+    "popularity": 6.3052,
+    "poster_path": "/zvozYQ1idmnkF0ugfTud82lpNIJ.jpg",
+    "production_companies": [
+        {
+            "id": 45147,
+            "logo_path": "/sLv0CvsijmrzpzPCuiNigJp5YHF.png",
+            "name": "G-Unit Film & Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 240001,
+            "logo_path": "/2HaFYgRHYpojRA4dz8Liu8KMLE0.png",
+            "name": "House of NonFiction",
+            "origin_country": "US"
+        },
+        {
+            "id": 65510,
+            "logo_path": "/ozBdvLI9EPYxL5M3Gw08ZVu0Qsh.png",
+            "name": "Texas Crew Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-12-02",
+            "episode_count": 4,
+            "id": 395374,
+            "name": "Season 1",
+            "overview": "A revealing look at Sean 'Diddy' Combs' journey from music mogul to high-profile sexual offender, featuring footage and insider accounts that expose both his groundbreaking success with Bad Boy Entertainment and the troubling shadows behind his empire.",
+            "poster_path": "/zvozYQ1idmnkF0ugfTud82lpNIJ.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Who is the real Sean Combs?",
+    "type": "Miniseries",
+    "vote_average": 7.253,
+    "vote_count": 89,
+    "youtube_theme_added": 1797028173,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028173,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MaF1On8txFg"
+}

@@ -1,0 +1,114 @@
+{
+    "adult": false,
+    "backdrop_path": "/n7wHpEFThBgm15bUH7e07frPJvV.jpg",
+    "belongs_to_collection": null,
+    "budget": 4025000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 1092936,
+    "imdb_id": "tt33382323",
+    "origin_country": [
+        "IT",
+        "SI"
+    ],
+    "original_language": "it",
+    "original_title": "La valle dei sorrisi",
+    "overview": "A PE teacher moves to a isolated mountain village where the people appear to live in unshakeable serenity, but soon stumbles across a disturbing ritual. Once a week, the locals are freed of their pain by a lonely boy born with the power to heal one's soul just by hugging them. Trying to rescue him from this madness, the man unleashes his dark side.",
+    "popularity": 2.7498,
+    "poster_path": "/2jpKQ6xhcxaNXOUDeQpyHNUcWr1.jpg",
+    "production_companies": [
+        {
+            "id": 110638,
+            "logo_path": "/qjbCOTKoIGUbfc0ow7uwidHZDio.png",
+            "name": "Nightswim",
+            "origin_country": "IT"
+        },
+        {
+            "id": 2441,
+            "logo_path": "/7Vutdea75apwXkRyfQ4Ne6j0KcN.png",
+            "name": "Fandango",
+            "origin_country": "IT"
+        },
+        {
+            "id": 115535,
+            "logo_path": "/mYoc1K3UPAUqKfuCYkvDLJN2aAA.png",
+            "name": "Vision Distribution",
+            "origin_country": "IT"
+        },
+        {
+            "id": 14016,
+            "logo_path": "/snclwsIZQbgvqYCBJP8fqNlCA5y.png",
+            "name": "MiC",
+            "origin_country": "IT"
+        },
+        {
+            "id": 193377,
+            "logo_path": null,
+            "name": "Lazio Cinema International",
+            "origin_country": "IT"
+        },
+        {
+            "id": 181576,
+            "logo_path": "/ymPyuyaX987UuTueWLMrZUslEgs.png",
+            "name": "Fondo Audiovisivo FVG",
+            "origin_country": "IT"
+        },
+        {
+            "id": 187035,
+            "logo_path": "/rMgSU0waF2YlwpPU6MwvF9NN1dC.png",
+            "name": "SPOK Films",
+            "origin_country": "SI"
+        },
+        {
+            "id": 19079,
+            "logo_path": "/3hskOJPppWrWq7gZaBJzP7aFB9.png",
+            "name": "Sky",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "SI",
+            "name": "Slovenia"
+        }
+    ],
+    "release_date": "2025-09-17",
+    "revenue": 377925,
+    "runtime": 122,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "If we could rid ourselves of all our pains, would we still be ourselves?",
+    "title": "The Holy Boy",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 183,
+    "youtube_theme_added": 1797029537,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797029537,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pReHJbaJnpI"
+}

@@ -1,0 +1,158 @@
+{
+    "adult": false,
+    "backdrop_path": "/sk5KCRdQ0GVP6fngh03PVkRMBb6.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/33WQjdK6QXUq39FgzzO8sZ3TVPR.jpg",
+        "id": 1185967,
+        "name": "Lupin the Third Collection",
+        "poster_path": "/rLq44jhaEuupNyLPWSSW2ZoUC25.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://gkids.com/films/lupin-the-3rd-the-first/",
+    "id": 614587,
+    "imdb_id": "tt10621032",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30eb\u30d1\u30f3\u4e09\u4e16 THE FIRST",
+    "overview": "The iconic \"gentleman thief\" Lupin III returns in an action-packed, continent-spanning adventure, as Lupin III and his colourful underworld companions race to uncover the secrets of the mysterious Bresson Diary, before it falls into the hands of a dark cabal that will stop at nothing to resurrect the Third Reich.",
+    "popularity": 2.9306,
+    "poster_path": "/yEKzkOF0uImcs4CdhPQpF8TwVDE.jpg",
+    "production_companies": [
+        {
+            "id": 7164,
+            "logo_path": "/vHsaqTkQ2ZTbdqrCA272YahoVlg.png",
+            "name": "TMS Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        },
+        {
+            "id": 14330,
+            "logo_path": null,
+            "name": "Monkey Punch Pictures",
+            "origin_country": "JP"
+        },
+        {
+            "id": 77884,
+            "logo_path": "/dP2lxVNctD5Cried0IWVqgrO2o9.png",
+            "name": "Marza Animation Planet",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11727,
+            "logo_path": "/cIMyE9cw1W4kMFGxmC17HKTnVz9.png",
+            "name": "Yomiuri Telecasting Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11722,
+            "logo_path": "/4OpeDJ8jzPeaSiOlzGCnHjm6tpt.png",
+            "name": "Hiroshima Telecasting",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11723,
+            "logo_path": "/2pAs8G6yRArSEcZ3VA6bRyVl0uJ.png",
+            "name": "Miyagi Television Broadcasting",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12383,
+            "logo_path": null,
+            "name": "Abe Shuji",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11720,
+            "logo_path": "/3LCoBMbwUQcKqum0VDa66fJ969e.png",
+            "name": "Fukuoka Broadcasting System",
+            "origin_country": "JP"
+        },
+        {
+            "id": 78956,
+            "logo_path": "/rI2oiwZKzD4sTVfDgRvLJwWK1Qe.png",
+            "name": "Sapporo Television Broadcasting Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11327,
+            "logo_path": "/gJM4ZwaQEKz9zsus8MNGWbm4maV.png",
+            "name": "Shirogumi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11724,
+            "logo_path": "/tFePbc4dqJzcUaHeKAQkhRgT5zJ.png",
+            "name": "Shizuoka Daiichi Television",
+            "origin_country": "JP"
+        },
+        {
+            "id": 33677,
+            "logo_path": "/85U2onICiQV9fMHORxw8EWSQ6MZ.png",
+            "name": "Chukyo TV Broadcasting Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6755,
+            "logo_path": "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+            "name": "Nippon Television Network Corporation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2019-12-06",
+    "revenue": 7334393,
+    "runtime": 93,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Well, let's get started.",
+    "title": "Lupin III: The First",
+    "video": false,
+    "vote_average": 7.282,
+    "vote_count": 339,
+    "youtube_theme_added": 1797074150,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074150,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=vfN9UUYMEFc"
+}

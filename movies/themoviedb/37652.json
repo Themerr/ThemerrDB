@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/tH6xcRA9HYTfxMrZoBYqDj2fhHY.jpg",
+    "belongs_to_collection": null,
+    "budget": 11000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 37652,
+    "imdb_id": "tt0118976",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Didier",
+    "overview": "Jean-Pierre Costa is a football manager upon whom fate appears not to be smiling. First, a friend, Annabelle, dumps a pet Labrador named Didier on him whilst she goes off to make a report in Los Angeles. Next, one of his star players is injured, leaving him one player short for a crucial match. As if things could not get any worse, Costa wakes up one morning to find that that Didier has been transformed into a man...",
+    "popularity": 2.1754,
+    "poster_path": "/y9uE0SXx30K88kS79PA66xebMyv.jpg",
+    "production_companies": [
+        {
+            "id": 22370,
+            "logo_path": null,
+            "name": "Katharina",
+            "origin_country": "FR"
+        },
+        {
+            "id": 82,
+            "logo_path": null,
+            "name": "Renn Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        },
+        {
+            "id": 6900,
+            "logo_path": null,
+            "name": "Chez Wam",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1997-01-29",
+    "revenue": 0,
+    "runtime": 104,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Didier",
+    "video": false,
+    "vote_average": 6.117,
+    "vote_count": 682,
+    "youtube_theme_added": 1797032997,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_edited": 1797032997,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ic8yMOnNeQQ"
+}

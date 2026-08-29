@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/lg134VJrvY3ZdOlP4lTu1onOhcf.jpg",
+    "created_by": [
+        {
+            "credit_id": "65ac7c0b67b61300afeeeee9",
+            "gender": 1,
+            "id": 125426,
+            "name": "E.oni",
+            "original_name": "\uc774\uc5b8\ud76c",
+            "profile_path": "/3VN0hXvY9XsWlKDfFe9mmup84lf.jpg"
+        },
+        {
+            "credit_id": "65ac7bdc5294e7010bed8424",
+            "gender": 2,
+            "id": 1471895,
+            "name": "Lee Kwon",
+            "original_name": "\uc774\uad8c",
+            "profile_path": "/iFuKriMZ8koGUZCLsFOkAIPftW1.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-01-17",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/series/a-shop-for-killers/6pcuvK0SUuHI",
+    "id": 215072,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-08-12",
+    "last_episode_to_air": {
+        "air_date": "2026-08-12",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7506460,
+        "name": "Listen Up, Jinman",
+        "overview": "Murthehelp and Babylon face off in a final battle.",
+        "production_code": null,
+        "runtime": 61,
+        "season_number": 2,
+        "show_id": 215072,
+        "still_path": "/iLBCClEwhYK3q3Z0bCDW1HbmUmT.jpg",
+        "vote_average": 8.0,
+        "vote_count": 8
+    },
+    "name": "A Shop for Killers",
+    "networks": [
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ud0ac\ub7ec\ub4e4\uc758 \uc1fc\ud551\ubab0",
+    "overview": "A niece who lost her parents and grew up in the hands of an uncle who runs a shopping mall faces a new truth after her uncle's sudden death.",
+    "popularity": 20.3345,
+    "poster_path": "/7yUY1HUyQuybbvkAAhLzQ7x1l9g.jpg",
+    "production_companies": [
+        {
+            "id": 114519,
+            "logo_path": "/omfLDgUXKmXly7T7bWBpKstq3HP.png",
+            "name": "Merry Christmas",
+            "origin_country": "KR"
+        },
+        {
+            "id": 218882,
+            "logo_path": "/wKIPvCa01xm9Gv0lFvqHtOZexYQ.png",
+            "name": "Project Onion",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-01-17",
+            "episode_count": 8,
+            "id": 317519,
+            "name": "Season 1",
+            "overview": "After the sudden death of Jian's uncle, she learns of a suspicious shopping mall that he left behind. Who was her uncle, and what kind of shopping mall did he run? Before Jian can even fathom what is going on, she is attacked by unidentified people who are after her uncle's supplies.",
+            "poster_path": "/Iau2aSJjAbwHVmhfCqVliOTXEs.jpg",
+            "season_number": 1,
+            "vote_average": 8.2
+        },
+        {
+            "air_date": "2026-07-22",
+            "episode_count": 8,
+            "id": 481757,
+            "name": "Season 2",
+            "overview": "Season 2 returns with Jian in control of the weapons shop, Jinman returned from the dead, and BABYLON well and truly on the backfoot. Working to keep Jian safe, Jinman will take the fight to BABYLON's door, but the mercenary organization won't go down easily. Humiliated, BABYLON will bring in help from overseas and unleash a new wave of deadly assassins to rebuild their ranks and exact their revenge.",
+            "poster_path": "/lLwE6AEGUqpDGkNe1y923Siz3PK.jpg",
+            "season_number": 2,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "His hidden past, her deadly inheritance.",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 262,
+    "youtube_theme_added": 1797028264,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028264,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=9rcxDhBBTuo"
+}

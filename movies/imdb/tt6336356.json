@@ -1,0 +1,71 @@
+{
+    "adult": false,
+    "backdrop_path": "/yPRnoFEhj09i824pqmE2cwfedsN.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://gkids.com/films/mary-and-the-witchs-flower/",
+    "id": 430447,
+    "imdb_id": "tt6336356",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30e1\u30a2\u30ea\u3068\u9b54\u5973\u306e\u82b1",
+    "overview": "Mary Smith, a young girl who lives with her great-aunt in the countryside, follows a mysterious cat into the nearby forest where she finds a strange flower and an old broom, none of which is as ordinary as it seems.",
+    "popularity": 7.0367,
+    "poster_path": "/lq3OJQiJ8hlCr23LAdHbeU3eqBF.jpg",
+    "production_companies": [
+        {
+            "id": 84493,
+            "logo_path": "/c0NLXe9hd1lZdMYHDcx0qEZRw5k.png",
+            "name": "STUDIO PONOC",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2017-07-08",
+    "revenue": 42170089,
+    "runtime": 103,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "From a single lie, everything will change.",
+    "title": "Mary and The Witch's Flower",
+    "video": false,
+    "vote_average": 7.169,
+    "vote_count": 961,
+    "youtube_theme_added": 1797033921,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797033921,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=2JwEDmhIqaY"
+}

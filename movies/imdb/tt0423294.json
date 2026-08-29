@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/Y50RfoNVKIj9dSJavE8uBdN377.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/tkoEC5mLB1lyGiIejCRgulYaeLf.jpg",
+        "id": 436295,
+        "name": "Surf's Up Collection",
+        "poster_path": "/7h8x4evTAlErpv7OQwCLpS0KLXm.jpg"
+    },
+    "budget": 85000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://www.sonypictures.com/movies/surfsup",
+    "id": 9408,
+    "imdb_id": "tt0423294",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Surf's Up",
+    "overview": "With a documentary crew in tow, Cody Maverick\u2014a young surfer from Antarctica\u2014travels to the pacific for his first professional competition. Determined to earn respect and live up to his idol, Big Z, Cody pushes himself to the limit. But all that changes when an encounter with a laid-back local forces him to rethink his values.",
+    "popularity": 8.226,
+    "poster_path": "/tTDsCVlDA8QR4Dc6t6nERfwl5z.jpg",
+    "production_companies": [
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 2251,
+            "logo_path": "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+            "name": "Sony Pictures Animation",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2007-06-08",
+    "revenue": 149000000,
+    "runtime": 85,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A major ocean picture.",
+    "title": "Surf's Up",
+    "video": false,
+    "vote_average": 6.537,
+    "vote_count": 2897,
+    "youtube_theme_added": 1797046188,
+    "youtube_theme_added_by": "91066652",
+    "youtube_theme_edited": 1797046188,
+    "youtube_theme_edited_by": "91066652",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7OTVc3cpXA8"
+}

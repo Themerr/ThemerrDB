@@ -1,0 +1,68 @@
+{
+    "adult": false,
+    "backdrop_path": "/ubpleh5Oj6ymlZsGUGo77hOKXXR.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/2IxX864lSyaC3Yn748Bw3ulhoeT.jpg",
+        "id": 117354,
+        "name": "Crayon Shinchan the Movie Collection",
+        "poster_path": "/l0xXzzMz0xzR1J9nwB5fVz3ywNZ.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 89458,
+    "imdb_id": "tt0406672",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30af\u30ec\u30e8\u30f3\u3057\u3093\u3061\u3083\u3093 \u6697\u9ed2\u30bf\u30de\u30bf\u30de\u5927\u8ffd\u8de1",
+    "overview": "The Noharas get caught between two rival clans when Himawari swallows a pretty bead that turns out to be a mysterious ball with hidden powers.",
+    "popularity": 3.3344,
+    "poster_path": "/dFV1UkIxxD98iGp7eqyQGjMw3wX.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1997-04-19",
+    "revenue": 2305994,
+    "runtime": 99,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Crayon Shinchan the Movie: Pursuit of the Balls of Darkness",
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 58,
+    "youtube_theme_added": 1797071265,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071265,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=eh-k5YSucq0"
+}

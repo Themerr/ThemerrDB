@@ -1,0 +1,92 @@
+{
+    "adult": false,
+    "backdrop_path": "/b0MYUjfHOTPFxnyHZwdI8bdmbRO.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2020-05-07",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 103215,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2020-05-08",
+    "last_episode_to_air": {
+        "air_date": "2020-05-08",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 2263153,
+        "name": "Robbie vs. Janie's Husband",
+        "overview": "When Janie's pen pal husband gets released from jail, he sees Robbie as a role model, and Caleb is in a shooting slump as the final game of the season approaches.",
+        "production_code": "",
+        "runtime": 20,
+        "season_number": 1,
+        "show_id": 103215,
+        "still_path": null,
+        "vote_average": 7.0,
+        "vote_count": 1
+    },
+    "name": "Robbie",
+    "networks": [
+        {
+            "id": 47,
+            "logo_path": "/6ooPjtXufjsoskdJqj6pxuvHEno.png",
+            "name": "Comedy Central",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Robbie",
+    "overview": "Robbie\u2019s life may not have panned out the way he thought, but this small-town ice cream store manager, church league basketball coach and unexpected father isn\u2019t ready to give up on his dreams just yet.",
+    "popularity": 2.2776,
+    "poster_path": "/1JyFSbiCcWKPQ69MhkU4KfWXd5b.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-05-07",
+            "episode_count": 8,
+            "id": 150356,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/1JyFSbiCcWKPQ69MhkU4KfWXd5b.jpg",
+            "season_number": 1,
+            "vote_average": 6.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.2,
+    "vote_count": 8,
+    "youtube_theme_added": 1797028122,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028122,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=14R9Cq0Aqw0"
+}

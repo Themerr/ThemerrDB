@@ -1,0 +1,136 @@
+{
+    "adult": false,
+    "backdrop_path": "/urgOc75FXlEU64eToxSypCarJoN.jpg",
+    "created_by": [
+        {
+            "credit_id": "651de374ea84c7012d698684",
+            "gender": 2,
+            "id": 1370764,
+            "name": "Tim Walsh",
+            "original_name": "Tim Walsh",
+            "profile_path": null
+        },
+        {
+            "credit_id": "651de38e8c22c000e6032bb2",
+            "gender": 2,
+            "id": 4305800,
+            "name": "Elliot Wolf",
+            "original_name": "Elliot Wolf",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-01-09",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.amazon.com/dp/B0D2RXK81L",
+    "id": 236429,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-01-09",
+    "last_episode_to_air": {
+        "air_date": "2025-01-09",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 5716298,
+        "name": "How the West Was Won",
+        "overview": "Harmon and Diaz join forces with an elite squad to intercept a major drug shipment.",
+        "production_code": "",
+        "runtime": 32,
+        "season_number": 1,
+        "show_id": 236429,
+        "still_path": "/dnW5Xwd5aPt5LROvIDeMZiY0qZM.jpg",
+        "vote_average": 5.333,
+        "vote_count": 12
+    },
+    "name": "On Call",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "On Call",
+    "overview": "Traci Harmon, a veteran female training officer, and her rookie male ride-along, Alex Diaz, navigate the loss of a fellow officer and politics of modern day policing  \u2014 in the department and on the streets of Long Beach.",
+    "popularity": 9.4331,
+    "poster_path": "/3MvgPuQfBrJ54lGqTZ6dwhG61rC.jpg",
+    "production_companies": [
+        {
+            "id": 25545,
+            "logo_path": "/8Lqf0okunSPAwBBL08Ua1IRe1xi.png",
+            "name": "Wolf Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 26727,
+            "logo_path": "/jeTxdjXhzgKZyLr3l9MllkTn3fy.png",
+            "name": "Universal Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-01-09",
+            "episode_count": 8,
+            "id": 359633,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/3MvgPuQfBrJ54lGqTZ6dwhG61rC.jpg",
+            "season_number": 1,
+            "vote_average": 5.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.368,
+    "vote_count": 159,
+    "youtube_theme_added": 1797029177,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029177,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wN8Bue4ETTA"
+}

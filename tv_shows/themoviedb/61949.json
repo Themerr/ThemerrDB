@@ -1,0 +1,170 @@
+{
+    "adult": false,
+    "backdrop_path": "/foO8JCp1d5gNKqzAKk8No9VZrcF.jpg",
+    "created_by": [
+        {
+            "credit_id": "5e17c61525cd8500134d30c7",
+            "gender": 0,
+            "id": 2505597,
+            "name": "Lee Stimmel",
+            "original_name": "Lee Stimmel",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5e17c5edffd44d00175c668e",
+            "gender": 2,
+            "id": 89001,
+            "name": "Hugh Davidson",
+            "original_name": "Hugh Davidson",
+            "profile_path": "/sFYTqQaUx77cpL7T8YZuB3nIjMC.jpg"
+        },
+        {
+            "credit_id": "5e17c5f6ffd44d00175c669d",
+            "gender": 2,
+            "id": 80757,
+            "name": "Mike Tyson",
+            "original_name": "Mike Tyson",
+            "profile_path": "/7eI1WK9985q8XiUgg3rDjOwa3MR.jpg"
+        }
+    ],
+    "episode_run_time": [
+        11
+    ],
+    "first_air_date": "2014-10-27",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.adultswim.com/videos/mike-tyson-mysteries",
+    "id": 61949,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2020-02-16",
+    "last_episode_to_air": {
+        "air_date": "2020-02-16",
+        "episode_number": 20,
+        "episode_type": "finale",
+        "id": 2167393,
+        "name": "You Can't Go Home Again",
+        "overview": "A bell rings.",
+        "production_code": "",
+        "runtime": 11,
+        "season_number": 4,
+        "show_id": 61949,
+        "still_path": "/f2K0YNmHWOBml8buosCiM6dSP4Q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Mike Tyson Mysteries",
+    "networks": [
+        {
+            "id": 80,
+            "logo_path": "/tHZPHOLc6iF27G34cAZGPsMtMSy.png",
+            "name": "Adult Swim",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 70,
+    "number_of_seasons": 4,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Mike Tyson Mysteries",
+    "overview": "Mike Tyson is taking the fight from the boxing ring to the streets \u2026 by solving mysteries! Aided by the Mike Tyson Mystery Team \u2014 the Ghost of the Marquess of Queensberry, Mike\u2019s adopted Korean daughter and a pigeon who was once a man \u2014 Mike Tyson will answer any plea sent to him.",
+    "popularity": 14.6619,
+    "poster_path": "/iQq8OApBL5sCgtLGnKKWwAgN8Zy.jpg",
+    "production_companies": [
+        {
+            "id": 6760,
+            "logo_path": "/h3syDHowNmk61FzlW2GPY0vJCFh.png",
+            "name": "Williams Street",
+            "origin_country": "US"
+        },
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-10-27",
+            "episode_count": 10,
+            "id": 64726,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/thFzxZJJFNkIuobbquKVwtna7TE.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2015-11-01",
+            "episode_count": 20,
+            "id": 71085,
+            "name": "Season 2",
+            "overview": "In season two of the animated adult comedy series MIKE TYSON MYSTERIES, the team is back for more mystery solving. Mike Tyson (voiced by series star MIKE TYSON), once the \"baddest man on the planet,\" remains hell-bent on becoming the \"goodest man on the planet\"...one mystery at a time! But he can't do it alone. Enter the best mystery-solving team in the business: There's Yung Hee, Mike's adopted Korean daughter (voiced by RACHEL RAMRAS); all-around buzzkill Pigeon (voiced by NORM MacDONALD), a filthy, disgusting man trapped in the body of a filthy, disgusting bird; and Marquess (voiced by JIM RASH), the ghost whose sole mission is to keep Mike on the path to redemption. His other sole mission: finding a Pinot Grigio that's bold but has a crisp finish! The mysteries in season two are even more hilariously banal than season one as the team tackles tough cases once again.",
+            "poster_path": "/tnbyo8ciHcdCOwfrn7sEaaITlZK.jpg",
+            "season_number": 2,
+            "vote_average": 1.0
+        },
+        {
+            "air_date": "2017-05-14",
+            "episode_count": 20,
+            "id": 88373,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/ylrEwi5LUAyrHAkdHg7f0ZGWhCD.jpg",
+            "season_number": 3,
+            "vote_average": 4.0
+        },
+        {
+            "air_date": "2019-06-30",
+            "episode_count": 20,
+            "id": 127002,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/jxiMegVkwdM5ESfj9tSBc8rcegD.jpg",
+            "season_number": 4,
+            "vote_average": 1.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.283,
+    "vote_count": 69,
+    "youtube_theme_added": 1797030057,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797030057,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=lTcWKRa5AYE"
+}

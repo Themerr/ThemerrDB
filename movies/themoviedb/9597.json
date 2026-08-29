@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/hDwRKONTSGJGd9PlZ9Es4UpeYuj.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 9597,
+    "imdb_id": "tt0164961",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Vidocq",
+    "overview": "Paris, 1830. In the heart of the town, Vidocq, a famous detective, disappears as he fights the Alchemist, an assassin that he has been pursuing for a few months. His young biographer, Etienne Boisset, decides to avenge Vidocq's death and takes the investigation on...",
+    "popularity": 2.1397,
+    "poster_path": "/3wkhE9fgX1rZbk4oQuzSd5Hoizz.jpg",
+    "production_companies": [
+        {
+            "id": 1169,
+            "logo_path": null,
+            "name": "RF2K Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 694,
+            "logo_path": "/5LEHONGkZBIoWvp1ygHOF8iyi1M.png",
+            "name": "StudioCanal",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2001-09-18",
+    "revenue": 13240767,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "To look into his mask was to lose your soul.",
+    "title": "Vidocq",
+    "video": false,
+    "vote_average": 5.981,
+    "vote_count": 616,
+    "youtube_theme_added": 1797046821,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797046821,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=EQotYzyKvsk"
+}

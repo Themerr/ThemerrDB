@@ -1,0 +1,141 @@
+{
+    "adult": false,
+    "backdrop_path": "/gjCIUh71506MRyEhpt7TvbiEdk3.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2025-04-10",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://ninkoro.jp",
+    "id": 278050,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2025-06-26",
+    "last_episode_to_air": {
+        "air_date": "2025-06-26",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6121603,
+        "name": "A Ninja and an Assassin Under One Roof",
+        "overview": "As Satoko waits to hear back from Konoha, she gets a few upgrades. But will Konoha come home safe and sound?",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 278050,
+        "still_path": "/542NOZtks4qgL5qDbp1PoEJL3zg.jpg",
+        "vote_average": 7.0,
+        "vote_count": 2
+    },
+    "name": "A Ninja and an Assassin Under One Roof",
+    "networks": [
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u5fcd\u8005\u3068\u6bba\u3057\u5c4b\u306e\u3075\u305f\u308a\u3050\u3089\u3057",
+    "overview": "On the way home from school one day, Konoha Koga rescues Satoko Kusagakure, a ninja who escaped her village. Soon, pursuers from the village show up in search of Satoko only to be deftly dealt with by Konoha. As it turns out, the unassuming high schooler is actually an assassin. Thus, the potentially cutthroat cohabitation of a ninja and an assassin begins!",
+    "popularity": 7.3409,
+    "poster_path": "/9D0Wnq426kYQpizGU3McFqxOXPe.jpg",
+    "production_companies": [
+        {
+            "id": 6689,
+            "logo_path": "/l96PFbGQ8kUs030SrkYdK4LQklE.png",
+            "name": "SHAFT",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9148,
+            "logo_path": "/rtW3NadfF4kR5mTW00ahiFxw6k7.png",
+            "name": "Pony Canyon",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7549,
+            "logo_path": "/bXc1vp0lER6PDHtsVe12pSPwNkv.png",
+            "name": "Kansai Television",
+            "origin_country": "JP"
+        },
+        {
+            "id": 118502,
+            "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+            "name": "BS11",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3466,
+            "logo_path": "/lmCg0zarmM52wrmsZRUY0QlPKLh.png",
+            "name": "movic",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-04-10",
+            "episode_count": 12,
+            "id": 430275,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/9D0Wnq426kYQpizGU3McFqxOXPe.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.917,
+    "vote_count": 24,
+    "youtube_theme_added": 1797020367,
+    "youtube_theme_added_by": "181850865",
+    "youtube_theme_edited": 1797020367,
+    "youtube_theme_edited_by": "181850865",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=hi6I0ZZhSDY"
+}

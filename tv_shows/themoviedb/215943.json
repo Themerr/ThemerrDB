@@ -1,0 +1,179 @@
+{
+    "adult": false,
+    "backdrop_path": "/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2023-01-12",
+    "genres": [
+        {
+            "id": 10764,
+            "name": "Reality"
+        }
+    ],
+    "homepage": "https://www.nbc.com/the-traitors",
+    "id": 215943,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-19",
+    "last_episode_to_air": {
+        "air_date": "2026-11-19",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7841797,
+        "name": "Who Do You Truly Trust?",
+        "overview": "Lies are exposed and friendships unravel as a betrayal threatens to change the game; with the final five gathered at the fire of truth, Traitors and Faithful alike scramble to seize control in a desperate bid to claim the life-changing prize.",
+        "production_code": "",
+        "runtime": 42,
+        "season_number": 5,
+        "show_id": 215943,
+        "still_path": "/8XFzAJekGLgfo8yDbuKx4n4akvT.jpg",
+        "vote_average": 3.167,
+        "vote_count": 6
+    },
+    "name": "The Traitors",
+    "networks": [
+        {
+            "id": 6,
+            "logo_path": "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+            "name": "NBC",
+            "origin_country": "US"
+        },
+        {
+            "id": 3353,
+            "logo_path": "/gIAcGTjKKr0KOHL5s4O36roJ8p7.png",
+            "name": "Peacock",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2027-01-14",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 7921339,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 6,
+        "show_id": 215943,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 71,
+    "number_of_seasons": 6,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Traitors",
+    "overview": "Hosted by award-winning actor Alan Cumming at an ancient castle set deep in the Scottish Highlands, contestants work together on a series of exhilarating missions to build a prize fund worth up to $250,000. Hidden amongst the Faithful are the Traitors, whose goal is to eliminate the Faithful and claim the prize for themselves.",
+    "popularity": 21.5286,
+    "poster_path": "/rfTvW2h1k7LHWz9qYTC3kXUAOQZ.jpg",
+    "production_companies": [
+        {
+            "id": 23779,
+            "logo_path": "/tNHrNHJeKkPQa9itpccf8e5iaQS.png",
+            "name": "Studio Lambert",
+            "origin_country": "US"
+        },
+        {
+            "id": 311302,
+            "logo_path": null,
+            "name": "Studio Lambert North",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-01-12",
+            "episode_count": 11,
+            "id": 319332,
+            "name": "Season 1",
+            "overview": "Twenty of America\u2019s most cunning contestants, a mix of famous faces and everyday Americans, play the ultimate murder mystery game. Hosted by award-winning actor Alan Cumming at an ancient castle in Scotland, they will work together on exhilarating missions to build a prize fund worth up to $250,000. But hidden amongst the Faithful contestants are the Traitors, whose goal is to eliminate the Faithful and claim the prize for themselves. Under the cover of darkness, the Traitors will murder the Faithful one by one in a treacherous spree while the players try to uncover the Traitors and banish them from the game. If the Faithful contestants banish all the Traitors, they will share the prize fund, but if a Traitor makes it to the end, they will steal all the money.",
+            "poster_path": "/qQpioYqYhhMBqErCawYmbgzpAig.jpg",
+            "season_number": 1,
+            "vote_average": 6.3
+        },
+        {
+            "air_date": "2024-01-12",
+            "episode_count": 12,
+            "id": 368900,
+            "name": "Season 2",
+            "overview": "Season 2 raises the stakes with an all-celebrity cast, adding layers of pre-existing rivalries and relationships to the game. With new challenges and settings, the season delivers heightened drama and strategic gameplay, as wells as some twists as the faithfuls and traitors clash.",
+            "poster_path": "/nGE7GJy2Uxu9l612LpuVjcy50ka.jpg",
+            "season_number": 2,
+            "vote_average": 5.9
+        },
+        {
+            "air_date": "2025-01-09",
+            "episode_count": 12,
+            "id": 397412,
+            "name": "Season 3",
+            "overview": "Season 3 continues the thrilling competition with an all-celebrity cast, filmed at Ardross Castle in the Scottish Highlands. This season introduces unique twists and challenges, as contestants navigate alliances and betrayals in their quest for victory.",
+            "poster_path": "/9Yhs5qPYa1cbWsmD3ysrPpltRBU.jpg",
+            "season_number": 3,
+            "vote_average": 5.1
+        },
+        {
+            "air_date": "2026-01-08",
+            "episode_count": 12,
+            "id": 460608,
+            "name": "Season 4",
+            "overview": "In its most treacherous season yet, The Traitors returns to Ardross Castle, where a fresh lineup of reality heavyweights descend into a game of secrets, sabotage, and psychological warfare. Host Alan Cumming presides over every twist with theatrical menace as Faithfuls hunt for hidden Traitors and Traitors quietly pick them off one by one. Alliances crumble, paranoia surges, and one shocking mid-season moment threatens to upend the entire game.",
+            "poster_path": "/xWK9tLH2UGgzuAI6P3cHeTKopfj.jpg",
+            "season_number": 4,
+            "vote_average": 4.5
+        },
+        {
+            "air_date": "2026-09-16",
+            "episode_count": 12,
+            "id": 544799,
+            "name": "New Blood",
+            "overview": "Set at an ancient castle set deep in the Scottish Highlands, everyday Americans work together on a series of exhilarating missions to build a prize fund worth up to $250,000. Hidden amongst the Faithful are the Traitors, whose goal is to eliminate the Faithful and claim the prize for themselves. Under the cover of darkness, the Traitors murder the Faithful one by one in a treacherous spree while the Faithful try to uncover the Traitors and banish them from the game. If the Faithful contestants banish all the Traitors, they will share the prize fund, but if a Traitor (or Traitors) makes it to the end, they will steal all the money.",
+            "poster_path": "/1iEhpzcHwuvPcqtt9tkUAX1hxqx.jpg",
+            "season_number": 5,
+            "vote_average": 2.8
+        },
+        {
+            "air_date": "2027-01-14",
+            "episode_count": 12,
+            "id": 544970,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 6,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Ordinary people. Extraordinary deceit.",
+    "type": "Reality",
+    "vote_average": 6.3,
+    "vote_count": 77,
+    "youtube_theme_added": 1797037966,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037966,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bxdQc81EO5U"
+}

@@ -1,0 +1,83 @@
+{
+    "adult": false,
+    "backdrop_path": "/sJL9R7V1VZcB7i6so6zrQSfYrWa.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 928480,
+    "imdb_id": "tt3954936",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Monster Summer",
+    "overview": "When a mysterious force begins to disrupt their big summer fun, Noah and his friends team up with a retired police detective to embark on a monstrous adventure to save their island.",
+    "popularity": 3.9274,
+    "poster_path": "/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
+    "production_companies": [
+        {
+            "id": 110723,
+            "logo_path": "/27Od860h9Xc7gDS3Pph6yRlUyBI.png",
+            "name": "Nickel City Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 106029,
+            "logo_path": null,
+            "name": "Novo Media Group",
+            "origin_country": ""
+        },
+        {
+            "id": 241875,
+            "logo_path": "/fLqn5H6SGW7ObyKLGwAqNhTzs82.png",
+            "name": "Pasttime Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-10-04",
+    "revenue": 1331288,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's the summer when everything changed.",
+    "title": "Monster Summer",
+    "video": false,
+    "vote_average": 6.265,
+    "vote_count": 228,
+    "youtube_theme_added": 1797049261,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049261,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=x701fi24Y5k"
+}

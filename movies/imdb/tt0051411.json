@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/mqMCvFJ3fRc7RXa0w6A0VRZ1b7F.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 12501,
+    "imdb_id": "tt0051411",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Big Country",
+    "overview": "Retired wealthy sea captain Jim McKay arrives in the Old West, where he becomes embroiled in a feud between his future father-in-law, Major Terrill, and the rough and lawless Hannasseys over a valuable patch of land.",
+    "popularity": 3.9764,
+    "poster_path": "/aTjIUBmo7qbiu5FuvSoBA0UONWk.jpg",
+    "production_companies": [
+        {
+            "id": 60,
+            "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+            "name": "United Artists",
+            "origin_country": "US"
+        },
+        {
+            "id": 12191,
+            "logo_path": null,
+            "name": "Anthony Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 12192,
+            "logo_path": null,
+            "name": "Worldwide Productions",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1958-08-13",
+    "revenue": 3500000,
+    "runtime": 167,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Big they fought! Big they loved! Big their story!",
+    "title": "The Big Country",
+    "video": false,
+    "vote_average": 7.589,
+    "vote_count": 438,
+    "youtube_theme_added": 1797041505,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041505,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=AQTH3a0mjR8"
+}

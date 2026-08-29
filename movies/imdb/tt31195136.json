@@ -1,0 +1,102 @@
+{
+    "adult": false,
+    "backdrop_path": "/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
+    "belongs_to_collection": null,
+    "budget": 10000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.normalthemovie.com/",
+    "id": 1242332,
+    "imdb_id": "tt31195136",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Normal",
+    "overview": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
+    "popularity": 10.2448,
+    "poster_path": "/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
+    "production_companies": [
+        {
+            "id": 125584,
+            "logo_path": "/56Lrmj9izLx7SEa0uPp0fVvssea.png",
+            "name": "Aperture Media Partners",
+            "origin_country": "US"
+        },
+        {
+            "id": 210819,
+            "logo_path": "/lXW15vGgeQIIGia0oFycQgALb9Y.png",
+            "name": "QWGmire",
+            "origin_country": "US"
+        },
+        {
+            "id": 86647,
+            "logo_path": "/jefZmEJlxUAkuuwkH9CHQchgmJX.png",
+            "name": "OPE Partners",
+            "origin_country": "US"
+        },
+        {
+            "id": 223268,
+            "logo_path": null,
+            "name": "Le Foole",
+            "origin_country": "US"
+        },
+        {
+            "id": 207939,
+            "logo_path": null,
+            "name": "Tradecraft",
+            "origin_country": "US"
+        },
+        {
+            "id": 289959,
+            "logo_path": null,
+            "name": "Normal Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-04-16",
+    "revenue": 6095691,
+    "runtime": 91,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Small town. Big secret.",
+    "title": "Normal",
+    "video": false,
+    "vote_average": 7.163,
+    "vote_count": 852,
+    "youtube_theme_added": 1797042820,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797042820,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=fIi4qZJj3s8"
+}

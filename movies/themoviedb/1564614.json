@@ -1,0 +1,97 @@
+{
+    "adult": false,
+    "backdrop_path": "/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+    "belongs_to_collection": null,
+    "budget": 3500000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "https://www.neonrated.com/film/leviticus",
+    "id": 1564614,
+    "imdb_id": "tt39143902",
+    "origin_country": [
+        "AU"
+    ],
+    "original_language": "en",
+    "original_title": "Leviticus",
+    "overview": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
+    "popularity": 9.1461,
+    "poster_path": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+    "production_companies": [
+        {
+            "id": 32301,
+            "logo_path": "/5VG9QRUCSDez359VNqcTmOLOH3C.png",
+            "name": "Causeway Films",
+            "origin_country": "AU"
+        },
+        {
+            "id": 150239,
+            "logo_path": "/i2Gi8eJ8NH1MwpV0OJydTL0Eaui.png",
+            "name": "Salmira Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 7584,
+            "logo_path": "/eGkfvvyf4fJTvBUR1xt1669IPA3.png",
+            "name": "Screen Australia",
+            "origin_country": "AU"
+        },
+        {
+            "id": 204763,
+            "logo_path": "/aqWMgtLOf2ClBDnK0f4DvYNTZf6.png",
+            "name": "VicScreen",
+            "origin_country": "AU"
+        },
+        {
+            "id": 15780,
+            "logo_path": "/bdQFj7E5yNsir5pMgacux2SoLGQ.png",
+            "name": "Arenamedia",
+            "origin_country": "AU"
+        },
+        {
+            "id": 159883,
+            "logo_path": null,
+            "name": "Lazy Susan Films",
+            "origin_country": "AU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-06-17",
+    "revenue": 9190274,
+    "runtime": 88,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It will never stop.",
+    "title": "Leviticus",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 687,
+    "youtube_theme_added": 1797041112,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041112,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wBHfnaF93nk"
+}

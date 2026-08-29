@@ -1,0 +1,74 @@
+{
+    "adult": false,
+    "backdrop_path": "/3yazPBvuE1u07ljHFTPRaK2AHOt.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/wBiFfCAuYzuSOl0sFnkQMB5BEZx.jpg",
+        "id": 1709,
+        "name": "Planet of the Apes (Original) Collection",
+        "poster_path": "/keo1Vvsh1gbY7G7QqCzFGy4DVTP.jpg"
+    },
+    "budget": 1700000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "",
+    "id": 1688,
+    "imdb_id": "tt0068408",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Conquest of the Planet of the Apes",
+    "overview": "In a futuristic world that has embraced ape slavery, a chimpanzee named Caesar resurfaces after almost twenty years of hiding from the authorities, and prepares for a revolt against humanity.",
+    "popularity": 5.4614,
+    "poster_path": "/tzKZRY2opw5MruSkevffgT5ocun.jpg",
+    "production_companies": [
+        {
+            "id": 12943,
+            "logo_path": null,
+            "name": "APJAC Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1972-06-29",
+    "revenue": 9700000,
+    "runtime": 88,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "All new! The revolt of the apes. The most awesome spectacle in the annals of science fiction!",
+    "title": "Conquest of the Planet of the Apes",
+    "video": false,
+    "vote_average": 6.159,
+    "vote_count": 1159,
+    "youtube_theme_added": 1797051511,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051511,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dOHBZV7Ewfg"
+}

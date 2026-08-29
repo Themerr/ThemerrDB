@@ -1,0 +1,105 @@
+{
+    "adult": false,
+    "backdrop_path": "/dnIdH4B7RSbk5vmsEnFIegR0DKS.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2010-01-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 42409,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2010-03-22",
+    "last_episode_to_air": {
+        "air_date": "2010-03-22",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 879916,
+        "name": "Before Meeting You...",
+        "overview": "Haruka feels betrayed by Nayu's announcement and stops being friends with her. That same night, Mizuno's apartment catches fire. These events leave everyone in a negative mood, and Nayu's texts to Haruka fall upon deaf ears. Later on, the girls help Nayu with her move, but Haruka doesn't show. After Yako pleas with her to make her final goodbye, Haruka finally meets up with Nayu the next day and the two finally apologise. Haruka, Yako and Hiroki see off Nayu as she heads to Kyoto, whilst they keep up the Underwear Society. However, Nayu later comes back after Keigo and Mizuno make arrangements for her to stay at school.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 42409,
+        "still_path": "/gc4x3zm7f4mCAG2W0IpimXVjf1h.jpg",
+        "vote_average": 8.0,
+        "vote_count": 2
+    },
+    "name": "Chu-Bra!!",
+    "networks": [
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3061\u3085\u30fc\u3076\u3089!!",
+    "overview": "The story revolves around Nayu Hayama, who embarrasses herself on the first day of middle school by accidentally showing her adult panties. As two other students, Yako Jing\u016bji and Haruka Shiraishi, hear rumors of her engaging in \"enjo k\u014dsai\", or compensated dating (which often is viewed as being close to or the same as prostitution), they investigate. They soon learn that Nayu is an 'underwear monitor' who tests new underwear products, and has great insight on what underwear people should wear. Nayu hopes to help everyone get through the vital stage of their life by opening an underwear club.",
+    "popularity": 8.6709,
+    "poster_path": "/kohcTdLivBh53qJ8OLifcUta1np.jpg",
+    "production_companies": [
+        {
+            "id": 19533,
+            "logo_path": "/ftBiBR9R6erfYgqXqhCGTfbmPZG.png",
+            "name": "ZEXCS",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2010-01-04",
+            "episode_count": 12,
+            "id": 52156,
+            "name": "TV Mini Series",
+            "overview": "",
+            "poster_path": "/2qC94z8b38yPacXXstiHF6qunPI.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 5.5,
+    "vote_count": 15,
+    "youtube_theme_added": 1797043650,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797043650,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=RqxHD0uU2hA"
+}

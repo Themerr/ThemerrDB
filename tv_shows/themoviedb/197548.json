@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/k1sV0lgUPmgoQeyL6LoPSfiwiPc.jpg",
+    "created_by": [
+        {
+            "credit_id": "62572bcd81da3900565d6444",
+            "gender": 1,
+            "id": 581616,
+            "name": "Tara Hernandez",
+            "original_name": "Tara Hernandez",
+            "profile_path": "/yHGB8rxK4Py5wdWAIpvrCowkRal.jpg"
+        },
+        {
+            "credit_id": "62572bf3b3316b0068262c3c",
+            "gender": 2,
+            "id": 28974,
+            "name": "Damon Lindelof",
+            "original_name": "Damon Lindelof",
+            "profile_path": "/9V75oRAKiI0chdg1wGh1wPqaXsG.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2023-04-20",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.peacocktv.com/stream-tv/mrs-davis",
+    "id": 197548,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-05-18",
+    "last_episode_to_air": {
+        "air_date": "2023-05-18",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 4094141,
+        "name": "The Final Intercut: So I'm Your Horse",
+        "overview": "After learning what she must sacrifice in order to destroy the Holy Grail, Simone\u2019s love for Jay is put to the test. At the Pyramid Facility, Wiley faces his own demise and attempts to earn his boots.",
+        "production_code": "",
+        "runtime": 60,
+        "season_number": 1,
+        "show_id": 197548,
+        "still_path": "/nftLuOi77VF8ueSvL49p3BpWz8O.jpg",
+        "vote_average": 6.8,
+        "vote_count": 12
+    },
+    "name": "Mrs. Davis",
+    "networks": [
+        {
+            "id": 3353,
+            "logo_path": "/gIAcGTjKKr0KOHL5s4O36roJ8p7.png",
+            "name": "Peacock",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Mrs. Davis",
+    "overview": "Sister Simone partners with her ex-boyfriend on a globe-spanning journey to destroy Mrs. Davis, a powerful artificial intelligence.",
+    "popularity": 9.6247,
+    "poster_path": "/tMr3mFACLuL4J7AEj8yDwcf5rnr.jpg",
+    "production_companies": [
+        {
+            "id": 1957,
+            "logo_path": "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+            "name": "Warner Bros. Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-04-20",
+            "episode_count": 8,
+            "id": 287540,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/tMr3mFACLuL4J7AEj8yDwcf5rnr.jpg",
+            "season_number": 1,
+            "vote_average": 6.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "She wants to talk to you.",
+    "type": "Miniseries",
+    "vote_average": 6.818,
+    "vote_count": 203,
+    "youtube_theme_added": 1797028752,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028752,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Hd_Co-VF2zQ"
+}

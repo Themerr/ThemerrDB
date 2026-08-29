@@ -1,0 +1,165 @@
+{
+    "adult": false,
+    "backdrop_path": null,
+    "created_by": [
+        {
+            "credit_id": "60abd22c1108a800790d43bb",
+            "gender": 2,
+            "id": 24767,
+            "name": "Maurice Leblanc",
+            "original_name": "Maurice Leblanc",
+            "profile_path": "/ahLLyEKarqWeBfzkniNzfP56seO.jpg"
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "1996-08-15",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 11816,
+    "in_production": false,
+    "languages": [
+        "en",
+        "fr"
+    ],
+    "last_air_date": "1998-02-07",
+    "last_episode_to_air": {
+        "air_date": "1998-02-07",
+        "episode_number": 4,
+        "episode_type": "standard",
+        "id": 4683081,
+        "name": "$20 Million Beneath The Sea",
+        "overview": "Lupin seeks a treasure that sank with the Titanic, left behind by his father.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 11816,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Night Hood",
+    "networks": [
+        {
+            "id": 46,
+            "logo_path": "/nXrfHqHOtLcrSKPz2do1duM3cwT.png",
+            "name": "YTV",
+            "origin_country": "CA"
+        },
+        {
+            "id": 285,
+            "logo_path": "/9aotxauvc9685tq9pTcRJszuT06.png",
+            "name": "Canal+",
+            "origin_country": "FR"
+        },
+        {
+            "id": 290,
+            "logo_path": "/fqsd09CrijoGu6qfoNIdgUQmVGO.png",
+            "name": "TF1",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "CA",
+        "FR"
+    ],
+    "original_language": "en",
+    "original_name": "Les exploits d'Ars\u00e8ne Lupin",
+    "overview": "Night Hood was a cartoon series inspired by the Ars\u00e8ne Lupin novels and was produced by Cinar and France Animation S.A. for television audiences in both English and French-speaking nations. It was set in the 1930s. The series aired in Canada in 1996 under the English-language title Night Hood, and in francophone markets as Les Exploits d'Ars\u00e8ne Lupin.",
+    "popularity": 4.1675,
+    "poster_path": "/2NHqllfhMXLJM6pimp9Fdjq8uJs.jpg",
+    "production_companies": [
+        {
+            "id": 197472,
+            "logo_path": "/1vBZP6weH5iSbSVHkJWi3pDpIpJ.png",
+            "name": "YTV",
+            "origin_country": "CA"
+        },
+        {
+            "id": 43819,
+            "logo_path": "/c2rXy0Ob6F2F6DKVI3GZXKwgU2C.png",
+            "name": "CINAR",
+            "origin_country": "CA"
+        },
+        {
+            "id": 104,
+            "logo_path": "/9aotxauvc9685tq9pTcRJszuT06.png",
+            "name": "Canal+",
+            "origin_country": "FR"
+        },
+        {
+            "id": 51894,
+            "logo_path": "/5MzegO5DwTgaoVKmWgLekEhA79z.png",
+            "name": "France Animation",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1996-08-15",
+            "episode_count": 26,
+            "id": 354381,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 354383,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 3,
+    "youtube_theme_added": 1797055536,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797055536,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qDDQ6EiNeXE"
+}

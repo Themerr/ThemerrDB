@@ -1,0 +1,83 @@
+{
+    "adult": false,
+    "backdrop_path": "/afAqreHca7alfVTXAaI0cMAWOaz.jpg",
+    "belongs_to_collection": null,
+    "budget": 22000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "",
+    "id": 11649,
+    "imdb_id": "tt0093507",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Masters of the Universe",
+    "overview": "When He-Man is driven from Eternia after Skeletor seizes Castle Grayskull, a stolen portal device strands the fight on Earth, where a pair of teenagers become entangled in a war that spans worlds.",
+    "popularity": 5.6424,
+    "poster_path": "/gaUecXFd31V68yOTJPJYaB9YhAf.jpg",
+    "production_companies": [
+        {
+            "id": 6455,
+            "logo_path": "/mc3rMk0tW5ajjbfqkB8xlp85Cdy.png",
+            "name": "Pressman Film",
+            "origin_country": "US"
+        },
+        {
+            "id": 1444,
+            "logo_path": "/1848gsFuV3EGewKg8xWADAyJUVy.png",
+            "name": "The Cannon Group",
+            "origin_country": "US"
+        },
+        {
+            "id": 13549,
+            "logo_path": null,
+            "name": "Golan-Globus Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1987-08-07",
+    "revenue": 17336370,
+    "runtime": 106,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A battle fought in the stars...now comes to Earth.",
+    "title": "Masters of the Universe",
+    "video": false,
+    "vote_average": 5.907,
+    "vote_count": 1211,
+    "youtube_theme_added": 1797049472,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049472,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iXSXmqkiD0c"
+}

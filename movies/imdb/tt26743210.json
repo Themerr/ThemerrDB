@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/eKpWn8DwS6xpAKs4eLb4PmrXnhk.jpg",
+        "id": 1458864,
+        "name": "How to Train Your Dragon (Live-Action) Collection",
+        "poster_path": "/5uiXWKH2dcWcQDP2GVFLGTmcGRp.jpg"
+    },
+    "budget": 150000000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "https://www.welcometoberk.com",
+    "id": 1087192,
+    "imdb_id": "tt26743210",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "How to Train Your Dragon",
+    "overview": "On the rugged isle of Berk, where Vikings and dragons have been bitter enemies for generations, Hiccup stands apart, defying centuries of tradition when he befriends Toothless, a feared Night Fury dragon. Their unlikely bond reveals the true nature of dragons, challenging the very foundations of Viking society.",
+    "popularity": 25.2672,
+    "poster_path": "/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
+    "production_companies": [
+        {
+            "id": 521,
+            "logo_path": "/3BPX5VGBov8SDqTV7wC1L1xShAS.png",
+            "name": "DreamWorks Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 2527,
+            "logo_path": "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+            "name": "Marc Platt Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-06-06",
+    "revenue": 636596299,
+    "runtime": 125,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The legend is real.",
+    "title": "How to Train Your Dragon",
+    "video": false,
+    "vote_average": 7.915,
+    "vote_count": 3297,
+    "youtube_theme_added": 1796091421,
+    "youtube_theme_added_by": "124202980",
+    "youtube_theme_edited": 1796091421,
+    "youtube_theme_edited_by": "124202980",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=2C4lFUpI_4U"
+}

@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/kcWYiBWej3JdYbGEVaKYAQGfqYp.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ptA8wrrVoIq8pSZMIOZnNURrFrF.jpg",
+        "id": 271668,
+        "name": "Caballeros Collection",
+        "poster_path": "/5okSVBM4VfK5mCR6tUa09CuDlVG.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        }
+    ],
+    "homepage": "http://movies.disney.com/the-three-caballeros",
+    "id": 15947,
+    "imdb_id": "tt0038166",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Three Caballeros",
+    "overview": "For Donald's birthday he receives a box with three gifts inside. The gifts, a movie projector, a pop-up book, and a pinata, each take Donald on wild adventures through Mexico and South America.",
+    "popularity": 3.6201,
+    "poster_path": "/nMfScRxw9wVLoO7LiEjziFAKLSK.jpg",
+    "production_companies": [
+        {
+            "id": 3166,
+            "logo_path": "/jmPS1qPfKnISciDF7RnUbh48jvK.png",
+            "name": "Walt Disney Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1944-12-21",
+    "revenue": 6710000,
+    "runtime": 71,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A CARTOON FIESTA of FUN and FANTASY!",
+    "title": "The Three Caballeros",
+    "video": false,
+    "vote_average": 6.282,
+    "vote_count": 813,
+    "youtube_theme_added": 1797049595,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049595,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=WfLbEb5fII0"
+}

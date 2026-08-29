@@ -1,0 +1,150 @@
+{
+    "adult": false,
+    "backdrop_path": "/hzYU23r3lPOoscr9vus5aT50276.jpg",
+    "created_by": [
+        {
+            "credit_id": "52573ec619c29531db06c6af",
+            "gender": 2,
+            "id": 1232202,
+            "name": "Albert Barill\u00e9",
+            "original_name": "Albert Barill\u00e9",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1987-09-13",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://hellomaestro.fr/il-etait-une-fois-la-vie/",
+    "id": 2632,
+    "in_production": false,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "1988-03-13",
+    "last_episode_to_air": {
+        "air_date": "1988-03-13",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 202614,
+        "name": "And life goes on...",
+        "overview": "Pedrito wants to know why his grandpa can\u2019t play ball anymore, so he tells Pedrito an old story about a sphinx.",
+        "production_code": "",
+        "runtime": 27,
+        "season_number": 1,
+        "show_id": 2632,
+        "still_path": "/jhtyuDpEBqDlJLzUJQGjq8F0U1h.jpg",
+        "vote_average": 7.5,
+        "vote_count": 2
+    },
+    "name": "Once Upon a Time... Life",
+    "networks": [
+        {
+            "id": 285,
+            "logo_path": "/9aotxauvc9685tq9pTcRJszuT06.png",
+            "name": "Canal+",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_name": "Il \u00e9tait une fois\u2026 la Vie",
+    "overview": "Attention please! Are you ready for an adventurous tour through the human body? With a lot of humour, our physical appearance is being introduced from head to toe along cells and organs in an educational way. The heart, blood, nerves and kidneys, each single one is a miracle which renders life possible.",
+    "popularity": 9.1105,
+    "poster_path": "/2cylnl0qQp4OnicoLgRUx4gOhOW.jpg",
+    "production_companies": [
+        {
+            "id": 82592,
+            "logo_path": "/jR93UNROiVEZnu4Etp69obKCeCQ.png",
+            "name": "Procidis",
+            "origin_country": "FR"
+        },
+        {
+            "id": 82357,
+            "logo_path": null,
+            "name": "Eiken",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "NL",
+            "name": "Netherlands"
+        },
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1987-09-13",
+            "episode_count": 26,
+            "id": 8510,
+            "name": "Season 1",
+            "overview": "Buckle up for a head-to-toe adventure through the human body as this animated series explores the workings of our cells, hearts, brains and more.",
+            "poster_path": "/hr34GAYuc1HhDNr1HWNAXCwqwfJ.jpg",
+            "season_number": 1,
+            "vote_average": 7.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.82,
+    "vote_count": 167,
+    "youtube_theme_added": 1797071464,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071464,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cQUf7xma46o"
+}

@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/kJJxRr7OHo6UPNXZI89DoIu6Eov.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/yCTkIUEOwc7HAGAoZGK85MK8dAd.jpg",
+        "id": 135489,
+        "name": "Wishmaster Collection",
+        "poster_path": "/1FDfl0PEnapO6c1BSgMrFgkM9f3.jpg"
+    },
+    "budget": 2500000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 12594,
+    "imdb_id": "tt0156182",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Wishmaster 2: Evil Never Dies",
+    "overview": "During a failed art heist, the Djinn is once again liberated. This time, to complete the 1001 wishes that he needs before the final 3, he lets himself go to prison, where he starts his evil reign twisting the hopes of the prisoners. Meanwhile, the woman who set him free accidentally, Morgana, tries to find a way to stop him, aided by a young priest.",
+    "popularity": 2.9064,
+    "poster_path": "/1yb89Er5FyBoAWR1RUIA1p3BNid.jpg",
+    "production_companies": [
+        {
+            "id": 2188,
+            "logo_path": "/f1zrx8bIsS81AHoPQq4riJx68Lt.png",
+            "name": "Artisan Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 3417,
+            "logo_path": null,
+            "name": "CTV International",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1999-03-12",
+    "revenue": 0,
+    "runtime": 96,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Evil has been summonned... again!",
+    "title": "Wishmaster 2: Evil Never Dies",
+    "video": false,
+    "vote_average": 5.66,
+    "vote_count": 347,
+    "youtube_theme_added": 1797046626,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797046626,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=v3gQRrtwRsM"
+}

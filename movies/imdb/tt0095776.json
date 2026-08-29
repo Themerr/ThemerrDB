@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/k18aKqDPrbTsijtN9jRpnTHxQks.jpg",
+    "belongs_to_collection": null,
+    "budget": 31000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 12233,
+    "imdb_id": "tt0095776",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Oliver & Company",
+    "overview": "Putting its own 'twist' on the story of Oliver Twist, the orange runt of a litter of kittens must fight for survival on the rough streets on New York City, finding unlikely friends in the dogs owned by a down-on-his luck man named Fagin. Soon, Oliver and his new band of comrades must fight for survival when Fagin is unable to pay his debts.",
+    "popularity": 5.7772,
+    "poster_path": "/dgaSqUHjm4CLOdiiJJJstVdreEe.jpg",
+    "production_companies": [
+        {
+            "id": 2,
+            "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+            "name": "Walt Disney Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 554,
+            "logo_path": null,
+            "name": "Silver Screen Partners III",
+            "origin_country": "US"
+        },
+        {
+            "id": 171656,
+            "logo_path": "/4UBohOtIr9DtxylH48Qsg6aDow6.png",
+            "name": "Walt Disney Feature Animation",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1988-11-18",
+    "revenue": 121000000,
+    "runtime": 74,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The first Disney movie with attitude.",
+    "title": "Oliver & Company",
+    "video": false,
+    "vote_average": 6.729,
+    "vote_count": 1777,
+    "youtube_theme_added": 1797040162,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040162,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=zbbR5qvfC8g"
+}

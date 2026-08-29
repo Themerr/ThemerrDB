@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/aUdyvwegfuZiEYKs2c05cPCRxEZ.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 1209130,
+    "imdb_id": "tt6176336",
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_title": "Hagen - Im Tal der Nibelungen",
+    "overview": "Hagen von Tronje, the Burgundian master-at-arms, holds his troubled kingdom together while hiding his dark past. The arrival of the unpredictable dragon slayer Siegfried threatens to upend the old order. As King Gunter seeks Siegfried's help to win the fierce Valkyrie Brunhild, Hagen faces a tragic choice between loyalty to the king and his own identity.",
+    "popularity": 1.8045,
+    "poster_path": "/eQ1nTnV6neOhBeDJj87IUHDLwb0.jpg",
+    "production_companies": [
+        {
+            "id": 47,
+            "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+            "name": "Constantin Film",
+            "origin_country": "DE"
+        },
+        {
+            "id": 8990,
+            "logo_path": "/pW8lFFCl01KEb6HEIz4LididoLl.png",
+            "name": "Wilma Film",
+            "origin_country": "CZ"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "release_date": "2024-10-17",
+    "revenue": 0,
+    "runtime": 135,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The greatest saga of all times.",
+    "title": "Hagen",
+    "video": false,
+    "vote_average": 6.183,
+    "vote_count": 63,
+    "youtube_theme_added": 1797035712,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797035712,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NFjE7MCxNXw"
+}

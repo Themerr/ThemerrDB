@@ -1,0 +1,65 @@
+{
+    "adult": false,
+    "backdrop_path": "/jqw9t9nshz9mV79C66PV2giHVw6.jpg",
+    "belongs_to_collection": null,
+    "budget": 1500000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 10794,
+    "imdb_id": "tt0063415",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Party",
+    "overview": "Hrundi V. Bakshi, an accident-prone actor from India, is accidentally put on the guest list for an upcoming party at the home of a Hollywood film producer. Unfortunately, from the moment he arrives, one thing after another goes wrong with compounding effect.",
+    "popularity": 3.5454,
+    "poster_path": "/nWZ9rrbMoHHgsvYNdng2EhbjeLf.jpg",
+    "production_companies": [
+        {
+            "id": 219,
+            "logo_path": null,
+            "name": "The Mirisch Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 60,
+            "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+            "name": "United Artists",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1968-04-04",
+    "revenue": 2900000,
+    "runtime": 99,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "If you've ever been to a wilder party... you're under arrest!",
+    "title": "The Party",
+    "video": false,
+    "vote_average": 7.286,
+    "vote_count": 915,
+    "youtube_theme_added": 1797070855,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797070855,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8a_WtoNxHDg"
+}

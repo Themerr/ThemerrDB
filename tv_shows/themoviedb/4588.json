@@ -1,0 +1,284 @@
+{
+    "adult": false,
+    "backdrop_path": "/en3zftWPQb5Ue6aA8W88RQbtqzd.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257737a760ee36aaa4e43f3",
+            "gender": 2,
+            "id": 4782,
+            "name": "Michael Crichton",
+            "original_name": "Michael Crichton",
+            "profile_path": "/c96x4JWCqxaUHwbzyzh3F5P4XcL.jpg"
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "1994-09-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 4588,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2009-04-02",
+    "last_episode_to_air": {
+        "air_date": "2009-04-02",
+        "episode_number": 22,
+        "episode_type": "finale",
+        "id": 331619,
+        "name": "And in the End...",
+        "overview": "As Carter prepares to open a new facility for the underprivileged, some old friends/colleagues gather. Rachel Greene, Mark Greene's daughter, applies for an internship at County.",
+        "production_code": null,
+        "runtime": 84,
+        "season_number": 15,
+        "show_id": 4588,
+        "still_path": "/biqWbfLUwqHR3I0czNZzmNT8eS8.jpg",
+        "vote_average": 7.9,
+        "vote_count": 8
+    },
+    "name": "ER",
+    "networks": [
+        {
+            "id": 6,
+            "logo_path": "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+            "name": "NBC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 331,
+    "number_of_seasons": 15,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "ER",
+    "overview": "ER explores the inner workings of an urban teaching hospital and the critical issues faced by the dedicated physicians and staff of its overburdened emergency room.",
+    "popularity": 90.8332,
+    "poster_path": "/fuS63AoFTkprf8PFeL1f8z68zJr.jpg",
+    "production_companies": [
+        {
+            "id": 65470,
+            "logo_path": null,
+            "name": "Hands Down Entertainment",
+            "origin_country": ""
+        },
+        {
+            "id": 23370,
+            "logo_path": null,
+            "name": "Constant c Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 1512,
+            "logo_path": null,
+            "name": "John Wells Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 1957,
+            "logo_path": "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+            "name": "Warner Bros. Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 7671,
+            "logo_path": "/r7KeUsNVv0iggZRh6XmNNq2OEw1.png",
+            "name": "Amblin Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2009-04-02",
+            "episode_count": 51,
+            "id": 13919,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/yIXxtVz8dEJ1jMLQL9B9SZ0e7f8.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1994-09-19",
+            "episode_count": 25,
+            "id": 13921,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/2wW9zqjnixeidYelBLC88XghP8j.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "1995-09-21",
+            "episode_count": 22,
+            "id": 13922,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/c8qlY6sLfXCyQuXVDFTcSWjukcn.jpg",
+            "season_number": 2,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "1996-09-26",
+            "episode_count": 22,
+            "id": 13920,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/8Eiv437wdPjMp62r1cXew9q4Zjn.jpg",
+            "season_number": 3,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "1997-09-25",
+            "episode_count": 22,
+            "id": 13923,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/3UncS415wteK6siSEhhrkR5qRUc.jpg",
+            "season_number": 4,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "1998-09-24",
+            "episode_count": 22,
+            "id": 13924,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/2MHXneYJvXdAqHrf5cgMtHAY9D6.jpg",
+            "season_number": 5,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "1999-09-30",
+            "episode_count": 22,
+            "id": 13925,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": "/hjNDcAzRkYuS6HrRRi3Jjzdjvzb.jpg",
+            "season_number": 6,
+            "vote_average": 8.1
+        },
+        {
+            "air_date": "2000-10-12",
+            "episode_count": 22,
+            "id": 13926,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": "/zm5RLBc41SX6SVYGX3An1P11Gh0.jpg",
+            "season_number": 7,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "2001-09-27",
+            "episode_count": 22,
+            "id": 13927,
+            "name": "Season 8",
+            "overview": "",
+            "poster_path": "/2OGCeQ5JEfehD8VTbOX3TaWuCLj.jpg",
+            "season_number": 8,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "2002-09-26",
+            "episode_count": 22,
+            "id": 13928,
+            "name": "Season 9",
+            "overview": "",
+            "poster_path": "/hlXXflzb5jiyWyXmdZ50j4uLLNQ.jpg",
+            "season_number": 9,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2003-09-25",
+            "episode_count": 22,
+            "id": 13929,
+            "name": "Season 10",
+            "overview": "",
+            "poster_path": "/znu7CXPfog0cKNnbRUPyVpW1TOm.jpg",
+            "season_number": 10,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2004-09-23",
+            "episode_count": 22,
+            "id": 13930,
+            "name": "Season 11",
+            "overview": "",
+            "poster_path": "/pDOfADWNG6W2KmNXtH29vXPtzCH.jpg",
+            "season_number": 11,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2005-09-22",
+            "episode_count": 22,
+            "id": 13931,
+            "name": "Season 12",
+            "overview": "",
+            "poster_path": "/vAnC75PXVAgTi12vhyz2dHSrAZd.jpg",
+            "season_number": 12,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2006-09-21",
+            "episode_count": 23,
+            "id": 13932,
+            "name": "Season 13",
+            "overview": "",
+            "poster_path": "/zjnOmWXJsp9f2Ia32WqUyFkE1zB.jpg",
+            "season_number": 13,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "2007-09-27",
+            "episode_count": 19,
+            "id": 13933,
+            "name": "Season 14",
+            "overview": "",
+            "poster_path": "/ohX937u0J6euVh1y0XpmJRhJiLK.jpg",
+            "season_number": 14,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "2008-09-25",
+            "episode_count": 22,
+            "id": 13934,
+            "name": "Season 15",
+            "overview": "",
+            "poster_path": "/vuD3Zsvy3XeonNTWnGrwbdzsly7.jpg",
+            "season_number": 15,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Life. Death. Chaos. It's all in a day's work.",
+    "type": "Scripted",
+    "vote_average": 7.799,
+    "vote_count": 1005,
+    "youtube_theme_added": 1795495327,
+    "youtube_theme_added_by": "42253558",
+    "youtube_theme_edited": 1795495327,
+    "youtube_theme_edited_by": "42253558",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TjCnHJ8wIuM"
+}

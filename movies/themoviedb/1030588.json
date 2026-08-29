@@ -1,0 +1,127 @@
+{
+    "adult": false,
+    "backdrop_path": "/oZMpjEvO19ILidHNmRn1QTkXgpQ.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://gkids.com/films/ghost-cat-anzu",
+    "id": 1030588,
+    "imdb_id": "tt28036831",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u5316\u3051\u732b\u3042\u3093\u305a\u3061\u3083\u3093",
+    "overview": "Precocious tween Karin finds herself abandoned by her father in rural Japan. Living in a temple with her grandfather, she meets Anzu, a giant \"ghost cat\" and notorious layabout tasked with looking after her. Distrustful of her new guardian, Karin sabotages Anzu's odd jobs for the townsfolk and befriends the eccentric local forest spirits. In an effort to win Karin over, Anzu accidentally makes a deal with the devil, and all Hell breaks loose.",
+    "popularity": 3.4176,
+    "poster_path": "/rJSSc7vbLseCOjsgDnCKtVNs9Qe.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 82153,
+            "logo_path": "/mNEYX9oxFny6OOyb8083AKPbH8U.png",
+            "name": "Miyu Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 9300,
+            "logo_path": "/9sSD1XufVCJWAadNiC9Mwu994VD.png",
+            "name": "TV Asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 155895,
+            "logo_path": "/dNMamk3HuwfGMIhaso8VJdcT4aX.png",
+            "name": "Marui Group",
+            "origin_country": "JP"
+        },
+        {
+            "id": 69968,
+            "logo_path": "/cN8Qhl29ZrmWYgkYTS6CDhPK0A5.png",
+            "name": "NBCUniversal Entertainment Japan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 102874,
+            "logo_path": "/3oHMY8bVdqo8c9KSQw1ehMc0o3V.png",
+            "name": "Charades",
+            "origin_country": "FR"
+        },
+        {
+            "id": 32853,
+            "logo_path": "/y1CUzdA8WOdKzikxTYL4xqCDlqF.png",
+            "name": "GKIDS",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-07-19",
+    "revenue": 658739,
+    "runtime": 94,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Ghost Cat Anzu",
+    "video": false,
+    "vote_average": 6.96,
+    "vote_count": 63,
+    "youtube_theme_added": 1797032642,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_edited": 1797032642,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=4AFLshB2KNc"
+}

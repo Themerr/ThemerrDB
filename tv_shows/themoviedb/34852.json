@@ -1,0 +1,152 @@
+{
+    "adult": false,
+    "backdrop_path": "/38KLQDWmnr2J2Lysc12JVoVEhwG.jpg",
+    "created_by": [
+        {
+            "credit_id": "5dc88c75e6357100140292f3",
+            "gender": 2,
+            "id": 2454537,
+            "name": "Tsubasa Fukuchi",
+            "original_name": "\u798f\u5730\u7ffc",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2005-04-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.tv-tokyo.co.jp/anime/ueki/",
+    "id": 34852,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2006-03-27",
+    "last_episode_to_air": {
+        "air_date": "2006-03-27",
+        "episode_number": 51,
+        "episode_type": "finale",
+        "id": 793830,
+        "name": "The Law of the Talent of Blank",
+        "overview": "Ueki was able to beat Anon using Maoh. They went back to school and Sano studied geography to make and Rinko dumped Robert. Kobasen became Ueki's new homeroom teacher and the talent he wrote on the blank zai was \"reunion\".",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 34852,
+        "still_path": "/uzrhGkzOj2alcYnkzJ9Xapu0wUq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "The Law of Ueki",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 51,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3046\u3048\u304d\u306e\u6cd5\u5247",
+    "overview": "The fate of the world rests on Ueki, an average junior high student. Average until he gains the power to change trash into trees. Granted to him by the enigmatic Mr K., Ueki\u2019s strange power forces him to participate in the 100-fighter \"Battle of Supernatural Powers.\" If Ueki wins the tournament, Mr. K will become the new King of the Celestial World while Ueki will receive the \"Talent of Blank\", allowing him to choose any power he desires. However, if Ueki gets too many penalties during the game, he will disappear!",
+    "popularity": 28.5755,
+    "poster_path": "/nry8XaWoKiqVz5hLkBfeFkxUQEe.jpg",
+    "production_companies": [
+        {
+            "id": 6075,
+            "logo_path": "/vlfJrLVL1TeNrCeeLBAwJXNv65M.png",
+            "name": "Studio Deen",
+            "origin_country": "JP"
+        },
+        {
+            "id": 69968,
+            "logo_path": "/cN8Qhl29ZrmWYgkYTS6CDhPK0A5.png",
+            "name": "NBCUniversal Entertainment Japan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12655,
+            "logo_path": "/dfGqf2NoMVPrDywDL90D5HAhBlW.png",
+            "name": "Shogakukan-Shueisha Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 86740,
+            "logo_path": null,
+            "name": "Studio Tulip",
+            "origin_country": "JP"
+        },
+        {
+            "id": 172042,
+            "logo_path": "/opffPpCFyxpuiEVcVMoR6hNFPy.png",
+            "name": "TV Tokyo Music",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2005-04-04",
+            "episode_count": 51,
+            "id": 45658,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lCVGKeDsUOHzalaOokSZe1wB8vN.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.571,
+    "vote_count": 42,
+    "youtube_theme_added": 1797045196,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797045196,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uJpSoUUVHyA"
+}

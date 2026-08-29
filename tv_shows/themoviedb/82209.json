@@ -1,0 +1,123 @@
+{
+    "adult": false,
+    "backdrop_path": "/wikVrWQckbFT1ukTAQLPjU3PfAH.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2018-09-10",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.bbc.co.uk/programmes/b0bk8t10",
+    "id": 82209,
+    "in_production": false,
+    "languages": [
+        "en",
+        "rw"
+    ],
+    "last_air_date": "2018-10-29",
+    "last_episode_to_air": {
+        "air_date": "2018-10-29",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 1597197,
+        "name": "The Forgiving Earth",
+        "overview": "While Michael works to expose an intricate conspiracy in London, Kate travels alone to Africa seeking the truth about her personal history.",
+        "production_code": "",
+        "runtime": 60,
+        "season_number": 1,
+        "show_id": 82209,
+        "still_path": "/uMc3UTJO3hLeFgmJuJHj9vR8jFn.jpg",
+        "vote_average": 3.2,
+        "vote_count": 6
+    },
+    "name": "Black Earth Rising",
+    "networks": [
+        {
+            "id": 332,
+            "logo_path": "/7HVPn1p2w1nC5oRKBehXVHpss7e.png",
+            "name": "BBC Two",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Black Earth Rising",
+    "overview": "As a child, Kate Ashby was rescued from the horrific aftermath of the Rwandan genocide and brought to the UK. But the tragic shadow of her past proves impossible to escape.",
+    "popularity": 8.9476,
+    "poster_path": "/77MPYFMYiMi0PFXk1Kr5Nv9yaO7.jpg",
+    "production_companies": [
+        {
+            "id": 28849,
+            "logo_path": "/mZfmIEBwyetbxdDcZa6GwEUUuPV.png",
+            "name": "Drama Republic",
+            "origin_country": "GB"
+        },
+        {
+            "id": 28848,
+            "logo_path": null,
+            "name": "Eight Rooks",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2018-09-10",
+            "episode_count": 8,
+            "id": 109044,
+            "name": "Miniseries",
+            "overview": "Rescued from the horrific aftermath of the Rwandan genocide as a child, Kate was adopted and brought up in Britain by Eve Ashby, a world-class international lawyer. Kate has long struggled to escape the shadow of her past, but is now returning to work as a legal investigator in the same chambers as Eve, under leading international lawyer Michael Ennis. Kate and Eve's relationship is strained to breaking point when a controversial militia leader, who had once fought to stop the genocide, is captured in the Democratic Republic of Congo, and Eve takes on his prosecution at the International Criminal Court.",
+            "poster_path": "/kwUS4mCbDQ1MQ5Br7R8DZD0Qywr.jpg",
+            "season_number": 1,
+            "vote_average": 3.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Kinyarwanda",
+            "iso_639_1": "rw",
+            "name": "Ikinyarwanda"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 6.463,
+    "vote_count": 82,
+    "youtube_theme_added": 1795995568,
+    "youtube_theme_added_by": "183860647",
+    "youtube_theme_edited": 1795995568,
+    "youtube_theme_edited_by": "183860647",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=SKRIvDE41so"
+}

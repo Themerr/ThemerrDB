@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/vhPl9k80mgiTbR3hkaGjTU0fyQI.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 99,
+            "name": "Documentary"
+        }
+    ],
+    "homepage": "https://www.queenbudapest.com/home/",
+    "id": 142773,
+    "imdb_id": "tt0093427",
+    "origin_country": [
+        "HU",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Magic \u2013 Queen in Budapest",
+    "overview": "On 27 July 1986, Queen performed the largest-ever stadium concert at the N\u00e9pstadion in Budapest in front of 80,000 ecstatic fans. The concert was part of the famed Magic Tour, which was the last time the band toured with lead singer Freddie Mercury.",
+    "popularity": 2.6588,
+    "poster_path": "/dCsCez4aVeXqMiALdWYp4LFsztI.jpg",
+    "production_companies": [
+        {
+            "id": 8100,
+            "logo_path": "/1HuVRo0SYPSzYvduxVf4baaWqOI.png",
+            "name": "Mafilm",
+            "origin_country": "HU"
+        },
+        {
+            "id": 90995,
+            "logo_path": null,
+            "name": "Queen Films",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "HU",
+            "name": "Hungary"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1986-12-11",
+    "revenue": 0,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Hungarian",
+            "iso_639_1": "hu",
+            "name": "magyar"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Queen: Live in Budapest",
+    "video": true,
+    "vote_average": 8.2,
+    "vote_count": 86,
+    "youtube_theme_added": 1797048797,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048797,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mzxd5V7T0Zk"
+}

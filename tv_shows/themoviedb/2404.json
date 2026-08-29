@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/g5c0E4RoPraf6s8BPppKW5INnmJ.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "1993-09-18",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "",
+    "id": 2404,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1994-12-03",
+    "last_episode_to_air": {
+        "air_date": "1994-12-03",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 181328,
+        "name": "The Doomsday Project",
+        "overview": "When a Pod lands in Knothole, Sonic and Sally realize the Doomsday Machine is already in operation. The Freedom Fighter groups break into the Doomsday Machine, only to find Robotnik let them in.",
+        "production_code": "238-313",
+        "runtime": 22,
+        "season_number": 2,
+        "show_id": 2404,
+        "still_path": "/diN2T1p4Bg8p8Gt75mlH3GTCMFV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Sonic the Hedgehog",
+    "networks": [
+        {
+            "id": 2,
+            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "name": "ABC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "IT",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Sonic the Hedgehog",
+    "overview": "Sonic, Tails, Princess Sally, and a band of freedom fighters battle to overthrow Dr. Robotnik, a despotic dictator who conquered their home planet Mobius years ago, and rules it as a polluted industrial dystopia.",
+    "popularity": 11.9527,
+    "poster_path": "/zQFFrIbgO3yw9Y9gf2vznEvrJ9E.jpg",
+    "production_companies": [
+        {
+            "id": 20477,
+            "logo_path": "/u0zjebYOFWdLcpR4hxE8o2zwHKQ.png",
+            "name": "DiC",
+            "origin_country": "US"
+        },
+        {
+            "id": 168701,
+            "logo_path": "/vWdZFT4V64CCv12D10m44duQjyg.png",
+            "name": "Sega of America",
+            "origin_country": "US"
+        },
+        {
+            "id": 5370,
+            "logo_path": null,
+            "name": "DiC Enterprises",
+            "origin_country": ""
+        },
+        {
+            "id": 1242,
+            "logo_path": "/qOvcm1WCLlAdNoQ1kCkk2J7bhWk.png",
+            "name": "Reteitalia",
+            "origin_country": "IT"
+        },
+        {
+            "id": 23490,
+            "logo_path": null,
+            "name": "Gestevisi\u00f3n Telecinco S.A.",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1993-09-18",
+            "episode_count": 13,
+            "id": 7546,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/h51o16t1TQjFtg6oFIwf2J84NP9.jpg",
+            "season_number": 1,
+            "vote_average": 9.6
+        },
+        {
+            "air_date": "1994-09-10",
+            "episode_count": 13,
+            "id": 7548,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/ok2GefjByw7CdXIGiYShd7zZBYB.jpg",
+            "season_number": 2,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.2,
+    "vote_count": 181,
+    "youtube_theme_added": 1797074746,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797074746,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7R2vFDIBToI"
+}

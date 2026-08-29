@@ -1,0 +1,67 @@
+{
+    "adult": false,
+    "backdrop_path": "/nm2xqcFltIDcmd2337inQVg8mxC.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "https://human-lost.jp/",
+    "id": 593240,
+    "imdb_id": "tt10622220",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "HUMAN LOST \u4eba\u9593\u5931\u683c",
+    "overview": "In the year 2036 mankind has revolutionized the medical field. Scientist have conquered death via the use of internal nanomachines and the \u201cShell System,\u201d however, only the richest can afford to partake. Yozo Oba has been troubled by strange dreams and one day joins his friend\u2019s biker gang. They embark to the \u201cThe Inside,\u201d where society\u2019s elite live, however, this begins a terrifying journey of discovery that will change Yozo\u2019s life forever.",
+    "popularity": 2.7277,
+    "poster_path": "/2ucqzh23UieFrgnDQVtPj1GrRGq.jpg",
+    "production_companies": [
+        {
+            "id": 20024,
+            "logo_path": "/fLc5F7K5zsXsSNSFFsbKrZXAga7.png",
+            "name": "Polygon Pictures",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2019-10-22",
+    "revenue": 0,
+    "runtime": 110,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Mine has been a life of much shame.",
+    "title": "Human Lost",
+    "video": false,
+    "vote_average": 5.115,
+    "vote_count": 39,
+    "youtube_theme_added": 1797071301,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071301,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dDtLV_CX2zk"
+}

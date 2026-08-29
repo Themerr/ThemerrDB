@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/pKSmL4Yba232eghXgXZq1St687e.jpg",
+    "created_by": [
+        {
+            "credit_id": "5f9ddca76350130031581b47",
+            "gender": 0,
+            "id": 2838551,
+            "name": "Bekkankou",
+            "original_name": "Bekkankou",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2006-10-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "http://www.tbs.co.jp/yoakena/",
+    "id": 77343,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2006-12-20",
+    "last_episode_to_air": {
+        "air_date": "2006-12-20",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 1436669,
+        "name": "The Princess and...",
+        "overview": "Feena and Tatsuya with the help of Takano and Karen manage to turn the tables on the situation and the war is averted. A few years later, Tatsuya and Feena are married and Feena's mother's dream has come true for the Moon and Earth to unite.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 77343,
+        "still_path": "/6ASvyKviMuCwKDDrlrZcWIfWFIW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Brighter Than the Dawning Blue",
+    "networks": [
+        {
+            "id": 881,
+            "logo_path": "/xHtce7jSMnxe2SDxxhWBZZyz0fm.png",
+            "name": "BS-TBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u591c\u660e\u3051\u524d\u3088\u308a\u7409\u7483\u8272\u306a Crescent Love",
+    "overview": "Yoake Mae yori Ruriiro na centers on Princess Feena Fam Earthlight from the Kingdom of Sphere. It was decided that she was to live on Earth in a homestay with the family of the primary secretary to the president of the United Nations to get more knowledge on Earth to better prepare herself for her succession as the next queen. Long ago, humans landed on the moon and created a new home for themselves called the Kingdom of Sphere. However, a war called the Oedipus war broke out between the Kingdom and Earth. Once the war was over, it was decided that the city of Mitsurugasaki, where the story takes place, under the rule of the United Nations, be developed as the center of diplomacy with the Lunar Kingdom. This central lunar junction port city, which has the only spaceport within the United Nations with ships going to and coming from the Lunar Embassy. Although tensions have temporarily eased now, relations between the two worlds is still in a situation where caution must still be taken.",
+    "popularity": 4.547,
+    "poster_path": "/mGdljZ3SjGccw30ouUpcupSjAPF.jpg",
+    "production_companies": [
+        {
+            "id": 88185,
+            "logo_path": "/7KGVmlLGv6hoon8UkqE7ls7z4op.png",
+            "name": "Daume",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2006-10-04",
+            "episode_count": 12,
+            "id": 99747,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/n8tLlH6rnEDauSQBPpfWxjfRHgL.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "youtube_theme_added": 1797051713,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051713,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8ixVWrHZ4DI"
+}

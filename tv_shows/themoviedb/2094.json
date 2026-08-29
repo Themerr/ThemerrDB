@@ -1,0 +1,145 @@
+{
+    "adult": false,
+    "backdrop_path": "/3dgbSZFxDkyx8XJNNwjtA3s7Muf.jpg",
+    "created_by": [
+        {
+            "credit_id": "525721f7760ee3776a216415",
+            "gender": 2,
+            "id": 1215881,
+            "name": "Thomas W. Lynch",
+            "original_name": "Thomas W. Lynch",
+            "profile_path": "/idT7tU0FrYklmqBwt9bYLcKZTlV.jpg"
+        },
+        {
+            "credit_id": "525721f7760ee3776a21641b",
+            "gender": 2,
+            "id": 37934,
+            "name": "Andr\u00e9 3000",
+            "original_name": "Andr\u00e9 3000",
+            "profile_path": "/dQh7n7NiCzPxYOHyva4AG4n59cZ.jpg"
+        }
+    ],
+    "episode_run_time": [
+        30,
+        22
+    ],
+    "first_air_date": "2006-11-03",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 2094,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2008-05-25",
+    "last_episode_to_air": {
+        "air_date": "2008-05-25",
+        "episode_number": 14,
+        "episode_type": "finale",
+        "id": 146204,
+        "name": "Two To Tango",
+        "overview": "When Sunny and Lopez fight after their respective class pulll multiple pranks on each other, things go wrong and this has an effect on the two. So, both classes must figure out a way for Sunny and Lopez to get over their hatred for each other.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 2094,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Class of 3000",
+    "networks": [
+        {
+            "id": 56,
+            "logo_path": "/c5OC6oVCg6QP4eqzW6XIq17CQjI.png",
+            "name": "Cartoon Network",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Class of 3000",
+    "overview": "Magical, musical superstar Sunny Bridges, played by Andr\u00e9 3000 of OutKast, has given up fame to return to his roots by becoming a music teacher and helping a cast of talented misfits make it to the top.",
+    "popularity": 7.2571,
+    "poster_path": "/wJZuel2TsWFFdDi88ENQ2yOUwQ3.jpg",
+    "production_companies": [
+        {
+            "id": 65434,
+            "logo_path": null,
+            "name": "Tom Lynch Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 7899,
+            "logo_path": "/qnhd98hnBxCMMMod58FJqbCZ5O7.png",
+            "name": "Cartoon Network Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 163035,
+            "logo_path": null,
+            "name": "Moxie Creative",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2006-11-03",
+            "episode_count": 12,
+            "id": 6374,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-06-07",
+            "episode_count": 14,
+            "id": 6375,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.75,
+    "vote_count": 16,
+    "youtube_theme_added": 1797042688,
+    "youtube_theme_added_by": "91444298",
+    "youtube_theme_edited": 1797042688,
+    "youtube_theme_edited_by": "91444298",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pt9DtRur4J8"
+}

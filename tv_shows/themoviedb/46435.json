@@ -1,0 +1,147 @@
+{
+    "adult": false,
+    "backdrop_path": "/uhUgDC8NAjLw64TZaEsb3wt9AUu.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        22
+    ],
+    "first_air_date": "2012-10-12",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://roboticsnotes.tv",
+    "id": 46435,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2013-03-22",
+    "last_episode_to_air": {
+        "air_date": "2013-03-22",
+        "episode_number": 22,
+        "episode_type": "finale",
+        "id": 909765,
+        "name": "This is Our Game Now",
+        "overview": "Kaito arrives before Misaki, with the others helping to divert the missiles she fires using AR decoys, although Kaito is forced to use the Slow-Mo and sacrifice one of his pile bunkers to dodge the last one. Kaito manages to get up close to Misaki's Sumeragi and use the Slow-Mo to attack her with the other pile bunker. However, this knocks Misaki out and allows Kimijima to take full control of her as he divides the Sumeragi into a more mobile unit. After locking down the launch sequence, despite Nao and the other adults reclaming the control room, Kimijima launches an attack at the others forcing them to seperate, which leaves the Super Gunbuild-1 with only five minutes of power. Just then, Kona receives a program from Sawada that will erase Kimijima if they can get his avatar in the PokeCom's view, although it requires a reboot which leaves Kaito vulnerable.",
+        "production_code": null,
+        "runtime": 22,
+        "season_number": 1,
+        "show_id": 46435,
+        "still_path": "/hNJjj8sxBQosilo2FjhK75inoBn.jpg",
+        "vote_average": 6.5,
+        "vote_count": 2
+    },
+    "name": "Robotics;Notes",
+    "networks": [
+        {
+            "id": 1,
+            "logo_path": "/4x4GsmRmSLLL0RVNKsoqAVH43tz.png",
+            "name": "Fuji TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 22,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "Robotics;Notes",
+    "overview": "In 2019, Kaito Yashio and Akiho Senomiya are the sole members of the Robotics Club at Central Tanegashima High School in Kyushu, Japan. Kaito is a laid back student and a skilled gamer who is just trying to help Akiho, his childhood friend. She is an energetic positive-thinking girl who yearns to complete the ongoing project of the club: building a functional replica of Gunvarrel, the main robot of a once popular TV series. As they gather new members and try to assemble the robot, Kaito starts stumbling upon secret reports that might reveal a conspiracy of large proportions. Unaware of what he is actually dealing with, Kaito little by little starts discovering clues laid by the mysterious Ko Kimijima.",
+    "popularity": 18.5122,
+    "poster_path": "/iRD5fwcKNqCuu7q6LqwCZP2iHpc.jpg",
+    "production_companies": [
+        {
+            "id": 529,
+            "logo_path": "/rwB6w2aPENQbx756pBWSw44Ouk.png",
+            "name": "Production I.G",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3341,
+            "logo_path": "/dTG5dXE1kU2mpmL9BNnraffckLU.png",
+            "name": "Fuji Television Network",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2883,
+            "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+            "name": "Aniplex",
+            "origin_country": "JP"
+        },
+        {
+            "id": 85401,
+            "logo_path": "/80JSFPNHVfLGEjYmIUv85WiMiFi.png",
+            "name": "MAGES.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2013-04-08",
+            "episode_count": 1,
+            "id": 54673,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/iRD5fwcKNqCuu7q6LqwCZP2iHpc.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2012-10-12",
+            "episode_count": 22,
+            "id": 54674,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/h3Df4if2jpycrXitHmzfAiRd9su.jpg",
+            "season_number": 1,
+            "vote_average": 6.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.9,
+    "vote_count": 24,
+    "youtube_theme_added": 1797052702,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052702,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=BPb5s1tBuD0"
+}

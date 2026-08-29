@@ -1,0 +1,144 @@
+{
+    "adult": false,
+    "backdrop_path": "/1DsFJnBslB5dYewXXm51CIub9Fo.jpg",
+    "created_by": [
+        {
+            "credit_id": "6243f90fc50ad20047ffa6a9",
+            "gender": 1,
+            "id": 1774411,
+            "name": "Liz Hannah",
+            "original_name": "Liz Hannah",
+            "profile_path": "/6EqNcBYbbbGkEU5xIP0aegpWTKL.jpg"
+        },
+        {
+            "credit_id": "6243f934efd3c2008f379d8e",
+            "gender": 2,
+            "id": 1236320,
+            "name": "Patrick Macmanus",
+            "original_name": "Patrick Macmanus",
+            "profile_path": "/mxS6WAfw78FpdUulpFsEjGUG3CB.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-03-29",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.hulu.com/series/the-girl-from-plainville-b23dbb07-5a56-4918-8a17-a0cbe18d7884",
+    "id": 107114,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2022-05-03",
+    "last_episode_to_air": {
+        "air_date": "2022-05-03",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 3565699,
+        "name": "Blank Spaces",
+        "overview": "Coco's last day. Michelle struggles with the future. The Carters and Roys both try to find closure after tragedy.",
+        "production_code": "",
+        "runtime": 41,
+        "season_number": 1,
+        "show_id": 107114,
+        "still_path": "/h3gwIW7SwSMIZNiKQdJ8fRtCGkP.jpg",
+        "vote_average": 5.8,
+        "vote_count": 4
+    },
+    "name": "The Girl from Plainville",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Girl from Plainville",
+    "overview": "The controversial case of Michelle Carter, who was convicted in 2017 of involuntary manslaughter for encouraging the suicide of her then-boyfriend via texts and phone calls.",
+    "popularity": 5.4092,
+    "poster_path": "/ywYvAZlJYh5yKoYafFPeur0C3KH.jpg",
+    "production_companies": [
+        {
+            "id": 7938,
+            "logo_path": "/8I52qpy2Dp48gD9Jf6W1D6E7Imo.png",
+            "name": "UCP",
+            "origin_country": "US"
+        },
+        {
+            "id": 158302,
+            "logo_path": null,
+            "name": "Littleton Road Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 2147,
+            "logo_path": "/yV2P6SlxuicJTwUvUUqoOBAEreC.png",
+            "name": "Echo Lake Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 142741,
+            "logo_path": null,
+            "name": "Lewellen Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 267077,
+            "logo_path": null,
+            "name": "Happy Friday Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-03-29",
+            "episode_count": 8,
+            "id": 158352,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/ywYvAZlJYh5yKoYafFPeur0C3KH.jpg",
+            "season_number": 1,
+            "vote_average": 6.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Inspired by the case that shocked the nation.",
+    "type": "Miniseries",
+    "vote_average": 6.51,
+    "vote_count": 99,
+    "youtube_theme_added": 1797037337,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037337,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=BYXdz3XLmz4"
+}

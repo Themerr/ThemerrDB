@@ -1,0 +1,98 @@
+{
+    "adult": false,
+    "backdrop_path": "/zhw2gjDMedftoaoPeQYertgTAo2.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/d3yI0swKD3G6l91Pijjt6EhK9wm.jpg",
+        "id": 141292,
+        "name": "The Secret of NIMH Collection",
+        "poster_path": "/ikzeE1AN7sHhd9RnyDqaNhbStlv.jpg"
+    },
+    "budget": 7000000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 11704,
+    "imdb_id": "tt0084649",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Secret of NIMH",
+    "overview": "A widowed field mouse must move her family -- including an ailing son -- to escape a farmer's plow. Aided by a crow and a pack of superintelligent, escaped lab rats, the brave mother struggles to transplant her home to firmer ground.",
+    "popularity": 5.4295,
+    "poster_path": "/bqH0pbnt92C8WJ3lwLhllQZndeY.jpg",
+    "production_companies": [
+        {
+            "id": 60,
+            "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+            "name": "United Artists",
+            "origin_country": "US"
+        },
+        {
+            "id": 1087,
+            "logo_path": null,
+            "name": "Aurora",
+            "origin_country": "US"
+        },
+        {
+            "id": 90400,
+            "logo_path": null,
+            "name": "Mrs. Brisby",
+            "origin_country": "US"
+        },
+        {
+            "id": 6422,
+            "logo_path": "/rxO73jR41tGlohvPGMC3sJeclcf.png",
+            "name": "Don Bluth Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1982-06-17",
+    "revenue": 14665733,
+    "runtime": 83,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Right before your eyes, and beyond your wildest dreams.",
+    "title": "The Secret of NIMH",
+    "video": false,
+    "vote_average": 7.446,
+    "vote_count": 1004,
+    "youtube_theme_added": 1797049140,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049140,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=lqhOKEUuOjc"
+}

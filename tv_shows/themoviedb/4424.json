@@ -1,0 +1,143 @@
+{
+    "adult": false,
+    "backdrop_path": "/s7u9sPu70RKruZrRXC57pl5C0Aa.jpg",
+    "created_by": [
+        {
+            "credit_id": "5ec90b508e2e000020219f3e",
+            "gender": 0,
+            "id": 2650310,
+            "name": "Richard Shapiro",
+            "original_name": "Richard Shapiro",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5ec90b5b140bad001b1a9b04",
+            "gender": 1,
+            "id": 1234668,
+            "name": "Esther Shapiro",
+            "original_name": "Esther Shapiro",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5ec90b8ed2147c0022bbd955",
+            "gender": 0,
+            "id": 2650313,
+            "name": "Robert Mason Pollock",
+            "original_name": "Robert Mason Pollock",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5ec920e77f1d83001fdcdaf5",
+            "gender": 0,
+            "id": 2650454,
+            "name": "Eilen Pollock",
+            "original_name": "Eilen Pollock",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        44
+    ],
+    "first_air_date": "1985-11-20",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10766,
+            "name": "Soap"
+        }
+    ],
+    "homepage": "",
+    "id": 4424,
+    "in_production": false,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "1987-03-26",
+    "last_episode_to_air": {
+        "air_date": "1987-03-26",
+        "episode_number": 25,
+        "episode_type": "finale",
+        "id": 308021,
+        "name": "Crossroads",
+        "overview": "",
+        "production_code": "",
+        "runtime": 44,
+        "season_number": 2,
+        "show_id": 4424,
+        "still_path": "/wYPoM0rttTx8LY5r9YfSs4ew0wu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "The Colbys",
+    "networks": [
+        {
+            "id": 2,
+            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "name": "ABC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 49,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Colbys",
+    "overview": "The Colbys is an American prime time soap opera, which originally aired on ABC from November 20, 1985 to March 26, 1987. Produced by Aaron Spelling, it was a spin-off of Dynasty, which had been the highest rated series for the 1984\u20131985 U.S. television season. The Colbys revolved around another wealthy, upper-class family, who were distant relatives of the Carringtons of Dynasty and who owned a large multi-national corporation. Intended to surpass its predecessor in opulence, the series' producers were handed an immensely high budget for the era and cast a handful of well-known movie stars among its leads, including Charlton Heston, Barbara Stanwyck, Katharine Ross and Ricardo Montalban. However, The Colbys was ultimately a ratings disappointment, and was canceled after two seasons.",
+    "popularity": 18.2307,
+    "poster_path": "/32fITXr8lVbV6EMlYnj6pavTotq.jpg",
+    "production_companies": [
+        {
+            "id": 1812,
+            "logo_path": null,
+            "name": "Aaron Spelling Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "1985-11-20",
+            "episode_count": 24,
+            "id": 13210,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/6x66XJw9TmGB4Q2PijnWyaNSfem.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1986-09-24",
+            "episode_count": 25,
+            "id": 13209,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/hvkp0SgwAZtm8gJRmZlS3rE1ayo.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.3,
+    "vote_count": 17,
+    "youtube_theme_added": 1797035386,
+    "youtube_theme_added_by": "30933609",
+    "youtube_theme_edited": 1797035386,
+    "youtube_theme_edited_by": "30933609",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=4ea4ZMRA-0A"
+}
