@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/jnvtdO5sZLS6k1XVWbSYrMWqJyO.jpg",
+    "belongs_to_collection": null,
+    "budget": 11000000,
+    "genres": [
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 10654,
+    "imdb_id": "tt0079261",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Hair",
+    "overview": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
+    "popularity": 3.031,
+    "poster_path": "/z0ctToyPWCB2RgIkMpD6RhRKAeH.jpg",
+    "production_companies": [
+        {
+            "id": 14309,
+            "logo_path": null,
+            "name": "CIP Filmproduktion GmbH",
+            "origin_country": ""
+        },
+        {
+            "id": 60,
+            "logo_path": "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+            "name": "United Artists",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1979-03-15",
+    "revenue": 15313606,
+    "runtime": 121,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Let the sunshine in!",
+    "title": "Hair",
+    "video": false,
+    "vote_average": 7.259,
+    "vote_count": 788,
+    "youtube_theme_added": 1795920122,
+    "youtube_theme_added_by": "313203044",
+    "youtube_theme_edited": 1795920122,
+    "youtube_theme_edited_by": "313203044",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ovEVQ5g98Pg"
+}

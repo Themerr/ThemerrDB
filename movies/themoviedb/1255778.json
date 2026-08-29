@@ -1,0 +1,81 @@
+{
+    "adult": false,
+    "backdrop_path": "/JnmoGn6tIrFYdc0PHbsCei9nbb.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://distribution.studiotf1.com/cinema/896406/",
+    "id": 1255778,
+    "imdb_id": "tt32553661",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "La bonne \u00e9toile",
+    "overview": "In 1940, in France, Jean Chevalin lives with his family in great poverty after deserting the army. Convinced that some people manage better than others, he decides to pretend to be Jewish in order to receive help from smugglers and reach the free zone. This ruse will lead his family on a journey that will gradually dismantle his prejudices.",
+    "popularity": 1.1549,
+    "poster_path": "/cnl5uatyJqD5KyzHItKAEl8FFoM.jpg",
+    "production_companies": [
+        {
+            "id": 7038,
+            "logo_path": "/9YDo78sKAy6xxqBwVBT2Vi9FSZl.png",
+            "name": "Quad Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 161664,
+            "logo_path": null,
+            "name": "P\u00e8re & Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 591,
+            "logo_path": "/q5I5RDwMEiqoNmfaJgd2LraEOJY.png",
+            "name": "France 3 Cin\u00e9ma",
+            "origin_country": "FR"
+        },
+        {
+            "id": 230739,
+            "logo_path": null,
+            "name": "Yann Zenou Entertainment",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2025-11-12",
+    "revenue": 0,
+    "runtime": 105,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Running from the Nazis? There\u2019s only one thing more important than a good plan: A lucky star...",
+    "title": "Lucky Star",
+    "video": false,
+    "vote_average": 5.559,
+    "vote_count": 51,
+    "youtube_theme_added": 1796102686,
+    "youtube_theme_added_by": "112314341",
+    "youtube_theme_edited": 1796102686,
+    "youtube_theme_edited_by": "112314341",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=GWKacCrP980"
+}
