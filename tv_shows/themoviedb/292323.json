@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/b9Y6UlfCXZZysN9j8DlPOV5t6q.jpg",
+    "created_by": [
+        {
+            "credit_id": "6833764d0c728a9ee2837c07",
+            "gender": 2,
+            "id": 60098,
+            "name": "Ryan Swanson",
+            "original_name": "Ryan Swanson",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        12
+    ],
+    "first_air_date": "2025-10-17",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://thechosenadventures.com",
+    "id": 292323,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-10-17",
+    "last_episode_to_air": {
+        "air_date": "2025-10-17",
+        "episode_number": 14,
+        "episode_type": "standard",
+        "id": 6553390,
+        "name": "Seeking Signs, Part 1",
+        "overview": "Upon hearing the story of Jesus\u2019 latest miracle, Abby is determined to get Jesus to show her something miraculous.",
+        "production_code": "",
+        "runtime": 13,
+        "season_number": 1,
+        "show_id": 292323,
+        "still_path": "/p5WmDIt8cvh99021SBYSmbIKhAQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "The Chosen Adventures",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Chosen Adventures",
+    "overview": "Curious nine-year-old Abby and her bestie Joshua explore Galilee with their animal pals, Sheep and Pigeon, when they encounter a fun and kindly Teacher.",
+    "popularity": 5.683,
+    "poster_path": "/ma3l76nAJYaORESgyEKugbehaiT.jpg",
+    "production_companies": [
+        {
+            "id": 254639,
+            "logo_path": "/n3pI0U0pXZjESr0WlLeqZxZnxp0.png",
+            "name": "5&2 Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 211135,
+            "logo_path": "/1uhHByM5SFurZw4OxYDCLPa9zPJ.png",
+            "name": "Out of Order Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-10-17",
+            "episode_count": 14,
+            "id": 458048,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/ma3l76nAJYaORESgyEKugbehaiT.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.4,
+    "vote_count": 11,
+    "youtube_theme_added": 1795904077,
+    "youtube_theme_added_by": "6615410",
+    "youtube_theme_edited": 1795904077,
+    "youtube_theme_edited_by": "6615410",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=l_vwbvQVSIc"
+}
