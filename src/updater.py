@@ -4,6 +4,7 @@ import base64
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from enum import IntEnum
 from html import escape
 from itertools import accumulate
 import json
@@ -126,8 +127,16 @@ MAX_THEME_DURATION_SECONDS = 600
 ANIME_GENRE_ID = 16
 ANIME_LANGUAGE_CODES = {'ja', 'zh'}
 ANIME_COUNTRY_CODES = {'CN', 'JP'}
-ANIME_MARKER_FILENAME = 'anime'
-ISSUE_LABELS_FILENAME = 'issue-labels.json'
+ISSUE_UPDATE_FILES = {
+    'anime': 'anime',
+    'auto_close': 'auto_close.md',
+    'comment': 'comment.md',
+    'duplicate': 'duplicate.md',
+    'exceptions': 'exceptions.md',
+    'labels': 'issue-labels.json',
+    'submission': 'submission.json',
+    'title': 'title.md',
+}
 IGDB_ISSUE_GAME_FIELDS = ('involved_companies.company.country', 'involved_companies.developer', 'total_rating')
 ISSUE_AUTHOR_BADGE_STYLE = 'for-the-badge'
 ISSUE_AUTHOR_BADGES = {
@@ -1013,7 +1022,7 @@ def _write_open_request_outputs(database_root: str = 'database') -> None:
 def exception_writer(error: Exception, name: str, end_program: bool = False) -> None:
     print_github_error(f'Error processing {name}: {error}')
 
-    files = ['comment.md', 'exceptions.md']
+    files = [ISSUE_UPDATE_FILES['comment'], ISSUE_UPDATE_FILES['exceptions']]
     for file in files:
         with open(file, "a") as f:
             f.write(f'# :bangbang: **Exception Occurred** :bangbang:\n\n```txt\n{error}\n```\n\n')
@@ -1263,7 +1272,7 @@ def _load_existing_item_data(item_file: str) -> dict:
         return {}
 
     if args.issue_update:
-        with open("duplicate.md", "w") as duplicate_f:
+        with open(ISSUE_UPDATE_FILES['duplicate'], "w") as duplicate_f:
             duplicate_f.write('This item already exists in the database.')
 
     with open(file=item_file, mode='r') as og_f:
@@ -1341,7 +1350,7 @@ def _write_issue_comment_header() -> None:
     if not badges:
         return
 
-    with open("comment.md", "w", encoding='utf-8') as comment_f:
+    with open(ISSUE_UPDATE_FILES['comment'], "w", encoding='utf-8') as comment_f:
         comment_f.write(f'{badges}\n\n')
 
 
@@ -1510,7 +1519,7 @@ def _is_anime(item_type: str, json_data: dict) -> bool:
 def _write_anime_marker(item_type: str, json_data: dict) -> None:
     """Write the workflow marker used to apply the anime issue label."""
     if _is_anime(item_type=item_type, json_data=json_data):
-        with open(ANIME_MARKER_FILENAME, 'w', encoding='utf-8') as anime_f:
+        with open(ISSUE_UPDATE_FILES['anime'], 'w', encoding='utf-8') as anime_f:
             anime_f.write('true\n')
 
 
@@ -1566,13 +1575,13 @@ def _write_issue_metadata_files(item_type: str, json_data: dict, youtube_url: Op
 | youtube_theme_url | {youtube_url or ''} |
 | poster | {metadata['poster']} |
 """
-    with open("comment.md", "a") as comment_f:
+    with open(ISSUE_UPDATE_FILES['comment'], "a") as comment_f:
         comment_f.write(issue_comment)
 
-    with open("title.md", "w") as title_f:
+    with open(ISSUE_UPDATE_FILES['title'], "w") as title_f:
         title_f.write(metadata['issue_title'])
 
-    with open(ISSUE_LABELS_FILENAME, 'w', encoding='utf-8') as labels_file:
+    with open(ISSUE_UPDATE_FILES['labels'], 'w', encoding='utf-8') as labels_file:
         json.dump(_build_issue_labels(item_type=item_type, item=json_data, title=metadata['issue_title']), labels_file)
 
 
@@ -1594,14 +1603,16 @@ def _has_replacement_request(issue_submission: Optional[dict]) -> bool:
 
 def _write_auto_close_message(message: str) -> None:
     """Write the auto-close comment body for the workflow close step."""
-    with open("auto_close.md", "w") as auto_close_f:
+    with open(ISSUE_UPDATE_FILES['auto_close'], "w") as auto_close_f:
         auto_close_f.write(message)
 
 
 def _update_issue_audit_data(og_data: dict,
                              item_type: str,
                              youtube_url: Optional[str],
-                             issue_submission: Optional[dict] = None) -> None:
+                             issue_submission: Optional[dict] = None,
+                             *,
+                             better_availability: bool = False) -> None:
     """Update contributor and timestamp fields for an issue update."""
     now = int(datetime.now(timezone.utc).timestamp())
     if 'youtube_theme_added' not in og_data:
@@ -1618,14 +1629,23 @@ def _update_issue_audit_data(og_data: dict,
     if youtube_url and og_data.get('youtube_theme_url') == youtube_url:
         _write_auto_close_message(message=SAME_YOUTUBE_URL_CLOSE_MESSAGE)
     elif not original_submission and not _has_replacement_request(issue_submission=issue_submission):
-        _write_auto_close_message(message=DUPLICATE_NO_REPLACEMENT_REASON_CLOSE_MESSAGE)
+        if better_availability:
+            with open(ISSUE_UPDATE_FILES['comment'], 'a') as comment_file:
+                comment_file.write(
+                    '\nThe submitted video improves on the existing video\'s YouTube availability. '
+                    'This replacement is open for review.\n'
+                )
+        else:
+            _write_auto_close_message(message=DUPLICATE_NO_REPLACEMENT_REASON_CLOSE_MESSAGE)
 
 
 def _apply_issue_update(item_type: str,
                         json_data: dict,
                         og_data: dict,
                         youtube_url: Optional[str],
-                        issue_submission: Optional[dict]) -> None:
+                        issue_submission: Optional[dict],
+                        *,
+                        better_availability: bool) -> None:
     """Write request artifacts and audit data, then remove request-only IGDB fields."""
     _write_anime_marker(item_type=item_type, json_data=json_data)
     _write_issue_metadata_files(item_type=item_type, json_data=json_data, youtube_url=youtube_url)
@@ -1634,6 +1654,7 @@ def _apply_issue_update(item_type: str,
         item_type=item_type,
         youtube_url=youtube_url,
         issue_submission=issue_submission,
+        better_availability=better_availability,
     )
     if item_type.startswith('game'):
         for field in ('games', 'involved_companies', 'total_rating'):
@@ -1682,13 +1703,46 @@ def _write_item_files(database_path: str, item_type: str, og_data: dict) -> None
             json.dump(obj=og_data, indent=4, fp=dest_f, sort_keys=True)
 
 
+class YouTubeAvailabilityLevel(IntEnum):
+    UNAVAILABLE = 0
+    ALLOWLIST = 1
+    BLOCKLIST = 2
+    WORLDWIDE = 3
+
+
+@dataclass(frozen=True)
+class YouTubeAvailability:
+    description: str
+    level: YouTubeAvailabilityLevel | None = None
+    country_codes: frozenset[str] = frozenset()
+
+    def is_better_than(self, existing: YouTubeAvailability) -> bool:
+        """Compare availability levels, then country coverage within a level."""
+        if self.level is None or existing.level is None:
+            return False
+        if self.level != existing.level:
+            return self.level > existing.level
+        if self.level == YouTubeAvailabilityLevel.ALLOWLIST:
+            return self.country_codes > existing.country_codes
+        if self.level == YouTubeAvailabilityLevel.BLOCKLIST:
+            return self.country_codes < existing.country_codes
+        return False
+
+
 @dataclass(frozen=True)
 class YouTubeReview:
     url: str | None
-    available_regions: str
+    availability: YouTubeAvailability
     found: bool
     errors: tuple[str, ...] = ()
     duration: str = ':grey_question: Unknown'
+
+
+def _has_better_youtube_availability(submitted: YouTubeReview | None, existing: YouTubeReview | None) -> bool:
+    """Check whether a valid submission improves confirmed YouTube availability."""
+    return bool(
+        submitted and not submitted.errors and existing and submitted.availability.is_better_than(existing.availability)
+    )
 
 
 def process_item_id(item_type: str,
@@ -1706,8 +1760,9 @@ def process_item_id(item_type: str,
 
     item_file = os.path.join(database_path, f"{item_id}.json")
     og_data = _load_existing_item_data(item_file=item_file) if json_data or review_only else {}
+    existing_review = None
     if youtube_review is not None:
-        _write_youtube_review(submitted=youtube_review, existing_url=og_data.get('youtube_theme_url'))
+        existing_review = _write_youtube_review(submitted=youtube_review, existing_url=og_data.get('youtube_theme_url'))
         if review_only:
             return {}
         youtube_url = youtube_review.url
@@ -1736,6 +1791,7 @@ def process_item_id(item_type: str,
             og_data=og_data,
             youtube_url=youtube_url,
             issue_submission=issue_submission,
+            better_availability=_has_better_youtube_availability(youtube_review, existing_review),
         )
 
     og_data.update(json_data)
@@ -1942,36 +1998,44 @@ def validate_youtube_requirements(
     return errors
 
 
-def _describe_youtube_availability(item: dict) -> str:
-    """Describe where YouTube reports the video is viewable."""
+def _describe_youtube_availability(item: dict) -> YouTubeAvailability:
+    """Describe and rank where YouTube reports the video is viewable."""
     status = item.get('status') or {}
     if status.get('privacyStatus') == 'private':
-        return ':x: None (private video)'
+        return YouTubeAvailability(':x: None (private video)', YouTubeAvailabilityLevel.UNAVAILABLE)
     if not is_public_or_unlisted(status):
-        return ':grey_question: Unknown (video visibility unavailable)'
+        return YouTubeAvailability(':grey_question: Unknown (video visibility unavailable)')
 
     content_details = item.get('contentDetails') or {}
     restrictions = content_details.get('regionRestriction') or {}
     allowed = restrictions.get('allowed')
     blocked = restrictions.get('blocked')
+    country_codes = frozenset()
     if allowed is not None:
         if not allowed:
-            return ':x: None (blocked worldwide)'
+            return YouTubeAvailability(':x: None (blocked worldwide)', YouTubeAvailabilityLevel.UNAVAILABLE)
+        level = YouTubeAvailabilityLevel.ALLOWLIST
+        country_codes = frozenset(allowed)
         icon = ':orange_circle:'
-        regions = f"Only in {', '.join(sorted(allowed))}"
+        regions = f"Only in {', '.join(sorted(country_codes))}"
     elif blocked:
+        level = YouTubeAvailabilityLevel.BLOCKLIST
+        country_codes = frozenset(blocked)
         icon = ':yellow_circle:'
-        regions = f"Worldwide except {', '.join(sorted(blocked))}"
+        regions = f"Worldwide except {', '.join(sorted(country_codes))}"
     else:
+        level = YouTubeAvailabilityLevel.WORLDWIDE
         icon = ':green_circle:'
         regions = 'Worldwide'
 
     if not is_available_in_us(content_details):
+        level = YouTubeAvailabilityLevel.UNAVAILABLE
         icon = ':x:'
         regions = f'{regions} (US unavailable)'
     if is_age_restricted(content_details):
+        level = YouTubeAvailabilityLevel.UNAVAILABLE
         regions = f'{regions} (age-restricted)'
-    return f'{icon} {regions}'
+    return YouTubeAvailability(f'{icon} {regions}', level, country_codes)
 
 
 def _describe_youtube_duration(content_details: dict) -> str:
@@ -2021,15 +2085,21 @@ def check_youtube(data: dict) -> YouTubeReview:
     )
     if not video_id_match:
         error = f'Error processing YouTube url: Could not extract video ID from URL: {url}'
-        return YouTubeReview(None, ':grey_question: Unknown (invalid YouTube link)', found=False, errors=(error,))
+        return YouTubeReview(
+            None,
+            YouTubeAvailability(':grey_question: Unknown (invalid YouTube link)'),
+            found=False,
+            errors=(error,),
+        )
 
     video_id = video_id_match.group(1)
     canonical_url = f'https://www.youtube.com/watch?v={video_id}'
+    unavailable = YouTubeAvailability(':x: None (video unavailable)', YouTubeAvailabilityLevel.UNAVAILABLE)
     try:
         item = _lookup_youtube_video(video_id)
         if item is None:
             error = f'Error processing YouTube url: Video not found or unavailable: {video_id}'
-            return YouTubeReview(canonical_url, ':x: None (video unavailable)', found=False, errors=(error,))
+            return YouTubeReview(canonical_url, unavailable, found=False, errors=(error,))
         errors = tuple(f'YouTube validation failed: {error}' for error in validate_youtube_requirements(item=item))
         return YouTubeReview(
             canonical_url,
@@ -2041,21 +2111,22 @@ def check_youtube(data: dict) -> YouTubeReview:
     except HttpError as error:
         lookup_error = f'YouTube API error: {error.reason}'
         if error.status_code == 404:
-            return YouTubeReview(canonical_url, ':x: None (video unavailable)', found=False, errors=(lookup_error,))
+            return YouTubeReview(canonical_url, unavailable, found=False, errors=(lookup_error,))
     except Exception as error:
         lookup_error = str(error)
 
     return YouTubeReview(
         canonical_url,
-        ':grey_question: Unknown (YouTube lookup failed)',
+        YouTubeAvailability(':grey_question: Unknown (YouTube lookup failed)'),
         found=False,
         errors=(lookup_error,),
     )
 
 
-def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = None) -> None:
-    """Compare availability and duration for submitted and existing theme videos."""
+def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = None) -> YouTubeReview | None:
+    """Write the comparison table and return the existing video's review."""
     themes = [('Submitted', submitted)]
+    existing = None
     if existing_url:
         existing = submitted if existing_url == submitted.url else check_youtube({'youtube_theme_url': existing_url})
         themes.append(('Existing', existing))
@@ -2063,14 +2134,15 @@ def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = N
     rows = ['| Theme | Video | Available regions | Duration |', '| --- | --- | --- | --- |']
     for label, review in themes:
         link = f'[YouTube]({review.url})' if review.url else 'Unavailable'
-        rows.append(f'| {label} | {link} | {review.available_regions} | {review.duration} |')
+        rows.append(f'| {label} | {link} | {review.availability.description} | {review.duration} |')
 
-    with open('comment.md', 'a') as comment_file:
+    with open(ISSUE_UPDATE_FILES['comment'], 'a') as comment_file:
         comment_file.write('\n' + '\n'.join(rows) + '\n')
+    return existing
 
 
 def process_submission() -> dict:
-    with open(file='submission.json') as file:
+    with open(file=ISSUE_UPDATE_FILES['submission']) as file:
         data = json.load(file)
 
     required_keys = ['database_url', 'youtube_theme_url']

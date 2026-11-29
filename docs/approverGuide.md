@@ -53,7 +53,8 @@ The following guide is meant for authorized Themerr approvers to use when approv
       if the theme is better than the present one and meets our criteria for theme submissions.
 
 > [!NOTE]
-> If there is no reason given, the issue can be closed.
+> An issue without a replacement reason can stay open if the submitted video passes validation and improves YouTube
+> availability. The bot explains this in the review comment. Check the replacement before approving it.
 
 5. Understand the contents of the comment from LizardByte-Bot
 

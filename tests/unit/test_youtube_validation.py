@@ -35,7 +35,8 @@ from src.updater import (
     ),
 ])
 def test_describe_youtube_availability(status, content_details, expected):
-    assert _describe_youtube_availability({'status': status, 'contentDetails': content_details}) == expected
+    availability = _describe_youtube_availability({'status': status, 'contentDetails': content_details})
+    assert availability.description == expected
 
 
 @pytest.mark.parametrize('duration,expected', [
