@@ -908,7 +908,7 @@ def test_write_anime_marker(tmp_path, monkeypatch):
         },
     )
 
-    assert not (tmp_path / updater.ANIME_MARKER_FILENAME).exists()
+    assert not (tmp_path / 'anime').exists()
 
     updater._write_anime_marker(
         item_type='movie',
@@ -918,7 +918,7 @@ def test_write_anime_marker(tmp_path, monkeypatch):
         },
     )
 
-    assert (tmp_path / updater.ANIME_MARKER_FILENAME).read_text(encoding='utf-8') == 'true\n'
+    assert (tmp_path / 'anime').read_text(encoding='utf-8') == 'true\n'
 
 
 def test_process_issue_update_invalid_youtube(issue_update_args, submission_invalid_youtube, mock_igdb_api):
