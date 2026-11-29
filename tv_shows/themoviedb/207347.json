@@ -220,9 +220,9 @@
         "runtime": 24,
         "season_number": 1,
         "show_id": 207347,
-        "still_path": "/AgaxKG750hsNdwgxAzCAOkU24c3.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/nsTJapIUtxkt9ES0AHplluW4YFi.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
     },
     "number_of_episodes": 37,
     "number_of_seasons": 1,
@@ -293,7 +293,7 @@
             "overview": "",
             "poster_path": "/hBwmRpHriNX8wOOTwg8HZg9cRwf.jpg",
             "season_number": 1,
-            "vote_average": 7.2
+            "vote_average": 7.3
         }
     ],
     "softcore": false,
