@@ -13,6 +13,7 @@ const {
 
 const approvalQueue = require('../src/github-scripts/approval-queue.js')
 const closeDuplicateIssues = require('../src/github-scripts/close-duplicate-issues.js')
+const closeExpiredIssueLabels = require('../src/github-scripts/close-expired-issue-labels.js')
 const commentCommand = require('../src/github-scripts/comment-command.js')
 const githubIssue = require('../src/github-scripts/github-issue.js')
 const labelNextIssue = require('../src/github-scripts/label-next-issue.js')
@@ -1517,6 +1518,132 @@ describe('close duplicate issues script', () => {
     expect(github.rest.issues.update.mock.calls.map(call => call[0].issue_number)).toEqual([5, 6, 10])
     expect(github.rest.issues.createComment).toHaveBeenCalledTimes(3)
     expect(github.rest.issues.addLabels).toHaveBeenCalledTimes(3)
+  })
+})
+
+describe('close expired issue labels script', () => {
+  const now = '2026-11-29T12:00:00Z'
+  const cutoff = '2026-11-22T12:00:00Z'
+  const recent = '2026-11-22T12:00:01Z'
+  const old = '2026-11-21T12:00:00Z'
+  let github
+  let botGithub
+  let issues
+  let botIssues
+
+  beforeEach(() => {
+    jest.useFakeTimers({now: new Date(now)})
+    issues = {
+      listForRepo: jest.fn(),
+      listEvents: jest.fn(),
+      listComments: jest.fn().mockResolvedValue([]),
+      get: jest.fn()
+    }
+    botIssues = {
+      createComment: jest.fn(),
+      update: jest.fn()
+    }
+    github = {paginate: jest.fn((method, params) => method(params)), rest: {issues}}
+    botGithub = {rest: {issues: botIssues}}
+  })
+
+  afterEach(() => {
+    jest.useRealTimers()
+  })
+
+  test('uses the bot client to comment and close once when either label reaches seven days', async () => {
+    issues.listForRepo
+      .mockResolvedValueOnce([{number: 7}, {number: 8, pull_request: {}}])
+      .mockResolvedValueOnce([{number: 7}])
+    issues.listEvents.mockResolvedValue([
+      {id: 2, event: 'labeled', label: {name: 'question'}, created_at: recent},
+      {id: 1, event: 'labeled', label: {name: 'exception'}, created_at: cutoff},
+      {id: 3, event: 'renamed', created_at: now}
+    ])
+    issues.get.mockResolvedValue({
+      data: {state: 'open', labels: labels('question', 'exception').data, comments: 5, updated_at: now}
+    })
+
+    const params = {owner: 'Themerr', repo: 'ThemerrDB', ...apiVersionHeaders}
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context: {repo: context.repo}})).resolves.toBe(1)
+    expect(issues.listForRepo.mock.calls).toEqual([
+      [{...params, state: 'open', labels: 'question', per_page: 100}],
+      [{...params, state: 'open', labels: 'exception', per_page: 100}]
+    ])
+    expect(issues.listEvents.mock.calls).toEqual([[{...params, issue_number: 7, per_page: 100}]])
+    expect(issues.listComments.mock.calls).toEqual([[{...params, issue_number: 7, since: cutoff, per_page: 100}]])
+    expect(botIssues.createComment.mock.calls).toEqual([[{
+      ...params,
+      issue_number: 7,
+      body: 'Closing this issue because the `exception` has not been addressed for at least seven days.'
+    }]])
+    expect(botIssues.update.mock.calls).toEqual([[{
+      ...params,
+      issue_number: 7,
+      state: 'closed',
+      state_reason: 'not_planned'
+    }]])
+    expect(botIssues.createComment.mock.invocationCallOrder[0]).toBeLessThan(
+      botIssues.update.mock.invocationCallOrder[0]
+    )
+  })
+
+  test('starts a fresh seven-day period when a label is reapplied', async () => {
+    issues.listForRepo.mockResolvedValueOnce([{number: 7}]).mockResolvedValueOnce([])
+    issues.listEvents.mockResolvedValue([
+      {id: 1, event: 'labeled', label: {name: 'question'}, created_at: old},
+      {id: 3, event: 'labeled', label: {name: 'question'}, created_at: recent},
+      {id: 2, event: 'unlabeled', label: {name: 'question'}, created_at: recent}
+    ])
+
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context})).resolves.toBe(0)
+    expect(issues.get).not.toHaveBeenCalled()
+
+    jest.setSystemTime(new Date('2026-11-29T12:00:01Z'))
+    issues.listForRepo.mockResolvedValueOnce([{number: 7}]).mockResolvedValueOnce([])
+    issues.get.mockResolvedValue({data: {state: 'open', labels: labels('question').data}})
+
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context})).resolves.toBe(1)
+    expect(botIssues.update).toHaveBeenCalledTimes(1)
+  })
+
+  test('skips removed labels and issues closed or relabeled during the scan', async () => {
+    issues.listForRepo.mockResolvedValueOnce([{number: 7}, {number: 8}, {number: 9}]).mockResolvedValueOnce([])
+    const questionAdded = {id: 1, event: 'labeled', label: {name: 'question'}, created_at: old}
+    issues.listEvents
+      .mockResolvedValueOnce([questionAdded, {id: 2, event: 'unlabeled', label: {name: 'question'}, created_at: now}])
+      .mockResolvedValue([questionAdded])
+    issues.get
+      .mockResolvedValueOnce({data: {state: 'closed', labels: labels('question').data}})
+      .mockResolvedValueOnce({data: {state: 'open', labels: labels('exception').data}})
+
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context})).resolves.toBe(0)
+    expect(issues.get.mock.calls.map(([params]) => params.issue_number)).toEqual([8, 9])
+    expect(botIssues.createComment).not.toHaveBeenCalled()
+    expect(botIssues.update).not.toHaveBeenCalled()
+  })
+
+  test('retries a failed close without repeating the bot comment for the current label assignment', async () => {
+    const body = 'Closing this issue because the `question` has not been addressed for at least seven days.'
+    const user = {login: 'LizardByte-bot'}
+    const previousComments = [
+      {user: null, body, created_at: now},
+      {user, body: 'Other bot comment', created_at: now},
+      {user, body, created_at: old}
+    ]
+    issues.listForRepo.mockImplementation(({labels}) => labels === 'question' ? [{number: 7}] : [])
+    issues.listEvents.mockResolvedValue([{id: 1, event: 'labeled', label: {name: 'question'}, created_at: cutoff}])
+    issues.get.mockResolvedValue({data: {state: 'open', labels: labels('question').data}})
+    issues.listComments.mockResolvedValueOnce(previousComments).mockResolvedValueOnce([
+      ...previousComments,
+      {user, body, created_at: now}
+    ])
+    botIssues.update.mockRejectedValueOnce(new Error('Close failed'))
+
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context})).rejects.toThrow('Close failed')
+    await expect(closeExpiredIssueLabels.run({github, botGithub, context})).resolves.toBe(1)
+    expect(botIssues.createComment).toHaveBeenCalledTimes(1)
+    expect(botIssues.update).toHaveBeenCalledTimes(2)
   })
 })
 

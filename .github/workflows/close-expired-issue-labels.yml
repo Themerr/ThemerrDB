@@ -1,0 +1,40 @@
+---
+name: Close Issues With Expired Labels
+permissions: {}
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}
+
+jobs:
+  close_issues:
+    name: Close issues labeled for at least seven days
+    permissions:
+      contents: read
+      issues: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Close issues with expired labels
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
+        env:
+          GH_BOT_TOKEN: ${{ secrets.GH_BOT_TOKEN }}
+        with:
+          github-token: ${{ github.token }}
+          script: |
+            const botToken = process.env.GH_BOT_TOKEN
+            if (!botToken) {
+              throw new Error('GH_BOT_TOKEN is required to comment on and close issues.')
+            }
+
+            const {run} = require('./src/github-scripts/close-expired-issue-labels.js')
+            const closed = await run({github, botGithub: getOctokit(botToken), context})
+            core.notice(`Closed ${closed} issue(s) with expired labels.`)
