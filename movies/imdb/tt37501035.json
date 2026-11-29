@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/v7kqufGRDotShPCw53SM7m8t6oc.jpg",
+    "belongs_to_collection": null,
+    "budget": 2646327,
+    "genres": [
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.sunpictures.in/movies/dc/",
+    "id": 1479832,
+    "imdb_id": "tt37501035",
+    "origin_country": [
+        "IN"
+    ],
+    "original_language": "ta",
+    "original_title": "\u0b9f\u0bbf\u0b9a\u0bbf",
+    "overview": "From avenging his mother\u2019s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
+    "popularity": 5.1179,
+    "poster_path": "/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+    "production_companies": [
+        {
+            "id": 7135,
+            "logo_path": "/8KsxNPnM0y9Dk3fOcHqKUDw2XUs.png",
+            "name": "Sun Pictures",
+            "origin_country": "IN"
+        },
+        {
+            "id": 264280,
+            "logo_path": null,
+            "name": "G Squad (IN)",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IN",
+            "name": "India"
+        }
+    ],
+    "release_date": "2026-08-06",
+    "revenue": 10585310,
+    "runtime": 142,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Tamil",
+            "iso_639_1": "ta",
+            "name": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd"
+        },
+        {
+            "english_name": "Hindi",
+            "iso_639_1": "hi",
+            "name": "\u0939\u093f\u0902\u0926\u0940"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "DC",
+    "video": false,
+    "vote_average": 7.657,
+    "vote_count": 35,
+    "youtube_theme_added": 1795919065,
+    "youtube_theme_added_by": "349252211",
+    "youtube_theme_edited": 1795919065,
+    "youtube_theme_edited_by": "349252211",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NAkQVL61BRI"
+}
