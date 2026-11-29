@@ -26,8 +26,9 @@ async function run({github, botGithub, context}) {
   })))
   const issueNumbers = new Set(issueLists.flat().filter(issue => !issue.pull_request).map(issue => issue.number))
 
-  let closed = 0
-  for (const issueNumber of issueNumbers) {
+  // Process one issue at a time to avoid GitHub's secondary rate limits.
+  return [...issueNumbers].reduce(async (previousClosures, issueNumber) => {
+    const closed = await previousClosures
     const params = issueParams(context, issueNumber)
     const events = await github.paginate(github.rest.issues.listEvents, {...params, per_page: 100})
     const labelEvents = events
@@ -39,14 +40,14 @@ async function run({github, botGithub, context}) {
       .filter(event => event?.event === 'labeled' && Date.parse(event.created_at) <= cutoff)
 
     if (expiredLabels.length === 0) {
-      continue
+      return closed
     }
 
     // Confirm that an expired label is still present before writing.
     const {data: issue} = await github.rest.issues.get(params)
     const expiredLabel = expiredLabels.find(event => issue.labels.some(label => label.name === event.label.name))
     if (issue.state !== 'open' || !expiredLabel) {
-      continue
+      return closed
     }
 
     const body = `Closing this issue because the \`${expiredLabel.label.name}\` ` +
@@ -65,10 +66,8 @@ async function run({github, botGithub, context}) {
     }
 
     await botGithub.rest.issues.update({...params, state: 'closed', state_reason: 'not_planned'})
-    closed++
-  }
-
-  return closed
+    return closed + 1
+  }, Promise.resolve(0))
 }
 
 module.exports = {run}
