@@ -1,0 +1,111 @@
+{
+    "adult": false,
+    "backdrop_path": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+    "belongs_to_collection": null,
+    "budget": 75000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "https://residentevil.movie",
+    "id": 1423191,
+    "imdb_id": "tt35538033",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Resident Evil",
+    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+    "popularity": 173.3508,
+    "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "production_companies": [
+        {
+            "id": 47,
+            "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+            "name": "Constantin Film",
+            "origin_country": "DE"
+        },
+        {
+            "id": 240675,
+            "logo_path": "/qBN0r3EbLfDwANllIHmQtSRTBaP.png",
+            "name": "Subconscious",
+            "origin_country": "US"
+        },
+        {
+            "id": 829,
+            "logo_path": "/iJo9zP5QCKyBsmKSOcvXd6UDNih.png",
+            "name": "Vertigo Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 342,
+            "logo_path": "/kZ99mxyNvNgyAFjm7rcl9vfYmU8.png",
+            "name": "Davis Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 125281,
+            "logo_path": "/3hV8pyxzAJgEjiSYVv1WZ0ZYayp.png",
+            "name": "PlayStation Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 559,
+            "logo_path": "/eC0bWHVjnjUducyA6YFoEFqnPMC.png",
+            "name": "TriStar Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2026-09-16",
+    "revenue": 420262875,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A new era of evil.",
+    "title": "Resident Evil",
+    "video": false,
+    "vote_average": 7.519,
+    "vote_count": 2665,
+    "youtube_theme_added": 1795989416,
+    "youtube_theme_added_by": "63773570",
+    "youtube_theme_edited": 1795989416,
+    "youtube_theme_edited_by": "63773570",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=WcY-hXEb83w"
+}
