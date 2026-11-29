@@ -1722,31 +1722,26 @@ def process_item_id(item_type: str,
             name='igdb',
             end_program=True,
         )
-    else:
-        try:
-            args.issue_update
-        except NameError:
-            pass
-        else:
-            if args.issue_update:
-                _apply_issue_update(
-                    item_type=item_type,
-                    json_data=json_data,
-                    og_data=og_data,
-                    youtube_url=youtube_url,
-                    issue_submission=issue_submission,
-                )
 
-        # update the existing dictionary with new values from json_data
-        og_data.update(json_data)
-        if youtube_url:
-            og_data['youtube_theme_url'] = youtube_url
+    try:
+        issue_update = args.issue_update
+    except NameError:
+        issue_update = False
+    if issue_update:
+        _apply_issue_update(
+            item_type=item_type,
+            json_data=json_data,
+            og_data=og_data,
+            youtube_url=youtube_url,
+            issue_submission=issue_submission,
+        )
 
-        # clean old data
-        clean_old_data(data=og_data, item_type=item_type)
+    og_data.update(json_data)
+    if youtube_url:
+        og_data['youtube_theme_url'] = youtube_url
 
-        _write_item_files(database_path=database_path, item_type=item_type, og_data=og_data)
-
+    clean_old_data(data=og_data, item_type=item_type)
+    _write_item_files(database_path=database_path, item_type=item_type, og_data=og_data)
     return og_data
 
 
