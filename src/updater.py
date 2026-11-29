@@ -1681,16 +1681,37 @@ def _write_item_files(database_path: str, item_type: str, og_data: dict) -> None
             json.dump(obj=og_data, indent=4, fp=dest_f, sort_keys=True)
 
 
+@dataclass(frozen=True)
+class YouTubeReview:
+    url: str | None
+    available_regions: str
+    found: bool
+    errors: tuple[str, ...] = ()
+
+
 def process_item_id(item_type: str,
                     item_id: int | str,
                     youtube_url: Optional[str] = None,
-                    issue_submission: Optional[dict] = None) -> dict:
-    database_path, item_id, json_data = _load_item_data(item_type=item_type, item_id=item_id)
-    if not json_data:
-        return {}
+                    issue_submission: Optional[dict] = None,
+                    *,
+                    youtube_review: Optional[YouTubeReview] = None) -> dict:
+    review_only = youtube_review is not None and not youtube_review.found
+    if review_only and not item_type.startswith('game'):
+        # TMDB issue URLs already contain the database ID.
+        database_path, json_data = databases[item_type]['path'], {}
+    else:
+        database_path, item_id, json_data = _load_item_data(item_type=item_type, item_id=item_id)
 
     item_file = os.path.join(database_path, f"{item_id}.json")
-    og_data = _load_existing_item_data(item_file=item_file)
+    og_data = _load_existing_item_data(item_file=item_file) if json_data or review_only else {}
+    if youtube_review is not None:
+        _write_youtube_review(submitted=youtube_review, existing_url=og_data.get('youtube_theme_url'))
+        if review_only:
+            return {}
+        youtube_url = youtube_review.url
+
+    if not json_data:
+        return {}
     print(f'processing {item_type}: id {item_id}')
 
     try:
@@ -1779,9 +1800,6 @@ def _load_issue_submission_values(database_url: Optional[str],
     if not youtube_url:
         youtube_url = issue_submission['youtube_theme_url']
 
-    if youtube_url:
-        youtube_url = check_youtube(data={'youtube_theme_url': youtube_url})
-
     return database_url, youtube_url, issue_submission
 
 
@@ -1806,25 +1824,26 @@ def process_issue_update(database_url: Optional[str] = None, youtube_url: Option
         youtube_url=youtube_url,
     )
 
-    if not youtube_url:
+    youtube_review = check_youtube(data={'youtube_theme_url': youtube_url})
+    for error in youtube_review.errors:
+        exception_writer(error=Exception(error), name='youtube')
+    if not youtube_review.found:
         exception_writer(
             error=Exception('Error processing YouTube url'),
             name='youtube',
         )
-        # if invalid YouTube URL, do not proceed with DB processing
-        return False
 
     item_type, item_id, exceptions = _match_database_url(database_url=database_url)
     if item_type:
         data = process_item_id(
             item_type=item_type,
             item_id=item_id,
-            youtube_url=youtube_url,
             issue_submission=issue_submission,
+            youtube_review=youtube_review,
         )
         return item_type if data else False
 
-    # if we get here, we didn't find a match
+    _write_youtube_review(submitted=youtube_review)
     for exception in exceptions:
         exception_writer(
             error=exception[1],
@@ -1855,19 +1874,11 @@ def is_age_restricted(content_details: dict) -> bool:
 
 def is_available_in_us(content_details: dict) -> bool:
     """Check if video is available in the USA."""
-    rr = (content_details or {}).get('regionRestriction', {})
-    if not rr:
-        return True  # no restrictions means worldwide
-    allowed = rr.get('allowed')
-    blocked = rr.get('blocked')
+    restrictions = (content_details or {}).get('regionRestriction') or {}
+    allowed = restrictions.get('allowed')
     if allowed is not None:
-        # Allowed acts as a whitelist
         return 'US' in allowed
-    if blocked is not None:
-        # Blocklist indicates exceptions
-        return 'US' not in blocked
-    # Unknown structure; default to available
-    return True
+    return 'US' not in (restrictions.get('blocked') or [])
 
 
 def is_public_or_unlisted(status: dict) -> bool:
@@ -1930,96 +1941,104 @@ def validate_youtube_requirements(
     return errors
 
 
-def check_youtube(data: dict) -> Optional[str]:
-    url = data['youtube_theme_url'].strip()
+def _describe_youtube_availability(item: dict) -> str:
+    """Describe where YouTube reports the video is viewable."""
+    status = item.get('status') or {}
+    if status.get('privacyStatus') == 'private':
+        return ':x: None (private video)'
+    if not is_public_or_unlisted(status):
+        return ':grey_question: Unknown (video visibility unavailable)'
 
-    # Strip playlist parameters if present
-    # https://www.youtube.com/watch?v=<video_id>&list=<list_id>&index=<1-based-index>
-    for symbol in ['&', '?']:
-        if f'{symbol}list=' in url:
-            url = url.split(f'{symbol}list=')[0]
-            break
+    content_details = item.get('contentDetails') or {}
+    restrictions = content_details.get('regionRestriction') or {}
+    allowed = restrictions.get('allowed')
+    blocked = restrictions.get('blocked')
+    if allowed is not None:
+        if not allowed:
+            return ':x: None (blocked worldwide)'
+        icon = ':orange_circle:'
+        regions = f"Only in {', '.join(sorted(allowed))}"
+    elif blocked:
+        icon = ':yellow_circle:'
+        regions = f"Worldwide except {', '.join(sorted(blocked))}"
+    else:
+        icon = ':green_circle:'
+        regions = 'Worldwide'
 
-    # Extract video ID using regex pattern that matches all common YouTube URL formats
-    # Matches: youtube.com/watch?v=ID, youtu.be/ID, youtube.com/embed/ID, youtube.com/v/ID
-    video_id_match = re.search(
-        r'(?:youtube\.com/(?:watch\?v=|embed/|v/)|youtu\.be/)([a-zA-Z0-9_-]{11})',
-        url
-    )
+    if not is_available_in_us(content_details):
+        icon = ':x:'
+        regions = f'{regions} (US unavailable)'
+    if is_age_restricted(content_details):
+        regions = f'{regions} (age-restricted)'
+    return f'{icon} {regions}'
 
-    if not video_id_match:
-        exception_writer(
-            error=Exception(f"Error processing YouTube url: Could not extract video ID from URL: {url}"),
-            name='youtube',
-        )
-        return None
 
-    video_id = video_id_match.group(1)
-
-    # Get YouTube API key from environment
+def _lookup_youtube_video(video_id: str) -> dict | None:
+    """Read the video details shared by availability reporting and submission validation."""
     youtube_api_key = os.environ.get('YOUTUBE_API_KEY')
     if not youtube_api_key:
-        exception_writer(
-            error=Exception("YOUTUBE_API_KEY environment variable is not set"),
-            name='youtube',
-        )
-        return None
+        raise ValueError('YOUTUBE_API_KEY environment variable is not set')
 
+    youtube = build('youtube', 'v3', developerKey=youtube_api_key)
+    response = youtube.videos().list(part='snippet,contentDetails,status', id=video_id).execute()
+    items = response.get('items') or []
+    if len(items) > 1:
+        raise ValueError("Error processing YouTube url: multiple videos found, but URL doesn't indicate a playlist")
+    return next(iter(items), None)
+
+
+def check_youtube(data: dict) -> YouTubeReview:
+    """Look up a theme video and collect its availability and validation results."""
+    raw_url = (data['youtube_theme_url'] or '').strip()
+
+    # Strip playlist parameters before extracting the video ID.
+    url = re.split(r'[?&]list=', raw_url, maxsplit=1)[0]
+    video_id_match = re.search(
+        r'(?:youtube\.com/(?:watch\?v=|embed/|v/)|youtu\.be/)([a-zA-Z0-9_-]{11})',
+        url,
+    )
+    if not video_id_match:
+        error = f'Error processing YouTube url: Could not extract video ID from URL: {url}'
+        return YouTubeReview(None, ':grey_question: Unknown (invalid YouTube link)', found=False, errors=(error,))
+
+    video_id = video_id_match.group(1)
+    canonical_url = f'https://www.youtube.com/watch?v={video_id}'
     try:
-        # Build the YouTube API service
-        youtube = build('youtube', 'v3', developerKey=youtube_api_key)
+        item = _lookup_youtube_video(video_id)
+        if item is None:
+            error = f'Error processing YouTube url: Video not found or unavailable: {video_id}'
+            return YouTubeReview(canonical_url, ':x: None (video unavailable)', found=False, errors=(error,))
+        errors = tuple(f'YouTube validation failed: {error}' for error in validate_youtube_requirements(item=item))
+        return YouTubeReview(canonical_url, _describe_youtube_availability(item), found=True, errors=errors)
+    except HttpError as error:
+        lookup_error = f'YouTube API error: {error.reason}'
+        if error.status_code == 404:
+            return YouTubeReview(canonical_url, ':x: None (video unavailable)', found=False, errors=(lookup_error,))
+    except Exception as error:
+        lookup_error = str(error)
 
-        # Request video details
-        request = youtube.videos().list(
-            part='snippet,contentDetails,status',
-            id=video_id
-        )
-        response = request.execute()
+    return YouTubeReview(
+        canonical_url,
+        ':grey_question: Unknown (YouTube lookup failed)',
+        found=False,
+        errors=(lookup_error,),
+    )
 
-        if not response.get('items'):
-            exception_writer(
-                error=Exception(f"Error processing YouTube url: Video not found or unavailable: {video_id}"),
-                name='youtube',
-            )
-            return None
 
-        # Check if we got multiple items (shouldn't happen with a single video ID)
-        if len(response['items']) > 1:
-            exception_writer(
-                error=Exception(
-                    "Error processing YouTube url: multiple videos found, but URL doesn't indicate a playlist"),
-                name='youtube',
-            )
-            return None
+def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = None) -> None:
+    """Write availability side by side for new and existing theme videos."""
+    themes = [('Submitted', submitted)]
+    if existing_url:
+        existing = submitted if existing_url == submitted.url else check_youtube({'youtube_theme_url': existing_url})
+        themes.append(('Existing', existing))
 
-        # Enforce ThemerrDB validation requirements
-        item = response['items'][0]
-        validation_errors = validate_youtube_requirements(item=item)
-        if validation_errors:
-            # Write all validation errors
-            for error_msg in validation_errors:
-                exception_writer(
-                    error=Exception(f"YouTube validation failed: {error_msg}"),
-                    name='youtube',
-                )
+    rows = ['| Theme | Video | Available regions |', '| --- | --- | --- |']
+    for label, review in themes:
+        link = f'[YouTube]({review.url})' if review.url else 'Unavailable'
+        rows.append(f'| {label} | {link} | {review.available_regions} |')
 
-        # Construct the canonical YouTube URL
-        webpage_url = f'https://www.youtube.com/watch?v={video_id}'
-
-        return webpage_url
-
-    except HttpError as e:
-        exception_writer(
-            error=Exception(f"YouTube API error: {e.reason}"),
-            name='youtube'
-        )
-        return None
-    except Exception as e:
-        exception_writer(
-            error=e,
-            name='youtube',
-        )
-        return None
+    with open('comment.md', 'a') as comment_file:
+        comment_file.write('\n' + '\n'.join(rows) + '\n')
 
 
 def process_submission() -> dict:

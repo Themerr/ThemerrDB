@@ -8,6 +8,7 @@ import pytest
 
 # local imports
 from src.updater import (
+    _describe_youtube_availability,
     parse_youtube_duration_seconds,
     is_age_restricted,
     is_available_in_us,
@@ -15,6 +16,25 @@ from src.updater import (
     is_valid_duration,
     validate_youtube_requirements,
 )
+
+
+@pytest.mark.parametrize('status,content_details,expected', [
+    ({}, {}, ':grey_question: Unknown (video visibility unavailable)'),
+    ({'privacyStatus': 'public'}, {'regionRestriction': {'allowed': []}}, ':x: None (blocked worldwide)'),
+    ({'privacyStatus': 'public'}, {'regionRestriction': {'blocked': []}}, ':green_circle: Worldwide'),
+    (
+        {'privacyStatus': 'public'},
+        {'regionRestriction': {'blocked': ['FR', 'DE']}},
+        ':yellow_circle: Worldwide except DE, FR',
+    ),
+    (
+        {'privacyStatus': 'public'},
+        {'regionRestriction': {'allowed': ['US']}, 'contentRating': {'ytRating': 'ytAgeRestricted'}},
+        ':orange_circle: Only in US (age-restricted)',
+    ),
+])
+def test_describe_youtube_availability(status, content_details, expected):
+    assert _describe_youtube_availability({'status': status, 'contentDetails': content_details}) == expected
 
 
 class TestParseYouTubeDurationSeconds:

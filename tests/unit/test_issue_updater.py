@@ -555,33 +555,29 @@ def test_write_item_files_rejects_unsafe_imdb_id(tmp_path, monkeypatch, unsafe_i
 
 
 def test_load_issue_submission_values_uses_supplied_values(monkeypatch):
-    """Test fully supplied issue-update values bypass submission loading but still validate YouTube."""
+    """Test fully supplied issue-update values bypass submission loading."""
     monkeypatch.setattr(
         updater,
         'process_submission',
         lambda: pytest.fail('submission file should not be read'),
     )
-    monkeypatch.setattr(updater, 'check_youtube', lambda data: f"canonical-{data['youtube_theme_url']}")
-
     assert updater._load_issue_submission_values(database_url='database-url', youtube_url='youtube-url') == (
         'database-url',
-        'canonical-youtube-url',
+        'youtube-url',
         {},
     )
 
 
 def test_load_issue_submission_values_reads_missing_values(monkeypatch):
-    """Test missing issue-update values are loaded and canonicalized from submission data."""
+    """Test missing issue-update values are loaded from submission data."""
     submission = {
         'database_url': '  https://www.igdb.com/games/goldeneye-007  ',
         'youtube_theme_url': 'raw-youtube-url',
     }
     monkeypatch.setattr(updater, 'process_submission', lambda: submission)
-    monkeypatch.setattr(updater, 'check_youtube', lambda data: f"canonical-{data['youtube_theme_url']}")
-
     assert updater._load_issue_submission_values(database_url=None, youtube_url=None) == (
         'https://www.igdb.com/games/goldeneye-007',
-        'canonical-raw-youtube-url',
+        'raw-youtube-url',
         submission,
     )
 
@@ -639,6 +635,8 @@ def test_process_issue_update(
     assert json.loads((tmp_path / 'issue-labels.json').read_text(encoding='utf-8')) == expected_labels
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
     assert f'| youtube_theme_url | {youtube_url} |' in comment
+    assert f'| Submitted | [YouTube]({youtube_url}) | :green_circle: Worldwide |' in comment
+    assert '| Existing |' not in comment
 
     generated_theme_urls = []
     for item_file in (tmp_path / 'database').rglob('*.json'):
@@ -650,6 +648,102 @@ def test_process_issue_update(
 
     assert generated_theme_urls
     assert set(generated_theme_urls) == {youtube_url}
+
+
+@pytest.mark.parametrize('restrictions,expected_regions', [
+    ({'blocked': ['US']}, ':x: Worldwide except US (US unavailable)'),
+    ({'allowed': ['GB']}, ':x: Only in GB (US unavailable)'),
+    ({'allowed': []}, ':x: None (blocked worldwide)'),
+])
+def test_process_issue_update_flags_us_region_failure(
+        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url, restrictions, expected_regions):
+    """A submitted video unavailable in the US shows a red cross and an approval-blocking exception."""
+    monkeypatch.chdir(tmp_path)
+    submitted_video = {
+        'contentDetails': {'duration': 'PT30S', 'regionRestriction': restrictions},
+        'status': {'privacyStatus': 'public'},
+    }
+
+    with patch.object(updater, '_lookup_youtube_video', return_value=submitted_video):
+        updater.process_issue_update(database_url='https://www.themoviedb.org/movie/710', youtube_url=youtube_url)
+
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    assert f'| Submitted | [YouTube]({youtube_url}) | {expected_regions} |' in comment
+    assert 'Video is not available in the USA.' in (tmp_path / 'exceptions.md').read_text(encoding='utf-8')
+
+
+@pytest.mark.parametrize('existing_video,expected_regions', [
+    (None, ':x: None (video unavailable)'),
+    (RuntimeError('YouTube API unavailable'), ':grey_question: Unknown (YouTube lookup failed)'),
+    ({
+        'contentDetails': {'duration': 'PT10S', 'regionRestriction': {'blocked': ['US', 'DE']}},
+        'status': {'privacyStatus': 'unlisted'},
+    }, ':x: Worldwide except DE, US (US unavailable)'),
+])
+def test_process_replacement_compares_youtube_availability(
+        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url, existing_video, expected_regions):
+    """Previous video restrictions and lookup failures are shown without blocking the replacement."""
+    monkeypatch.chdir(tmp_path)
+    previous_id = 'oldvideoid0'
+    previous_url = f'https://www.youtube.com/watch?v={previous_id}'
+    item_dir = tmp_path / updater.databases['movie']['path']
+    item_dir.mkdir(parents=True)
+    item_file = item_dir / '710.json'
+    item_file.write_text(json.dumps({
+        'id': 710,
+        'youtube_theme_added_by': 'existing-user',
+        'youtube_theme_url': previous_url,
+    }), encoding='utf-8')
+    (tmp_path / 'submission.json').write_text(json.dumps({
+        'database_url': 'https://www.themoviedb.org/movie/710',
+        'youtube_theme_url': youtube_url,
+        'replacement_reason': 'The current video is unavailable.',
+    }), encoding='utf-8')
+    submitted_video = {
+        'contentDetails': {'duration': 'PT30S', 'regionRestriction': {'allowed': ['US', 'GB']}},
+        'status': {'privacyStatus': 'public'},
+    }
+
+    with patch.object(updater, '_lookup_youtube_video', side_effect=[submitted_video, existing_video]) as lookup:
+        assert updater.process_issue_update() == 'movie'
+
+    assert [call.args[0] for call in lookup.call_args_list] == [youtube_url.split('=')[1], previous_id]
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    assert f'| Submitted | [YouTube]({youtube_url}) | :orange_circle: Only in GB, US |' in comment
+    assert f'| Existing | [YouTube]({previous_url}) | {expected_regions} |' in comment
+    assert (tmp_path / 'duplicate.md').exists()
+    assert not (tmp_path / 'auto_close.md').exists()
+    assert not (tmp_path / 'exceptions.md').exists()
+    assert json.loads(item_file.read_text(encoding='utf-8'))['youtube_theme_url'] == youtube_url
+
+
+def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
+        tmp_path, monkeypatch, issue_update_args, youtube_url):
+    """A failed submitted lookup still reports the stored theme and preserves the database entry."""
+    monkeypatch.chdir(tmp_path)
+    previous_url = 'https://www.youtube.com/watch?v=oldvideoid0'
+    item_dir = tmp_path / updater.databases['movie']['path']
+    item_dir.mkdir(parents=True)
+    item_file = item_dir / '710.json'
+    existing_item = {'id': 710, 'youtube_theme_url': previous_url}
+    item_file.write_text(json.dumps(existing_item), encoding='utf-8')
+    existing_video = {
+        'contentDetails': {'duration': 'PT30S'},
+        'status': {'privacyStatus': 'public'},
+    }
+
+    with patch.object(updater, '_lookup_youtube_video', side_effect=[None, existing_video]):
+        assert updater.process_issue_update(
+            database_url='https://www.themoviedb.org/movie/710',
+            youtube_url=youtube_url,
+        ) is False
+
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    assert f'| Submitted | [YouTube]({youtube_url}) | :x: None (video unavailable) |' in comment
+    assert f'| Existing | [YouTube]({previous_url}) | :green_circle: Worldwide |' in comment
+    assert 'Video not found or unavailable' in (tmp_path / 'exceptions.md').read_text(encoding='utf-8')
+    assert json.loads(item_file.read_text(encoding='utf-8')) == existing_item
+    assert not (item_dir.parent / 'contributors.json').exists()
 
 
 @pytest.mark.parametrize('item_type, metadata', [
@@ -764,7 +858,7 @@ def test_write_anime_marker(tmp_path, monkeypatch):
     assert (tmp_path / updater.ANIME_MARKER_FILENAME).read_text(encoding='utf-8') == 'true\n'
 
 
-def test_process_issue_update_invalid_youtube(issue_update_args, submission_invalid_youtube):
+def test_process_issue_update_invalid_youtube(issue_update_args, submission_invalid_youtube, mock_igdb_api):
     """Tests if the provided YouTube url is invalid and raises an exception."""
     data = updater.process_issue_update()
     assert not data
@@ -776,14 +870,9 @@ def test_process_issue_update_invalid_youtube(issue_update_args, submission_inva
     '&list=PLE0hg-LdSfycrpTtMImPSqFLle4yYNzWD',
 ])
 def test_check_youtube(youtube_url, url_suffix, mock_youtube_api):
-    """Tests if the provided YouTube url is valid and returns a valid url."""
-    yt_url = updater.check_youtube(data={'youtube_theme_url': f'{youtube_url}{url_suffix}'})
-
-    host = urlparse(yt_url).hostname
-    scheme = urlparse(yt_url).scheme
-
-    assert host == 'www.youtube.com'
-    assert scheme == 'https'
+    """Test that the review reports the canonical URL and availability."""
+    review = updater.check_youtube(data={'youtube_theme_url': f'{youtube_url}{url_suffix}'})
+    assert review == updater.YouTubeReview(youtube_url, ':green_circle: Worldwide', found=True)
 
 
 @pytest.mark.parametrize('item_type, item_id', [
@@ -1516,7 +1605,8 @@ def test_process_issue_update_writes_author_badges_first(tmp_path, monkeypatch, 
     assert 'Exception Occurred' in comment
 
 
-def test_process_issue_update_reports_invalid_supplied_youtube_url(tmp_path, monkeypatch):
+def test_process_issue_update_reports_invalid_supplied_youtube_url(
+        tmp_path, monkeypatch, issue_update_args, mock_igdb_api):
     """Test supplied invalid YouTube URLs are written to the issue comment."""
     monkeypatch.chdir(tmp_path)
 
@@ -1528,6 +1618,8 @@ def test_process_issue_update_reports_invalid_supplied_youtube_url(tmp_path, mon
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
     assert result is False
     assert 'Could not extract video ID from URL' in comment
+    assert '| Submitted | Unavailable | :grey_question: Unknown (invalid YouTube link) |' in comment
+    assert not (tmp_path / 'database').exists()
 
 
 def test_process_issue_update_reports_tmdb_not_found_in_comment(
@@ -1587,36 +1679,39 @@ def mock_youtube_build(monkeypatch, response=None, exception=None):
     monkeypatch.setattr(updater, 'build', build)
 
 
-def test_check_youtube_returns_none_without_api_key(tmp_path, monkeypatch, youtube_url):
+def test_check_youtube_reports_unknown_availability_without_api_key(monkeypatch, youtube_url):
     """Test that check_youtube rejects requests when the API key is missing."""
-    monkeypatch.chdir(tmp_path)
     monkeypatch.delenv('YOUTUBE_API_KEY', raising=False)
 
-    result = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
-    assert result is None
-    assert 'YOUTUBE_API_KEY environment variable is not set' in (tmp_path / 'exceptions.md').read_text()
+    assert review == updater.YouTubeReview(
+        youtube_url,
+        ':grey_question: Unknown (YouTube lookup failed)',
+        found=False,
+        errors=('YOUTUBE_API_KEY environment variable is not set',),
+    )
 
 
-@pytest.mark.parametrize('response,error_text', [
-    ({'items': []}, 'Video not found or unavailable'),
-    ({'items': [{}, {}]}, "multiple videos found"),
+@pytest.mark.parametrize('response,available_regions,error_text', [
+    ({'items': []}, ':x: None (video unavailable)', 'Video not found or unavailable'),
+    ({'items': [{}, {}]}, ':grey_question: Unknown (YouTube lookup failed)', 'multiple videos found'),
 ])
-def test_check_youtube_rejects_bad_api_results(tmp_path, monkeypatch, youtube_url, response, error_text):
+def test_check_youtube_rejects_bad_api_results(monkeypatch, youtube_url, response, available_regions, error_text):
     """Test YouTube API responses that cannot identify exactly one video."""
-    monkeypatch.chdir(tmp_path)
     monkeypatch.setenv('YOUTUBE_API_KEY', 'youtube-key')
     mock_youtube_build(monkeypatch=monkeypatch, response=response)
 
-    result = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
-    assert result is None
-    assert error_text in (tmp_path / 'exceptions.md').read_text()
+    assert not review.found
+    assert review.url == youtube_url
+    assert review.available_regions == available_regions
+    assert error_text in review.errors[0]
 
 
-def test_check_youtube_writes_validation_errors_and_returns_canonical_url(tmp_path, monkeypatch, youtube_url):
-    """Test that validation errors are recorded while returning the canonical URL."""
-    monkeypatch.chdir(tmp_path)
+def test_check_youtube_collects_validation_errors_and_returns_canonical_url(monkeypatch, youtube_url):
+    """Test that validation errors are collected with the canonical URL."""
     monkeypatch.setenv('YOUTUBE_API_KEY', 'youtube-key')
     mock_youtube_build(
         monkeypatch=monkeypatch,
@@ -1637,47 +1732,50 @@ def test_check_youtube_writes_validation_errors_and_returns_canonical_url(tmp_pa
         },
     )
 
-    result = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
-    exceptions = (tmp_path / 'exceptions.md').read_text()
-    assert result == youtube_url
-    assert 'Video is too short' in exceptions
-    assert 'Video is age-restricted' in exceptions
-    assert 'Video must be public or unlisted' in exceptions
+    assert review.found
+    assert review.url == youtube_url
+    assert review.available_regions == ':x: None (private video)'
+    assert review.errors == (
+        'YouTube validation failed: Video is age-restricted on YouTube.',
+        'YouTube validation failed: Video is too short: 10s (minimum 15s).',
+        'YouTube validation failed: Video must be public or unlisted (current status: private).',
+    )
 
 
-def test_check_youtube_handles_http_error(tmp_path, monkeypatch, youtube_url):
-    """Test that YouTube HttpError exceptions are reported."""
-    class FakeHttpError(Exception):
-        reason = 'quota exceeded'
-
-    monkeypatch.chdir(tmp_path)
+@pytest.mark.parametrize('status,reason,available_regions', [
+    (403, 'quota exceeded', ':grey_question: Unknown (YouTube lookup failed)'),
+    (404, 'video not found', ':x: None (video unavailable)'),
+])
+def test_check_youtube_handles_http_error(monkeypatch, youtube_url, status, reason, available_regions):
+    """Distinguish a missing video from a failed YouTube API request."""
     monkeypatch.setenv('YOUTUBE_API_KEY', 'youtube-key')
-    monkeypatch.setattr(updater, 'HttpError', FakeHttpError)
-    mock_youtube_build(monkeypatch=monkeypatch, exception=FakeHttpError())
+    error = updater.HttpError(resp=MagicMock(status=status, reason=reason), content=b'{}')
+    mock_youtube_build(monkeypatch=monkeypatch, exception=error)
 
-    result = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
-    assert result is None
-    assert 'YouTube API error: quota exceeded' in (tmp_path / 'exceptions.md').read_text()
+    assert not review.found
+    assert review.available_regions == available_regions
+    assert review.errors == (f'YouTube API error: {reason}',)
 
 
-def test_check_youtube_handles_unexpected_error(tmp_path, monkeypatch, youtube_url):
+def test_check_youtube_handles_unexpected_error(monkeypatch, youtube_url):
     """Test that unexpected YouTube API errors are reported."""
-    monkeypatch.chdir(tmp_path)
     monkeypatch.setenv('YOUTUBE_API_KEY', 'youtube-key')
     mock_youtube_build(monkeypatch=monkeypatch, exception=RuntimeError('service failed'))
 
-    result = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
-    assert result is None
-    assert 'service failed' in (tmp_path / 'exceptions.md').read_text()
+    assert not review.found
+    assert review.available_regions == ':grey_question: Unknown (YouTube lookup failed)'
+    assert review.errors == ('service failed',)
 
 
 @pytest.mark.parametrize('privacy', ['public', 'unlisted'])
-def test_check_youtube_accepts_accessible_video(tmp_path, monkeypatch, youtube_url, privacy):
+def test_check_youtube_accepts_accessible_video(monkeypatch, youtube_url, privacy):
     """Accessible public and unlisted videos must not produce validation exceptions."""
-    monkeypatch.chdir(tmp_path)
     monkeypatch.setenv('YOUTUBE_API_KEY', 'youtube-key')
     mock_youtube_build(
         monkeypatch=monkeypatch,
@@ -1687,5 +1785,5 @@ def test_check_youtube_accepts_accessible_video(tmp_path, monkeypatch, youtube_u
         }]},
     )
 
-    assert updater.check_youtube(data={'youtube_theme_url': youtube_url}) == youtube_url
-    assert not (tmp_path / 'exceptions.md').exists()
+    review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
+    assert review == updater.YouTubeReview(youtube_url, ':green_circle: Worldwide', found=True)
