@@ -55,6 +55,12 @@
             "origin_country": "JP"
         },
         {
+            "id": 94,
+            "logo_path": "/7RNXnyiMbjgqtPAjja13wchcrGI.png",
+            "name": "MBS",
+            "origin_country": "JP"
+        },
+        {
             "id": 569,
             "logo_path": "/cIMyE9cw1W4kMFGxmC17HKTnVz9.png",
             "name": "YTV",
@@ -64,6 +70,12 @@
             "id": 614,
             "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
             "name": "TOKYO MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 792,
+            "logo_path": "/onniCKpgZl8VEVSS8oa08Oas9jT.png",
+            "name": "tvk",
             "origin_country": "JP"
         },
         {
@@ -244,7 +256,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u30b9\u30e9\u30a4\u30e0\u3060\u3063\u305f\u4ef6",
     "overview": "Corporate worker Mikami Satoru is stabbed by a random killer, and is reborn to an alternate world. But he turns out to be reborn a slime! Thrown into this new world with the name Rimuru, he begins his quest to create a world that\u2019s welcoming to all races.",
-    "popularity": 43.505,
+    "popularity": 43.8383,
     "poster_path": "/pzujcdPAoH361NObVrtbA7zACE7.jpg",
     "production_companies": [
         {
@@ -377,7 +389,7 @@
     "status": "Returning Series",
     "tagline": "Ascend into your true form.",
     "type": "Scripted",
-    "vote_average": 8.435,
+    "vote_average": 8.4,
     "vote_count": 1021,
     "youtube_theme_added": 1780762250,
     "youtube_theme_added_by": "30657709",
