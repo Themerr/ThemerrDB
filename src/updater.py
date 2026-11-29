@@ -128,6 +128,7 @@ ANIME_GENRE_ID = 16
 ANIME_LANGUAGE_CODES = {'ja', 'zh'}
 ANIME_COUNTRY_CODES = {'CN', 'JP'}
 ANIME_MARKER_FILENAME = 'anime'
+ISSUE_COMMENT_FILENAME = 'comment.md'
 ISSUE_LABELS_FILENAME = 'issue-labels.json'
 IGDB_ISSUE_GAME_FIELDS = ('involved_companies.company.country', 'involved_companies.developer', 'total_rating')
 ISSUE_AUTHOR_BADGE_STYLE = 'for-the-badge'
@@ -1014,7 +1015,7 @@ def _write_open_request_outputs(database_root: str = 'database') -> None:
 def exception_writer(error: Exception, name: str, end_program: bool = False) -> None:
     print_github_error(f'Error processing {name}: {error}')
 
-    files = ['comment.md', 'exceptions.md']
+    files = [ISSUE_COMMENT_FILENAME, 'exceptions.md']
     for file in files:
         with open(file, "a") as f:
             f.write(f'# :bangbang: **Exception Occurred** :bangbang:\n\n```txt\n{error}\n```\n\n')
@@ -1342,7 +1343,7 @@ def _write_issue_comment_header() -> None:
     if not badges:
         return
 
-    with open("comment.md", "w", encoding='utf-8') as comment_f:
+    with open(ISSUE_COMMENT_FILENAME, "w", encoding='utf-8') as comment_f:
         comment_f.write(f'{badges}\n\n')
 
 
@@ -1567,7 +1568,7 @@ def _write_issue_metadata_files(item_type: str, json_data: dict, youtube_url: Op
 | youtube_theme_url | {youtube_url or ''} |
 | poster | {metadata['poster']} |
 """
-    with open("comment.md", "a") as comment_f:
+    with open(ISSUE_COMMENT_FILENAME, "a") as comment_f:
         comment_f.write(issue_comment)
 
     with open("title.md", "w") as title_f:
@@ -1622,7 +1623,7 @@ def _update_issue_audit_data(og_data: dict,
         _write_auto_close_message(message=SAME_YOUTUBE_URL_CLOSE_MESSAGE)
     elif not original_submission and not _has_replacement_request(issue_submission=issue_submission):
         if better_availability:
-            with open('comment.md', 'a') as comment_file:
+            with open(ISSUE_COMMENT_FILENAME, 'a') as comment_file:
                 comment_file.write(
                     '\nThe submitted video improves on the existing video\'s YouTube availability. '
                     'This replacement is open for review.\n'
@@ -2128,7 +2129,7 @@ def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = N
         link = f'[YouTube]({review.url})' if review.url else 'Unavailable'
         rows.append(f'| {label} | {link} | {review.availability.description} | {review.duration} |')
 
-    with open('comment.md', 'a') as comment_file:
+    with open(ISSUE_COMMENT_FILENAME, 'a') as comment_file:
         comment_file.write('\n' + '\n'.join(rows) + '\n')
     return existing
 
