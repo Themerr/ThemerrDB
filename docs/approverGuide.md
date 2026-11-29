@@ -62,6 +62,9 @@ The following guide is meant for authorized Themerr approvers to use when approv
     listed countries only (🟠). A red cross (❌) marks a video unavailable in the US. A question mark (❔) means
     YouTube availability is unknown.
 
+    The `Duration` column shows the video length and the emoji and letter for its
+    [theme length grade](../docs/themeGuidelines.md#theme-length).
+
     Check the git diff.
 
     - [okay.diff](../docs/references/okay.diff) is an example of one that is okay to add.

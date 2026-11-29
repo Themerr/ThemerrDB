@@ -9,6 +9,7 @@ import pytest
 # local imports
 from src.updater import (
     _describe_youtube_availability,
+    _describe_youtube_duration,
     parse_youtube_duration_seconds,
     is_age_restricted,
     is_available_in_us,
@@ -35,6 +36,25 @@ from src.updater import (
 ])
 def test_describe_youtube_availability(status, content_details, expected):
     assert _describe_youtube_availability({'status': status, 'contentDetails': content_details}) == expected
+
+
+@pytest.mark.parametrize('duration,expected', [
+    (None, ':grey_question: Unknown'),
+    ('INVALID', ':grey_question: Unknown'),
+    ('PT0S', ':x: 0:00 (F)'),
+    ('PT14S', ':x: 0:14 (F)'),
+    ('PT15S', ':green_circle: 0:15 (A)'),
+    ('PT1M', ':green_circle: 1:00 (A)'),
+    ('PT1M1S', ':yellow_circle: 1:01 (B)'),
+    ('PT2M', ':yellow_circle: 2:00 (B)'),
+    ('PT2M1S', ':orange_circle: 2:01 (C)'),
+    ('PT2M45S', ':orange_circle: 2:45 (C)'),
+    ('PT2M46S', ':red_circle: 2:46 (D)'),
+    ('PT10M', ':red_circle: 10:00 (D)'),
+    ('PT10M1S', ':x: 10:01 (F)'),
+])
+def test_describe_youtube_duration(duration, expected):
+    assert _describe_youtube_duration({'duration': duration}) == expected
 
 
 class TestParseYouTubeDurationSeconds:

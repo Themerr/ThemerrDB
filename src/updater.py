@@ -122,6 +122,7 @@ IMDB_ID_PATTERN = re.compile(r'tt\d+')
 REQUEST_THEME_LABEL = 'request-theme'
 APPROVE_THEME_LABEL = 'approve-theme'
 MIN_THEME_DURATION_SECONDS = 15
+MAX_THEME_DURATION_SECONDS = 600
 ANIME_GENRE_ID = 16
 ANIME_LANGUAGE_CODES = {'ja', 'zh'}
 ANIME_COUNTRY_CODES = {'CN', 'JP'}
@@ -1687,6 +1688,7 @@ class YouTubeReview:
     available_regions: str
     found: bool
     errors: tuple[str, ...] = ()
+    duration: str = ':grey_question: Unknown'
 
 
 def process_item_id(item_type: str,
@@ -1847,18 +1849,18 @@ def process_issue_update(database_url: Optional[str] = None, youtube_url: Option
     return False
 
 
-def parse_youtube_duration_seconds(duration: str) -> int:
+def parse_youtube_duration_seconds(duration: str | None, *, default: int = 0) -> int:
     """Parse an ISO 8601 YouTube duration string (e.g., 'PT4M13S') into total seconds.
 
-    Uses isodate library for proper ISO 8601 parsing. Returns 0 if format is invalid or empty.
+    Uses isodate library for proper ISO 8601 parsing. Returns the default if the format is invalid or empty.
     """
     if not duration or not isinstance(duration, str):
-        return 0
+        return default
     try:
         parsed = isodate.parse_duration(duration)
         return int(parsed.total_seconds())
     except (isodate.ISO8601Error, ValueError, AttributeError):
-        return 0
+        return default
 
 
 def is_age_restricted(content_details: dict) -> bool:
@@ -1883,7 +1885,9 @@ def is_public_or_unlisted(status: dict) -> bool:
 
 
 def is_valid_duration(
-        content_details: dict, min_seconds: int = MIN_THEME_DURATION_SECONDS, max_seconds: int = 600,
+        content_details: dict,
+        min_seconds: int = MIN_THEME_DURATION_SECONDS,
+        max_seconds: int = MAX_THEME_DURATION_SECONDS,
 ) -> tuple[bool, int]:
     """Check if video duration is within acceptable range.
 
@@ -1897,7 +1901,9 @@ def is_valid_duration(
 
 
 def validate_youtube_requirements(
-        item: dict, min_seconds: int = MIN_THEME_DURATION_SECONDS, max_seconds: int = 600,
+        item: dict,
+        min_seconds: int = MIN_THEME_DURATION_SECONDS,
+        max_seconds: int = MAX_THEME_DURATION_SECONDS,
 ) -> list[str]:
     """Validate YouTube video against ThemerrDB requirements.
 
@@ -1968,6 +1974,27 @@ def _describe_youtube_availability(item: dict) -> str:
     return f'{icon} {regions}'
 
 
+def _describe_youtube_duration(content_details: dict) -> str:
+    """Format the video duration and grade from the theme guidelines."""
+    total_seconds = parse_youtube_duration_seconds(content_details.get('duration'), default=-1)
+    if total_seconds < 0:
+        return ':grey_question: Unknown'
+
+    if not MIN_THEME_DURATION_SECONDS <= total_seconds <= MAX_THEME_DURATION_SECONDS:
+        grade, icon = 'F', ':x:'
+    elif total_seconds <= 60:
+        grade, icon = 'A', ':green_circle:'
+    elif total_seconds <= 120:
+        grade, icon = 'B', ':yellow_circle:'
+    elif total_seconds <= 165:
+        grade, icon = 'C', ':orange_circle:'
+    else:
+        grade, icon = 'D', ':red_circle:'
+
+    minutes, seconds = divmod(total_seconds, 60)
+    return f'{icon} {minutes}:{seconds:02d} ({grade})'
+
+
 def _lookup_youtube_video(video_id: str) -> dict | None:
     """Read the video details shared by availability reporting and submission validation."""
     youtube_api_key = os.environ.get('YOUTUBE_API_KEY')
@@ -1983,7 +2010,7 @@ def _lookup_youtube_video(video_id: str) -> dict | None:
 
 
 def check_youtube(data: dict) -> YouTubeReview:
-    """Look up a theme video and collect its availability and validation results."""
+    """Look up a theme video and collect its availability, duration, and validation results."""
     raw_url = (data['youtube_theme_url'] or '').strip()
 
     # Strip playlist parameters before extracting the video ID.
@@ -2004,7 +2031,13 @@ def check_youtube(data: dict) -> YouTubeReview:
             error = f'Error processing YouTube url: Video not found or unavailable: {video_id}'
             return YouTubeReview(canonical_url, ':x: None (video unavailable)', found=False, errors=(error,))
         errors = tuple(f'YouTube validation failed: {error}' for error in validate_youtube_requirements(item=item))
-        return YouTubeReview(canonical_url, _describe_youtube_availability(item), found=True, errors=errors)
+        return YouTubeReview(
+            canonical_url,
+            _describe_youtube_availability(item),
+            found=True,
+            errors=errors,
+            duration=_describe_youtube_duration(item.get('contentDetails') or {}),
+        )
     except HttpError as error:
         lookup_error = f'YouTube API error: {error.reason}'
         if error.status_code == 404:
@@ -2021,16 +2054,16 @@ def check_youtube(data: dict) -> YouTubeReview:
 
 
 def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = None) -> None:
-    """Write availability side by side for new and existing theme videos."""
+    """Compare availability and duration for submitted and existing theme videos."""
     themes = [('Submitted', submitted)]
     if existing_url:
         existing = submitted if existing_url == submitted.url else check_youtube({'youtube_theme_url': existing_url})
         themes.append(('Existing', existing))
 
-    rows = ['| Theme | Video | Available regions |', '| --- | --- | --- |']
+    rows = ['| Theme | Video | Available regions | Duration |', '| --- | --- | --- | --- |']
     for label, review in themes:
         link = f'[YouTube]({review.url})' if review.url else 'Unavailable'
-        rows.append(f'| {label} | {link} | {review.available_regions} |')
+        rows.append(f'| {label} | {link} | {review.available_regions} | {review.duration} |')
 
     with open('comment.md', 'a') as comment_file:
         comment_file.write('\n' + '\n'.join(rows) + '\n')

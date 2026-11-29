@@ -635,7 +635,8 @@ def test_process_issue_update(
     assert json.loads((tmp_path / 'issue-labels.json').read_text(encoding='utf-8')) == expected_labels
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
     assert f'| youtube_theme_url | {youtube_url} |' in comment
-    assert f'| Submitted | [YouTube]({youtube_url}) | :green_circle: Worldwide |' in comment
+    assert '| Theme | Video | Available regions | Duration |' in comment
+    assert f'| Submitted | [YouTube]({youtube_url}) | :green_circle: Worldwide | :green_circle: 0:30 (A) |' in comment
     assert '| Existing |' not in comment
 
     generated_theme_urls = []
@@ -672,17 +673,19 @@ def test_process_issue_update_flags_us_region_failure(
     assert 'Video is not available in the USA.' in (tmp_path / 'exceptions.md').read_text(encoding='utf-8')
 
 
-@pytest.mark.parametrize('existing_video,expected_regions', [
-    (None, ':x: None (video unavailable)'),
-    (RuntimeError('YouTube API unavailable'), ':grey_question: Unknown (YouTube lookup failed)'),
+@pytest.mark.parametrize('existing_video,expected_regions,expected_duration', [
+    (None, ':x: None (video unavailable)', ':grey_question: Unknown'),
+    (RuntimeError('YouTube API unavailable'), ':grey_question: Unknown (YouTube lookup failed)',
+     ':grey_question: Unknown'),
     ({
         'contentDetails': {'duration': 'PT10S', 'regionRestriction': {'blocked': ['US', 'DE']}},
         'status': {'privacyStatus': 'unlisted'},
-    }, ':x: Worldwide except DE, US (US unavailable)'),
+    }, ':x: Worldwide except DE, US (US unavailable)', ':x: 0:10 (F)'),
 ])
 def test_process_replacement_compares_youtube_availability(
-        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url, existing_video, expected_regions):
-    """Previous video restrictions and lookup failures are shown without blocking the replacement."""
+        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url, existing_video,
+        expected_regions, expected_duration):
+    """Report the previous video's regions and duration without blocking the replacement."""
     monkeypatch.chdir(tmp_path)
     previous_id = 'oldvideoid0'
     previous_url = f'https://www.youtube.com/watch?v={previous_id}'
@@ -709,8 +712,10 @@ def test_process_replacement_compares_youtube_availability(
 
     assert [call.args[0] for call in lookup.call_args_list] == [youtube_url.split('=')[1], previous_id]
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
-    assert f'| Submitted | [YouTube]({youtube_url}) | :orange_circle: Only in GB, US |' in comment
-    assert f'| Existing | [YouTube]({previous_url}) | {expected_regions} |' in comment
+    assert (
+        f'| Submitted | [YouTube]({youtube_url}) | :orange_circle: Only in GB, US | :green_circle: 0:30 (A) |'
+    ) in comment
+    assert f'| Existing | [YouTube]({previous_url}) | {expected_regions} | {expected_duration} |' in comment
     assert (tmp_path / 'duplicate.md').exists()
     assert not (tmp_path / 'auto_close.md').exists()
     assert not (tmp_path / 'exceptions.md').exists()
@@ -872,7 +877,9 @@ def test_process_issue_update_invalid_youtube(issue_update_args, submission_inva
 def test_check_youtube(youtube_url, url_suffix, mock_youtube_api):
     """Test that the review reports the canonical URL and availability."""
     review = updater.check_youtube(data={'youtube_theme_url': f'{youtube_url}{url_suffix}'})
-    assert review == updater.YouTubeReview(youtube_url, ':green_circle: Worldwide', found=True)
+    assert review == updater.YouTubeReview(
+        youtube_url, ':green_circle: Worldwide', found=True, duration=':green_circle: 0:30 (A)',
+    )
 
 
 @pytest.mark.parametrize('item_type, item_id', [
@@ -1737,6 +1744,7 @@ def test_check_youtube_collects_validation_errors_and_returns_canonical_url(monk
     assert review.found
     assert review.url == youtube_url
     assert review.available_regions == ':x: None (private video)'
+    assert review.duration == ':x: 0:10 (F)'
     assert review.errors == (
         'YouTube validation failed: Video is age-restricted on YouTube.',
         'YouTube validation failed: Video is too short: 10s (minimum 15s).',
@@ -1786,4 +1794,6 @@ def test_check_youtube_accepts_accessible_video(monkeypatch, youtube_url, privac
     )
 
     review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
-    assert review == updater.YouTubeReview(youtube_url, ':green_circle: Worldwide', found=True)
+    assert review == updater.YouTubeReview(
+        youtube_url, ':green_circle: Worldwide', found=True, duration=':green_circle: 0:15 (A)',
+    )
