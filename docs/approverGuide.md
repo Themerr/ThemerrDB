@@ -57,7 +57,15 @@ The following guide is meant for authorized Themerr approvers to use when approv
 
 5. Understand the contents of the comment from LizardByte-Bot
 
-    Specifically check the git diff.
+    Check the `Available regions` column for the submitted video. On duplicate submissions, compare it with the
+    existing video. The icons show worldwide availability (🟢), worldwide with exceptions (🟡), and availability in
+    listed countries only (🟠). A red cross (❌) marks a video unavailable in the US. A question mark (❔) means
+    YouTube availability is unknown.
+
+    The `Duration` column shows the video length and the emoji and letter for its
+    [theme length grade](../docs/themeGuidelines.md#theme-length).
+
+    Check the git diff.
 
     - [okay.diff](../docs/references/okay.diff) is an example of one that is okay to add.
       Basically, if there are new files added, this is a good sign! Lots of green is good!
