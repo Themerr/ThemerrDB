@@ -751,6 +751,64 @@ def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
     assert not (item_dir.parent / 'contributors.json').exists()
 
 
+@pytest.mark.parametrize('existing_regions, submitted_regions, duration, stays_open', [
+    pytest.param(None, {}, 'PT30S', True, id='missing-video'),
+    pytest.param(RuntimeError('quota exceeded'), {}, 'PT30S', False, id='unknown-availability'),
+    pytest.param({'blocked': ['US']}, {'allowed': ['US']}, 'PT30S', True, id='restores-us'),
+    pytest.param({'blocked': ['DE']}, {}, 'PT30S', True, id='worldwide'),
+    pytest.param({'allowed': ['US']}, {'blocked': ['DE']}, 'PT30S', True, id='moves-up-a-level'),
+    pytest.param({'blocked': ['DE', 'FR']}, {'blocked': ['DE']}, 'PT30S', True, id='blocks-fewer-countries'),
+    pytest.param({'allowed': ['US']}, {'allowed': ['GB', 'US']}, 'PT30S', True, id='adds-countries'),
+    pytest.param({'allowed': ['GB', 'US']}, {'allowed': ['CA', 'US']}, 'PT30S', False, id='swaps-countries'),
+    pytest.param({}, {'blocked': []}, 'PT30S', False, id='equal-availability'),
+    pytest.param({}, {'allowed': ['US']}, 'PT30S', False, id='worse-availability'),
+    pytest.param(None, {'blocked': ['US']}, 'PT30S', False, id='submitted-video-blocks-us'),
+    pytest.param(None, {}, 'PT10S', False, id='submitted-video-too-short'),
+])
+def test_unchecked_replacement_requires_better_youtube_availability(
+        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url,
+        existing_regions, submitted_regions, duration, stays_open):
+    """Only a valid availability upgrade bypasses auto-close for an unchecked duplicate."""
+    monkeypatch.chdir(tmp_path)
+    existing_url = 'https://www.youtube.com/watch?v=oldvideoid0'
+    item_dir = tmp_path / updater.databases['movie']['path']
+    item_dir.mkdir(parents=True)
+    (item_dir / '710.json').write_text(json.dumps({
+        'id': 710,
+        'youtube_theme_added_by': 'existing-user',
+        'youtube_theme_url': existing_url,
+    }), encoding='utf-8')
+    (tmp_path / 'submission.json').write_text(json.dumps({
+        'database_url': 'https://www.themoviedb.org/movie/710',
+        'youtube_theme_url': youtube_url,
+        'additional_information': [],
+    }), encoding='utf-8')
+    submitted_video = {
+        'contentDetails': {'duration': duration, 'regionRestriction': submitted_regions},
+        'status': {'privacyStatus': 'public'},
+    }
+    existing_video = existing_regions
+    if isinstance(existing_regions, dict):
+        existing_video = {
+            'contentDetails': {'duration': 'PT30S', 'regionRestriction': existing_regions},
+            'status': {'privacyStatus': 'public'},
+        }
+
+    with patch.object(updater, '_lookup_youtube_video', side_effect=[submitted_video, existing_video]) as lookup:
+        assert updater.process_issue_update() == 'movie'
+
+    assert lookup.call_count == 2
+    assert (tmp_path / 'duplicate.md').exists()
+    auto_close_file = tmp_path / 'auto_close.md'
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    assert auto_close_file.exists() is not stays_open
+    assert ('This replacement is open for review.' in comment) is stays_open
+    if stays_open:
+        assert not (tmp_path / 'exceptions.md').exists()
+    else:
+        assert auto_close_file.read_text(encoding='utf-8') == updater.DUPLICATE_NO_REPLACEMENT_REASON_CLOSE_MESSAGE
+
+
 @pytest.mark.parametrize('item_type, metadata', [
     (
         'tv_show',
@@ -878,7 +936,10 @@ def test_check_youtube(youtube_url, url_suffix, mock_youtube_api):
     """Test that the review reports the canonical URL and availability."""
     review = updater.check_youtube(data={'youtube_theme_url': f'{youtube_url}{url_suffix}'})
     assert review == updater.YouTubeReview(
-        youtube_url, ':green_circle: Worldwide', found=True, duration=':green_circle: 0:30 (A)',
+        youtube_url,
+        updater.YouTubeAvailability(':green_circle: Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
+        found=True,
+        duration=':green_circle: 0:30 (A)',
     )
 
 
@@ -1694,7 +1755,7 @@ def test_check_youtube_reports_unknown_availability_without_api_key(monkeypatch,
 
     assert review == updater.YouTubeReview(
         youtube_url,
-        ':grey_question: Unknown (YouTube lookup failed)',
+        updater.YouTubeAvailability(':grey_question: Unknown (YouTube lookup failed)'),
         found=False,
         errors=('YOUTUBE_API_KEY environment variable is not set',),
     )
@@ -1713,7 +1774,7 @@ def test_check_youtube_rejects_bad_api_results(monkeypatch, youtube_url, respons
 
     assert not review.found
     assert review.url == youtube_url
-    assert review.available_regions == available_regions
+    assert review.availability.description == available_regions
     assert error_text in review.errors[0]
 
 
@@ -1743,7 +1804,7 @@ def test_check_youtube_collects_validation_errors_and_returns_canonical_url(monk
 
     assert review.found
     assert review.url == youtube_url
-    assert review.available_regions == ':x: None (private video)'
+    assert review.availability.description == ':x: None (private video)'
     assert review.duration == ':x: 0:10 (F)'
     assert review.errors == (
         'YouTube validation failed: Video is age-restricted on YouTube.',
@@ -1765,7 +1826,7 @@ def test_check_youtube_handles_http_error(monkeypatch, youtube_url, status, reas
     review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
     assert not review.found
-    assert review.available_regions == available_regions
+    assert review.availability.description == available_regions
     assert review.errors == (f'YouTube API error: {reason}',)
 
 
@@ -1777,7 +1838,7 @@ def test_check_youtube_handles_unexpected_error(monkeypatch, youtube_url):
     review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
 
     assert not review.found
-    assert review.available_regions == ':grey_question: Unknown (YouTube lookup failed)'
+    assert review.availability.description == ':grey_question: Unknown (YouTube lookup failed)'
     assert review.errors == ('service failed',)
 
 
@@ -1795,5 +1856,8 @@ def test_check_youtube_accepts_accessible_video(monkeypatch, youtube_url, privac
 
     review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
     assert review == updater.YouTubeReview(
-        youtube_url, ':green_circle: Worldwide', found=True, duration=':green_circle: 0:15 (A)',
+        youtube_url,
+        updater.YouTubeAvailability(':green_circle: Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
+        found=True,
+        duration=':green_circle: 0:15 (A)',
     )
