@@ -40,10 +40,10 @@ function repoParams(context) {
  * Build issue parameters for GitHub REST API calls.
  *
  * @param {GitHubScriptContext} context The actions/github-script context object.
- * @param {number|string} [issueNumber=context.issue.number] Issue number override.
+ * @param {number|string} [issueNumber] Issue number override. Defaults to the event issue or workflow input.
  * @returns {{owner: string, repo: string, headers: object, issue_number: number}} Issue parameters.
  */
-function issueParams(context, issueNumber = context.issue.number) {
+function issueParams(context, issueNumber = context.issue.number ?? process.env.EVENT_ISSUE_NUMBER) {
   return {
     ...repoParams(context),
     issue_number: Number(issueNumber)

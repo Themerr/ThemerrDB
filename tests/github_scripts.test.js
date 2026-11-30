@@ -16,6 +16,7 @@ const closeDuplicateIssues = require('../src/github-scripts/close-duplicate-issu
 const closeExpiredIssueLabels = require('../src/github-scripts/close-expired-issue-labels.js')
 const commentCommand = require('../src/github-scripts/comment-command.js')
 const githubIssue = require('../src/github-scripts/github-issue.js')
+const {retryRateLimitedRequests} = require('../src/github-scripts/github-rate-limit.js')
 const labelNextIssue = require('../src/github-scripts/label-next-issue.js')
 const massRecheckIssues = require('../src/github-scripts/mass-re-check-issues.js')
 const queueEligibleSubmission = require('../src/github-scripts/queue-eligible-submission.js')
@@ -1647,75 +1648,206 @@ describe('close expired issue labels script', () => {
   })
 })
 
-describe('mass re-check issues script', () => {
-  afterEach(() => {
-    jest.restoreAllMocks()
+describe('GitHub API rate limit handling', () => {
+  let runRequest
+
+  beforeEach(() => {
+    runTimersImmediately()
+    jest.spyOn(Date, 'now').mockReturnValue(100000)
+    jest.spyOn(console, 'log').mockImplementation(() => {})
+    const wrap = jest.fn()
+    retryRateLimitedRequests({hook: {wrap}})
+    expect(wrap).toHaveBeenCalledWith('request', expect.any(Function))
+    runRequest = wrap.mock.calls[0][1]
   })
 
-  test('re-applies the request label only to themes outside approval', async () => {
-    runTimersImmediately()
-    const listForRepo = jest.fn()
-    const github = {
-      paginate: jest.fn(async () => [
-        {number: 2, labels: [{name: 'request-theme'}]},
-        {number: 3, labels: [{name: 'request-theme'}, {name: 'approve-theme'}]},
-        {number: 4, labels: ['request-theme', 'approve-queue']},
-        {number: 5, labels: [{name: 'request-theme'}], pull_request: {}}
-      ]),
+  afterEach(() => jest.restoreAllMocks())
+
+  test.each([
+    [{status: 403, response: {headers: {'x-ratelimit-remaining': '0', 'x-ratelimit-reset': '110'}}}, 11000],
+    [{status: 403, response: {headers: {
+      'x-ratelimit-remaining': '0', 'x-ratelimit-reset': '110', 'retry-after': '15'
+    }}}, 15000],
+    [{status: 429, response: {headers: {'retry-after': '5'}}}, 5000],
+    [{status: 429}, 60000],
+    [{status: 403, response: {headers: {'x-ratelimit-remaining': '0'}}}, 60000],
+    [{status: 403, message: 'Secondary rate limit'}, 60000]
+  ])('waits before retrying a rate-limited response %#', async (error, waitMs) => {
+    const request = jest.fn().mockRejectedValueOnce(error).mockResolvedValueOnce('success')
+    const options = {method: 'POST'}
+
+    await expect(runRequest(request, options)).resolves.toBe('success')
+    expect(request.mock.calls).toEqual([[options], [options]])
+    expect(globalThis.setTimeout).toHaveBeenCalledWith(expect.any(Function), waitMs)
+  })
+
+  test.each([403, 500])('does not retry other HTTP %i errors', async status => {
+    const error = {status, message: 'Request failed'}
+    const request = jest.fn().mockRejectedValue(error)
+
+    await expect(runRequest(request, {})).rejects.toBe(error)
+    expect(request).toHaveBeenCalledTimes(1)
+    expect(globalThis.setTimeout).not.toHaveBeenCalled()
+  })
+
+  test('backs off and stops after three retries', async () => {
+    const error = {status: 429}
+    const request = jest.fn().mockRejectedValue(error)
+
+    await expect(runRequest(request, {})).rejects.toBe(error)
+    expect(request).toHaveBeenCalledTimes(4)
+    expect(globalThis.setTimeout.mock.calls.map(([, ms]) => ms)).toEqual([60000, 120000, 240000])
+  })
+})
+
+describe('mass re-check issues script', () => {
+  let github
+  let botGithub
+  let now
+  const ref = 'master'
+
+  /** Build a completed workflow run with a known attempt. */
+  function run(id, conclusion = 'success', runAttempt = 1) {
+    return {id, status: 'completed', conclusion, run_attempt: runAttempt, html_url: `https://example.com/runs/${id}`}
+  }
+
+  /** Build the bot's current core rate limit response. */
+  function budget(remaining, reset = 0) {
+    return {data: {resources: {core: {limit: 5000, remaining, reset}}}}
+  }
+
+  beforeEach(() => {
+    now = 100000
+    jest.spyOn(Date, 'now').mockImplementation(() => now)
+    jest.spyOn(console, 'log').mockImplementation(() => {})
+    jest.spyOn(globalThis, 'setTimeout').mockImplementation((callback, ms) => {
+      now += ms
+      callback()
+      return 0
+    })
+    github = {
+      hook: {wrap: jest.fn()},
+      paginate: jest.fn(),
       rest: {
-        issues: {
-          listForRepo,
-          addLabels: jest.fn(),
-          removeLabel: jest.fn()
+        issues: {get: jest.fn(), listForRepo: jest.fn()},
+        actions: {
+          createWorkflowDispatch: jest.fn(async ({inputs}) => ({
+            data: {workflow_run_id: Number(inputs.issue_number)}
+          })),
+          listWorkflowRuns: jest.fn(),
+          reRunWorkflowFailedJobs: jest.fn()
         }
       }
     }
+    botGithub = {
+      hook: {wrap: jest.fn()},
+      rest: {rateLimit: {get: jest.fn().mockResolvedValue(budget(5000))}}
+    }
+  })
 
-    await expect(massRecheckIssues.recheckThemeRequests({github, context})).resolves.toBe(1)
+  afterEach(() => jest.restoreAllMocks())
 
-    expect(github.paginate).toHaveBeenCalledWith(listForRepo, {
-      owner: 'Themerr',
-      repo: 'ThemerrDB',
-      ...apiVersionHeaders,
-      state: 'open',
-      labels: 'request-theme',
-      per_page: 100
+  test('dispatches only open theme requests outside approval in batches of ten', async () => {
+    const eligible = Array.from({length: 11}, (_, index) => ({
+      number: index + 1,
+      labels: [{name: 'request-theme'}]
+    }))
+    const firstBatch = eligible.slice(0, 10).map(issue => run(issue.number))
+    github.paginate.mockResolvedValueOnce([
+      ...eligible,
+      {number: 12, labels: [{name: 'approve-theme'}]},
+      {number: 13, labels: ['approve-queue']},
+      {number: 14, labels: [], pull_request: {}}
+    ]).mockResolvedValueOnce([
+      ...firstBatch.slice(0, 9), {...run(10), status: 'queued'}, run(15)
+    ]).mockResolvedValueOnce(firstBatch).mockResolvedValueOnce([run(11)])
+
+    await expect(massRecheckIssues.recheckThemeRequests({github, botGithub, context, ref})).resolves.toBe(11)
+
+    const repo = {owner: 'Themerr', repo: 'ThemerrDB', ...apiVersionHeaders}
+    expect(github.paginate).toHaveBeenNthCalledWith(1, github.rest.issues.listForRepo, {
+      ...repo, state: 'open', labels: 'request-theme', per_page: 100
     })
-    expect(github.rest.issues.removeLabel).toHaveBeenCalledWith({
-      owner: 'Themerr',
-      repo: 'ThemerrDB',
-      ...apiVersionHeaders,
-      issue_number: 2,
-      name: 'request-theme'
+    expect(github.rest.actions.createWorkflowDispatch.mock.calls).toEqual(eligible.map(issue => [{
+      ...repo, workflow_id: 'auto-update-db.yml', ref, inputs: {issue_number: String(issue.number)}
+    }]))
+    expect(github.paginate.mock.invocationCallOrder[2])
+      .toBeLessThan(github.rest.actions.createWorkflowDispatch.mock.invocationCallOrder[10])
+    expect(globalThis.setTimeout.mock.calls.map(([, ms]) => ms)).toContain(35000)
+    expect(botGithub.rest.rateLimit.get).toHaveBeenCalledTimes(2)
+    expect(github.rest.actions.reRunWorkflowFailedJobs).not.toHaveBeenCalled()
+  })
+
+  test('waits for the bot quota before dispatch and checks it again before retrying', async () => {
+    const original = run(2, 'failure')
+    github.paginate
+      .mockResolvedValueOnce([{number: 2, labels: ['request-theme']}])
+      .mockResolvedValueOnce([original])
+      .mockResolvedValueOnce([original])
+      .mockResolvedValueOnce([run(2, 'success', 2)])
+    const getBudget = botGithub.rest.rateLimit.get
+    getBudget.mockResolvedValueOnce(budget(499, 110)).mockResolvedValueOnce(budget(5000))
+      .mockResolvedValueOnce(budget(0, 121)).mockResolvedValueOnce(budget(5000))
+
+    await expect(massRecheckIssues.recheckThemeRequests({github, botGithub, context, ref})).resolves.toBe(1)
+
+    expect(getBudget).toHaveBeenCalledTimes(4)
+    expect(getBudget.mock.invocationCallOrder[1])
+      .toBeLessThan(github.rest.actions.createWorkflowDispatch.mock.invocationCallOrder[0])
+    expect(getBudget.mock.invocationCallOrder[3])
+      .toBeLessThan(github.rest.actions.reRunWorkflowFailedJobs.mock.invocationCallOrder[0])
+    expect(github.rest.actions.reRunWorkflowFailedJobs.mock.calls).toEqual([[{
+      owner: 'Themerr', repo: 'ThemerrDB', ...apiVersionHeaders, run_id: 2
+    }]])
+    expect(globalThis.setTimeout.mock.calls.map(([, ms]) => ms)).toEqual([11000, 1000, 10000, 1000, 15000, 33000])
+  })
+
+  test('reports completed runs that still fail or are cancelled', async () => {
+    github.paginate.mockResolvedValueOnce([{number: 2, labels: []}, {number: 3, labels: []}])
+      .mockResolvedValueOnce([run(2, 'failure'), run(3, 'cancelled')])
+      .mockResolvedValueOnce([run(2, 'failure', 2)])
+
+    await expect(massRecheckIssues.recheckThemeRequests({github, botGithub, context, ref})).rejects.toThrow(
+      'Re-checks failed for 2 of 2 requests: https://example.com/runs/3 (cancelled), https://example.com/runs/2 (failure)'
+    )
+  })
+
+  test('times out when a dispatched run fails to finish', async () => {
+    github.paginate.mockResolvedValueOnce([{number: 2, labels: []}]).mockImplementation(async () => {
+      now += 20 * 60 * 1000
+      return []
     })
-    expect(globalThis.setTimeout).toHaveBeenCalledWith(expect.any(Function), 10000)
-    expect(github.rest.issues.addLabels).toHaveBeenCalledWith({
-      owner: 'Themerr',
-      repo: 'ThemerrDB',
-      ...apiVersionHeaders,
-      issue_number: 2,
-      labels: ['request-theme']
-    })
+
+    await expect(massRecheckIssues.recheckThemeRequests({github, botGithub, context, ref})).rejects.toThrow(
+      'Timed out waiting for auto-update runs 2'
+    )
   })
 
   test('does nothing when every request is already in approval', async () => {
-    const github = {
-      paginate: jest.fn(async () => [
-        {number: 3, labels: [{name: 'approve-theme'}]}
-      ]),
-      rest: {
-        issues: {
-          listForRepo: jest.fn(),
-          addLabels: jest.fn(),
-          removeLabel: jest.fn()
-        }
-      }
-    }
+    github.paginate.mockResolvedValueOnce([{number: 3, labels: [{name: 'approve-theme'}]}])
 
-    await expect(massRecheckIssues.recheckThemeRequests({github, context})).resolves.toBe(0)
+    await expect(massRecheckIssues.recheckThemeRequests({github, botGithub, context, ref})).resolves.toBe(0)
 
-    expect(github.rest.issues.removeLabel).not.toHaveBeenCalled()
-    expect(github.rest.issues.addLabels).not.toHaveBeenCalled()
+    expect(botGithub.rest.rateLimit.get).not.toHaveBeenCalled()
+    expect(github.rest.actions.createWorkflowDispatch).not.toHaveBeenCalled()
+  })
+
+  test.each([
+    [{}, true],
+    [{state: 'closed'}, false],
+    [{pull_request: {}}, false],
+    [{labels: ['request-theme', 'approve-queue']}, false],
+    [{labels: [{name: 'bug'}]}, false]
+  ])('checks current eligibility when a dispatched run starts %#', async (overrides, eligible) => {
+    const issue = {state: 'open', labels: [{name: 'request-theme'}], ...overrides}
+    github.rest.issues.get.mockResolvedValueOnce({data: issue})
+    const dispatchContext = {...context, issue: {}}
+    jest.replaceProperty(process, 'env', {...process.env, EVENT_ISSUE_NUMBER: '8'})
+
+    await expect(massRecheckIssues.loadThemeRequest({github, context: dispatchContext})).resolves.toBe(eligible ? issue : null)
+    expect(github.rest.issues.get).toHaveBeenCalledWith({
+      owner: 'Themerr', repo: 'ThemerrDB', ...apiVersionHeaders, issue_number: 8
+    })
   })
 })
 

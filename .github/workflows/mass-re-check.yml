@@ -5,22 +5,29 @@ permissions: {}
 on:
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+
 jobs:
   mass_re_check:
     name: Re-check open theme requests
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: read
-      issues: write
+      issues: read
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
       - name: Re-check theme requests
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
+        env:
+          GH_BOT_TOKEN: ${{ secrets.GH_BOT_TOKEN }}
+          RECHECK_REF: ${{ github.ref_name }}
         with:
-          github-token: ${{ secrets.GH_BOT_TOKEN }}
           script: |
             const {recheckThemeRequests} = require('./src/github-scripts/mass-re-check-issues.js')
-            const rechecked = await recheckThemeRequests({github, context})
-            core.notice(`Re-checking ${rechecked} open theme request(s).`)
+            const botGithub = getOctokit(process.env.GH_BOT_TOKEN)
+            const rechecked = await recheckThemeRequests({github, botGithub, context, ref: process.env.RECHECK_REF})
+            core.notice(`Finished re-checking ${rechecked} open theme request(s).`)
