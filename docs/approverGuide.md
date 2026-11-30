@@ -58,10 +58,13 @@ The following guide is meant for authorized Themerr approvers to use when approv
 
 5. Understand the contents of the comment from LizardByte-Bot
 
-    Check the `Available regions` column for the submitted video. On duplicate submissions, compare it with the
-    existing video. The icons show worldwide availability (🟢), worldwide with exceptions (🟡), and availability in
-    listed countries only (🟠). A red cross (❌) marks a video unavailable in the US. A question mark (❔) means
-    YouTube availability is unknown.
+    Check `Available regions` for new submissions. For replacements, the `Region overview` row shows how many
+    regions each video reaches and how many only that video reaches. The US row is visible in the comparison.
+    Expand **Region details** to compare every other region. The submission's gains and losses appear first.
+    Counts use the project's country and territory codes plus any additional codes YouTube reports for either video.
+
+    The overview icons show worldwide availability (🟢), worldwide with exceptions (🟡), and availability in
+    listed countries only (🟠). In region rows, ✅ means available, ❌ means unavailable, and ❔ means unknown.
 
     The `Duration` column shows the video length and the emoji and letter for its
     [theme length grade](../docs/themeGuidelines.md#theme-length).

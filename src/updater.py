@@ -25,7 +25,7 @@ from urllib.parse import quote
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from igdb.wrapper import IGDBWrapper
-from iso3166 import countries_by_numeric
+from iso3166 import countries_by_alpha2, countries_by_numeric
 import isodate
 import requests
 import matplotlib
@@ -124,6 +124,8 @@ REQUEST_THEME_LABEL = 'request-theme'
 APPROVE_THEME_LABEL = 'approve-theme'
 MIN_THEME_DURATION_SECONDS = 15
 MAX_THEME_DURATION_SECONDS = 600
+MAX_INLINE_YOUTUBE_REGION_CODES = 8
+ISO_REGION_CODES = frozenset(countries_by_alpha2)
 ANIME_GENRE_ID = 16
 ANIME_LANGUAGE_CODES = {'ja', 'zh'}
 ANIME_COUNTRY_CODES = {'CN', 'JP'}
@@ -1024,7 +1026,7 @@ def exception_writer(error: Exception, name: str, end_program: bool = False) -> 
 
     files = [ISSUE_UPDATE_FILES['comment'], ISSUE_UPDATE_FILES['exceptions']]
     for file in files:
-        with open(file, "a") as f:
+        with open(file, "a", encoding='utf-8') as f:
             f.write(f'# :bangbang: **Exception Occurred** :bangbang:\n\n```txt\n{error}\n```\n\n')
 
     if end_program:
@@ -1577,7 +1579,7 @@ def _write_issue_metadata_files(item_type: str, json_data: dict, youtube_url: Op
 | youtube_theme_url | {youtube_url or ''} |
 | poster | {metadata['poster']} |
 """
-    with open(ISSUE_UPDATE_FILES['comment'], "a") as comment_f:
+    with open(ISSUE_UPDATE_FILES['comment'], "a", encoding='utf-8') as comment_f:
         comment_f.write(issue_comment)
 
     with open(ISSUE_UPDATE_FILES['title'], "w") as title_f:
@@ -1632,7 +1634,7 @@ def _update_issue_audit_data(og_data: dict,
         _write_auto_close_message(message=SAME_YOUTUBE_URL_CLOSE_MESSAGE)
     elif not original_submission and not _has_replacement_request(issue_submission=issue_submission):
         if better_availability:
-            with open(ISSUE_UPDATE_FILES['comment'], 'a') as comment_file:
+            with open(ISSUE_UPDATE_FILES['comment'], 'a', encoding='utf-8') as comment_file:
                 comment_file.write(
                     '\nThe submitted video improves on the existing video\'s YouTube availability. '
                     'This replacement is open for review.\n'
@@ -1712,21 +1714,67 @@ class YouTubeAvailabilityLevel(IntEnum):
 
 @dataclass(frozen=True)
 class YouTubeAvailability:
-    description: str
+    region_summary: str
     level: YouTubeAvailabilityLevel | None = None
     country_codes: frozenset[str] = frozenset()
+    us_blocked: bool = False
+    age_restricted: bool = False
+
+    @property
+    def icon(self) -> str:
+        """Return the icon for this video's regional availability."""
+        if self.us_blocked:
+            return ':x:'
+        return {
+            YouTubeAvailabilityLevel.UNAVAILABLE: ':x:',
+            YouTubeAvailabilityLevel.ALLOWLIST: ':orange_circle:',
+            YouTubeAvailabilityLevel.BLOCKLIST: ':yellow_circle:',
+            YouTubeAvailabilityLevel.WORLDWIDE: ':green_circle:',
+            None: ':grey_question:',
+        }[self.level]
+
+    @property
+    def description(self) -> str:
+        """Describe the region policy and playback restrictions."""
+        description = f'{self.icon} {self.region_summary}'
+        if self.us_blocked:
+            description += ' (US unavailable)'
+        if self.age_restricted:
+            description += ' (age-restricted)'
+        return description
+
+    @property
+    def review_level(self) -> YouTubeAvailabilityLevel | None:
+        """Return the availability level used by the replacement review policy."""
+        return YouTubeAvailabilityLevel.UNAVAILABLE if self.us_blocked or self.age_restricted else self.level
 
     def is_better_than(self, existing: YouTubeAvailability) -> bool:
         """Compare availability levels, then country coverage within a level."""
-        if self.level is None or existing.level is None:
+        level = self.review_level
+        existing_level = existing.review_level
+        if level is None or existing_level is None:
             return False
-        if self.level != existing.level:
-            return self.level > existing.level
-        if self.level == YouTubeAvailabilityLevel.ALLOWLIST:
+        if level != existing_level:
+            return level > existing_level
+        if level == YouTubeAvailabilityLevel.ALLOWLIST:
             return self.country_codes > existing.country_codes
-        if self.level == YouTubeAvailabilityLevel.BLOCKLIST:
+        if level == YouTubeAvailabilityLevel.BLOCKLIST:
             return self.country_codes < existing.country_codes
         return False
+
+    def viewable_regions(self, region_codes: frozenset[str]) -> frozenset[str] | None:
+        """Expand YouTube's region restriction over the codes used in a review."""
+        match self.level:
+            case YouTubeAvailabilityLevel.WORLDWIDE:
+                return region_codes
+            case YouTubeAvailabilityLevel.BLOCKLIST:
+                return region_codes - self.country_codes
+            case YouTubeAvailabilityLevel.ALLOWLIST:
+                return self.country_codes
+            case YouTubeAvailabilityLevel.UNAVAILABLE:
+                return frozenset()
+            case _:
+                return None
 
 
 @dataclass(frozen=True)
@@ -1736,6 +1784,11 @@ class YouTubeReview:
     found: bool
     errors: tuple[str, ...] = ()
     duration: str = ':grey_question: Unknown'
+
+    @property
+    def video_link(self) -> str:
+        """Format the link used in the issue review comment."""
+        return f'[YouTube]({self.url})' if self.url else 'Unavailable'
 
 
 def _has_better_youtube_availability(submitted: YouTubeReview | None, existing: YouTubeReview | None) -> bool:
@@ -1999,13 +2052,20 @@ def validate_youtube_requirements(
     return errors
 
 
+def _summarize_youtube_region_codes(country_codes: frozenset[str]) -> str:
+    """Show short lists inline and use a count for long lists."""
+    if len(country_codes) > MAX_INLINE_YOUTUBE_REGION_CODES:
+        return f'{len(country_codes)} regions'
+    return ', '.join(sorted(country_codes))
+
+
 def _describe_youtube_availability(item: dict) -> YouTubeAvailability:
     """Describe and rank where YouTube reports the video is viewable."""
     status = item.get('status') or {}
     if status.get('privacyStatus') == 'private':
-        return YouTubeAvailability(':x: None (private video)', YouTubeAvailabilityLevel.UNAVAILABLE)
+        return YouTubeAvailability('None (private video)', YouTubeAvailabilityLevel.UNAVAILABLE)
     if not is_public_or_unlisted(status):
-        return YouTubeAvailability(':grey_question: Unknown (video visibility unavailable)')
+        return YouTubeAvailability('Unknown (video visibility unavailable)')
 
     content_details = item.get('contentDetails') or {}
     restrictions = content_details.get('regionRestriction') or {}
@@ -2014,29 +2074,25 @@ def _describe_youtube_availability(item: dict) -> YouTubeAvailability:
     country_codes = frozenset()
     if allowed is not None:
         if not allowed:
-            return YouTubeAvailability(':x: None (blocked worldwide)', YouTubeAvailabilityLevel.UNAVAILABLE)
+            return YouTubeAvailability('None (blocked worldwide)', YouTubeAvailabilityLevel.UNAVAILABLE)
         level = YouTubeAvailabilityLevel.ALLOWLIST
         country_codes = frozenset(allowed)
-        icon = ':orange_circle:'
-        regions = f"Only in {', '.join(sorted(country_codes))}"
+        regions = f'Only in {_summarize_youtube_region_codes(country_codes)}'
     elif blocked:
         level = YouTubeAvailabilityLevel.BLOCKLIST
         country_codes = frozenset(blocked)
-        icon = ':yellow_circle:'
-        regions = f"Worldwide except {', '.join(sorted(country_codes))}"
+        regions = f'Worldwide except {_summarize_youtube_region_codes(country_codes)}'
     else:
         level = YouTubeAvailabilityLevel.WORLDWIDE
-        icon = ':green_circle:'
         regions = 'Worldwide'
 
-    if not is_available_in_us(content_details):
-        level = YouTubeAvailabilityLevel.UNAVAILABLE
-        icon = ':x:'
-        regions = f'{regions} (US unavailable)'
-    if is_age_restricted(content_details):
-        level = YouTubeAvailabilityLevel.UNAVAILABLE
-        regions = f'{regions} (age-restricted)'
-    return YouTubeAvailability(f'{icon} {regions}', level, country_codes)
+    return YouTubeAvailability(
+        regions,
+        level,
+        country_codes,
+        us_blocked=not is_available_in_us(content_details),
+        age_restricted=is_age_restricted(content_details),
+    )
 
 
 def _describe_youtube_duration(content_details: dict) -> str:
@@ -2088,14 +2144,14 @@ def check_youtube(data: dict) -> YouTubeReview:
         error = f'Error processing YouTube url: Could not extract video ID from URL: {url}'
         return YouTubeReview(
             None,
-            YouTubeAvailability(':grey_question: Unknown (invalid YouTube link)'),
+            YouTubeAvailability('Unknown (invalid YouTube link)'),
             found=False,
             errors=(error,),
         )
 
     video_id = video_id_match.group(1)
     canonical_url = f'https://www.youtube.com/watch?v={video_id}'
-    unavailable = YouTubeAvailability(':x: None (video unavailable)', YouTubeAvailabilityLevel.UNAVAILABLE)
+    unavailable = YouTubeAvailability('None (video unavailable)', YouTubeAvailabilityLevel.UNAVAILABLE)
     try:
         item = _lookup_youtube_video(video_id)
         if item is None:
@@ -2118,26 +2174,113 @@ def check_youtube(data: dict) -> YouTubeReview:
 
     return YouTubeReview(
         canonical_url,
-        YouTubeAvailability(':grey_question: Unknown (YouTube lookup failed)'),
+        YouTubeAvailability('Unknown (YouTube lookup failed)'),
         found=False,
         errors=(lookup_error,),
     )
 
 
+def _format_youtube_region_overview(
+        availability: YouTubeAvailability,
+        regions: frozenset[str] | None,
+        exclusive_count: int | None,
+) -> str:
+    """Summarize total coverage and the regions only this video reaches."""
+    if not regions:
+        return availability.description
+    unit = 'region' if len(regions) == 1 else 'regions'
+    overview = f'{availability.icon} **{len(regions)} {unit}**'
+    if exclusive_count is not None:
+        overview += f' · {exclusive_count} only here'
+    if availability.age_restricted:
+        overview += ' (age-restricted)'
+    return overview
+
+
+def _youtube_region_label(code: str) -> str:
+    """Label known regions with their name and code."""
+    if code == 'US':
+        return 'United States (US)'
+    country = countries_by_alpha2.get(code)
+    return f'{country.name} ({code})' if country else code
+
+
+def _youtube_region_status(code: str, regions: frozenset[str] | None) -> str:
+    """Indicate whether this video is viewable in the region."""
+    if regions is None:
+        return ':grey_question:'
+    return ':white_check_mark:' if code in regions else ':x:'
+
+
+def _youtube_region_row(code: str, submitted: frozenset[str] | None, existing: frozenset[str] | None) -> str:
+    """Format a row comparing the two videos in one region."""
+    return (
+        f'| {_youtube_region_label(code)} | {_youtube_region_status(code, submitted)} '
+        f'| {_youtube_region_status(code, existing)} |'
+    )
+
+
+def _youtube_region_details(rows: list[str]) -> list[str]:
+    """Wrap the supplied Markdown in a GitHub disclosure block."""
+    return ['', '<details>', '<summary>Region details</summary>', '', *rows, '', '</details>']
+
+
+def _format_youtube_comparison(submitted: YouTubeReview, existing: YouTubeReview) -> list[str]:
+    """Show the review overview and US row, followed by collapsible region rows."""
+    region_codes = ISO_REGION_CODES | submitted.availability.country_codes | existing.availability.country_codes
+    submitted_regions = submitted.availability.viewable_regions(region_codes)
+    existing_regions = existing.availability.viewable_regions(region_codes)
+    gained = lost = frozenset()
+    submitted_only = existing_only = None
+    if submitted_regions is not None and existing_regions is not None:
+        gained = submitted_regions - existing_regions
+        lost = existing_regions - submitted_regions
+        submitted_only, existing_only = len(gained), len(lost)
+
+    submitted_overview = _format_youtube_region_overview(submitted.availability, submitted_regions, submitted_only)
+    existing_overview = _format_youtube_region_overview(existing.availability, existing_regions, existing_only)
+    rows = [
+        '| | Submitted | Existing |',
+        '| --- | --- | --- |',
+        f'| Video URL | {submitted.video_link} | {existing.video_link} |',
+        f'| Duration | {submitted.duration} | {existing.duration} |',
+        f'| Region overview | {submitted_overview} | {existing_overview} |',
+        _youtube_region_row('US', submitted_regions, existing_regions),
+    ]
+    detail_rows = ['| Region | Submitted | Existing |', '| --- | --- | --- |']
+    for group in (gained, lost, region_codes - gained - lost):
+        detail_rows.extend(
+            _youtube_region_row(code, submitted_regions, existing_regions)
+            for code in sorted(group - {'US'}, key=_youtube_region_label)
+        )
+    return rows + _youtube_region_details(detail_rows)
+
+
+def _format_single_youtube_review(submitted: YouTubeReview) -> list[str]:
+    """Show the availability and duration when there is no existing video."""
+    availability = submitted.availability
+    rows = [
+        '| Theme | Video | Available regions | Duration |',
+        '| --- | --- | --- | --- |',
+        f'| Submitted | {submitted.video_link} | {availability.description} | {submitted.duration} |',
+    ]
+    if len(availability.country_codes) > MAX_INLINE_YOUTUBE_REGION_CODES:
+        list_type = 'allowed' if availability.level == YouTubeAvailabilityLevel.ALLOWLIST else 'blocked'
+        codes = ', '.join(sorted(availability.country_codes))
+        rows.extend(_youtube_region_details([f'- **Submitted {list_type} regions** {codes}']))
+    return rows
+
+
 def _write_youtube_review(submitted: YouTubeReview, existing_url: str | None = None) -> YouTubeReview | None:
     """Write the comparison table and return the existing video's review."""
-    themes = [('Submitted', submitted)]
-    existing = None
     if existing_url:
         existing = submitted if existing_url == submitted.url else check_youtube({'youtube_theme_url': existing_url})
-        themes.append(('Existing', existing))
+        rows = _format_youtube_comparison(submitted, existing)
+    else:
+        existing = None
+        rows = _format_single_youtube_review(submitted)
 
-    rows = ['| Theme | Video | Available regions | Duration |', '| --- | --- | --- | --- |']
-    for label, review in themes:
-        link = f'[YouTube]({review.url})' if review.url else 'Unavailable'
-        rows.append(f'| {label} | {link} | {review.availability.description} | {review.duration} |')
-
-    with open(ISSUE_UPDATE_FILES['comment'], 'a') as comment_file:
+    with open(ISSUE_UPDATE_FILES['comment'], 'a', encoding='utf-8') as comment_file:
         comment_file.write('\n' + '\n'.join(rows) + '\n')
     return existing
 

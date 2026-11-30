@@ -8,8 +8,10 @@ import pytest
 
 # local imports
 from src.updater import (
+    YouTubeReview,
     _describe_youtube_availability,
     _describe_youtube_duration,
+    _format_youtube_comparison,
     parse_youtube_duration_seconds,
     is_age_restricted,
     is_available_in_us,
@@ -37,6 +39,33 @@ from src.updater import (
 def test_describe_youtube_availability(status, content_details, expected):
     availability = _describe_youtube_availability({'status': status, 'contentDetails': content_details})
     assert availability.description == expected
+
+
+def test_compare_youtube_regions_shows_a_tradeoff_when_counts_match():
+    status = {'privacyStatus': 'public'}
+    submitted = _describe_youtube_availability({
+        'status': status,
+        'contentDetails': {'regionRestriction': {'allowed': ['US', 'XQ']}},
+    })
+    existing = _describe_youtube_availability({
+        'status': status,
+        'contentDetails': {
+            'regionRestriction': {'allowed': ['CA', 'GB']},
+            'contentRating': {'ytRating': 'ytAgeRestricted'},
+        },
+    })
+
+    rows = _format_youtube_comparison(
+        YouTubeReview(None, submitted, found=True),
+        YouTubeReview(None, existing, found=True),
+    )
+
+    assert (
+        '| Region overview | :orange_circle: **2 regions** · 2 only here | '
+        ':x: **2 regions** · 2 only here (age-restricted) |'
+    ) in rows
+    assert '| United States (US) | :white_check_mark: | :x: |' in rows
+    assert rows.index('| XQ | :white_check_mark: | :x: |') < rows.index('| Canada (CA) | :x: | :white_check_mark: |')
 
 
 @pytest.mark.parametrize('duration,expected', [
