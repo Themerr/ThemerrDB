@@ -815,6 +815,44 @@ def test_unchecked_replacement_requires_better_youtube_availability(
         assert auto_close_file.read_text(encoding='utf-8') == updater.DUPLICATE_NO_REPLACEMENT_REASON_CLOSE_MESSAGE
 
 
+def test_youtube_review_collapses_long_region_lists_and_highlights_gains_and_losses(tmp_path, monkeypatch, youtube_url):
+    """Compare a long allowlist with a short blocklist in a compact review."""
+    monkeypatch.chdir(tmp_path)
+    status = {'privacyStatus': 'public'}
+    allowed = ['US', 'AT', 'CH', 'DE', 'LU', 'CA', 'MX', 'AU', 'GB']
+    submitted = updater.YouTubeReview(
+        youtube_url,
+        updater._describe_youtube_availability({
+            'status': status,
+            'contentDetails': {'regionRestriction': {'allowed': allowed}},
+        }),
+        found=True,
+    )
+    existing_url = 'https://www.youtube.com/watch?v=oldvideoid0'
+    existing_video = {
+        'status': status,
+        'contentDetails': {'duration': 'PT30S', 'regionRestriction': {'blocked': ['AT', 'CH', 'DE', 'LU']}},
+    }
+
+    with patch.object(updater, '_lookup_youtube_video', return_value=existing_video):
+        updater._write_youtube_review(submitted=submitted, existing_url=existing_url)
+
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    visible, separator, details = comment.partition('<details>')
+    existing_count = len(updater.ISO_REGION_CODES) - 4
+    lost_count = existing_count - 5
+    assert separator
+    assert '| :orange_circle: Only in 9 regions |' in visible
+    assert '| :yellow_circle: Worldwide except AT, CH, DE, LU |' in visible
+    assert f'Existing covers {existing_count - 9} more regions (9 submitted, {existing_count} existing).' in visible
+    assert '- **Gained by submission (4)** AT, CH, DE, LU' in visible
+    assert f'- **Lost by submission ({lost_count})** See region details' in visible
+    assert '<summary>Region details</summary>' in details
+    assert '- **Submitted allowed regions** ' + ', '.join(sorted(allowed)) in details
+    assert f'- **Lost by submission ({lost_count})** AD, AE' in details
+    assert details.strip().endswith('</details>')
+
+
 @pytest.mark.parametrize('item_type, metadata', [
     (
         'tv_show',

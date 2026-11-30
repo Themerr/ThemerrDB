@@ -8,6 +8,7 @@ import pytest
 
 # local imports
 from src.updater import (
+    _compare_youtube_regions,
     _describe_youtube_availability,
     _describe_youtube_duration,
     parse_youtube_duration_seconds,
@@ -37,6 +38,28 @@ from src.updater import (
 def test_describe_youtube_availability(status, content_details, expected):
     availability = _describe_youtube_availability({'status': status, 'contentDetails': content_details})
     assert availability.description == expected
+
+
+def test_compare_youtube_regions_shows_a_tradeoff_when_counts_match():
+    status = {'privacyStatus': 'public'}
+    submitted = _describe_youtube_availability({
+        'status': status,
+        'contentDetails': {'regionRestriction': {'allowed': ['US', 'XK']}},
+    })
+    existing = _describe_youtube_availability({
+        'status': status,
+        'contentDetails': {'regionRestriction': {'allowed': ['CA', 'GB']}},
+    })
+
+    summary, details = _compare_youtube_regions(submitted, existing)
+
+    assert summary == [
+        '**Both videos cover 2 regions, with different coverage.**',
+        '',
+        '- **Gained by submission (2)** US, XK',
+        '- **Lost by submission (2)** CA, GB',
+    ]
+    assert details == []
 
 
 @pytest.mark.parametrize('duration,expected', [
