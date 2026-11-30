@@ -37,30 +37,6 @@
     ],
     "last_air_date": "2026-11-01",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 8011596,
-        "name": "A Ride or Die",
-        "overview": "Amy and Winn embark on a risky journey together. Dex enlists Katie's help to plan the perfect date for River. Meanwhile, Jack uncovers the truth about Georgie's sudden return to Heartland.",
-        "production_code": "",
-        "runtime": 44,
-        "season_number": 20,
-        "show_id": 14929,
-        "still_path": "/cjWytfR9xyDoU7PgHevq82w6QUm.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Heartland",
-    "networks": [
-        {
-            "id": 23,
-            "logo_path": "/zjgqkIvBURbwoHbHhmnzaTFyZgR.png",
-            "name": "CBC Television",
-            "origin_country": "CA"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 9,
         "episode_type": "standard",
@@ -75,6 +51,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Heartland",
+    "networks": [
+        {
+            "id": 23,
+            "logo_path": "/zjgqkIvBURbwoHbHhmnzaTFyZgR.png",
+            "name": "CBC Television",
+            "origin_country": "CA"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-06",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 8135033,
+        "name": "Defy the Odds",
+        "overview": "Amy is left reeling after a shocking revelation from Winn. Nathan prepares for a high-stakes competition. Dex takes a major step while Jack, Lou and Katie anticipate life-altering changes to come.",
+        "production_code": "",
+        "runtime": 44,
+        "season_number": 20,
+        "show_id": 14929,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 287,
     "number_of_seasons": 20,
     "origin_country": [
@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Heartland",
     "overview": "Life is hard on the Flemings' ranch in the Alberta foothills where abused or neglected horses find refuge with a kind, hard-working family. Debts abound and the bank is about to foreclose. Can they keep the ranch running?",
-    "popularity": 70.4838,
+    "popularity": 71.0499,
     "poster_path": "/osAYIqIGtnVpqz4FDdGjCezE11z.jpg",
     "production_companies": [
         {
