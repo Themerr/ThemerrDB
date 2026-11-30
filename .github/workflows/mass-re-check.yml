@@ -5,6 +5,9 @@ permissions: {}
 on:
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+
 jobs:
   mass_re_check:
     name: Re-check open theme requests
@@ -23,4 +26,4 @@ jobs:
           script: |
             const {recheckThemeRequests} = require('./src/github-scripts/mass-re-check-issues.js')
             const rechecked = await recheckThemeRequests({github, context})
-            core.notice(`Re-checking ${rechecked} open theme request(s).`)
+            core.notice(`Re-triggered ${rechecked} open theme request(s).`)
