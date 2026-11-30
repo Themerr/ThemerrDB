@@ -673,18 +673,19 @@ def test_process_issue_update_flags_us_region_failure(
     assert 'Video is not available in the USA.' in (tmp_path / 'exceptions.md').read_text(encoding='utf-8')
 
 
-@pytest.mark.parametrize('existing_video,expected_regions,expected_duration', [
-    (None, ':x: None (video unavailable)', ':grey_question: Unknown'),
+@pytest.mark.parametrize('existing_video,expected_overview,expected_duration,expected_us', [
+    (None, ':x: None (video unavailable)', ':grey_question: Unknown', ':x:'),
     (RuntimeError('YouTube API unavailable'), ':grey_question: Unknown (YouTube lookup failed)',
-     ':grey_question: Unknown'),
+     ':grey_question: Unknown', ':grey_question:'),
     ({
         'contentDetails': {'duration': 'PT10S', 'regionRestriction': {'blocked': ['US', 'DE']}},
         'status': {'privacyStatus': 'unlisted'},
-    }, ':x: Worldwide except DE, US (US unavailable)', ':x: 0:10 (F)'),
+    }, f':x: **{len(updater.ISO_REGION_CODES) - 2} regions** · {len(updater.ISO_REGION_CODES) - 3} only here',
+        ':x: 0:10 (F)', ':x:'),
 ])
 def test_process_replacement_compares_youtube_availability(
         tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, youtube_url, existing_video,
-        expected_regions, expected_duration):
+        expected_overview, expected_duration, expected_us):
     """Report the previous video's regions and duration without blocking the replacement."""
     monkeypatch.chdir(tmp_path)
     previous_id = 'oldvideoid0'
@@ -712,10 +713,12 @@ def test_process_replacement_compares_youtube_availability(
 
     assert [call.args[0] for call in lookup.call_args_list] == [youtube_url.split('=')[1], previous_id]
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
-    assert (
-        f'| Submitted | [YouTube]({youtube_url}) | :orange_circle: Only in GB, US | :green_circle: 0:30 (A) |'
-    ) in comment
-    assert f'| Existing | [YouTube]({previous_url}) | {expected_regions} | {expected_duration} |' in comment
+    assert f'| Video URL | [YouTube]({youtube_url}) | [YouTube]({previous_url}) |' in comment
+    assert f'| Duration | :green_circle: 0:30 (A) | {expected_duration} |' in comment
+    overview_row = next(row for row in comment.splitlines() if row.startswith('| Region overview |'))
+    assert overview_row.startswith('| Region overview | :orange_circle: **2 regions**')
+    assert overview_row.endswith(f' | {expected_overview} |')
+    assert f'| United States (US) | :white_check_mark: | {expected_us} |' in comment
     assert (tmp_path / 'duplicate.md').exists()
     assert not (tmp_path / 'auto_close.md').exists()
     assert not (tmp_path / 'exceptions.md').exists()
@@ -746,8 +749,9 @@ def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
         assert updater.process_issue_update(database_url=database_url, youtube_url=youtube_url) is False
 
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
-    assert f'| Submitted | [YouTube]({youtube_url}) | :x: None (video unavailable) |' in comment
-    assert f'| Existing | [YouTube]({previous_url}) | :green_circle: Worldwide |' in comment
+    assert f'| Video URL | [YouTube]({youtube_url}) | [YouTube]({previous_url}) |' in comment
+    assert '| Region overview | :x: None (video unavailable) | :green_circle:' in comment
+    assert '| United States (US) | :x: | :white_check_mark: |' in comment
     assert f'| id | {item_id} |' in comment
     assert (tmp_path / 'title.md').read_text(encoding='utf-8') == title
     assert type_label in json.loads((tmp_path / 'issue-labels.json').read_text(encoding='utf-8'))
@@ -815,8 +819,8 @@ def test_unchecked_replacement_requires_better_youtube_availability(
         assert auto_close_file.read_text(encoding='utf-8') == updater.DUPLICATE_NO_REPLACEMENT_REASON_CLOSE_MESSAGE
 
 
-def test_youtube_review_collapses_long_region_lists_and_highlights_gains_and_losses(tmp_path, monkeypatch, youtube_url):
-    """Compare a long allowlist with a short blocklist in a compact review."""
+def test_youtube_comparison_keeps_us_visible_and_collapses_the_other_regions(tmp_path, monkeypatch, youtube_url):
+    """List every non-US region once, with gains and losses first in the expander."""
     monkeypatch.chdir(tmp_path)
     status = {'privacyStatus': 'public'}
     allowed = ['US', 'AT', 'CH', 'DE', 'LU', 'CA', 'MX', 'AU', 'GB']
@@ -842,15 +846,52 @@ def test_youtube_review_collapses_long_region_lists_and_highlights_gains_and_los
     existing_count = len(updater.ISO_REGION_CODES) - 4
     lost_count = existing_count - 5
     assert separator
-    assert '| :orange_circle: Only in 9 regions |' in visible
-    assert '| :yellow_circle: Worldwide except AT, CH, DE, LU |' in visible
-    assert f'Existing covers {existing_count - 9} more regions (9 submitted, {existing_count} existing).' in visible
-    assert '- **Gained by submission (4)** AT, CH, DE, LU' in visible
-    assert f'- **Lost by submission ({lost_count})** See region details' in visible
+    assert visible.strip().splitlines() == [
+        '| | Submitted | Existing |',
+        '| --- | --- | --- |',
+        f'| Video URL | [YouTube]({youtube_url}) | [YouTube]({existing_url}) |',
+        '| Duration | :grey_question: Unknown | :green_circle: 0:30 (A) |',
+        '| Region overview | :orange_circle: **9 regions** · 4 only here | '
+        f':yellow_circle: **{existing_count} regions** · {lost_count} only here |',
+        '| United States (US) | :white_check_mark: | :white_check_mark: |',
+    ]
     assert '<summary>Region details</summary>' in details
-    assert '- **Submitted allowed regions** ' + ', '.join(sorted(allowed)) in details
-    assert f'- **Lost by submission ({lost_count})** AD, AE' in details
+    detail_rows = [line for line in details.splitlines() if line.startswith('| ')]
+    assert detail_rows[:6] == [
+        '| Region | Submitted | Existing |',
+        '| --- | --- | --- |',
+        '| Austria (AT) | :white_check_mark: | :x: |',
+        '| Germany (DE) | :white_check_mark: | :x: |',
+        '| Luxembourg (LU) | :white_check_mark: | :x: |',
+        '| Switzerland (CH) | :white_check_mark: | :x: |',
+    ]
+    assert detail_rows[6] == '| Afghanistan (AF) | :x: | :white_check_mark: |'
+    assert '| Australia (AU) | :white_check_mark: | :white_check_mark: |' in detail_rows
+    assert '| Åland Islands (AX) | :x: | :white_check_mark: |' in detail_rows
+    assert '(US)' not in details
+    assert len(detail_rows[2:]) == len(set(detail_rows[2:])) == len(updater.ISO_REGION_CODES) - 1
     assert details.strip().endswith('</details>')
+
+
+def test_single_youtube_review_folds_a_long_allowlist(tmp_path, monkeypatch, youtube_url):
+    monkeypatch.chdir(tmp_path)
+    allowed = ['US', 'AT', 'CH', 'DE', 'LU', 'CA', 'MX', 'AU', 'GB']
+    submitted = updater.YouTubeReview(
+        youtube_url,
+        updater._describe_youtube_availability({
+            'status': {'privacyStatus': 'public'},
+            'contentDetails': {'regionRestriction': {'allowed': allowed}},
+        }),
+        found=True,
+    )
+
+    assert updater._write_youtube_review(submitted=submitted) is None
+
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    visible, separator, details = comment.partition('<details>')
+    assert separator
+    assert '| :orange_circle: Only in 9 regions |' in visible
+    assert '- **Submitted allowed regions** AT, AU, CA, CH, DE, GB, LU, MX, US' in details
 
 
 @pytest.mark.parametrize('item_type, metadata', [
@@ -981,7 +1022,7 @@ def test_check_youtube(youtube_url, url_suffix, mock_youtube_api):
     review = updater.check_youtube(data={'youtube_theme_url': f'{youtube_url}{url_suffix}'})
     assert review == updater.YouTubeReview(
         youtube_url,
-        updater.YouTubeAvailability(':green_circle: Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
+        updater.YouTubeAvailability('Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
         found=True,
         duration=':green_circle: 0:30 (A)',
     )
@@ -1822,7 +1863,7 @@ def test_check_youtube_reports_unknown_availability_without_api_key(monkeypatch,
 
     assert review == updater.YouTubeReview(
         youtube_url,
-        updater.YouTubeAvailability(':grey_question: Unknown (YouTube lookup failed)'),
+        updater.YouTubeAvailability('Unknown (YouTube lookup failed)'),
         found=False,
         errors=('YOUTUBE_API_KEY environment variable is not set',),
     )
@@ -1924,7 +1965,7 @@ def test_check_youtube_accepts_accessible_video(monkeypatch, youtube_url, privac
     review = updater.check_youtube(data={'youtube_theme_url': youtube_url})
     assert review == updater.YouTubeReview(
         youtube_url,
-        updater.YouTubeAvailability(':green_circle: Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
+        updater.YouTubeAvailability('Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
         found=True,
         duration=':green_circle: 0:15 (A)',
     )
