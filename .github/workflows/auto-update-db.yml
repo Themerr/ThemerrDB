@@ -1,8 +1,6 @@
 ---
 name: Auto Update DB
-run-name: >-
-  ${{ github.event_name == 'workflow_dispatch' && format('request-theme #{0}', inputs.issue_number) ||
-      format('{0} {1}', github.event.label.name, github.event.issue.title) }}
+run-name: ${{ github.event.label.name }} ${{ github.event.issue.title }}
 permissions: {}
 
 env:
@@ -12,30 +10,20 @@ on:
   issues:
     types:
       - labeled
-  workflow_dispatch:
-    inputs:
-      issue_number:
-        description: Open theme request to re-check
-        required: true
-        type: number
 
 # GitHub concurrency still cancels pending runs in the same group, so approved
 # database writes use explicit wait steps instead.
 
 jobs:
   auto_update_db:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      github.event.label.name == 'request-theme' ||
-      github.event.label.name == 'approve-theme'
+    if: (github.event.label.name == 'request-theme' || github.event.label.name == 'approve-theme')
     runs-on: ubuntu-latest
     env:
-      EVENT_ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+      EVENT_ISSUE_NUMBER: ${{ github.event.issue.number }}
       GH_TOKEN: ${{ github.token }}
     permissions:
       actions: read
       contents: read
-      issues: read
     steps:
       - name: Check if member
         if: (github.event.label.name == 'approve-theme')
@@ -47,21 +35,6 @@ jobs:
 
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
-
-      - name: Load theme request for re-check
-        id: recheck
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
-        with:
-          script: |
-            const {loadThemeRequest} = require('./src/github-scripts/mass-re-check-issues.js')
-            const issue = await loadThemeRequest({github, context})
-            core.setOutput('eligible', Boolean(issue))
-            if (issue) {
-              core.setOutput('body', issue.body)
-              core.setOutput('author_id', issue.user.id)
-              core.setOutput('author_login', issue.user.login)
-            }
 
       - name: Wait for approved database updates
         if: (github.event.label.name == 'approve-theme')
@@ -85,7 +58,6 @@ jobs:
             })
 
       - name: Checkout
-        if: steps.recheck.outputs.eligible != 'false'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           ref: database
@@ -95,48 +67,41 @@ jobs:
           filter: blob:none  # full history for rebase, but skip historical file blobs
 
       - name: Setup Python
-        if: steps.recheck.outputs.eligible != 'false'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Install uv
-        if: steps.recheck.outputs.eligible != 'false'
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
         with:
           enable-cache: true
 
       - name: Setup Python Dependencies
-        if: steps.recheck.outputs.eligible != 'false'
         run: uv sync --locked --no-build --no-install-project --no-python-downloads --python "${PYTHON_VERSION}"
 
       - name: Parse Issue
-        if: steps.recheck.outputs.eligible != 'false'
         uses: stefanbuck/github-issue-parser@cb6e97157cbf851e3a393ff8d57c93a484cc323f  # v3.2.5
         id: issue-parser
         with:
           template-path: .github/ISSUE_TEMPLATE/theme.yml
-          issue-body: ${{ steps.recheck.outputs.body || github.event.issue.body }}
 
       - name: Crease JSON
-        if: steps.recheck.outputs.eligible != 'false'
         env:
           JSON_STRING: ${{ steps.issue-parser.outputs.jsonString }}
         run: echo "${JSON_STRING}" > submission.json
 
       - name: Check Queue Eligibility
         id: queue
-        if: steps.issue-parser.outcome == 'success' && github.event.label.name != 'approve-theme'
+        if: github.event.label.name == 'request-theme'
         env:
-          ISSUE_AUTHOR_USER_ID: ${{ steps.recheck.outputs.author_id || github.event.issue.user.id }}
+          ISSUE_AUTHOR_USER_ID: ${{ github.event.issue.user.id }}
         run: uv run --no-build --no-sync python -m src.queue_eligibility
 
       - name: Update
         id: update
-        if: steps.issue-parser.outcome == 'success'
         env:
-          ISSUE_AUTHOR_LOGIN: ${{ steps.recheck.outputs.author_login || github.event.issue.user.login }}
-          ISSUE_AUTHOR_USER_ID: ${{ steps.recheck.outputs.author_id || github.event.issue.user.id }}
+          ISSUE_AUTHOR_LOGIN: ${{ github.event.issue.user.login }}
+          ISSUE_AUTHOR_USER_ID: ${{ github.event.issue.user.id }}
           TMDB_API_KEY_V3: ${{ secrets.TMDB_API_KEY_V3 }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
@@ -145,7 +110,7 @@ jobs:
 
       - name: Set Outputs
         id: outputs
-        if: always() && (github.event_name != 'workflow_dispatch' || steps.recheck.outputs.eligible == 'true')
+        if: always()
         run: |
           # if exceptions.md file exists, then set output to true
           exception=false
@@ -181,7 +146,7 @@ jobs:
 
       - name: Git Diff
         id: diff
-        if: always() && (github.event_name != 'workflow_dispatch' || steps.recheck.outputs.eligible == 'true')
+        if: always()
         working-directory: database
         run: |
           echo "::group::issue_comment"
@@ -204,7 +169,6 @@ jobs:
           echo "::endgroup::"
 
       - name: Update Issue Title
-        if: steps.diff.outcome == 'success'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
         env:
           ISSUE_TITLE: ${{ steps.diff.outputs.issue_title }}
@@ -216,7 +180,6 @@ jobs:
 
       - name: Close Duplicate Open Request
         id: open_duplicate
-        if: steps.diff.outcome == 'success'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
         with:
           github-token: ${{ secrets.GH_BOT_TOKEN }}
@@ -227,7 +190,7 @@ jobs:
 
       - name: Update Labels
         id: labels
-        if: always() && (github.event_name != 'workflow_dispatch' || steps.recheck.outputs.eligible == 'true')
+        if: always()
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
         env:
           ANIME: ${{ steps.outputs.outputs.anime }}
@@ -243,16 +206,15 @@ jobs:
             return await run({github, context})
 
       - name: Issue comment
-        if: always() && (github.event_name != 'workflow_dispatch' || steps.recheck.outputs.eligible == 'true')
+        if: always()
         uses: mshick/add-pr-comment@ec328af66588ab8f77cdeb2c264f14aba45bbf59  # v3.12
         with:
           repo-token: ${{ secrets.GH_BOT_TOKEN }}
-          issue: ${{ env.EVENT_ISSUE_NUMBER }}
           message-path: comment.md
 
       - name: Queue Eligible Submission
         if:
-          (github.event.label.name != 'approve-theme') &&
+          (github.event.label.name == 'request-theme') &&
           steps.outputs.outputs.exception == 'false' &&
           steps.outputs.outputs.duplicate == 'false' &&
           steps.outputs.outputs.auto_close == 'false' &&
@@ -267,6 +229,7 @@ jobs:
 
       - name: Auto Close
         if:
+          (github.event.label.name == 'request-theme' || github.event.label.name == 'approve-theme') &&
           steps.outputs.outputs.auto_close == 'true'
         env:
           GH_TOKEN: ${{ secrets.GH_BOT_TOKEN }}

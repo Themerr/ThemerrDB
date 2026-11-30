@@ -51,10 +51,10 @@ async function hasActiveApproval({github, context, issueNumber}) {
  * @param {object} options Options for queueing an issue.
  * @param {object} options.github Authenticated Octokit client from actions/github-script.
  * @param {import('./github-issue.js').GitHubScriptContext} options.context The actions/github-script context object.
- * @param {number|string} [options.issueNumber] Issue number to queue. Defaults to the current issue.
+ * @param {number|string} [options.issueNumber=context.issue.number] Issue number to queue.
  * @returns {Promise<string[]>} Labels added to the issue.
  */
-async function queueIssueForApproval({github, context, issueNumber = issueParams(context).issue_number}) {
+async function queueIssueForApproval({github, context, issueNumber = context.issue.number}) {
   const labelsToAdd = [APPROVE_QUEUE_LABEL]
   const activeApproval = await hasActiveApproval({github, context, issueNumber})
 

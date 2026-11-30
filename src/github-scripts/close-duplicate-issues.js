@@ -109,7 +109,7 @@ async function closeDuplicate({github, context, canonical, duplicate}) {
 async function run({github, context}) {
   const issues = await listOpenThemeRequests({github, context})
   const closures = planDuplicateClosures(issues)
-  const currentIssueNumber = issueParams(context).issue_number
+  const currentIssueNumber = Number(context.issue.number)
   const closure = closures.find(item => Number(item.duplicate.number) === currentIssueNumber)
 
   if (closure === undefined) {
