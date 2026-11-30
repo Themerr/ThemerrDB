@@ -24,21 +24,21 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-22",
+    "last_air_date": "2026-11-29",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 7,
+        "air_date": "2026-11-29",
+        "episode_number": 8,
         "episode_type": "standard",
-        "id": 7890514,
-        "name": "Resurrection 'F'",
-        "overview": "Though Earth was spared from Beerus's destruction thanks to Goku's efforts, a new threat approaches...! The remnants of the Frieza Force head to Earth in search of the Dragon Balls for one purpose... to resurrect Frieza!",
+        "id": 7890516,
+        "name": "Revenge 'F'",
+        "overview": "Frieza, once called the Emperor of the Universe, has been resurrected! He burns for revenge against Goku, while the warriors of Earth learn of Frieza's return and prepare to stand against this unparalleled threat.",
         "production_code": "",
         "runtime": 24,
         "season_number": 1,
         "show_id": 312359,
-        "still_path": "/mtod3o0LMacYe8qUYYjWRsRN0Bl.jpg",
+        "still_path": "/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg",
         "vote_average": 8.0,
-        "vote_count": 6
+        "vote_count": 3
     },
     "name": "Dragon Ball Super: Beerus",
     "networks": [
@@ -212,19 +212,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 8,
+        "air_date": "2026-12-06",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7890516,
-        "name": "Revenge 'F'",
-        "overview": "Frieza, once called the Emperor of the Universe, has been resurrected! He burns for revenge against Goku, while the warriors of Earth learn of Frieza's return and prepare to stand against this unparalleled threat.",
+        "id": 7890519,
+        "name": "Clash 'F'",
+        "overview": "",
         "production_code": "",
-        "runtime": 24,
+        "runtime": null,
         "season_number": 1,
         "show_id": 312359,
-        "still_path": "/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg",
-        "vote_average": 8.0,
-        "vote_count": 3
+        "still_path": null,
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "number_of_episodes": 19,
     "number_of_seasons": 1,
@@ -234,7 +234,7 @@
     "original_language": "ja",
     "original_name": "\u30c9\u30e9\u30b4\u30f3\u30dc\u30fc\u30eb\u8d85 \u30d3\u30eb\u30b9",
     "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
-    "popularity": 57.9868,
+    "popularity": 54.2439,
     "poster_path": "/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
     "production_companies": [
         {
@@ -274,7 +274,7 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 9.6,
-    "vote_count": 436,
+    "vote_count": 437,
     "youtube_theme_added": 1795310197,
     "youtube_theme_added_by": "337826748",
     "youtube_theme_edited": 1795310197,
