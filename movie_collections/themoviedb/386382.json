@@ -27,7 +27,7 @@
             "title": "Frozen",
             "video": false,
             "vote_average": 7.25,
-            "vote_count": 18128
+            "vote_count": 18129
         },
         {
             "adult": false,
@@ -51,7 +51,7 @@
             "title": "Frozen II",
             "video": false,
             "vote_average": 7.217,
-            "vote_count": 10601
+            "vote_count": 10602
         },
         {
             "adult": false,
@@ -84,7 +84,8 @@
                 16,
                 14,
                 10751,
-                12
+                12,
+                35
             ],
             "id": 1205983,
             "media_type": "movie",

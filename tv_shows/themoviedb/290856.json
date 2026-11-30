@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-11-22",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 7,
+        "air_date": "2026-11-29",
+        "episode_number": 8,
         "episode_type": "standard",
-        "id": 8084358,
-        "name": "Under the Influence",
-        "overview": "Kayce and Belle go undercover inside a dangerous cult to find a missing federal agent who infiltrated the group and has suddenly gone dark. Meanwhile, Miles travels to Helena to demonstrate how the Marshals can secure an unprecedented trial.",
+        "id": 8084374,
+        "name": "Bad Medicine",
+        "overview": "Tasked with wrangling an international fugitive, the Marshals find themselves in the middle of a diamond heist shootout. Kayce and Cal, both reeling from recent fallout with their children, take different approaches to coping.",
         "production_code": "",
-        "runtime": 43,
+        "runtime": null,
         "season_number": 2,
         "show_id": 290856,
-        "still_path": "/bl7eP6XOtQ8D3vtZGjUr7MdCdxh.jpg",
-        "vote_average": 7.75,
-        "vote_count": 6
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Marshals",
     "networks": [
@@ -59,12 +59,12 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 8084374,
-        "name": "Bad Medicine",
-        "overview": "Tasked with wrangling an international fugitive, the Marshals find themselves in the middle of a diamond heist shootout. Kayce and Cal, both reeling from recent fallout with their children, take different approaches to coping.",
+        "air_date": "2026-12-06",
+        "episode_number": 9,
+        "episode_type": "mid_season",
+        "id": 8084396,
+        "name": "Off the Rails",
+        "overview": "Charged with protecting an extradited foreign president accused of working with a powerful drug cartel, the Marshals are thrown into a desperate manhunt when a hitman is sent to silence the key witness in the high-profile federal trial.",
         "production_code": "",
         "runtime": null,
         "season_number": 2,
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Marshals",
     "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-    "popularity": 80.6794,
+    "popularity": 71.4303,
     "poster_path": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
     "production_companies": [
         {
@@ -134,7 +134,7 @@
             "overview": "",
             "poster_path": "/wJUJ6vTSq7qUSXkht2NcwnxVm8x.jpg",
             "season_number": 2,
-            "vote_average": 8.3
+            "vote_average": 8.2
         }
     ],
     "softcore": false,

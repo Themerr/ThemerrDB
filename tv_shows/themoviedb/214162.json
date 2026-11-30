@@ -43,19 +43,19 @@
     ],
     "last_air_date": "2026-11-22",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 8,
+        "air_date": "2026-11-29",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7964306,
-        "name": "Boas and Spiders",
-        "overview": "Frank takes over as interim boss while Emily heads into the field to assist an elderly woman; a boa constrictor gets loose during a group of schoolchildren's visit to the precinct.",
+        "id": 7964308,
+        "name": "Baby Goats and Cat Naps",
+        "overview": "Frank struggles to fire the precinct's laziest officer, Carl. Victoria crashes at Emily and Shred's apartment with her pig.",
         "production_code": null,
-        "runtime": 22,
+        "runtime": null,
         "season_number": 5,
         "show_id": 214162,
-        "still_path": "/6GGgGg4gGplHephFZWna7PIoIIM.jpg",
-        "vote_average": 9.5,
-        "vote_count": 1
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Animal Control",
     "networks": [
@@ -67,12 +67,12 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 9,
+        "air_date": "2026-12-13",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 7964308,
-        "name": "Baby Goats and Cat Naps",
-        "overview": "Frank struggles to fire the precinct's laziest officer, Carl. Victoria crashes at Emily and Shred's apartment with her pig.",
+        "id": 7964307,
+        "name": "Scarecrows and Creepy Crawlers",
+        "overview": "Frank sets his eyes on getting a siren on his truck. Shred tries to make peace with a vengeful crow.",
         "production_code": null,
         "runtime": null,
         "season_number": 5,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Animal Control",
     "overview": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as\u00a0a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-    "popularity": 24.6999,
+    "popularity": 23.4088,
     "poster_path": "/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
     "production_companies": [
         {
@@ -172,7 +172,7 @@
             "overview": "",
             "poster_path": "/shMeXvl5JmQSjTVDEVuUpLPWrnJ.jpg",
             "season_number": 5,
-            "vote_average": 7.6
+            "vote_average": 7.4
         }
     ],
     "softcore": false,
