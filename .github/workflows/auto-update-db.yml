@@ -163,12 +163,20 @@ jobs:
           cat ../comment.md
           echo "::endgroup::"
 
-          echo "::group::issue_title"
-          cat ../title.md
-          echo "issue_title=$(cat ../title.md)" >> "${GITHUB_OUTPUT}"
-          echo "::endgroup::"
+          # Validation can report an exception before generating a title.
+          if [ -s ../title.md ]; then
+            echo "::group::issue_title"
+            issue_title=$(cat ../title.md)
+            printf '%s\n' "${issue_title}"
+            printf 'issue_title=%s\n' "${issue_title}" >> "${GITHUB_OUTPUT}"
+            echo "::endgroup::"
+          elif [ ! -f ../exceptions.md ]; then
+            echo "::error::Issue validation did not generate title.md"
+            exit 1
+          fi
 
       - name: Update Issue Title
+        if: steps.diff.outputs.issue_title != ''
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
         env:
           ISSUE_TITLE: ${{ steps.diff.outputs.issue_title }}
@@ -180,6 +188,7 @@ jobs:
 
       - name: Close Duplicate Open Request
         id: open_duplicate
+        if: steps.diff.outputs.issue_title != ''
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
         with:
           github-token: ${{ secrets.GH_BOT_TOKEN }}
