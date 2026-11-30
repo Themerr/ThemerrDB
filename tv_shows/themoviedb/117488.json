@@ -39,19 +39,19 @@
     ],
     "last_air_date": "2026-11-22",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 1,
+        "air_date": "2026-11-29",
+        "episode_number": 2,
         "episode_type": "standard",
-        "id": 7705252,
-        "name": "Hivemind",
-        "overview": "Everyone comes home. Not everyone comes back. That's what the therapists are gonna tell you, anyway. Tonight, the team faces an inquisition sooner than they ever imagined.",
+        "id": 7951097,
+        "name": "Human Interest",
+        "overview": "Here we see that Natalie's return from walking in the spiderwebs isn't the salvation it once seemed, especially for Shauna. With new neighbors, a change in leadership, and the pressures of society all bearing down, you better light your candles.",
         "production_code": "",
         "runtime": 60,
         "season_number": 4,
         "show_id": 117488,
-        "still_path": "/tFTE0vdZ7A6bSwuXaqxo4rYMGvm.jpg",
-        "vote_average": 8.6,
-        "vote_count": 8
+        "still_path": "/vaGyVn9uTp7A6f3xzMZZehU0KWN.jpg",
+        "vote_average": 10.0,
+        "vote_count": 2
     },
     "name": "Yellowjackets",
     "networks": [
@@ -69,19 +69,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 2,
+        "air_date": "2026-12-06",
+        "episode_number": 3,
         "episode_type": "standard",
-        "id": 7951097,
-        "name": "Human Interest",
-        "overview": "Here we see that Natalie's return from walking in the spiderwebs isn't the salvation it once seemed, especially for Shauna. With new neighbors, a change in leadership, and the pressures of society all bearing down, you better light your candles.",
+        "id": 7951109,
+        "name": "She's Made of Iron, Sir",
+        "overview": "Ate already? Good, because the official '96 Yellowjackets memorial service is now in session. Elsewhen, Tai learns the importance of physical media, and Callie finds it hard to keep rockin' when her crystal ball ain't so crystal clear.",
         "production_code": "",
-        "runtime": 60,
+        "runtime": null,
         "season_number": 4,
         "show_id": 117488,
-        "still_path": "/vaGyVn9uTp7A6f3xzMZZehU0KWN.jpg",
-        "vote_average": 10.0,
-        "vote_count": 1
+        "still_path": "/vnE9xLV9KximT94FnKpEG4Gcx16.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "number_of_episodes": 39,
     "number_of_seasons": 4,
@@ -91,7 +91,7 @@
     "original_language": "en",
     "original_name": "Yellowjackets",
     "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they\u2019ve attempted to piece back together nearly 25 years later.",
-    "popularity": 73.7575,
+    "popularity": 71.3793,
     "poster_path": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
     "production_companies": [
         {

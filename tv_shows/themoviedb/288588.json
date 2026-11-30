@@ -32,30 +32,6 @@
     ],
     "last_air_date": "2026-11-22",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 7,
-        "episode_type": "standard",
-        "id": 7936518,
-        "name": "Makoto Takatsuki Helps With Her Revenge",
-        "overview": "Makoto's party helps Aya exact her revenge on the harpy flock that killed her lamia mother.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 1,
-        "show_id": 288588,
-        "still_path": "/24M6Pg1xWhW2OQimHZZ5AXmW7B3.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Full Clearing Another World Under a Goddess with Zero Believers",
-    "networks": [
-        {
-            "id": 1765,
-            "logo_path": "/e15zGUrj4axKXfbOPoxUUl3FQJI.png",
-            "name": "BS Asahi",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 8,
         "episode_type": "standard",
@@ -70,6 +46,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Full Clearing Another World Under a Goddess with Zero Believers",
+    "networks": [
+        {
+            "id": 1765,
+            "logo_path": "/e15zGUrj4axKXfbOPoxUUl3FQJI.png",
+            "name": "BS Asahi",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-06",
+        "episode_number": 9,
+        "episode_type": "standard",
+        "id": 7936520,
+        "name": "Makoto Takatsuki Reveals a Secret",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 288588,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -78,7 +78,7 @@
     "original_language": "ja",
     "original_name": "\u4fe1\u8005\u30bc\u30ed\u306e\u5973\u795e\u30b5\u30de\u3068\u59cb\u3081\u308b\u7570\u4e16\u754c\u653b\u7565",
     "overview": "An isekai fantasy where an ordinary gamer reincarnates without special powers, teams up with a minor goddess, and rises from the weakest to the strongest in a new world.",
-    "popularity": 9.9032,
+    "popularity": 10.1024,
     "poster_path": "/wxDQ11EMPwI0cixr3UNQFsS5guu.jpg",
     "production_companies": [
         {
@@ -165,7 +165,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.8,
+    "vote_average": 6.75,
     "vote_count": 4,
     "youtube_theme_added": 1792881320,
     "youtube_theme_added_by": "30657709",

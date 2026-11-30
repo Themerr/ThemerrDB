@@ -31,30 +31,6 @@
     ],
     "last_air_date": "2026-11-22",
     "last_episode_to_air": {
-        "air_date": "2026-11-22",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 8011197,
-        "name": "Curb Your Expectations",
-        "overview": "After Krusty's latest marriage ends in spectacular fashion, he swears off love forever, only to discover his perfect match in a familiar face. Can a selfish, emotionally stunted TV clown forge a new family and finally win the love he doesn't deserve?",
-        "production_code": "37ABF16",
-        "runtime": 21,
-        "season_number": 38,
-        "show_id": 456,
-        "still_path": "/eEYBTo7rEwyE0ZHgUb3wgYA4lx8.jpg",
-        "vote_average": 6.333,
-        "vote_count": 3
-    },
-    "name": "The Simpsons",
-    "networks": [
-        {
-            "id": 19,
-            "logo_path": "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
-            "name": "FOX",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 9,
         "episode_type": "standard",
@@ -69,6 +45,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Simpsons",
+    "networks": [
+        {
+            "id": 19,
+            "logo_path": "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
+            "name": "FOX",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-06",
+        "episode_number": 10,
+        "episode_type": "standard",
+        "id": 8011200,
+        "name": "Don't Marge with Texas",
+        "overview": "Bart and Milhouse crash a bar mitzvah in tuxes and discover that no adult can resist a kid in formalwear. After Marge creates finger puppet shows for Maggie, Homer posts them online and believes she can become a major performer for babies. This leads to an invitation to a baby entertainment festival in Texas.",
+        "production_code": "38ABF01",
+        "runtime": 21,
+        "season_number": 38,
+        "show_id": 456,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 816,
     "number_of_seasons": 38,
     "origin_country": [
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "The Simpsons",
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "popularity": 708.6538,
+    "popularity": 621.6683,
     "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "production_companies": [
         {
@@ -515,7 +515,7 @@
     "tagline": "Just a product of society that's lost its good manners.",
     "type": "Scripted",
     "vote_average": 8.03,
-    "vote_count": 11209,
+    "vote_count": 11210,
     "youtube_theme_added": 1704908494,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_edited": 1704908494,
