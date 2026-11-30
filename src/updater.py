@@ -1182,7 +1182,8 @@ def _load_igdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
 
     endpoint = databases[item_type]['api_endpoint']
     fields = databases[item_type]['api_fields']
-    if getattr(args, 'issue_update', False):
+    issue_update = getattr(args, 'issue_update', False)
+    if issue_update:
         prefix = '' if item_type == 'game' else 'games.'
         fields = fields + [f'{prefix}{field}' for field in IGDB_ISSUE_GAME_FIELDS]
 
@@ -1192,7 +1193,6 @@ def _load_igdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
         query=f'fields {", ".join(fields)}; where {where_type} = ({where}); limit 1; offset 0;'
     )
     json_result = json.loads(byte_array)
-    json_data = {}
 
     try:
         json_data = json_result[0]
@@ -1201,8 +1201,9 @@ def _load_igdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
         exception_writer(
             error=Exception(f'Error getting game id: {e}'),
             name='igdb',
-            end_program=True,
+            end_program=not issue_update,
         )
+        return database_path, item_id, {}
 
     return database_path, item_id, json_data
 
@@ -1237,7 +1238,6 @@ def _load_tmdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
     response = requests_loop(url=url, method=_create_tmdb_session().get, no_retry_statuses=[404])
 
     if response.status_code == 404:
-        _remove_stale_tmdb_file(database_path=database_path, item_type=item_type, item_id=item_id)
         if getattr(args, 'issue_update', False):
             exception_writer(
                 error=Exception(
@@ -1245,6 +1245,8 @@ def _load_tmdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
                 ),
                 name='tmdb',
             )
+        else:
+            _remove_stale_tmdb_file(database_path=database_path, item_type=item_type, item_id=item_id)
         return database_path, item_id, {}
 
     if response.status_code != 200:
@@ -1646,9 +1648,7 @@ def _apply_issue_update(item_type: str,
                         issue_submission: Optional[dict],
                         *,
                         better_availability: bool) -> None:
-    """Write request artifacts and audit data, then remove request-only IGDB fields."""
-    _write_anime_marker(item_type=item_type, json_data=json_data)
-    _write_issue_metadata_files(item_type=item_type, json_data=json_data, youtube_url=youtube_url)
+    """Update audit data and remove request-only IGDB fields before writing database records."""
     _update_issue_audit_data(
         og_data=og_data,
         item_type=item_type,
@@ -1752,19 +1752,13 @@ def process_item_id(item_type: str,
                     *,
                     youtube_review: Optional[YouTubeReview] = None) -> dict:
     review_only = youtube_review is not None and not youtube_review.found
-    if review_only and not item_type.startswith('game'):
-        # TMDB issue URLs already contain the database ID.
-        database_path, json_data = databases[item_type]['path'], {}
-    else:
-        database_path, item_id, json_data = _load_item_data(item_type=item_type, item_id=item_id)
+    database_path, item_id, json_data = _load_item_data(item_type=item_type, item_id=item_id)
 
     item_file = os.path.join(database_path, f"{item_id}.json")
     og_data = _load_existing_item_data(item_file=item_file) if json_data or review_only else {}
     existing_review = None
     if youtube_review is not None:
         existing_review = _write_youtube_review(submitted=youtube_review, existing_url=og_data.get('youtube_theme_url'))
-        if review_only:
-            return {}
         youtube_url = youtube_review.url
 
     if not json_data:
@@ -1781,9 +1775,16 @@ def process_item_id(item_type: str,
         )
 
     try:
-        issue_update = args.issue_update
+        issue_update = getattr(args, 'issue_update', False)
     except NameError:
         issue_update = False
+    if issue_update:
+        _write_anime_marker(item_type=item_type, json_data=json_data)
+        _write_issue_metadata_files(item_type=item_type, json_data=json_data, youtube_url=youtube_url)
+
+    if review_only:
+        return {}
+
     if issue_update:
         _apply_issue_update(
             item_type=item_type,
