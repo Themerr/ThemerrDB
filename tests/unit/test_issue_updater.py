@@ -722,15 +722,20 @@ def test_process_replacement_compares_youtube_availability(
     assert json.loads(item_file.read_text(encoding='utf-8'))['youtube_theme_url'] == youtube_url
 
 
+@pytest.mark.parametrize('database_url,item_type,item_id,title,type_label', [
+    ('https://www.themoviedb.org/movie/710', 'movie', 710, '[MOVIE]: GoldenEye (1995)', 'type:MOVIE'),
+    ('https://www.igdb.com/games/goldeneye-007', 'game', 1638, '[GAME]: GoldenEye 007 (1997)', 'type:GAME'),
+])
 def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
-        tmp_path, monkeypatch, issue_update_args, youtube_url):
-    """A failed submitted lookup still reports the stored theme and preserves the database entry."""
+        tmp_path, monkeypatch, issue_update_args, mock_tmdb_api, mock_igdb_api, youtube_url,
+        database_url, item_type, item_id, title, type_label):
+    """An unavailable video still yields provider metadata and preserves the stored theme."""
     monkeypatch.chdir(tmp_path)
     previous_url = 'https://www.youtube.com/watch?v=oldvideoid0'
-    item_dir = tmp_path / updater.databases['movie']['path']
+    item_dir = tmp_path / updater.databases[item_type]['path']
     item_dir.mkdir(parents=True)
-    item_file = item_dir / '710.json'
-    existing_item = {'id': 710, 'youtube_theme_url': previous_url}
+    item_file = item_dir / f'{item_id}.json'
+    existing_item = {'id': item_id, 'youtube_theme_url': previous_url}
     item_file.write_text(json.dumps(existing_item), encoding='utf-8')
     existing_video = {
         'contentDetails': {'duration': 'PT30S'},
@@ -738,17 +743,18 @@ def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
     }
 
     with patch.object(updater, '_lookup_youtube_video', side_effect=[None, existing_video]):
-        assert updater.process_issue_update(
-            database_url='https://www.themoviedb.org/movie/710',
-            youtube_url=youtube_url,
-        ) is False
+        assert updater.process_issue_update(database_url=database_url, youtube_url=youtube_url) is False
 
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
     assert f'| Submitted | [YouTube]({youtube_url}) | :x: None (video unavailable) |' in comment
     assert f'| Existing | [YouTube]({previous_url}) | :green_circle: Worldwide |' in comment
+    assert f'| id | {item_id} |' in comment
+    assert (tmp_path / 'title.md').read_text(encoding='utf-8') == title
+    assert type_label in json.loads((tmp_path / 'issue-labels.json').read_text(encoding='utf-8'))
     assert 'Video not found or unavailable' in (tmp_path / 'exceptions.md').read_text(encoding='utf-8')
     assert json.loads(item_file.read_text(encoding='utf-8')) == existing_item
     assert not (item_dir.parent / 'contributors.json').exists()
+    assert not (tmp_path / 'auto_close.md').exists()
 
 
 @pytest.mark.parametrize('existing_regions, submitted_regions, duration, stays_open', [
@@ -1136,7 +1142,7 @@ def test_print_github_error(github_actions_env, expected_prefix, monkeypatch, ca
 
 
 @pytest.mark.parametrize('item_type', ['movie', 'movie_collection', 'tv_show'])
-def test_process_item_id_tmdb_not_found_with_stale_file(item_type, tmp_path, monkeypatch):
+def test_process_item_id_tmdb_not_found_with_stale_file(item_type, tmp_path, monkeypatch, daily_update_args):
     """Test that a removed TMDB item returns an empty dict and removes the stale database file."""
     item_id = '42903'
 
@@ -1159,7 +1165,7 @@ def test_process_item_id_tmdb_not_found_with_stale_file(item_type, tmp_path, mon
 
 
 @pytest.mark.parametrize('item_type', ['movie', 'movie_collection', 'tv_show'])
-def test_process_item_id_tmdb_not_found_no_stale_file(item_type, tmp_path, monkeypatch):
+def test_process_item_id_tmdb_not_found_no_stale_file(item_type, tmp_path, monkeypatch, daily_update_args):
     """Test that a removed TMDB item returns an empty dict even when no stale file exists."""
     item_id = '42903'
 
@@ -1697,14 +1703,14 @@ def test_process_issue_update_reports_tmdb_not_found_in_comment(
         mock_youtube_api,
         youtube_url,
 ):
-    """Test issue-update TMDB 404 responses are written to the issue comment."""
+    """An issue-update TMDB 404 is reported and leaves the stored record intact."""
     monkeypatch.chdir(tmp_path)
     monkeypatch.setenv('TMDB_API_KEY_V3', 'test-key')
-    monkeypatch.setitem(
-        updater.databases['movie'],
-        'path',
-        str(tmp_path / 'database' / 'movies' / 'themoviedb'),
-    )
+    item_dir = tmp_path / updater.databases['movie']['path']
+    item_dir.mkdir(parents=True)
+    item_file = item_dir / '42903.json'
+    contents = '{"id": 42903}\n'
+    item_file.write_text(contents, encoding='utf-8')
 
     response = MagicMock()
     response.status_code = 404
@@ -1718,6 +1724,29 @@ def test_process_issue_update_reports_tmdb_not_found_in_comment(
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
     assert result is False
     assert 'Error processing TMDB url: movie id 42903 not found or unavailable' in comment
+    assert item_file.read_text(encoding='utf-8') == contents
+
+
+@pytest.mark.parametrize('database_url,provider_error', [
+    ('https://www.themoviedb.org/movie/42903', 'Error processing TMDB url: movie id 42903 not found or unavailable'),
+    ('https://www.igdb.com/games/missing', 'Error getting game id'),
+])
+def test_process_issue_update_reports_both_lookup_failures(
+        tmp_path, monkeypatch, issue_update_args, mock_igdb_api, youtube_url, database_url, provider_error):
+    """The comment records both provider and YouTube errors when neither lookup succeeds."""
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv('TMDB_API_KEY_V3', 'test-key')
+    monkeypatch.setattr(updater, 'requests_loop', lambda **kwargs: MagicMock(status_code=404))
+    monkeypatch.setattr(updater, '_lookup_youtube_video', lambda video_id: None)
+
+    assert updater.process_issue_update(database_url=database_url, youtube_url=youtube_url) is False
+
+    comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
+    assert provider_error in comment
+    assert 'Video not found or unavailable' in comment
+    assert '| Submitted |' in comment
+    assert not (tmp_path / 'title.md').exists()
+    assert not (tmp_path / 'database').exists()
 
 
 def mock_youtube_build(monkeypatch, response=None, exception=None):
