@@ -5,12 +5,15 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from enum import IntEnum
+import gzip
 from html import escape
+from io import BytesIO
 from itertools import accumulate
 import json
 from math import floor
 from operator import itemgetter
 import os
+from pathlib import Path
 from queue import Queue
 import re
 from statistics import mean
@@ -20,6 +23,7 @@ import time
 from typing import Callable, Optional
 from threading import Lock
 from urllib.parse import quote
+import zlib
 
 # lib imports
 from googleapiclient.discovery import build
@@ -110,6 +114,11 @@ databases = {
     },
 }
 imdb_path = os.path.join('database', 'movies', 'imdb')
+TMDB_ID_EXPORTS = {
+    'movie': ('movie_ids', 'adult_movie_ids'),
+    'movie_collection': ('collection_ids',),
+    'tv_show': ('tv_series_ids', 'adult_tv_series_ids'),
+}
 
 AVATAR_SIZE = 96
 TOP_CONTRIBUTORS_LIMIT = 5
@@ -1210,15 +1219,6 @@ def _load_igdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
     return database_path, item_id, json_data
 
 
-def _remove_stale_tmdb_file(database_path: str, item_type: str, item_id: int | str) -> None:
-    """Remove a local TMDB file when the upstream item no longer exists."""
-    print_github_warning(f'{item_type} id {item_id} not found on TMDB, removing from database')
-    stale_file = os.path.join(database_path, f'{item_id}.json')
-    if os.path.isfile(stale_file):
-        os.remove(stale_file)
-        print_github_warning(f'Removed stale database file: {stale_file}')
-
-
 def _create_tmdb_session() -> requests.Session:
     """Create a TMDB session with credentials kept out of request URLs.
 
@@ -1239,7 +1239,13 @@ def _load_tmdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
     url = f'https://api.themoviedb.org/3/{endpoint}/{item_id}'
     response = requests_loop(url=url, method=_create_tmdb_session().get, no_retry_statuses=[404])
 
-    if response.status_code == 404:
+    status = response.status_code if response is not None else None
+    if status == 200:
+        return database_path, item_id, response.json()
+
+    if getattr(args, 'daily_update', False):
+        print_github_warning(f'TMDB details unavailable for {item_type} {item_id} ({status}); using stored metadata')
+    elif status == 404:
         if getattr(args, 'issue_update', False):
             exception_writer(
                 error=Exception(
@@ -1247,19 +1253,14 @@ def _load_tmdb_item_data(item_type: str, item_id: int | str) -> tuple[str, int |
                 ),
                 name='tmdb',
             )
-        else:
-            _remove_stale_tmdb_file(database_path=database_path, item_type=item_type, item_id=item_id)
-        return database_path, item_id, {}
-
-    if response.status_code != 200:
+    else:
         exception_writer(
-            error=Exception(f'tmdb api returned a non 200 status code of: {response.status_code}'),
+            error=Exception(f'tmdb api returned a non 200 status code of: {status}'),
             name='tmdb',
             end_program=True,
         )
-        return database_path, item_id, {}
 
-    return database_path, item_id, response.json()
+    return database_path, item_id, {}
 
 
 def _load_item_data(item_type: str, item_id: int | str) -> tuple[str, int | str, dict]:
@@ -1808,6 +1809,9 @@ def process_item_id(item_type: str,
     database_path, item_id, json_data = _load_item_data(item_type=item_type, item_id=item_id)
 
     item_file = os.path.join(database_path, f"{item_id}.json")
+    if not json_data and getattr(args, 'daily_update', False) and item_type in TMDB_ID_EXPORTS:
+        return _load_existing_item_data(item_file=item_file)
+
     og_data = _load_existing_item_data(item_file=item_file) if json_data or review_only else {}
     existing_review = None
     if youtube_review is not None:
@@ -2328,6 +2332,72 @@ def parse_args(args_list: list) -> argparse.Namespace:
     return args
 
 
+def _read_tmdb_export_ids(export_name: str, export_date: str) -> set[int]:
+    """Download and validate one complete TMDB JSON Lines export."""
+    filename = f'{export_name}_{export_date}.json.gz'
+    response = requests.get(f'https://files.tmdb.org/p/exports/{filename}', timeout=30)
+    response.raise_for_status()
+
+    ids = set()
+    with gzip.GzipFile(fileobj=BytesIO(response.content)) as export:
+        for line in export:
+            record = json.loads(line)
+            item_id = record.get('id') if isinstance(record, dict) else None
+            if type(item_id) is not int or item_id <= 0:
+                raise ValueError(f'Invalid TMDB ID in {filename}')
+            ids.add(item_id)
+
+    if not ids:
+        raise ValueError(f'Empty TMDB export: {filename}')
+    return ids
+
+
+def _load_tmdb_export_ids(export_date: str) -> dict[str, set[int]]:
+    """Return the daily snapshot only when every required export is available."""
+    ids_by_type = {}
+    for item_type, export_names in TMDB_ID_EXPORTS.items():
+        valid_ids = set()
+        for name in export_names:
+            try:
+                valid_ids.update(_read_tmdb_export_ids(name, export_date))
+            except (OSError, EOFError, ValueError, zlib.error) as error:
+                print_github_warning(f'Skipping all TMDB removals; could not load {name} for {export_date}: {error}')
+                return {}
+        ids_by_type[item_type] = valid_ids
+    return ids_by_type
+
+
+def _remove_matching_imdb_file(item_id: int, imdb_id: str | None) -> None:
+    """Remove the IMDb copy only when it points to the TMDB movie being removed."""
+    if not isinstance(imdb_id, str) or not IMDB_ID_PATTERN.fullmatch(imdb_id):
+        return
+    imdb_file = Path(imdb_path) / f'{imdb_id}.json'
+    if imdb_file.is_file() and json.loads(imdb_file.read_text(encoding='utf-8')).get('id') == item_id:
+        imdb_file.unlink()
+
+
+def _prune_tmdb_items() -> None:
+    """Remove stored items absent from today's complete TMDB ID exports."""
+    export_day = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    ids_by_type = _load_tmdb_export_ids(export_date=export_day.strftime('%m_%d_%Y'))
+    export_day_start = int(export_day.timestamp())
+    for item_type, valid_ids in ids_by_type.items():
+        for item_file in Path(databases[item_type]['path']).glob('*.json'):
+            if not item_file.is_file() or not DATABASE_ITEM_ID_PATTERN.fullmatch(item_file.stem):
+                continue
+            item_id = int(item_file.stem)
+            if item_id in valid_ids:
+                continue
+            data = json.loads(item_file.read_text(encoding='utf-8'))
+            # A theme approved today may refer to an item TMDB added after the export was generated.
+            if data.get('youtube_theme_added', 0) >= export_day_start:
+                continue
+            if item_type == 'movie':
+                _remove_matching_imdb_file(item_id=item_id, imdb_id=data.get('imdb_id'))
+            item_file.unlink()
+            print_github_warning(f'Removed {item_file} because {item_id} is absent from the TMDB daily ID exports')
+
+
 def _queue_daily_update_items() -> None:
     """Queue all existing database items for daily refresh."""
     for database in databases.values():
@@ -2359,7 +2429,7 @@ def _write_pages_file(db: str, all_items: list, chunks: list) -> None:
 
     # get imdb count... number of files in imdb_path that start with tt
     if db == 'movie':
-        pages['imdb_count'] = len([name for name in os.listdir(imdb_path) if name.startswith('tt')])
+        pages['imdb_count'] = sum(1 for _ in Path(imdb_path).glob('tt*'))
 
     pages_file = os.path.join(os.path.dirname(databases[db]['path']), 'pages.json')
     with open(file=pages_file, mode='w') as pages_f:
@@ -2563,13 +2633,15 @@ def _write_database_outputs(db: str) -> tuple[list[float], list[int]] | None:
     """Write daily update outputs for one database and return its growth series."""
     items_per_page = 10
     all_items = sorted(databases[db]['all_items'], key=itemgetter('title'), reverse=False)
-    if not all_items:
+    pages_file = Path(databases[db]['path']).parent / 'pages.json'
+    if not all_items and (db not in TMDB_ID_EXPORTS or not pages_file.is_file()):
         return
 
     chunks = [all_items[x:x + items_per_page] for x in range(0, len(all_items), items_per_page)]
     _write_chunk_files(db=db, chunks=chunks)
     _write_pages_file(db=db, all_items=all_items, chunks=chunks)
-    return _write_database_size_plot(db=db, all_items=all_items)
+    if all_items:
+        return _write_database_size_plot(db=db, all_items=all_items)
 
 
 def _write_deployment_metadata() -> None:
@@ -2590,7 +2662,7 @@ def _write_deployment_metadata() -> None:
 
 def _run_daily_update() -> None:
     """Run the daily update workflow."""
-    # migration tasks go here
+    _prune_tmdb_items()
     _queue_daily_update_items()
 
     # finish queue before writing `all` files
