@@ -58,13 +58,6 @@ jobs:
         run: |
           echo "date=$(date +'%Y-%m-%d')" >> "${GITHUB_OUTPUT}"
 
-          # get yesterday's date for tmdb download
-          MONTH=$(date +'%m')
-          DAY=$(date +'%d')
-          YEAR=$(date +'%Y')
-          YESTERDAY=$((DAY-1))
-          echo "tmdb_date=${MONTH}_${YESTERDAY}_${YEAR}" >> "${GITHUB_OUTPUT}"
-
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
@@ -90,16 +83,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         # only if secrets are available
         if: env.TMDB_API_KEY_V3 != null
-        run: |
-          # get daily movies list from tmdb
-          # wget https://files.tmdb.org/p/exports/movie_ids_${{ steps.date.outputs.tmdb_date }}.json.gz \
-          #   -O movies.json.gz
-
-          # get daily collections list from tmdb
-          # wget https://files.tmdb.org/p/exports/collection_ids_${{ steps.date.outputs.tmdb_date }}.json.gz \
-          #   -O collections.json.gz
-
-          uv run --no-build --no-sync python -u ./src/updater.py --daily_update
+        run: uv run --no-build --no-sync python -u ./src/updater.py --daily_update
 
       - name: Update approval leaderboard
         if: github.event_name != 'pull_request'

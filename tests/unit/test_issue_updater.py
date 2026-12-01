@@ -7,6 +7,7 @@ issue_updater module is functioning correctly by validating URLs and checking th
 """
 # standard imports
 from datetime import datetime as RealDateTime
+import gzip
 import json
 import os
 from queue import Queue
@@ -16,6 +17,7 @@ from urllib.parse import urlparse
 
 # lib imports
 import pytest
+import requests
 
 # local imports
 from src import updater
@@ -1054,21 +1056,48 @@ def test_process_item_id(item_type, item_id, mock_igdb_api, mock_tmdb_api, youtu
     assert data['youtube_theme_url']
 
 
-def test_main_daily_update(daily_update_args, mock_igdb_api, mock_tmdb_api, tmp_path, monkeypatch):
+def test_main_daily_update(daily_update_args, tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     (tmp_path / 'gh-pages-template').mkdir()
-
-    class FutureDateTime(RealDateTime):
-        @classmethod
-        def now(cls, tz=None):
-            return cls(2999, 1, 1, tzinfo=tz)
-
-    monkeypatch.setattr(updater, 'datetime', FutureDateTime)
+    monkeypatch.setattr(updater, '_load_tmdb_export_ids', lambda **kwargs: {})
     monkeypatch.setattr(updater, '_write_open_request_outputs', lambda: None)
 
     updater.main()
 
     assert (tmp_path / 'database' / 'database_growth_stacked.svg').is_file()
+
+
+def test_main_daily_update_keeps_listed_movie_and_prunes_unlisted_collection(daily_update_args, tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / 'gh-pages-template').mkdir()
+    movie_dir = tmp_path / updater.databases['movie']['path']
+    movie_dir.mkdir(parents=True)
+    collection_dir = tmp_path / updater.databases['movie_collection']['path']
+    collection_dir.mkdir(parents=True)
+    (collection_dir.parent / 'pages.json').write_text('{"count": 1, "pages": 1}', encoding='utf-8')
+    (collection_dir / '645.json').write_text('{"id": 645, "youtube_theme_added": 1700000000}', encoding='utf-8')
+    movie = {'id': 68726, 'title': 'Pacific Rim', 'imdb_id': 'tt1663662', 'youtube_theme_added': 1700000000}
+    movie_file = movie_dir / '68726.json'
+    movie_file.write_text(json.dumps(movie), encoding='utf-8')
+    monkeypatch.setenv('TMDB_API_KEY_V3', 'test-key')
+    monkeypatch.setitem(updater.databases['movie'], 'all_items', [])
+    lookup = MagicMock(return_value=MagicMock(status_code=404))
+    monkeypatch.setattr(updater, 'requests_loop', lookup)
+    monkeypatch.setattr(updater, '_load_tmdb_export_ids', lambda **kwargs: {
+        'movie': {68726}, 'movie_collection': {123}, 'tv_show': {1930},
+    })
+    monkeypatch.setattr(updater, '_write_open_request_outputs', lambda: None)
+
+    updater.main()
+
+    lookup.assert_called_once()
+    assert lookup.call_args.kwargs['url'].endswith('/movie/68726')
+    assert json.loads(movie_file.read_text(encoding='utf-8')) == movie
+    assert json.loads((movie_dir.parent / 'all_page_1.json').read_text(encoding='utf-8')) == [
+        {'id': 68726, 'title': 'Pacific Rim', 'imdb_id': 'tt1663662'},
+    ]
+    assert not (collection_dir / '645.json').exists()
+    assert json.loads((collection_dir.parent / 'pages.json').read_text(encoding='utf-8')) == {'count': 0, 'pages': 0}
 
 
 def test_main_issue_update_movie(issue_update_args, submission_movie, mock_tmdb_api, mock_youtube_api):
@@ -1221,31 +1250,33 @@ def test_print_github_error(github_actions_env, expected_prefix, monkeypatch, ca
 
 
 @pytest.mark.parametrize('item_type', ['movie', 'movie_collection', 'tv_show'])
-def test_process_item_id_tmdb_not_found_with_stale_file(item_type, tmp_path, monkeypatch, daily_update_args):
-    """Test that a removed TMDB item returns an empty dict and removes the stale database file."""
+@pytest.mark.parametrize('status', [404, 500, None])
+def test_process_item_id_daily_refresh_uses_stored_tmdb_data(
+        item_type, status, tmp_path, monkeypatch, daily_update_args):
+    """Keep stored TMDB metadata when the API cannot refresh it."""
     item_id = '42903'
 
     tmp_db_path = tmp_path / 'database' / item_type / 'themoviedb'
     tmp_db_path.mkdir(parents=True)
     stale_file = tmp_db_path / f'{item_id}.json'
-    stale_file.write_text(json.dumps({'id': int(item_id), 'title': 'Removed Item'}))
+    stored_data = {'id': int(item_id), 'title': 'Stored Item'}
+    stale_file.write_text(json.dumps(stored_data), encoding='utf-8')
 
     monkeypatch.setitem(updater.databases[item_type], 'path', str(tmp_db_path))
     monkeypatch.setenv('TMDB_API_KEY_V3', 'test_key')
 
-    mock_response = MagicMock()
-    mock_response.status_code = 404
+    mock_response = MagicMock(status_code=status) if status is not None else None
 
     with patch('src.updater.requests_loop', return_value=mock_response):
         data = updater.process_item_id(item_type=item_type, item_id=item_id)
 
-    assert data == {}
-    assert not stale_file.exists()
+    assert data == stored_data
+    assert json.loads(stale_file.read_text(encoding='utf-8')) == stored_data
 
 
 @pytest.mark.parametrize('item_type', ['movie', 'movie_collection', 'tv_show'])
 def test_process_item_id_tmdb_not_found_no_stale_file(item_type, tmp_path, monkeypatch, daily_update_args):
-    """Test that a removed TMDB item returns an empty dict even when no stale file exists."""
+    """A failed TMDB lookup without stored metadata returns no item."""
     item_id = '42903'
 
     tmp_db_path = tmp_path / 'database' / item_type / 'themoviedb'
@@ -1261,6 +1292,91 @@ def test_process_item_id_tmdb_not_found_no_stale_file(item_type, tmp_path, monke
         data = updater.process_item_id(item_type=item_type, item_id=item_id)
 
     assert data == {}
+
+
+@pytest.mark.parametrize('failure', [None, 'download', 'http', 'empty', 'truncated', 'bad_id', 'invalid_json'])
+def test_prune_tmdb_items_requires_complete_exports(tmp_path, monkeypatch, failure):
+    """Remove unlisted records only after all five exports have been validated."""
+    monkeypatch.chdir(tmp_path)
+
+    class ExportDateTime(RealDateTime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2026, 12, 1, 12, tzinfo=tz)
+
+    monkeypatch.setattr(updater, 'datetime', ExportDateTime)
+    export_start = int(RealDateTime(2026, 12, 1, tzinfo=updater.timezone.utc).timestamp())
+
+    records = [
+        ('movie', {'id': 10, 'imdb_id': 'tt10'}),
+        ('movie', {'id': 11, 'imdb_id': 'tt11'}),
+        ('movie', {'id': 12, 'imdb_id': None}),
+        ('movie', {'id': 13, 'youtube_theme_added': export_start}),
+        ('movie', {'id': 20}),
+        ('movie_collection', {'id': 30}),
+        ('tv_show', {'id': 40}),
+        ('tv_show', {'id': 41}),
+        ('game', {'id': 50}),
+    ]
+    files = {}
+    for item_type, record in records:
+        item_dir = tmp_path / updater.databases[item_type]['path']
+        item_dir.mkdir(parents=True, exist_ok=True)
+        item_file = item_dir / f'{record["id"]}.json'
+        item_file.write_text(json.dumps(record), encoding='utf-8')
+        files[record['id']] = item_file
+    (files[10].parent / 'other.json').mkdir()
+    (files[10].parent / 'notes.json').write_text('{}', encoding='utf-8')
+
+    imdb_dir = tmp_path / updater.imdb_path
+    imdb_dir.mkdir(parents=True)
+    matching_imdb_file = imdb_dir / 'tt10.json'
+    matching_imdb_file.write_text('{"id": 10}', encoding='utf-8')
+    reassigned_imdb_file = imdb_dir / 'tt11.json'
+    reassigned_imdb_file.write_text('{"id": 20}', encoding='utf-8')
+
+    exported_ids = {
+        'movie_ids': 1,
+        'adult_movie_ids': 20,
+        'collection_ids': 2,
+        'tv_series_ids': 3,
+        'adult_tv_series_ids': 40,
+    }
+    requested_exports = []
+
+    def download(url, timeout):
+        assert timeout == 30
+        filename = urlparse(url).path.rsplit('/', 1)[-1]
+        assert filename.endswith('_12_01_2026.json.gz')
+        export_name = filename.removesuffix('_12_01_2026.json.gz')
+        requested_exports.append(export_name)
+        payload = gzip.compress(json.dumps({'id': exported_ids[export_name]}).encode() + b'\n')
+        if export_name == 'adult_tv_series_ids':
+            if failure == 'download':
+                raise requests.ConnectionError('export unavailable')
+            if failure == 'http':
+                response = requests.Response()
+                response.status_code = 404
+                response.url = url
+                return response
+            payload = {
+                'empty': gzip.compress(b''),
+                'truncated': payload[:-4],
+                'bad_id': gzip.compress(b'{"id": false}\n'),
+                'invalid_json': gzip.compress(b'{\n'),
+            }.get(failure, payload)
+        return MagicMock(content=payload)
+
+    monkeypatch.setattr(updater.requests, 'get', download)
+
+    updater._prune_tmdb_items()
+
+    assert requested_exports == list(exported_ids)
+    removed_ids = {10, 11, 12, 30, 41} if failure is None else set()
+    assert {item_id for item_id, item_file in files.items() if not item_file.exists()} == removed_ids
+    assert matching_imdb_file.exists() is (failure is not None)
+    assert reassigned_imdb_file.read_text(encoding='utf-8') == '{"id": 20}'
+    assert (files[10].parent / 'notes.json').is_file()
 
 
 def test_queue_handler_skips_empty_data():

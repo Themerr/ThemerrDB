@@ -489,6 +489,7 @@ def test_main_daily_update_builds_top_contributor_images(tmp_path, monkeypatch):
     })
     monkeypatch.setattr(updater, 'imdb_path', str(imdb_dir))
     monkeypatch.setattr(updater, 'queue', ImmediateQueue())
+    monkeypatch.setattr(updater, '_load_tmdb_export_ids', lambda **kwargs: {'movie': {710}})
     monkeypatch.setattr(updater, 'build_top_contributor_images', lambda: built.append(True))
     monkeypatch.setattr(updater, '_load_open_request_counts', lambda **kwargs: [])
 
