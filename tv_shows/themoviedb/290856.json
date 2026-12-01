@@ -42,12 +42,12 @@
         "name": "Bad Medicine",
         "overview": "Tasked with wrangling an international fugitive, the Marshals find themselves in the middle of a diamond heist shootout. Kayce and Cal, both reeling from recent fallout with their children, take different approaches to coping.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 43,
         "season_number": 2,
         "show_id": 290856,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/bQW85uXevrfYEmEzDuq6nf27aO1.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
     },
     "name": "Marshals",
     "networks": [
@@ -134,7 +134,7 @@
             "overview": "",
             "poster_path": "/wJUJ6vTSq7qUSXkht2NcwnxVm8x.jpg",
             "season_number": 2,
-            "vote_average": 8.2
+            "vote_average": 8.5
         }
     ],
     "softcore": false,

@@ -46,8 +46,8 @@
         "season_number": 11,
         "show_id": 46923,
         "still_path": "/3iVwdmQ9Z4Ty2wKRNFLUWIrEE44.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 4.5,
+        "vote_count": 2
     },
     "name": "Shetland",
     "networks": [
@@ -76,8 +76,8 @@
         "season_number": 11,
         "show_id": 46923,
         "still_path": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 1.0,
+        "vote_count": 1
     },
     "number_of_episodes": 62,
     "number_of_seasons": 11,
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Shetland",
     "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-    "popularity": 417.0958,
+    "popularity": 233.9591,
     "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
     "production_companies": [
         {
@@ -228,7 +228,7 @@
             "overview": "",
             "poster_path": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
             "season_number": 11,
-            "vote_average": 9.0
+            "vote_average": 2.9
         }
     ],
     "softcore": false,
@@ -242,8 +242,8 @@
     "status": "Returning Series",
     "tagline": "Murder is only a ferry ride away.",
     "type": "Scripted",
-    "vote_average": 7.5,
-    "vote_count": 219,
+    "vote_average": 7.509,
+    "vote_count": 220,
     "youtube_theme_added": 1719578837,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1719578837,

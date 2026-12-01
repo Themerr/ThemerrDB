@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "The Avengers",
             "video": false,
-            "vote_average": 8.086,
-            "vote_count": 40506
+            "vote_average": 8.087,
+            "vote_count": 40512
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "Avengers: Age of Ultron",
             "video": false,
             "vote_average": 7.277,
-            "vote_count": 25435
+            "vote_count": 25438
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Avengers: Infinity War",
             "video": false,
             "vote_average": 8.247,
-            "vote_count": 33513
+            "vote_count": 33517
         },
         {
             "adult": false,
@@ -92,7 +92,7 @@
             "title": "Avengers: Endgame",
             "video": false,
             "vote_average": 8.247,
-            "vote_count": 29560
+            "vote_count": 29564
         },
         {
             "adult": false,

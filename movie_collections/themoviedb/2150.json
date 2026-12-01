@@ -27,8 +27,8 @@
             "softcore": false,
             "title": "Shrek",
             "video": false,
-            "vote_average": 7.782,
-            "vote_count": 19656
+            "vote_average": 7.781,
+            "vote_count": 19661
         },
         {
             "adult": false,
@@ -51,8 +51,8 @@
             "softcore": false,
             "title": "Shrek 2",
             "video": false,
-            "vote_average": 7.334,
-            "vote_count": 14017
+            "vote_average": 7.333,
+            "vote_count": 14020
         },
         {
             "adult": false,
@@ -76,7 +76,7 @@
             "title": "Shrek the Third",
             "video": false,
             "vote_average": 6.316,
-            "vote_count": 10163
+            "vote_count": 10167
         },
         {
             "adult": false,
@@ -100,7 +100,7 @@
             "title": "Shrek Forever After",
             "video": false,
             "vote_average": 6.416,
-            "vote_count": 8254
+            "vote_count": 8256
         },
         {
             "adult": false,

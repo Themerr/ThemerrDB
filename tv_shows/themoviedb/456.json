@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+    "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
     "created_by": [
         {
             "credit_id": "5256bdc619c2956ff6001be4",
@@ -29,7 +29,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-22",
+    "last_air_date": "2026-11-29",
     "last_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 9,
@@ -42,8 +42,8 @@
         "season_number": 38,
         "show_id": 456,
         "still_path": "/vvGAs3lbZtSoZ8lJSHcDUhuJR3j.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "The Simpsons",
     "networks": [
@@ -500,7 +500,7 @@
             "overview": "",
             "poster_path": "/tnPBA5xCCR3EWgap15STjiD4MvO.jpg",
             "season_number": 38,
-            "vote_average": 6.2
+            "vote_average": 6.3
         }
     ],
     "softcore": false,
@@ -514,8 +514,8 @@
     "status": "Returning Series",
     "tagline": "Just a product of society that's lost its good manners.",
     "type": "Scripted",
-    "vote_average": 8.03,
-    "vote_count": 11210,
+    "vote_average": 8.0,
+    "vote_count": 11211,
     "youtube_theme_added": 1704908494,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_edited": 1704908494,

@@ -68,12 +68,12 @@
             "name": "Ireland"
         },
         {
-            "iso_3166_1": "US",
-            "name": "United States"
-        },
-        {
             "iso_3166_1": "AE",
             "name": "United Arab Emirates"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
         },
         {
             "iso_3166_1": "HK",

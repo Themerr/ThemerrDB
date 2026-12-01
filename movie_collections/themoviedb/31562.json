@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "The Bourne Identity",
             "video": false,
-            "vote_average": 7.492,
-            "vote_count": 10613
+            "vote_average": 7.491,
+            "vote_count": 10615
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "The Bourne Supremacy",
             "video": false,
-            "vote_average": 7.34,
-            "vote_count": 8594
+            "vote_average": 7.339,
+            "vote_count": 8595
         },
         {
             "adult": false,
@@ -71,7 +71,7 @@
             "title": "The Bourne Ultimatum",
             "video": false,
             "vote_average": 7.451,
-            "vote_count": 8790
+            "vote_count": 8791
         },
         {
             "adult": false,
@@ -92,7 +92,7 @@
             "title": "The Bourne Legacy",
             "video": false,
             "vote_average": 6.257,
-            "vote_count": 6394
+            "vote_count": 6395
         },
         {
             "adult": false,
@@ -113,8 +113,8 @@
             "softcore": false,
             "title": "Jason Bourne",
             "video": false,
-            "vote_average": 6.39,
-            "vote_count": 6504
+            "vote_average": 6.389,
+            "vote_count": 6505
         }
     ],
     "poster_path": "/r74T5OOHEtpxpIHmRY3zI6wh5eW.jpg",
