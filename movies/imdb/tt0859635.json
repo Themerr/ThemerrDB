@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Super Troopers 2",
     "overview": "When an international border dispute arises between the U.S. and Canada, the Super Troopers- Mac, Thorny, Foster, Rabbit and Farva, are called in to set up a new Highway Patrol station in the disputed area.",
-    "popularity": 2.9441,
+    "popularity": 2.6345,
     "poster_path": "/57SZgdugVClIy22rfnANeBJ5KsN.jpg",
     "production_companies": [
         {
@@ -56,6 +56,12 @@
             "id": 43,
             "logo_path": "/4RgIPr55kBakgupWkzdDxqXJEqr.png",
             "name": "Fox Searchlight Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 172266,
+            "logo_path": null,
+            "name": "222 Pictures",
             "origin_country": "US"
         }
     ],
