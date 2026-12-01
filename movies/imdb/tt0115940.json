@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/db6A9w2yth0TunDvz5jgOrGPVw4.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/1og2DLtWraA0t3odS16JeNYyK8y.jpg",
+        "id": 1760468,
+        "name": "Tales of the Four Seasons",
+        "poster_path": "/iUHGGQGTLqPmO371tF6sgAbnaQ1.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 37563,
+    "imdb_id": "tt0115940",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Conte d'\u00e9t\u00e9",
+    "overview": "Awaiting his girlfriend L\u00e9na\u2019s arrival at the Breton seaside resort of Dinard, Gaspard befriends \u2014 and flirts heavily with \u2014 two other women, the companionable ethnology student Margot and the sensual townie Sol\u00e8ne, making for a rather complicated situation when L\u00e9na finally arrives.",
+    "popularity": 1.6714,
+    "poster_path": "/2PyyCt8wvoQjB4HyU7g6yAaqCfM.jpg",
+    "production_companies": [
+        {
+            "id": 223,
+            "logo_path": "/pdthRbCuXNlrGNwnmLFRxv5Zy3t.png",
+            "name": "Les Films du Losange",
+            "origin_country": "FR"
+        },
+        {
+            "id": 16366,
+            "logo_path": "/llLC13cdNDmJbq0E0PG8fraWsLp.png",
+            "name": "La Sept Cin\u00e9ma",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1996-06-05",
+    "revenue": 0,
+    "runtime": 114,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "A Summer's Tale",
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 290,
+    "youtube_theme_added": 1796090176,
+    "youtube_theme_added_by": "348966506",
+    "youtube_theme_edited": 1796090176,
+    "youtube_theme_edited_by": "348966506",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=DpID7g4x3II"
+}
