@@ -2376,26 +2376,31 @@ def _remove_matching_imdb_file(item_id: int, imdb_id: str | None) -> None:
         imdb_file.unlink()
 
 
+def _prune_unlisted_tmdb_items(item_type: str, valid_ids: set[int], export_day_start: int) -> None:
+    """Remove unlisted items of one media type that predate the export day."""
+    for item_file in Path(databases[item_type]['path']).glob('*.json'):
+        if not item_file.is_file() or not DATABASE_ITEM_ID_PATTERN.fullmatch(item_file.stem):
+            continue
+        item_id = int(item_file.stem)
+        if item_id in valid_ids:
+            continue
+        data = json.loads(item_file.read_text(encoding='utf-8'))
+        # A theme approved today may refer to an item TMDB added after the export was generated.
+        if data.get('youtube_theme_added', 0) >= export_day_start:
+            continue
+        if item_type == 'movie':
+            _remove_matching_imdb_file(item_id=item_id, imdb_id=data.get('imdb_id'))
+        item_file.unlink()
+        print_github_warning(f'Removed {item_file} because {item_id} is absent from the TMDB daily ID exports')
+
+
 def _prune_tmdb_items() -> None:
     """Remove stored items absent from today's complete TMDB ID exports."""
     export_day = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     ids_by_type = _load_tmdb_export_ids(export_date=export_day.strftime('%m_%d_%Y'))
     export_day_start = int(export_day.timestamp())
     for item_type, valid_ids in ids_by_type.items():
-        for item_file in Path(databases[item_type]['path']).glob('*.json'):
-            if not item_file.is_file() or not DATABASE_ITEM_ID_PATTERN.fullmatch(item_file.stem):
-                continue
-            item_id = int(item_file.stem)
-            if item_id in valid_ids:
-                continue
-            data = json.loads(item_file.read_text(encoding='utf-8'))
-            # A theme approved today may refer to an item TMDB added after the export was generated.
-            if data.get('youtube_theme_added', 0) >= export_day_start:
-                continue
-            if item_type == 'movie':
-                _remove_matching_imdb_file(item_id=item_id, imdb_id=data.get('imdb_id'))
-            item_file.unlink()
-            print_github_warning(f'Removed {item_file} because {item_id} is absent from the TMDB daily ID exports')
+        _prune_unlisted_tmdb_items(item_type=item_type, valid_ids=valid_ids, export_day_start=export_day_start)
 
 
 def _queue_daily_update_items() -> None:
