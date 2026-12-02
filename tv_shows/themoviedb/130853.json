@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
+    "backdrop_path": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
     "created_by": [
         {
             "credit_id": "630f11f612425c0085394cec",
@@ -29,21 +29,21 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2024-10-08",
+    "last_air_date": "2026-12-01",
     "last_episode_to_air": {
-        "air_date": "2024-10-08",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "id": 5364142,
-        "name": "We're in the Memory-Making Business",
-        "overview": "The aftermath of the reckoning has shocking repercussions.",
-        "production_code": "T82.10310",
-        "runtime": 40,
-        "season_number": 1,
+        "air_date": "2026-12-01",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 7701288,
+        "name": "You Can't Save All the Turtles",
+        "overview": "Yancy's inspection of a suspicious restaurant takes a turn when an employee is murdered.",
+        "production_code": null,
+        "runtime": 53,
+        "season_number": 2,
         "show_id": 130853,
-        "still_path": "/lZ4caalQSJqnK7QHBpczdF6apCp.jpg",
-        "vote_average": 5.9,
-        "vote_count": 16
+        "still_path": "/kxD3d2d8u3crAmYStGuIpib7HVi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Bad Monkey",
     "networks": [
@@ -55,17 +55,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-01",
-        "episode_number": 1,
+        "air_date": "2026-12-08",
+        "episode_number": 2,
         "episode_type": "standard",
-        "id": 7701288,
-        "name": "Episode 1",
-        "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "id": 7701289,
+        "name": "Andrew Yancy, Animal Vigilante",
+        "overview": "Determined to unmask the killer, Yancy comes face to face with a criminal kingpin.",
+        "production_code": null,
+        "runtime": 48,
         "season_number": 2,
         "show_id": 130853,
-        "still_path": null,
+        "still_path": "/thuXq1G1HjV9WFg09xuBVdXGmgn.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Bad Monkey",
     "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "popularity": 21.4896,
+    "popularity": 24.3023,
     "poster_path": "/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
     "production_companies": [
         {
@@ -116,7 +116,7 @@
             "id": 537457,
             "name": "Season 2",
             "overview": "After Andrew Yancy witnesses the murder of Florida's finest fixer, an ambitious state attorney pairs him up with a strait-laced forensic accountant to solve the crime. Eager to regain his detective's badge, Yancy finds himself embroiled in a turf war between rival criminal organizations as he navigates a variety of Florida oddballs, including an erudite mob boss, his unhinged son and a hard-edged young woman who needs Yancy's protection. Meanwhile, Yancy contends with his aging father; unresolved romantic tension with Dr. Rosa Campensino, who launches her own investigation into a mysterious rash; and a bombastic animal relocation specialist whose business threatens the local environment.",
-            "poster_path": "/nvdT2ov7e0x0bRh8gKXuNeoGQtj.jpg",
+            "poster_path": "/spAabj77Dxn6nIaxMa0jLpmP6hF.jpg",
             "season_number": 2,
             "vote_average": 0.0
         }
@@ -132,8 +132,8 @@
     "status": "Returning Series",
     "tagline": "Everyone's favorite food inspector is back.",
     "type": "Scripted",
-    "vote_average": 7.169,
-    "vote_count": 242,
+    "vote_average": 7.2,
+    "vote_count": 244,
     "youtube_theme_added": 1790300760,
     "youtube_theme_added_by": "93882479",
     "youtube_theme_edited": 1790300760,

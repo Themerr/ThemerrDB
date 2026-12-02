@@ -79,16 +79,30 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": null,
-    "number_of_episodes": 22,
-    "number_of_seasons": 1,
+    "next_episode_to_air": {
+        "air_date": "2027-01-18",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8201119,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 207332,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 23,
+    "number_of_seasons": 2,
     "origin_country": [
         "JP"
     ],
     "original_language": "ja",
     "original_name": "SAKAMOTO DAYS",
     "overview": "Once the greatest hitman of all, Taro Sakamoto retired in the name of love. But when his past catches up, he must fight to protect his beloved family.",
-    "popularity": 35.1708,
+    "popularity": 36.927,
     "poster_path": "/wRpCqsJFyKNuh5FMegNPrhzp2NF.jpg",
     "production_companies": [
         {
@@ -126,6 +140,16 @@
             "poster_path": "/uWfAJSvk2p33I0cwAVGm9bokge7.jpg",
             "season_number": 1,
             "vote_average": 7.6
+        },
+        {
+            "air_date": "2027-01-18",
+            "episode_count": 1,
+            "id": 561681,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/xC7fmFKlXbPxbstdvMsCF6bleNa.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -140,7 +164,7 @@
     "tagline": "They may be ordinary, but their days are anything but.",
     "type": "Scripted",
     "vote_average": 8.0,
-    "vote_count": 386,
+    "vote_count": 387,
     "youtube_theme_added": 1792871990,
     "youtube_theme_added_by": "6615410",
     "youtube_theme_edited": 1792871990,

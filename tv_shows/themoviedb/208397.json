@@ -3,19 +3,19 @@
     "backdrop_path": "/A6biiToqBbtL2uDxJDYqCjDOSU2.jpg",
     "created_by": [
         {
-            "credit_id": "63e8d6ac9512e100794098c1",
-            "gender": 0,
-            "id": 1885475,
-            "name": "Nate Trinrud",
-            "original_name": "Nate Trinrud",
-            "profile_path": null
-        },
-        {
             "credit_id": "63e8d69e9512e1008cb791a2",
             "gender": 0,
             "id": 3667790,
             "name": "Megan Trinrud",
             "original_name": "Megan Trinrud",
+            "profile_path": null
+        },
+        {
+            "credit_id": "63e8d6ac9512e100794098c1",
+            "gender": 0,
+            "id": 1885475,
+            "name": "Nate Trinrud",
+            "original_name": "Nate Trinrud",
             "profile_path": null
         }
     ],
@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "School Spirits",
     "overview": "Maddie, a teen stuck in the afterlife investigating her own mysterious disappearance, goes on a crime-solving journey as she adjusts to high school purgatory, but the closer she gets to discovering the truth, the more secrets and lies she uncovers.",
-    "popularity": 16.8216,
+    "popularity": 15.8334,
     "poster_path": "/bcIsJ06LptDahicANKK5XTqobd3.jpg",
     "production_companies": [
         {

@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
+    "backdrop_path": "/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "belongs_to_collection": null,
     "budget": 100000000,
     "genres": [
@@ -26,13 +26,19 @@
     "original_language": "en",
     "original_title": "The Rip",
     "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone \u2014 and everything \u2014 into question.",
-    "popularity": 13.3134,
+    "popularity": 11.9235,
     "poster_path": "/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
     "production_companies": [
         {
             "id": 187968,
             "logo_path": "/xdVAEg1biNrQw5nnMXKswPCRpkq.png",
             "name": "Artists Equity",
+            "origin_country": "US"
+        },
+        {
+            "id": 178464,
+            "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+            "name": "Netflix",
             "origin_country": "US"
         }
     ],
@@ -62,8 +68,8 @@
     "tagline": "Count the money. Count it again. Count on no one.",
     "title": "The Rip",
     "video": false,
-    "vote_average": 7.06,
-    "vote_count": 2104,
+    "vote_average": 7.059,
+    "vote_count": 2106,
     "youtube_theme_added": 1790704322,
     "youtube_theme_added_by": "93882479",
     "youtube_theme_edited": 1790704322,

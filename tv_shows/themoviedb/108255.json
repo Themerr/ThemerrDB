@@ -56,7 +56,21 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2026-12-24",
+        "episode_number": 7,
+        "episode_type": "finale",
+        "id": 8180262,
+        "name": "Whilst Shepherds Watched Their Flocks",
+        "overview": "The residents of Skeldale House are celebrating Christmas 1946, but Siegfried and Audrey are feeling unsettled after Siegfried's cancelled wedding. Meanwhile, James prepares for the arrival of his father.",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 7,
+        "show_id": 108255,
+        "still_path": "/pC3h00NrUEIKy77EV5h06vh8JsX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 49,
     "number_of_seasons": 7,
     "origin_country": [
@@ -65,7 +79,7 @@
     "original_language": "en",
     "original_name": "All Creatures Great & Small",
     "overview": "The heartwarming and humorous adventures of a young country vet in the Yorkshire Dales in the 1930s. A remake of the 1978 series.",
-    "popularity": 32.3975,
+    "popularity": 31.9363,
     "poster_path": "/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg",
     "production_companies": [
         {
@@ -174,8 +188,8 @@
     "status": "Returning Series",
     "tagline": "Welcome home.",
     "type": "Scripted",
-    "vote_average": 8.1,
-    "vote_count": 171,
+    "vote_average": 8.119,
+    "vote_count": 172,
     "youtube_theme_added": 1788460216,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_edited": 1788460216,

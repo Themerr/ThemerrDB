@@ -30,17 +30,17 @@
     ],
     "last_air_date": "2026-11-03",
     "last_episode_to_air": {
-        "air_date": "2026-11-24",
-        "episode_number": 8,
+        "air_date": "2026-12-01",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7904496,
-        "name": "Enter the Dragon",
-        "overview": "Zetsu arrives in Kyotow and encounters old comrades turned enemies and an old enemy turned ally.",
-        "production_code": "24",
-        "runtime": null,
+        "id": 7904497,
+        "name": "The Sword of Doom",
+        "overview": "Ku arrives in Kyotow, searching for Zetsu amidst and increasingly tense political situation.",
+        "production_code": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 316551,
-        "still_path": "/wwRuN0vXiAPuJvwMXI8DgBgmCl1.jpg",
+        "still_path": "/1R2AJ72q8spmZNtjyASXqG26bMQ.jpg",
         "vote_average": 6.0,
         "vote_count": 1
     },
@@ -54,13 +54,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-01",
-        "episode_number": 9,
+        "air_date": "2026-12-08",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 7904497,
-        "name": "The Sword of Doom",
+        "id": 7904499,
+        "name": "Episode 10",
         "overview": "",
-        "production_code": null,
+        "production_code": "",
         "runtime": null,
         "season_number": 1,
         "show_id": 316551,
@@ -76,7 +76,7 @@
     "original_language": "ja",
     "original_name": "Battle Spirits [Re] \u7d76\u754c\u306e\u7a7a",
     "overview": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey\u2014and sets history in motion.",
-    "popularity": 7.7808,
+    "popularity": 6.8429,
     "poster_path": "/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
     "production_companies": [
         {
@@ -107,7 +107,7 @@
             "overview": "",
             "poster_path": "/4ScTaJZ4g4ZPQmfxRHe6AyK5S48.jpg",
             "season_number": 1,
-            "vote_average": 5.5
+            "vote_average": 5.6
         }
     ],
     "softcore": false,

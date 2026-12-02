@@ -39,7 +39,7 @@
         "season_number": 1,
         "show_id": 301944,
         "still_path": "/nory31ZfWCFQ6VFPl9lUk1HXABK.jpg",
-        "vote_average": 7.75,
+        "vote_average": 7.8,
         "vote_count": 4
     },
     "name": "Marriage Toxin",
@@ -201,7 +201,21 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-05",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8203924,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 301944,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 13,
     "number_of_seasons": 2,
     "origin_country": [
@@ -210,7 +224,7 @@
     "original_language": "ja",
     "original_name": "\u30de\u30ea\u30c3\u30b8\u30c8\u30ad\u30b7\u30f3",
     "overview": "For centuries, the deadly arts have been perfected by Masters, and Five Great Families hold the greatest power and influence. Hikaru Gero, an heir to the Gero family, lives in the underworld as an elite assassin. When his sister is pressured to produce an heir, Hikaru asks Mei Kinosaki, a brilliant marriage swindler, to find him a bride. The most challenging mission of his life begins!",
-    "popularity": 11.3959,
+    "popularity": 9.905,
     "poster_path": "/2b1akkaoutSo3xbykjAKnEb92Rs.jpg",
     "production_companies": [
         {
@@ -268,8 +282,8 @@
             "vote_average": 7.1
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-01-05",
+            "episode_count": 1,
             "id": 541947,
             "name": "Season 2",
             "overview": "",
