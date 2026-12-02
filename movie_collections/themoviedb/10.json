@@ -26,7 +26,7 @@
             "title": "Star Wars",
             "video": false,
             "vote_average": 8.207,
-            "vote_count": 23259
+            "vote_count": 23261
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "The Empire Strikes Back",
             "video": false,
-            "vote_average": 8.4,
-            "vote_count": 19211
+            "vote_average": 8.393,
+            "vote_count": 19213
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Return of the Jedi",
             "video": false,
             "vote_average": 7.913,
-            "vote_count": 17626
+            "vote_count": 17628
         },
         {
             "adult": false,
@@ -92,7 +92,7 @@
             "title": "Star Wars: Episode I - The Phantom Menace",
             "video": false,
             "vote_average": 6.583,
-            "vote_count": 16495
+            "vote_count": 16497
         },
         {
             "adult": false,
@@ -114,7 +114,7 @@
             "title": "Star Wars: Episode II - Attack of the Clones",
             "video": false,
             "vote_average": 6.597,
-            "vote_count": 14955
+            "vote_count": 14957
         },
         {
             "adult": false,
@@ -135,8 +135,8 @@
             "softcore": false,
             "title": "Star Wars: Episode III - Revenge of the Sith",
             "video": false,
-            "vote_average": 7.5,
-            "vote_count": 15579
+            "vote_average": 7.479,
+            "vote_count": 15581
         },
         {
             "adult": false,
@@ -158,7 +158,7 @@
             "title": "Star Wars: The Force Awakens",
             "video": false,
             "vote_average": 7.236,
-            "vote_count": 21204
+            "vote_count": 21206
         },
         {
             "adult": false,
@@ -180,7 +180,7 @@
             "title": "Star Wars: The Rise of Skywalker",
             "video": false,
             "vote_average": 6.234,
-            "vote_count": 11388
+            "vote_count": 11390
         },
         {
             "adult": false,
@@ -202,7 +202,7 @@
             "title": "Star Wars: The Last Jedi",
             "video": false,
             "vote_average": 6.726,
-            "vote_count": 16940
+            "vote_count": 16942
         }
     ],
     "poster_path": "/pWVLFh4OuejTpUaDQbB1C4zoS2p.jpg",

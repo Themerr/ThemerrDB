@@ -30,6 +30,12 @@
             "logo_path": "/igOjospzsKQIbpuFCGhoN5F9icS.png",
             "name": "MGM Television",
             "origin_country": "US"
+        },
+        {
+            "id": 21,
+            "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+            "name": "Metro-Goldwyn-Mayer",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -53,7 +59,7 @@
     "tagline": "",
     "title": "12 Angry Men",
     "video": false,
-    "vote_average": 7.68,
+    "vote_average": 7.7,
     "vote_count": 484,
     "youtube_theme_added": 1717461176,
     "youtube_theme_added_by": "118304977",

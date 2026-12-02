@@ -24,12 +24,12 @@
             "softcore": false,
             "title": "The Godfather",
             "video": false,
-            "vote_average": 8.7,
-            "vote_count": 24093
+            "vote_average": 8.689,
+            "vote_count": 24094
         },
         {
             "adult": false,
-            "backdrop_path": "/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+            "backdrop_path": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
             "genre_ids": [
                 18,
                 80
@@ -45,8 +45,8 @@
             "softcore": false,
             "title": "The Godfather Part II",
             "video": false,
-            "vote_average": 8.6,
-            "vote_count": 14690
+            "vote_average": 8.575,
+            "vote_count": 14692
         },
         {
             "adult": false,
@@ -67,8 +67,8 @@
             "softcore": false,
             "title": "The Godfather Part III",
             "video": false,
-            "vote_average": 7.413,
-            "vote_count": 7226
+            "vote_average": 7.412,
+            "vote_count": 7227
         }
     ],
     "poster_path": "/kKjIYmvpBUIxcYJ0LL9YZwv4nrZ.jpg",

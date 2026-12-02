@@ -25,7 +25,7 @@
             "title": "Harry Potter and the Philosopher's Stone",
             "video": false,
             "vote_average": 7.904,
-            "vote_count": 30731
+            "vote_count": 30733
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "Harry Potter and the Chamber of Secrets",
             "video": false,
             "vote_average": 7.709,
-            "vote_count": 24488
+            "vote_count": 24490
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "Harry Potter and the Goblet of Fire",
             "video": false,
-            "vote_average": 7.8,
-            "vote_count": 23025
+            "vote_average": 7.803,
+            "vote_count": 23027
         },
         {
             "adult": false,
@@ -88,7 +88,7 @@
             "title": "Harry Potter and the Half-Blood Prince",
             "video": false,
             "vote_average": 7.681,
-            "vote_count": 21526
+            "vote_count": 21528
         },
         {
             "adult": false,
@@ -108,8 +108,8 @@
             "softcore": false,
             "title": "Harry Potter and the Prisoner of Azkaban",
             "video": false,
-            "vote_average": 8.0,
-            "vote_count": 24073
+            "vote_average": 8.015,
+            "vote_count": 24075
         },
         {
             "adult": false,
@@ -130,7 +130,7 @@
             "title": "Harry Potter and the Order of the Phoenix",
             "video": false,
             "vote_average": 7.672,
-            "vote_count": 21563
+            "vote_count": 21564
         },
         {
             "adult": false,
@@ -151,7 +151,7 @@
             "title": "Harry Potter and the Deathly Hallows: Part 1",
             "video": false,
             "vote_average": 7.733,
-            "vote_count": 21126
+            "vote_count": 21128
         },
         {
             "adult": false,
@@ -172,7 +172,7 @@
             "title": "Harry Potter and the Deathly Hallows: Part 2",
             "video": false,
             "vote_average": 8.081,
-            "vote_count": 22833
+            "vote_count": 22835
         }
     ],
     "poster_path": "/eVPs2Y0LyvTLZn6AP5Z6O2rtiGB.jpg",
