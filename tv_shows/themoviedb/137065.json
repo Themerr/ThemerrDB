@@ -34,7 +34,7 @@
         "id": 6363921,
         "name": "Dawn",
         "overview": "Ch'en and Amiya try to free Talulah from Kashchey's control and stopping Chernobog.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 24,
         "season_number": 3,
         "show_id": 137065,
@@ -66,7 +66,7 @@
     "original_language": "ja",
     "original_name": "\u660e\u65e5\u65b9\u821f",
     "overview": "In the wake of unknown Catastrophes in the heart of Terra, a mineral of unimaginable power has been discovered. With it, society's technology has made huge leaps and bounds, but the substance causes a deadly incurable disease, leading to a worldwide enslavement of the infected. As a rebellion is now on the rise, a pharmaceutical company races for a cure to save humanity.",
-    "popularity": 26.1132,
+    "popularity": 25.2649,
     "poster_path": "/1DDsRfaTNDZDhiy9TnZBxUOfkB2.jpg",
     "production_companies": [
         {
@@ -122,7 +122,7 @@
             "vote_average": 0.0
         },
         {
-            "air_date": "2022-10-28",
+            "air_date": "2022-10-29",
             "episode_count": 8,
             "id": 216874,
             "name": "PRELUDE TO DAWN",

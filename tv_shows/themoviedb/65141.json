@@ -56,8 +56,8 @@
         "season_number": 5,
         "show_id": 65141,
         "still_path": "/gqYUmi6hfTi21FsOUjcuJZ4Shkb.jpg",
-        "vote_average": 1.0,
-        "vote_count": 1
+        "vote_average": 5.5,
+        "vote_count": 2
     },
     "name": "Street Football",
     "networks": [
@@ -83,7 +83,7 @@
     "original_language": "fr",
     "original_name": "Foot 2 Rue",
     "overview": "Tag and his friends live for one thing: Street Football! They meet every day to play in the street. Thanks to this passion that goes beyond the sports fields, they find the strength to face their everyday problems.",
-    "popularity": 7.7444,
+    "popularity": 7.9421,
     "poster_path": "/AcLegtNtKF7HbyE1prq9G8MnMXf.jpg",
     "production_companies": [
         {
@@ -174,7 +174,7 @@
             "overview": "",
             "poster_path": "/v2zmLRYME6Y2Kn0l4tqhj9xBbiU.jpg",
             "season_number": 3,
-            "vote_average": 0.0
+            "vote_average": 10.0
         },
         {
             "air_date": "2022-04-11",
@@ -194,7 +194,7 @@
             "overview": "",
             "poster_path": "/ycS6L3ydqcwWNktBMLWnV5OrZJ5.jpg",
             "season_number": 5,
-            "vote_average": 1.0
+            "vote_average": 9.6
         }
     ],
     "softcore": false,

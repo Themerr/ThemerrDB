@@ -16,32 +16,8 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-18",
+    "last_air_date": "2026-11-25",
     "last_episode_to_air": {
-        "air_date": "2026-11-25",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7786101,
-        "name": "Episode 11",
-        "overview": "Venturer and Corinium's fates are sealed as Rupert flees and Corinium has a hell of a party.",
-        "production_code": null,
-        "runtime": 51,
-        "season_number": 2,
-        "show_id": 208921,
-        "still_path": "/uY3Nmb4hEXSOdzS5QarT2kEJD3c.jpg",
-        "vote_average": 9.7,
-        "vote_count": 3
-    },
-    "name": "Rivals",
-    "networks": [
-        {
-            "id": 2739,
-            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
-            "name": "Disney+",
-            "origin_country": ""
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-02",
         "episode_number": 12,
         "episode_type": "finale",
@@ -56,6 +32,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Rivals",
+    "networks": [
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 20,
     "number_of_seasons": 2,
     "origin_country": [
@@ -64,7 +50,7 @@
     "original_language": "en",
     "original_name": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-    "popularity": 51.3489,
+    "popularity": 60.7377,
     "poster_path": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "production_companies": [
         {
@@ -119,8 +105,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.456,
-    "vote_count": 102,
+    "vote_average": 7.461,
+    "vote_count": 103,
     "youtube_theme_added": 1795745005,
     "youtube_theme_added_by": "196570696",
     "youtube_theme_edited": 1795745005,

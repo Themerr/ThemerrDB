@@ -27,30 +27,6 @@
     ],
     "last_air_date": "2026-11-11",
     "last_episode_to_air": {
-        "air_date": "2026-11-11",
-        "episode_number": 6,
-        "episode_type": "standard",
-        "id": 7964324,
-        "name": "Competition",
-        "overview": "Ava recruits Janine to prepare the step team for a competition, and Melissa calls in a favor for Gregory.",
-        "production_code": null,
-        "runtime": 22,
-        "season_number": 6,
-        "show_id": 125935,
-        "still_path": "/bQsr3RxaKS9knEpcD6rrLeGG789.jpg",
-        "vote_average": 7.4,
-        "vote_count": 5
-    },
-    "name": "Abbott Elementary",
-    "networks": [
-        {
-            "id": 2,
-            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
-            "name": "ABC",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-02",
         "episode_number": 7,
         "episode_type": "standard",
@@ -62,6 +38,30 @@
         "season_number": 6,
         "show_id": 125935,
         "still_path": "/bM9feL0IkZwU8YK6gKZLaoVsIEj.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Abbott Elementary",
+    "networks": [
+        {
+            "id": 2,
+            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "name": "ABC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-09",
+        "episode_number": 8,
+        "episode_type": "mid_season",
+        "id": 7964328,
+        "name": "Parents",
+        "overview": "Jacob's parents visit for the holidays, while Barbara contends with some of her students falling behind.",
+        "production_code": null,
+        "runtime": 22,
+        "season_number": 6,
+        "show_id": 125935,
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Abbott Elementary",
     "overview": "In this workplace comedy, a group of dedicated, passionate teachers \u2014 and a slightly tone-deaf principal \u2014 are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do \u2014 even if they don\u2019t love the school district\u2019s less-than-stellar attitude toward educating children.",
-    "popularity": 63.1621,
+    "popularity": 67.8981,
     "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
     "production_companies": [
         {
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
             "season_number": 6,
-            "vote_average": 6.5
+            "vote_average": 7.1
         }
     ],
     "softcore": false,
@@ -180,8 +180,8 @@
     "status": "Returning Series",
     "tagline": "Catching a break... Any way they can.",
     "type": "Scripted",
-    "vote_average": 7.5,
-    "vote_count": 369,
+    "vote_average": 7.518,
+    "vote_count": 370,
     "youtube_theme_added": 1719322466,
     "youtube_theme_added_by": "154247555",
     "youtube_theme_edited": 1719322466,

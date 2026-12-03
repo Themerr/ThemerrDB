@@ -46,7 +46,7 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/a7Ofz6lgowoSVajts2FhhQOpNJK.jpg",
-        "vote_average": 9.0,
+        "vote_average": 8.957,
         "vote_count": 23
     },
     "name": "Dexter: Resurrection",
@@ -64,9 +64,9 @@
         "episode_type": "standard",
         "id": 7784666,
         "name": "Panic Attack",
-        "overview": "Dexter plays a dangerous game with the New York Ripper while Harrison finds himself pulled deeper into a dangerous assignment. As fear spreads across the city, the Five Borough Killer strikes again and raises the stakes for everyone.",
+        "overview": "As fear spreads across the city, The Five Borough Killer strikes again and raises the stakes for everyone.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 63,
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/d08QStKfiHjZfewnGCeHF2jfYuk.jpg",
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Dexter: Resurrection",
     "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "popularity": 86.4145,
+    "popularity": 81.2434,
     "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
     "production_companies": [
         {

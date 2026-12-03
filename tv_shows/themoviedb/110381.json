@@ -27,32 +27,8 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-11",
+    "last_air_date": "2026-11-25",
     "last_episode_to_air": {
-        "air_date": "2026-11-25",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7924108,
-        "name": "Maui Mystery, Solved",
-        "overview": "The women are left to wonder who gave Mary information. Meredith prepares for the biggest DJ gig of her life. John and Lisa continue to grow closer than ever. The ladies travel to Maui for some fun in the sun, but soon realize a culprit has been right in front of them all along.",
-        "production_code": "",
-        "runtime": null,
-        "season_number": 7,
-        "show_id": 110381,
-        "still_path": "/84PIqSAlmlWPv1Ds0Tht8F3JO6u.jpg",
-        "vote_average": 8.0,
-        "vote_count": 3
-    },
-    "name": "The Real Housewives of Salt Lake City",
-    "networks": [
-        {
-            "id": 74,
-            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
-            "name": "Bravo",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-02",
         "episode_number": 12,
         "episode_type": "standard",
@@ -64,10 +40,34 @@
         "season_number": 7,
         "show_id": 110381,
         "still_path": "/k69AxkrPNpqmdM9uw0hzGm4lbUx.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "The Real Housewives of Salt Lake City",
+    "networks": [
+        {
+            "id": 74,
+            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
+            "name": "Bravo",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-09",
+        "episode_number": 13,
+        "episode_type": "standard",
+        "id": 8125299,
+        "name": "Hostess with the Roastest",
+        "overview": "Trouble in paradise continues as Heather struggles to keep up with the group. Whitney reveals a decision about her separation from Justin. Bronwyn reaches the end of her rope with several of the ladies while trying to make amends with Mary. Angie hosts a roast and completely burns a bridge with one of the women.",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 7,
+        "show_id": 110381,
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 127,
+    "number_of_episodes": 128,
     "number_of_seasons": 7,
     "origin_country": [
         "US"
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Salt Lake City",
     "overview": "Fueled by multi-million-dollar businesses and brands, a hidden social circle of successful women have created their own paradise in the majestic mountains of Utah.",
-    "popularity": 14.1799,
+    "popularity": 15.0241,
     "poster_path": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
     "production_companies": [
         {
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/kHcAT3xORSzptyFh28hs7G3ynY6.jpg",
             "season_number": 7,
-            "vote_average": 9.2
+            "vote_average": 9.3
         }
     ],
     "softcore": false,

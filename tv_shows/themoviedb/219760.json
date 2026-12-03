@@ -33,7 +33,7 @@
     ],
     "homepage": "https://www.amazon.com/dp/B0FBJHCKDW",
     "id": 219760,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "en"
     ],
@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "The Terminal List: Dark Wolf",
     "overview": "Before The Terminal List, Navy SEAL Ben Edwards finds himself entangled in the black operations side of the CIA. The deeper Ben goes into the 'gray', the harder it will become to not give himself over to his darker impulses. Every man has two wolves inside him \u2013 light and dark \u2013 fighting for control. Which wolf will Ben Edwards feed?",
-    "popularity": 26.1092,
+    "popularity": 28.37,
     "poster_path": "/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
     "production_companies": [
         {
@@ -131,7 +131,7 @@
             "name": "English"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "An origin story.",
     "type": "Scripted",
     "vote_average": 7.7,

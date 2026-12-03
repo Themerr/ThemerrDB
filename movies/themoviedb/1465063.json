@@ -15,6 +15,14 @@
         {
             "id": 12,
             "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
         }
     ],
     "homepage": "https://www.forgottenislandmovie.com",
@@ -26,7 +34,7 @@
     "original_language": "en",
     "original_title": "Forgotten Island",
     "overview": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
-    "popularity": 28.6693,
+    "popularity": 26.4701,
     "poster_path": "/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
     "production_companies": [
         {
@@ -43,7 +51,7 @@
         }
     ],
     "release_date": "2026-09-10",
-    "revenue": 79987060,
+    "revenue": 79994755,
     "runtime": 109,
     "softcore": false,
     "spoken_languages": [
@@ -62,8 +70,8 @@
     "tagline": "No memory left behind.",
     "title": "Forgotten Island",
     "video": false,
-    "vote_average": 8.0,
-    "vote_count": 322,
+    "vote_average": 8.015,
+    "vote_count": 324,
     "youtube_theme_added": 1795531103,
     "youtube_theme_added_by": "49878466",
     "youtube_theme_edited": 1795531103,
