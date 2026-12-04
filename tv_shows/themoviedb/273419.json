@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-11-20",
     "last_episode_to_air": {
-        "air_date": "2026-11-20",
+        "air_date": "2024-11-01",
         "episode_number": 8,
-        "episode_type": "standard",
-        "id": 7738260,
+        "episode_type": "finale",
+        "id": 5668578,
         "name": "Episode 8",
-        "overview": "Is there a happy ending when the dreams of two desk-mates change? An epic finale for the legendary story of 883.",
-        "production_code": null,
-        "runtime": 53,
-        "season_number": 2,
+        "overview": "Now that 883 have achieved success they are ready for the event of the summer: the end of season concert at Aquafan in Riccione!",
+        "production_code": "",
+        "runtime": 55,
+        "season_number": 1,
         "show_id": 273419,
-        "still_path": "/jrxGZ2725a9tFWkUvEC1mIT6QB2.jpg",
-        "vote_average": 8.0,
-        "vote_count": 1
+        "still_path": "/odG5PAZ3BUNdSr60GIahavCA5To.jpg",
+        "vote_average": 10.0,
+        "vote_count": 2
     },
     "name": "Accidentally Famous",
     "networks": [
@@ -60,14 +60,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 16,
-    "number_of_seasons": 2,
+    "number_of_seasons": 1,
     "origin_country": [
         "IT"
     ],
     "original_language": "it",
     "original_name": "Hanno ucciso l'Uomo Ragno - La leggendaria storia degli 883",
     "overview": "In the late 1980s, in the small Italian town Pavia, teenager Max finds solace in comic books and American music, standing out as a non-conformist in a place there is nothing to be rebellious about. After neglecting high school to pursue friendships and punk nights, failure inevitably catches up with him. But this opens doors to a life-changing opportunity, transferring to a new high school where he crosses paths with Mauro. Music makes the pair inseparable. Thanks to Mauro\u2019s driving force, Max embraces his musical talent and together they compose the first songs that will be produced by Claudio Cecchetto. But when success overwhelms them, the question arises: will Max and Mauro, despite their differences, manage to stick together?",
-    "popularity": 5.3113,
+    "popularity": 5.2883,
     "poster_path": "/q7AkRxRGiD2s0lO8xY6RbVSPWFl.jpg",
     "production_companies": [
         {
@@ -99,16 +99,6 @@
             "poster_path": "/cMWUdB8744y3CluM94OKhmngnc2.jpg",
             "season_number": 1,
             "vote_average": 9.6
-        },
-        {
-            "air_date": "2026-10-09",
-            "episode_count": 8,
-            "id": 432590,
-            "name": "Nord Sud Ovest Est",
-            "overview": "The story of 883 continues in this second and last season.",
-            "poster_path": "/lgzFNIH7PPBGkLgekkSAASagvt2.jpg",
-            "season_number": 2,
-            "vote_average": 8.0
         }
     ],
     "softcore": false,

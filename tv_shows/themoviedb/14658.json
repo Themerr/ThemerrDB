@@ -40,14 +40,14 @@
         "episode_type": "standard",
         "id": 8088074,
         "name": "My Fangs Feel a Little Sharp Today",
-        "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "overview": "As the final seven castaways vie for position, a boat arrives with an invitation for one person to embark on a mysterious journey. Then, secret advantages shake up tribal council.",
+        "production_code": null,
+        "runtime": 65,
         "season_number": 51,
         "show_id": 14658,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/bI91xPLWFrQTwU9HdcLhoqBTTUM.jpg",
+        "vote_average": 8.5,
+        "vote_count": 2
     },
     "name": "Survivor",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Survivor",
     "overview": "A reality show contest where sixteen or more castaways split between two or more \u201cTribes\u201d are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for \u201cImmunity\u201d, forcing the other tribe to attend \u201cTribal Council\u201d, where they must vote off one of their players.",
-    "popularity": 128.8941,
+    "popularity": 133.4418,
     "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
     "production_companies": [
         {
@@ -662,7 +662,7 @@
             "overview": "21 new Castaways are set to embark on the adventure of a lifetime. Stranded on the beaches of Fiji they\u2019re tasked with forming a new society, adapting to their surroundings, and navigating an unpredictable social game to ensure their torch stays lit. The Open Era will test their endurance, strategy, and willpower in pursuit of the title of Sole Survivor and the $1 million grand prize.",
             "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
             "season_number": 51,
-            "vote_average": 3.4
+            "vote_average": 3.9
         }
     ],
     "softcore": false,

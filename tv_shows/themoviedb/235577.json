@@ -33,7 +33,7 @@
     ],
     "homepage": "https://programs.sbs.co.kr/drama/thejudgefromhell",
     "id": 235577,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "ko"
     ],
@@ -71,8 +71,8 @@
     "original_language": "ko",
     "original_name": "\uc9c0\uc625\uc5d0\uc11c \uc628 \ud310\uc0ac",
     "overview": "A cruel and vicious judge, who wields power only for herself, meets a warm and cheerful detective who puts the victims first.",
-    "popularity": 12.6982,
-    "poster_path": "/9vhLHbUiiP9HiXfJw5OUC7KoaJG.jpg",
+    "popularity": 13.9858,
+    "poster_path": "/jy6kUUsczZP2hCuzOL3tE6EcpmG.jpg",
     "production_companies": [
         {
             "id": 83914,
@@ -117,7 +117,7 @@
             "name": "\ud55c\uad6d\uc5b4"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.6,

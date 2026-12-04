@@ -52,14 +52,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 6,
-    "number_of_seasons": 2,
+    "number_of_seasons": 3,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "The Madison",
     "overview": "The Clyburns uproot their comfortable New York City lives to the wild, untamed beauty of Montana's Madison River Valley on a search for connection.",
-    "popularity": 12.0879,
+    "popularity": 12.8309,
     "poster_path": "/nZVRyqVbDqfLSOrLcsGGTUHccZ8.jpg",
     "production_companies": [
         {
@@ -100,6 +100,16 @@
         },
         {
             "air_date": null,
+            "episode_count": 6,
+            "id": 562263,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
             "episode_count": 0,
             "id": 510895,
             "name": "Season 3",
@@ -120,7 +130,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.098,
+    "vote_average": 8.1,
     "vote_count": 163,
     "youtube_theme_added": 1789118085,
     "youtube_theme_added_by": "146159240",

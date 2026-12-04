@@ -47,7 +47,7 @@
         "show_id": 153312,
         "still_path": "/fr282E5kge3NaTvbg793Q84xs42.jpg",
         "vote_average": 8.8,
-        "vote_count": 20
+        "vote_count": 21
     },
     "name": "Tulsa King",
     "networks": [
@@ -64,12 +64,12 @@
         "episode_type": "standard",
         "id": 7499442,
         "name": "Storm Front",
-        "overview": "",
+        "overview": "Dwight braces for a storm as he fights to keep his operation running.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 34,
         "season_number": 4,
         "show_id": 153312,
-        "still_path": null,
+        "still_path": "/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Tulsa King",
     "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-    "popularity": 203.0634,
+    "popularity": 200.2429,
     "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
     "production_companies": [
         {
@@ -197,7 +197,7 @@
     "tagline": "Storms break. Kings don't.",
     "type": "Scripted",
     "vote_average": 8.324,
-    "vote_count": 2988,
+    "vote_count": 2989,
     "youtube_theme_added": 1791746552,
     "youtube_theme_added_by": "7787007",
     "youtube_theme_edited": 1791746552,

@@ -1,7 +1,16 @@
 {
     "adult": false,
     "backdrop_path": "/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
-    "created_by": [],
+    "created_by": [
+        {
+            "credit_id": "6b11fb4b8b5af46c37f8c181",
+            "gender": 2,
+            "id": 5112657,
+            "name": "Yuu Tanaka",
+            "original_name": "\u68da\u67b6\u30e6\u30a6",
+            "profile_path": null
+        }
+    ],
     "episode_run_time": [
         23
     ],
@@ -28,30 +37,6 @@
     ],
     "last_air_date": "2026-11-26",
     "last_episode_to_air": {
-        "air_date": "2026-11-26",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 7894805,
-        "name": "The Island Kingdom's Got Problems",
-        "overview": "A ruthless tyrant has seized the throne of Seedrun, and Fran finds herself caught in the political turmoil.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 2,
-        "show_id": 134667,
-        "still_path": "/aRnnjN9DecVGdSwBMYqLKOSHyrU.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Reincarnated as a Sword",
-    "networks": [
-        {
-            "id": 614,
-            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
-            "name": "TOKYO MX",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-03",
         "episode_number": 9,
         "episode_type": "standard",
@@ -66,6 +51,36 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Reincarnated as a Sword",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7645,
+            "logo_path": "/9y3fe4QQnJChSeDLnUR9G7yhHHM.png",
+            "name": "HIDIVE",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-10",
+        "episode_number": 10,
+        "episode_type": "standard",
+        "id": 7894807,
+        "name": "The Princess Inspires Her People",
+        "overview": "Princess Sellimea rallies her people against King Suarez.",
+        "production_code": null,
+        "runtime": 24,
+        "season_number": 2,
+        "show_id": 134667,
+        "still_path": "/lzUTHh513tT4BYpSdFXvW94m7eR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 24,
     "number_of_seasons": 2,
     "origin_country": [
@@ -74,7 +89,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u5263\u3067\u3057\u305f",
     "overview": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
-    "popularity": 19.8731,
+    "popularity": 19.317,
     "poster_path": "/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
     "production_companies": [
         {
@@ -187,7 +202,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.272,
+    "vote_average": 7.3,
     "vote_count": 101,
     "youtube_theme_added": 1780763208,
     "youtube_theme_added_by": "30657709",

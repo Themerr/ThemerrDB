@@ -25,7 +25,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-11",
+    "last_air_date": "2026-12-02",
     "last_episode_to_air": {
         "air_date": "2026-12-02",
         "episode_number": 7,
@@ -38,8 +38,8 @@
         "season_number": 6,
         "show_id": 125935,
         "still_path": "/bM9feL0IkZwU8YK6gKZLaoVsIEj.jpg",
-        "vote_average": 10.0,
-        "vote_count": 1
+        "vote_average": 9.333,
+        "vote_count": 3
     },
     "name": "Abbott Elementary",
     "networks": [
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Abbott Elementary",
     "overview": "In this workplace comedy, a group of dedicated, passionate teachers \u2014 and a slightly tone-deaf principal \u2014 are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do \u2014 even if they don\u2019t love the school district\u2019s less-than-stellar attitude toward educating children.",
-    "popularity": 67.8981,
+    "popularity": 71.2314,
     "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
     "production_companies": [
         {
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
             "season_number": 6,
-            "vote_average": 7.1
+            "vote_average": 7.0
         }
     ],
     "softcore": false,
@@ -180,7 +180,7 @@
     "status": "Returning Series",
     "tagline": "Catching a break... Any way they can.",
     "type": "Scripted",
-    "vote_average": 7.518,
+    "vote_average": 7.5,
     "vote_count": 370,
     "youtube_theme_added": 1719322466,
     "youtube_theme_added_by": "154247555",

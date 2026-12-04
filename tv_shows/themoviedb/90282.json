@@ -50,8 +50,22 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": null,
-    "number_of_episodes": 40,
+    "next_episode_to_air": {
+        "air_date": "2027-03-30",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8211743,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 5,
+        "show_id": 90282,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 50,
     "number_of_seasons": 5,
     "origin_country": [
         "US"
@@ -59,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Morning Show",
     "overview": "A behind-the-scenes look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the men and women who carry out this daily televised ritual.",
-    "popularity": 42.059,
+    "popularity": 40.8539,
     "poster_path": "/y9x2R87yt2U616736NJrP0d56dt.jpg",
     "production_companies": [
         {
@@ -153,11 +167,11 @@
             "vote_average": 6.7
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-03-28",
+            "episode_count": 10,
             "id": 533976,
             "name": "Season 5",
-            "overview": "",
+            "overview": "In season five, under attack by the wealthy and powerful, the journalists of UBN discover just how much the truth really costs.",
             "poster_path": null,
             "season_number": 5,
             "vote_average": 0.0

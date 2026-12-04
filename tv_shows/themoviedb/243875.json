@@ -43,19 +43,19 @@
     ],
     "last_air_date": "2026-11-19",
     "last_episode_to_air": {
-        "air_date": "2026-11-19",
-        "episode_number": 7,
+        "air_date": "2026-12-03",
+        "episode_number": 8,
         "episode_type": "standard",
-        "id": 8114541,
-        "name": "A Party Sub and a Six-Legged Fan",
-        "overview": "Mandy's attempt to advance her career as a serious journalist backfires. Meanwhile, Georgie and Jim butt heads over past business arrangements.",
+        "id": 8157474,
+        "name": "A New Organist and an Apartment with a Pool",
+        "overview": "Georgie and Mandy clash when a business opportunity threatens their plans to move out, while Connor takes a job as the organist at the Baptist church.",
         "production_code": null,
         "runtime": 21,
         "season_number": 3,
         "show_id": 243875,
-        "still_path": "/nwPPIBN0rl3WQ9wlvHkGddS7ovP.jpg",
-        "vote_average": 7.75,
-        "vote_count": 2
+        "still_path": "/1EipPzOmu3tt58HSPCnL1bntrXm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Georgie & Mandy's First Marriage",
     "networks": [
@@ -67,13 +67,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-03",
-        "episode_number": 8,
+        "air_date": "2026-12-10",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 8157474,
-        "name": "A New Organist and an Apartment with a Pool",
-        "overview": "Georgie and Mandy clash when a business opportunity threatens their plans to move out, while Connor takes a job as the organist at the Baptist church.",
-        "production_code": "",
+        "id": 8164424,
+        "name": "A Community Center and the Sexiest Kind of Tub",
+        "overview": "Things get complicated when Georgie and Mandy's new neighbor enters the picture. Meanwhile, Jim helps Audrey search for new hobbies.",
+        "production_code": null,
         "runtime": null,
         "season_number": 3,
         "show_id": 243875,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Georgie & Mandy's First Marriage",
     "overview": "Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
-    "popularity": 36.8227,
+    "popularity": 37.6894,
     "poster_path": "/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg",
     "production_companies": [
         {
@@ -140,7 +140,7 @@
             "overview": "",
             "poster_path": "/cEkJlFQkTGFlV3nh3TRGUuZqU8S.jpg",
             "season_number": 3,
-            "vote_average": 7.5
+            "vote_average": 7.9
         }
     ],
     "softcore": false,

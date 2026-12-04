@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-11-26",
     "last_episode_to_air": {
-        "air_date": "2026-11-26",
-        "episode_number": 3,
+        "air_date": "2026-12-03",
+        "episode_number": 4,
         "episode_type": "standard",
-        "id": 8099104,
-        "name": "Episode 3",
-        "overview": "Graeme\u2019s life is turned upside down. The team digs into Paddy Rose, who blames Linden for his father\u2019s death. Jonah turns against his mother.",
-        "production_code": null,
-        "runtime": 59,
+        "id": 8124913,
+        "name": "Episode 4",
+        "overview": "Calder must test Paddy\u2019s theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme\u2019s world is upended by an accusation from Peter.",
+        "production_code": "",
+        "runtime": 58,
         "season_number": 11,
         "show_id": 46923,
-        "still_path": "/3iVwdmQ9Z4Ty2wKRNFLUWIrEE44.jpg",
-        "vote_average": 3.333,
-        "vote_count": 3
+        "still_path": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
+        "vote_average": 1.0,
+        "vote_count": 2
     },
     "name": "Shetland",
     "networks": [
@@ -65,19 +65,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-03",
-        "episode_number": 4,
+        "air_date": "2026-12-10",
+        "episode_number": 5,
         "episode_type": "standard",
-        "id": 8124913,
-        "name": "Episode 4",
-        "overview": "Calder must test Paddy\u2019s theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme\u2019s world is upended by an accusation from Peter.",
+        "id": 8172712,
+        "name": "Episode 5",
+        "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily.",
         "production_code": "",
-        "runtime": 58,
+        "runtime": 57,
         "season_number": 11,
         "show_id": 46923,
-        "still_path": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
+        "still_path": "/uHmmDDIXJceoa1Lq2YxhoLMZzjf.jpg",
         "vote_average": 1.0,
-        "vote_count": 2
+        "vote_count": 1
     },
     "number_of_episodes": 62,
     "number_of_seasons": 11,
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Shetland",
     "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-    "popularity": 70.6418,
+    "popularity": 63.1167,
     "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
     "production_companies": [
         {
@@ -188,7 +188,7 @@
             "overview": "The disappearance of a vulnerable young man draws Perez into the secret past of a family new to Shetland and reveals an unimaginable threat to his community.",
             "poster_path": "/6jtzgUSpIyszkNE4LyxrX5zQCmY.jpg",
             "season_number": 7,
-            "vote_average": 5.7
+            "vote_average": 4.8
         },
         {
             "air_date": "2023-11-01",
@@ -198,7 +198,7 @@
             "overview": "Series 8 sees Met Police Detective Inspector Ruth Calder return to her native Shetland to retrieve the vulnerable witness to a gangland murder. Tosh must pause her investigation into a string of mysterious animal deaths to help Calder find the witness before it\u2019s too late.",
             "poster_path": "/frCCduyxPj01SI8VPBDKjeH2gu.jpg",
             "season_number": 8,
-            "vote_average": 6.1
+            "vote_average": 5.2
         },
         {
             "air_date": "2024-11-06",
@@ -228,7 +228,7 @@
             "overview": "",
             "poster_path": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
             "season_number": 11,
-            "vote_average": 2.3
+            "vote_average": 2.0
         }
     ],
     "softcore": false,
