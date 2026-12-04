@@ -26,7 +26,7 @@
             "title": "Mission: Impossible",
             "video": false,
             "vote_average": 7.037,
-            "vote_count": 10524
+            "vote_count": 10525
         },
         {
             "adult": false,
@@ -47,7 +47,7 @@
             "softcore": false,
             "title": "Mission: Impossible II",
             "video": false,
-            "vote_average": 6.139,
+            "vote_average": 6.1,
             "vote_count": 8007
         },
         {
@@ -92,7 +92,7 @@
             "title": "Mission: Impossible - Ghost Protocol",
             "video": false,
             "vote_average": 7.122,
-            "vote_count": 11219
+            "vote_count": 11220
         },
         {
             "adult": false,
@@ -112,8 +112,8 @@
             "softcore": false,
             "title": "Mission: Impossible - Rogue Nation",
             "video": false,
-            "vote_average": 7.228,
-            "vote_count": 10152
+            "vote_average": 7.227,
+            "vote_count": 10153
         },
         {
             "adult": false,
@@ -134,7 +134,7 @@
             "title": "Mission: Impossible - Fallout",
             "video": false,
             "vote_average": 7.454,
-            "vote_count": 9610
+            "vote_count": 9612
         },
         {
             "adult": false,
@@ -155,7 +155,7 @@
             "softcore": false,
             "title": "Mission: Impossible - The Final Reckoning",
             "video": false,
-            "vote_average": 7.164,
+            "vote_average": 7.2,
             "vote_count": 3381
         },
         {
@@ -177,7 +177,7 @@
             "softcore": false,
             "title": "Mission: Impossible - Dead Reckoning Part One",
             "video": false,
-            "vote_average": 7.498,
+            "vote_average": 7.5,
             "vote_count": 5568
         }
     ],

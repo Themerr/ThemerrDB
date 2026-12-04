@@ -64,11 +64,11 @@
         "id": 7905981,
         "name": "Episode 10",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 1,
         "show_id": 335790,
-        "still_path": null,
+        "still_path": "/eSs8d9YZfYXQZr5WmjatbvKFjSj.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -117,7 +117,7 @@
     "seasons": [
         {
             "air_date": "2026-10-05",
-            "episode_count": 9,
+            "episode_count": 10,
             "id": 555897,
             "name": "Specials",
             "overview": "",

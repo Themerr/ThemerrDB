@@ -46,8 +46,8 @@
         "season_number": 4,
         "show_id": 153312,
         "still_path": "/fr282E5kge3NaTvbg793Q84xs42.jpg",
-        "vote_average": 8.8,
-        "vote_count": 21
+        "vote_average": 8.7,
+        "vote_count": 23
     },
     "name": "Tulsa King",
     "networks": [
@@ -66,12 +66,12 @@
         "name": "Storm Front",
         "overview": "Dwight braces for a storm as he fights to keep his operation running.",
         "production_code": "",
-        "runtime": 34,
+        "runtime": 35,
         "season_number": 4,
         "show_id": 153312,
         "still_path": "/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.625,
+        "vote_count": 4
     },
     "number_of_episodes": 39,
     "number_of_seasons": 4,
@@ -197,7 +197,7 @@
     "tagline": "Storms break. Kings don't.",
     "type": "Scripted",
     "vote_average": 8.324,
-    "vote_count": 2989,
+    "vote_count": 2991,
     "youtube_theme_added": 1791746552,
     "youtube_theme_added_by": "7787007",
     "youtube_theme_edited": 1791746552,

@@ -46,8 +46,8 @@
         "season_number": 11,
         "show_id": 46923,
         "still_path": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
-        "vote_average": 1.0,
-        "vote_count": 2
+        "vote_average": 3.667,
+        "vote_count": 3
     },
     "name": "Shetland",
     "networks": [
@@ -228,7 +228,7 @@
             "overview": "",
             "poster_path": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
             "season_number": 11,
-            "vote_average": 2.0
+            "vote_average": 2.5
         }
     ],
     "softcore": false,

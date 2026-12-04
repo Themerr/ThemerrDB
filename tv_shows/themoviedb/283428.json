@@ -35,8 +35,8 @@
         "season_number": 1,
         "show_id": 283428,
         "still_path": "/2XVl0JdGCFMta5JaligfNIz4jjv.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 10.0,
+        "vote_count": 1
     },
     "name": "The Ramparts of Ice",
     "networks": [
@@ -275,7 +275,7 @@
             "overview": "",
             "poster_path": "/96tnzySFpwLxp27Xc5CCi0fkRsx.jpg",
             "season_number": 1,
-            "vote_average": 7.9
+            "vote_average": 8.0
         }
     ],
     "softcore": false,

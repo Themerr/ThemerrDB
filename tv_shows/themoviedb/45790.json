@@ -71,12 +71,12 @@
         "name": "Third Stage Finish Line: Ca\u00f1on City",
         "overview": "",
         "production_code": "",
-        "runtime": null,
+        "runtime": 25,
         "season_number": 6,
         "show_id": 45790,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/odzAaKyg54ParQOCWQGQQyidN5w.jpg",
+        "vote_average": 9.0,
+        "vote_count": 2
     },
     "number_of_episodes": 202,
     "number_of_seasons": 6,
@@ -153,7 +153,7 @@
             "overview": "It's the year 1999, 11 years after Jotaro Kujo's desperate fight against DIO in Egypt. Jotaro meets with Josuke Higashikata, the illegitimate son of his grandfather Joseph Joestar. He discovers that Josuke also has the same \"Stand\" power and that a new threat is surfacing in Morioh City.",
             "poster_path": "/9X4iCnCBZ7Y1AXi4nm4RfMwLW4I.jpg",
             "season_number": 3,
-            "vote_average": 7.2
+            "vote_average": 7.1
         },
         {
             "air_date": "2018-10-06",
@@ -177,7 +177,7 @@
         },
         {
             "air_date": "2026-03-19",
-            "episode_count": 12,
+            "episode_count": 24,
             "id": 451151,
             "name": "STEEL BALL RUN",
             "overview": "America, 1890. Johnny Joestar, a genius jockey now paralyzed from the waist down, chases after outlaw Gyro Zeppeli in a tough cross-continent horse race.",

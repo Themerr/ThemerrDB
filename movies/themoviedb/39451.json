@@ -65,12 +65,6 @@
             "logo_path": null,
             "name": "Nancy Tenenbaum Films",
             "origin_country": "US"
-        },
-        {
-            "id": 7,
-            "logo_path": "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
-            "name": "DreamWorks Pictures",
-            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -94,7 +88,7 @@
     "tagline": "Kids bring everyone closer, right?",
     "title": "Little Fockers",
     "video": false,
-    "vote_average": 5.664,
+    "vote_average": 5.7,
     "vote_count": 3612,
     "youtube_theme_added": 1720206171,
     "youtube_theme_added_by": "118304977",
