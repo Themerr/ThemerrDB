@@ -55,7 +55,7 @@
         "id": 27988,
         "name": "A Scooter For Yaksmas",
         "overview": "Stimpy believes in Yaksmas, yet Ren who thinks Yaksmas is stupid, doesn't believe in the festive holiday.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 24,
         "season_number": 5,
         "show_id": 504,
@@ -82,7 +82,7 @@
     "original_language": "en",
     "original_name": "The Ren & Stimpy Show",
     "overview": "Ren and Stimpy are a mismatch made in animation heaven with nothing in common but a life-long friendship and an incredible knack for getting into trouble. Join them in their bizarre and gross world for some outlandish situations coupled with hilarious jokes.",
-    "popularity": 27.0463,
+    "popularity": 27.4405,
     "poster_path": "/u4YZhMms48mgP756hniUcw6PQPU.jpg",
     "production_companies": [
         {
@@ -177,7 +177,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.598,
+    "vote_average": 7.6,
     "vote_count": 548,
     "youtube_theme_added": 1790726525,
     "youtube_theme_added_by": "178345140",

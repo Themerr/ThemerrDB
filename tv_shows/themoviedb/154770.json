@@ -56,8 +56,8 @@
         "id": 7976734,
         "name": "Episode 47",
         "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "production_code": null,
+        "runtime": 95,
         "season_number": 5,
         "show_id": 154770,
         "still_path": null,
@@ -72,7 +72,7 @@
     "original_language": "zh",
     "original_name": "\u4f60\u597d\uff0c\u661f\u671f\u516d",
     "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
-    "popularity": 139.5415,
+    "popularity": 142.929,
     "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
     "production_companies": [
         {
@@ -141,7 +141,7 @@
         },
         {
             "air_date": "2026-01-03",
-            "episode_count": 48,
+            "episode_count": 49,
             "id": 491437,
             "name": "2026",
             "overview": "",

@@ -50,8 +50,8 @@
         "season_number": 3,
         "show_id": 73021,
         "still_path": "/iBHAmS2HDnaYSQQDJXcskPJh5Ka.jpg",
-        "vote_average": 6.4,
-        "vote_count": 9
+        "vote_average": 6.7,
+        "vote_count": 10
     },
     "name": "Disenchantment",
     "networks": [
@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Disenchantment",
     "overview": "Set in a ruined medieval city called Dreamland, Disenchantment follows the grubby adventures of a hard-drinking princess, her feisty elf companion and her personal demon.",
-    "popularity": 26.5783,
+    "popularity": 28.8192,
     "poster_path": "/1WynayCqKRzrl4cFZR8NOfiDwd6.jpg",
     "production_companies": [
         {
@@ -96,7 +96,7 @@
             "overview": "",
             "poster_path": "/jivCldDG0GUdeuopN7AvimNctuU.jpg",
             "season_number": 1,
-            "vote_average": 7.3
+            "vote_average": 7.4
         },
         {
             "air_date": "2021-01-15",
@@ -106,7 +106,7 @@
             "overview": "",
             "poster_path": "/ruofLV5Wwh2ixQt6WZf7qiXfNkm.jpg",
             "season_number": 2,
-            "vote_average": 7.1
+            "vote_average": 7.2
         },
         {
             "air_date": "2023-09-01",
@@ -116,7 +116,7 @@
             "overview": "",
             "poster_path": "/gMv2VLbcarMU5neW32asXOprxpB.jpg",
             "season_number": 3,
-            "vote_average": 6.6
+            "vote_average": 6.8
         }
     ],
     "softcore": false,

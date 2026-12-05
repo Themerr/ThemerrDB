@@ -26,19 +26,19 @@
     ],
     "last_air_date": "2026-11-27",
     "last_episode_to_air": {
-        "air_date": "2026-11-27",
-        "episode_number": 22,
+        "air_date": "2026-12-04",
+        "episode_number": 23,
         "episode_type": "standard",
-        "id": 7445355,
-        "name": "Hunter Kelt and Priest Maebel",
-        "overview": "Elymas and Ruche team up with new members, but a minor conflict leads to tension within the party.",
+        "id": 7445356,
+        "name": "Three-Armed God of Death",
+        "overview": "The party misreads a map and wanders into a dead end, where they\u2019re attacked by a powerful monster.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 270603,
-        "still_path": "/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
-        "vote_average": 6.0,
-        "vote_count": 1
+        "still_path": "/c6MOP5gwJRo16CP5EG2QTmNHWYt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "The Exiled Heavy Knight Knows How to Game the System",
     "networks": [
@@ -212,17 +212,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 23,
+        "air_date": "2026-12-11",
+        "episode_number": 24,
         "episode_type": "standard",
-        "id": 7445356,
-        "name": "Three-Armed God of Death",
-        "overview": "The party misreads a map and wanders into a dead end, where they\u2019re attacked by a powerful monster.",
+        "id": 7445358,
+        "name": "Crystal of Evil Purpose",
+        "overview": "",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 270603,
-        "still_path": "/c6MOP5gwJRo16CP5EG2QTmNHWYt.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -234,7 +234,7 @@
     "original_language": "ja",
     "original_name": "\u8ffd\u653e\u3055\u308c\u305f\u8ee2\u751f\u91cd\u9a0e\u58eb\u306f\u30b2\u30fc\u30e0\u77e5\u8b58\u3067\u7121\u53cc\u3059\u308b",
     "overview": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life\u2014and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
-    "popularity": 19.5939,
+    "popularity": 19.9003,
     "poster_path": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
     "production_companies": [
         {

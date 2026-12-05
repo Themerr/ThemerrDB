@@ -29,8 +29,8 @@
         "season_number": 2,
         "show_id": 208921,
         "still_path": "/x8gVuPa9Fs4VJLfcUmFZYqBzJLA.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "name": "Rivals",
     "networks": [
@@ -50,7 +50,7 @@
     "original_language": "en",
     "original_name": "Rivals",
     "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-    "popularity": 59.8538,
+    "popularity": 57.7376,
     "poster_path": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
     "production_companies": [
         {
@@ -91,7 +91,7 @@
             "overview": "The battle for the Central South West television franchise reaches a fever pitch as the war between Corinium and Venturer enters a dangerous new phase. More ruthless than ever, Tony Baddingham is determined to dismantle his rivals piece-by-piece, weaponising scandal and manipulating those closest to him to maintain his grip on power.",
             "poster_path": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
             "season_number": 2,
-            "vote_average": 8.0
+            "vote_average": 8.1
         }
     ],
     "softcore": false,

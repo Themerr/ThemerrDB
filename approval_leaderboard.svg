@@ -19,7 +19,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 </style>
 <rect width="100%" height="100%" rx="16" fill="#101827"/>
 <text class="title" x="24" y="34">Approval Leaderboard</text>
-<text class="subtitle" x="24" y="58">7,139 total approvals · 7,139 attributed · 0 unattributed · Updated 2026-12-04 UTC</text>
+<text class="subtitle" x="24" y="58">7,139 total approvals · 7,139 attributed · 0 unattributed · Updated 2026-12-05 UTC</text>
 <rect class="card" x="24" y="74" width="852" height="260" rx="8"/>
 <text class="rank" x="40" y="110">1</text>
 <clipPath id="avatar-0-1"><circle cx="78.0" cy="106.0" r="12.0"/></clipPath>
@@ -39,7 +39,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 <text class="name" x="100" y="135">Dave Lane</text>
 <text class="login" x="100" y="149">@ReenigneArcher</text>
 <text class="count" x="858" y="135" text-anchor="end">2,260</text>
-<text class="section-meta" x="858" y="149" text-anchor="end">2 days ago</text>
+<text class="section-meta" x="858" y="149" text-anchor="end">3 days ago</text>
 <line class="row-line" x1="40" x2="860" y1="154" y2="154"/>
 <text class="rank" x="40" y="174">3</text>
 <clipPath id="avatar-0-3"><circle cx="78.0" cy="170.0" r="12.0"/></clipPath>

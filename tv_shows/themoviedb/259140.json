@@ -30,7 +30,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-15",
+    "last_air_date": "2026-11-29",
     "last_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 33,
@@ -90,10 +90,10 @@
         "episode_number": 34,
         "episode_type": "standard",
         "id": 7903923,
-        "name": "Episode 34",
-        "overview": "",
+        "name": "The Soap of Happiness",
+        "overview": "Back from his journey, Ryoga writes a love letter to Akane. He and Ranma fight over it \u2014 but even when splashed with water, Ryoga won't transform\u2026",
         "production_code": null,
-        "runtime": 23,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 259140,
         "still_path": "/dlm38fbOwyvGHj0wtjWSF6HMgs8.jpg",
@@ -108,7 +108,7 @@
     "original_language": "ja",
     "original_name": "\u3089\u3093\u307e1/2",
     "overview": "Akane Tendo meets her new fianc\u00e9, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
-    "popularity": 45.1618,
+    "popularity": 47.4107,
     "poster_path": "/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
     "production_companies": [
         {
@@ -165,7 +165,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.068,
+    "vote_average": 8.1,
     "vote_count": 206,
     "youtube_theme_added": 1792871117,
     "youtube_theme_added_by": "196570696",

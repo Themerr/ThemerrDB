@@ -46,8 +46,8 @@
         "season_number": 2,
         "show_id": 194567,
         "still_path": "/y3D3OACvuAEsZf96KdeOwMmiBKg.jpg",
-        "vote_average": 7.4,
-        "vote_count": 14
+        "vote_average": 7.533,
+        "vote_count": 15
     },
     "name": "The Lazarus Project",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Lazarus Project",
     "overview": "George wakes up to find himself several months in the past before being recruited for the Lazarus Project \u2013 a secret organization that turns back time when the world is at threat of extinction.",
-    "popularity": 9.2375,
+    "popularity": 9.3902,
     "poster_path": "/xw7GkWtmPQDU8qzfKshFEN038sj.jpg",
     "production_companies": [
         {
@@ -98,7 +98,7 @@
             "overview": "",
             "poster_path": "/tdZjMRK9IFIEWrVNd8pLOOMLiln.jpg",
             "season_number": 1,
-            "vote_average": 7.0
+            "vote_average": 7.1
         },
         {
             "air_date": "2023-11-15",
@@ -108,7 +108,7 @@
             "overview": "When the world locks into a never-ending time loop that will ultimately end with the planet's complete extinction, the Lazarus team must race against time to find a solution before humanity is wiped out forever. Among their number is resolute Lazarus agent George, who's been left in disgrace after betraying the organisation in the name of love. George is determined to redeem himself and win back the trust of his friends, colleagues and the love of his life. But when he discovers that the cause he's fighting is more sinister than it appears, George begins to suspect that the only person he can really trust is himself.",
             "poster_path": "/tEMv4PATNWoE7yvPv0PvckYNwg.jpg",
             "season_number": 2,
-            "vote_average": 6.8
+            "vote_average": 7.1
         }
     ],
     "softcore": false,

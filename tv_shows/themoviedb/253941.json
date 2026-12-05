@@ -29,7 +29,7 @@
     ],
     "homepage": "https://www.peacocktv.com/stream-tv/the-paper",
     "id": 253941,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "en"
     ],
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Paper",
     "overview": "The documentary crew that immortalized Dunder Mifflin's Scranton branch is in search of a new subject when they discover a historic Toledo newspaper, The Truth Teller, and the eager publisher trying to revive it.",
-    "popularity": 19.6438,
+    "popularity": 20.9605,
     "poster_path": "/ySA5MvhoxTdezNUMe0ifPmhxH4w.jpg",
     "production_companies": [
         {
@@ -125,10 +125,10 @@
             "name": "English"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "Finally some good news.",
     "type": "Scripted",
-    "vote_average": 7.2,
+    "vote_average": 7.153,
     "vote_count": 121,
     "youtube_theme_added": 1776475026,
     "youtube_theme_added_by": "121971714",
