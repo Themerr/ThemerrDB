@@ -18,7 +18,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-22",
+    "last_air_date": "2026-11-29",
     "last_episode_to_air": {
         "air_date": "2026-11-29",
         "episode_number": 9,
@@ -49,9 +49,9 @@
         "episode_type": "standard",
         "id": 7424793,
         "name": "Collapse",
-        "overview": "",
+        "overview": "With Kiriki's precise ball control, Esperion seems to be dominating the game. But a rift is quietly growing.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 25,
         "season_number": 2,
         "show_id": 126437,
         "still_path": "/8oCFP2UV7gDhU5T0KxIn6nM6Hwb.jpg",
@@ -66,7 +66,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30aa\u30a2\u30b7",
     "overview": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-    "popularity": 43.9947,
+    "popularity": 46.2469,
     "poster_path": "/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
     "production_companies": [
         {
@@ -151,7 +151,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.892,
+    "vote_average": 7.9,
     "vote_count": 79,
     "youtube_theme_added": 1792884333,
     "youtube_theme_added_by": "30657709",

@@ -2,7 +2,7 @@
     "adult": false,
     "backdrop_path": "/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg",
     "belongs_to_collection": null,
-    "budget": 0,
+    "budget": 10000000,
     "genres": [
         {
             "id": 53,
@@ -17,7 +17,7 @@
             "name": "Romance"
         }
     ],
-    "homepage": "",
+    "homepage": "https://mubi.com/en/decisiontoleave",
     "id": 705996,
     "imdb_id": "tt12477480",
     "origin_country": [
@@ -26,7 +26,7 @@
     "original_language": "ko",
     "original_title": "\ud5e4\uc5b4\uc9c8 \uacb0\uc2ec",
     "overview": "From a mountain peak in South Korea, a man plummets to his death. Did he jump, or was he pushed? When detective Hae-joon arrives on the scene, he begins to suspect the dead man\u2019s wife Seo-rae. But as he digs deeper into the investigation, he finds himself trapped in a web of deception and desire.",
-    "popularity": 9.5078,
+    "popularity": 9.7903,
     "poster_path": "/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg",
     "production_companies": [
         {
@@ -55,7 +55,7 @@
         }
     ],
     "release_date": "2022-06-29",
-    "revenue": 16914773,
+    "revenue": 22226148,
     "runtime": 139,
     "softcore": false,
     "spoken_languages": [
@@ -79,8 +79,8 @@
     "tagline": "The closer you look, the harder you fall.",
     "title": "Decision to Leave",
     "video": false,
-    "vote_average": 7.316,
-    "vote_count": 1692,
+    "vote_average": 7.315,
+    "vote_count": 1694,
     "youtube_theme_added": 1683499011,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1683499011,

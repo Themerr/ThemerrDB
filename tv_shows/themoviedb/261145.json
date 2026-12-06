@@ -25,6 +25,10 @@
         {
             "id": 10765,
             "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
         }
     ],
     "homepage": "https://www.glitchprod.com/digital-circus",
@@ -46,8 +50,8 @@
         "season_number": 1,
         "show_id": 261145,
         "still_path": "/hb3mkbH7mlPgXfr430EkLvAof4E.jpg",
-        "vote_average": 8.3,
-        "vote_count": 16
+        "vote_average": 8.412,
+        "vote_count": 17
     },
     "name": "The Amazing Digital Circus",
     "networks": [
@@ -73,7 +77,7 @@
     "original_language": "en",
     "original_name": "The Amazing Digital Circus",
     "overview": "A woman finds herself trapped in a virtual circus where she and five other humans are subject to the whims of a wacky AI ringmaster. In this digital purgatory they must face frightening NPCs and cope with their own personal traumas.",
-    "popularity": 17.6538,
+    "popularity": 19.757,
     "poster_path": "/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg",
     "production_companies": [
         {
@@ -122,8 +126,8 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.669,
-    "vote_count": 446,
+    "vote_average": 8.66,
+    "vote_count": 448,
     "youtube_theme_added": 1788459699,
     "youtube_theme_added_by": "15265925",
     "youtube_theme_edited": 1788459699,

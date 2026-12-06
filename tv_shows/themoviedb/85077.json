@@ -48,8 +48,8 @@
         "season_number": 6,
         "show_id": 85077,
         "still_path": "/xr8RN8H59OZ7HB5hjVVoB9QvNSO.jpg",
-        "vote_average": 9.8,
-        "vote_count": 3
+        "vote_average": 7.875,
+        "vote_count": 4
     },
     "name": "The Chosen",
     "networks": [
@@ -90,8 +90,8 @@
         "season_number": 6,
         "show_id": 85077,
         "still_path": "/mkue7UlwEpqwjB2LQytiPCM0uOR.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 6.0,
+        "vote_count": 2
     },
     "number_of_episodes": 47,
     "number_of_seasons": 7,
@@ -101,7 +101,7 @@
     "original_language": "en",
     "original_name": "The Chosen",
     "overview": "The life of Christ through the eyes of those who encountered him.",
-    "popularity": 106.7504,
+    "popularity": 115.962,
     "poster_path": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
     "production_companies": [
         {
@@ -194,7 +194,7 @@
             "overview": "From triumph to betrayal: Jesus enters Jerusalem acclaimed as king and confronts corrupt temple merchants. While religious leaders plot against his growing influence, he shares a final meal with his disciples. In the shadows, Judas' treachery sets in motion events that would transform history. This tale of sacrifice becomes humanity's most profound story.",
             "poster_path": "/AobxCDBPhzV5rgNapLTVGb6Crir.jpg",
             "season_number": 5,
-            "vote_average": 9.1
+            "vote_average": 8.6
         },
         {
             "air_date": "2026-11-15",
@@ -204,7 +204,7 @@
             "overview": "The hour has come. Season 6 captures Jesus' final day through the eyes of those who love Him-and those who condemn Him. In the face of loneliness and death, He stands resolute in His plan that has always led to one place: the cross.",
             "poster_path": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
             "season_number": 6,
-            "vote_average": 9.6
+            "vote_average": 7.5
         },
         {
             "air_date": "2028-03-31",
@@ -228,8 +228,8 @@
     "status": "Returning Series",
     "tagline": "Rise up.",
     "type": "Scripted",
-    "vote_average": 8.872,
-    "vote_count": 1098,
+    "vote_average": 8.876,
+    "vote_count": 1101,
     "youtube_theme_added": 1719323909,
     "youtube_theme_added_by": "39831475",
     "youtube_theme_edited": 1795747649,

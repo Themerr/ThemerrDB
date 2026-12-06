@@ -58,8 +58,8 @@
         "season_number": 6,
         "show_id": 1877,
         "still_path": "/eThZpjxQmEMGaA3cgWq3S4vAwJ7.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 10.0,
+        "vote_count": 1
     },
     "name": "Phineas and Ferb",
     "networks": [
@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "Phineas and Ferb",
     "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-    "popularity": 128.7232,
+    "popularity": 128.783,
     "poster_path": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
     "production_companies": [
         {
@@ -170,7 +170,7 @@
             "overview": "",
             "poster_path": null,
             "season_number": 6,
-            "vote_average": 9.0
+            "vote_average": 9.3
         }
     ],
     "softcore": false,

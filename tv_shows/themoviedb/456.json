@@ -65,7 +65,7 @@
         "runtime": 21,
         "season_number": 38,
         "show_id": 456,
-        "still_path": null,
+        "still_path": "/8yXW5ZYGw0qySRxuZaeKjPh25iO.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "The Simpsons",
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "popularity": 1174.909,
+    "popularity": 1138.9366,
     "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "production_companies": [
         {
@@ -490,7 +490,7 @@
             "overview": "",
             "poster_path": "/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg",
             "season_number": 37,
-            "vote_average": 7.2
+            "vote_average": 7.1
         },
         {
             "air_date": "2026-09-27",
@@ -514,8 +514,8 @@
     "status": "Returning Series",
     "tagline": "Just a product of society that's lost its good manners.",
     "type": "Scripted",
-    "vote_average": 8.03,
-    "vote_count": 11219,
+    "vote_average": 8.031,
+    "vote_count": 11226,
     "youtube_theme_added": 1704908494,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_edited": 1704908494,
