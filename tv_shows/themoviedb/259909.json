@@ -33,32 +33,8 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-29",
+    "last_air_date": "2026-12-06",
     "last_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 5,
-        "episode_type": "standard",
-        "id": 7784664,
-        "name": "Out of the Past",
-        "overview": "A familiar face from Dexter's past resurfaces, reshaping his next move.",
-        "production_code": "",
-        "runtime": 54,
-        "season_number": 2,
-        "show_id": 259909,
-        "still_path": "/a7Ofz6lgowoSVajts2FhhQOpNJK.jpg",
-        "vote_average": 9.077,
-        "vote_count": 26
-    },
-    "name": "Dexter: Resurrection",
-    "networks": [
-        {
-            "id": 6631,
-            "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
-            "name": "Paramount+ with Showtime",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-06",
         "episode_number": 6,
         "episode_type": "standard",
@@ -70,8 +46,32 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/m0ld7n6wFaSuy6fEuSgE05oebtg.jpg",
-        "vote_average": 7.5,
-        "vote_count": 12
+        "vote_average": 7.8,
+        "vote_count": 15
+    },
+    "name": "Dexter: Resurrection",
+    "networks": [
+        {
+            "id": 6631,
+            "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
+            "name": "Paramount+ with Showtime",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-13",
+        "episode_number": 7,
+        "episode_type": "standard",
+        "id": 7784667,
+        "name": "Game On",
+        "overview": "Dexter inserts himself into the hunt for the Five Borough Killer, sparking a treacherous game of cat and mouse. Harrison helps Fiona navigate a personal crisis that threatens to reshape her future.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 259909,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Dexter: Resurrection",
     "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "popularity": 91.7147,
+    "popularity": 92.3772,
     "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
     "production_companies": [
         {
@@ -150,7 +150,7 @@
             "overview": "Season 2 finds Dexter caught between two killers, one notorious and the other terrorizing New York in ways no one ever anticipated, all while battling his greatest enemy yet, a mid-life crisis. Harrison continues his own pursuit of justice as father and son face their darkest chapter.",
             "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
             "season_number": 2,
-            "vote_average": 8.3
+            "vote_average": 8.4
         }
     ],
     "softcore": false,
@@ -165,7 +165,7 @@
     "tagline": "Back and sharper than ever.",
     "type": "Scripted",
     "vote_average": 8.5,
-    "vote_count": 805,
+    "vote_count": 806,
     "youtube_theme_added": 1778727904,
     "youtube_theme_added_by": "6266356",
     "youtube_theme_edited": 1778727904,

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Absolutely Anything",
     "overview": "Eccentric aliens give a man the power to do anything he wants to determine if Earth is worth saving.",
-    "popularity": 4.5355,
+    "popularity": 4.7556,
     "poster_path": "/8tkhYdm324iCX1LaUc1EmY2Pth7.jpg",
     "production_companies": [
         {
@@ -35,6 +35,18 @@
             "id": 39420,
             "logo_path": null,
             "name": "Bill and Ben Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 77636,
+            "logo_path": null,
+            "name": "GFM films",
+            "origin_country": ""
+        },
+        {
+            "id": 175700,
+            "logo_path": "/45f1kfTY94FdfGMljWHTMocnSbm.png",
+            "name": "Lionsgate UK",
             "origin_country": "GB"
         }
     ],
@@ -59,7 +71,7 @@
     "tagline": "Great power. Total irresponsibility.",
     "title": "Absolutely Anything",
     "video": false,
-    "vote_average": 5.92,
+    "vote_average": 5.9,
     "vote_count": 1735,
     "youtube_theme_added": 1710009176,
     "youtube_theme_added_by": "10757795",

@@ -31,30 +31,6 @@
     ],
     "last_air_date": "2026-11-29",
     "last_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 8011199,
-        "name": "Jersey Score",
-        "overview": "When Chief Wiggum learns his son Ralph is a martial arts prodigy, he scrambles to find money to pay for lessons. Luckily Bart is there to help with a scheme to sell stolen sports merchandise.",
-        "production_code": "37ABF17",
-        "runtime": 21,
-        "season_number": 38,
-        "show_id": 456,
-        "still_path": "/vvGAs3lbZtSoZ8lJSHcDUhuJR3j.jpg",
-        "vote_average": 8.5,
-        "vote_count": 2
-    },
-    "name": "The Simpsons",
-    "networks": [
-        {
-            "id": 19,
-            "logo_path": "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
-            "name": "FOX",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-06",
         "episode_number": 10,
         "episode_type": "standard",
@@ -69,6 +45,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Simpsons",
+    "networks": [
+        {
+            "id": 19,
+            "logo_path": "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
+            "name": "FOX",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-13",
+        "episode_number": 11,
+        "episode_type": "standard",
+        "id": 8011201,
+        "name": "Bog",
+        "overview": "In the far-distant future (or maybe it's the past? -- it doesn't really matter) the Simpsons rule the worst planet in the galaxy. When an unexpected discovery suddenly makes them all incredibly wealthy, Bart and Lisa engage in a life-or-death battle to determine who will be Homer's heir.",
+        "production_code": "38ABF03",
+        "runtime": 21,
+        "season_number": 38,
+        "show_id": 456,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 816,
     "number_of_seasons": 38,
     "origin_country": [
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "The Simpsons",
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "popularity": 1138.9366,
+    "popularity": 1349.4504,
     "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "production_companies": [
         {
@@ -514,8 +514,8 @@
     "status": "Returning Series",
     "tagline": "Just a product of society that's lost its good manners.",
     "type": "Scripted",
-    "vote_average": 8.031,
-    "vote_count": 11226,
+    "vote_average": 8.03,
+    "vote_count": 11227,
     "youtube_theme_added": 1704908494,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_edited": 1704908494,

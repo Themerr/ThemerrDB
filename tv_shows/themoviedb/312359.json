@@ -26,19 +26,19 @@
     ],
     "last_air_date": "2026-11-29",
     "last_episode_to_air": {
-        "air_date": "2026-11-29",
-        "episode_number": 8,
+        "air_date": "2026-12-06",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7890516,
-        "name": "Revenge 'F'",
-        "overview": "Frieza, once called the Emperor of the Universe, has been resurrected! He burns for revenge against Goku, while the warriors of Earth learn of Frieza's return and prepare to stand against this unparalleled threat.",
+        "id": 7890519,
+        "name": "Clash 'F'",
+        "overview": "Sensing Gohan's desperate burst of Ki, Goku and Vegeta return to Earth! Seeing his target for revenge, Frieza unleashes an overwhelming power that blows away even his own men. At last, the fated battle begins!",
         "production_code": "",
         "runtime": 24,
         "season_number": 1,
         "show_id": 312359,
-        "still_path": "/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg",
-        "vote_average": 8.4,
-        "vote_count": 5
+        "still_path": "/awTZtf7TA8ByKT5EjnkgTqY3Sa4.jpg",
+        "vote_average": 8.5,
+        "vote_count": 2
     },
     "name": "Dragon Ball Super: Beerus",
     "networks": [
@@ -212,18 +212,18 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-06",
-        "episode_number": 9,
+        "air_date": "2026-12-13",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 7890519,
-        "name": "Clash 'F'",
-        "overview": "Sensing Gohan's desperate burst of Ki, Goku and Vegeta return to Earth! Seeing his target for revenge, Frieza unleashes an overwhelming power that blows away even his own men. At last, the fated battle begins!",
+        "id": 7890521,
+        "name": "Gold 'F'",
+        "overview": "",
         "production_code": "",
-        "runtime": 24,
+        "runtime": null,
         "season_number": 1,
         "show_id": 312359,
-        "still_path": "/awTZtf7TA8ByKT5EjnkgTqY3Sa4.jpg",
-        "vote_average": 9.0,
+        "still_path": null,
+        "vote_average": 7.0,
         "vote_count": 1
     },
     "number_of_episodes": 19,
@@ -234,7 +234,7 @@
     "original_language": "ja",
     "original_name": "\u30c9\u30e9\u30b4\u30f3\u30dc\u30fc\u30eb\u8d85 \u30d3\u30eb\u30b9",
     "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
-    "popularity": 28.0898,
+    "popularity": 31.0257,
     "poster_path": "/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
     "production_companies": [
         {
@@ -259,7 +259,7 @@
             "overview": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep. Even King Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear\u2026 Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza and suddenly appears before Goku. Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his allies a conflict that will shake the entire universe.",
             "poster_path": "/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
             "season_number": 1,
-            "vote_average": 8.6
+            "vote_average": 8.3
         }
     ],
     "softcore": false,

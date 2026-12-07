@@ -66,8 +66,8 @@
         "season_number": 2,
         "show_id": 2355,
         "still_path": "/ozvq0yYWzmeXMCJ2QzfnJGV7WNH.jpg",
-        "vote_average": 10.0,
-        "vote_count": 1
+        "vote_average": 7.0,
+        "vote_count": 2
     },
     "name": "Lilo & Stitch: The Series",
     "networks": [
@@ -99,7 +99,7 @@
     "original_language": "en",
     "original_name": "Lilo & Stitch: The Series",
     "overview": "This animated series chronicles the further adventures of renegade scientist Dr. Jumba Jookiba's beloved Experiment 626, who is now living happily as Lilo's alien buddy Stitch. Jumba\u2019s remaining experiments have landed all over Hawaii in the form of dehydrated pods. Lilo and Stitch\u2019s mission is to catch Stitch\u2019s \"cousins\" before they fall into the clutches of the evil Dr. Jacques von Hamsterviel!",
-    "popularity": 38.7429,
+    "popularity": 42.6407,
     "poster_path": "/hmNpwSKZzStqO4bfOFeYNTn2B7.jpg",
     "production_companies": [
         {
@@ -124,7 +124,7 @@
             "overview": "",
             "poster_path": "/wjgmdo8pzKyf0LfMUUCtbvK9iUe.jpg",
             "season_number": 1,
-            "vote_average": 9.0
+            "vote_average": 7.0
         },
         {
             "air_date": "2004-11-05",
@@ -134,7 +134,7 @@
             "overview": "",
             "poster_path": "/AgNCTz2863tEwuVwVTmWnWk2R1q.jpg",
             "season_number": 2,
-            "vote_average": 9.1
+            "vote_average": 8.2
         }
     ],
     "softcore": false,
