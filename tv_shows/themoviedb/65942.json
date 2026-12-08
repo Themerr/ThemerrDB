@@ -8,6 +8,10 @@
     "first_air_date": "2016-04-04",
     "genres": [
         {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
             "id": 16,
             "name": "Animation"
         },
@@ -16,12 +20,12 @@
             "name": "Mystery"
         },
         {
-            "id": 10759,
-            "name": "Action & Adventure"
-        },
-        {
             "id": 10765,
             "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
         }
     ],
     "homepage": "http://re-zero-anime.jp/",
@@ -155,8 +159,8 @@
     "status": "Returning Series",
     "tagline": "Racing through the journey of memories\u2014\u2014",
     "type": "Scripted",
-    "vote_average": 8.114,
-    "vote_count": 840,
+    "vote_average": 8.1,
+    "vote_count": 839,
     "youtube_theme_added": 1715469401,
     "youtube_theme_added_by": "122589832",
     "youtube_theme_edited": 1715469401,

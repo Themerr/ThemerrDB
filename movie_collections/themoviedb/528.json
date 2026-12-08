@@ -26,7 +26,7 @@
             "title": "The Terminator",
             "video": false,
             "vote_average": 7.701,
-            "vote_count": 15534
+            "vote_count": 15536
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "Terminator 2: Judgment Day",
             "video": false,
             "vote_average": 8.18,
-            "vote_count": 15303
+            "vote_count": 15307
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Terminator 3: Rise of the Machines",
             "video": false,
             "vote_average": 6.217,
-            "vote_count": 7687
+            "vote_count": 7690
         },
         {
             "adult": false,
@@ -91,8 +91,8 @@
             "softcore": false,
             "title": "Terminator Salvation",
             "video": false,
-            "vote_average": 6.109,
-            "vote_count": 7400
+            "vote_average": 6.11,
+            "vote_count": 7401
         },
         {
             "adult": false,
@@ -114,7 +114,7 @@
             "title": "Terminator Genisys",
             "video": false,
             "vote_average": 5.965,
-            "vote_count": 9350
+            "vote_count": 9352
         },
         {
             "adult": false,
@@ -136,7 +136,7 @@
             "softcore": false,
             "title": "Terminator: Dark Fate",
             "video": false,
-            "vote_average": 6.4,
+            "vote_average": 6.412,
             "vote_count": 6007
         }
     ],

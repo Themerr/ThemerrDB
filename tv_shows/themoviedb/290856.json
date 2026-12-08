@@ -42,12 +42,12 @@
         "name": "Off the Rails",
         "overview": "Charged with protecting an extradited foreign president accused of working with a powerful drug cartel, the Marshals are thrown into a desperate manhunt when a hitman is sent to silence the key witness in the high-profile federal trial.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 41,
         "season_number": 2,
         "show_id": 290856,
         "still_path": "/wekofPa4yQwBd1G6UYzXkziItyT.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 9.5,
+        "vote_count": 2
     },
     "name": "Marshals",
     "networks": [
@@ -65,7 +65,7 @@
         "id": 8164044,
         "name": "Episode 10",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 2,
         "show_id": 290856,
@@ -134,7 +134,7 @@
             "overview": "",
             "poster_path": "/wJUJ6vTSq7qUSXkht2NcwnxVm8x.jpg",
             "season_number": 2,
-            "vote_average": 8.3
+            "vote_average": 8.4
         }
     ],
     "softcore": false,

@@ -8,7 +8,7 @@
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+            "backdrop_path": "/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
             "genre_ids": [
                 12,
                 878
@@ -25,7 +25,7 @@
             "title": "Jurassic Park",
             "video": false,
             "vote_average": 7.978,
-            "vote_count": 18726
+            "vote_count": 18729
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Jurassic Park III",
             "video": false,
             "vote_average": 6.181,
-            "vote_count": 8243
+            "vote_count": 8244
         },
         {
             "adult": false,
@@ -93,7 +93,7 @@
             "title": "Jurassic World",
             "video": false,
             "vote_average": 6.702,
-            "vote_count": 22196
+            "vote_count": 22200
         },
         {
             "adult": false,

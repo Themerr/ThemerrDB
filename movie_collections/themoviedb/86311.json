@@ -26,7 +26,7 @@
             "title": "The Avengers",
             "video": false,
             "vote_average": 8.087,
-            "vote_count": 40589
+            "vote_count": 40595
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Avengers: Age of Ultron",
             "video": false,
-            "vote_average": 7.278,
-            "vote_count": 25483
+            "vote_average": 7.277,
+            "vote_count": 25486
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Avengers: Infinity War",
             "video": false,
             "vote_average": 8.246,
-            "vote_count": 33578
+            "vote_count": 33583
         },
         {
             "adult": false,
@@ -92,11 +92,11 @@
             "title": "Avengers: Endgame",
             "video": false,
             "vote_average": 8.247,
-            "vote_count": 29634
+            "vote_count": 29639
         },
         {
             "adult": false,
-            "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+            "backdrop_path": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
             "genre_ids": [
                 878,
                 28,
@@ -108,7 +108,7 @@
             "original_title": "Avengers: Doomsday",
             "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
             "popularity": 314.5889,
-            "poster_path": "/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
+            "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
             "release_date": "2026-12-16",
             "softcore": false,
             "title": "Avengers: Doomsday",
