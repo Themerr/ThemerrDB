@@ -26,19 +26,19 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-23",
+    "last_air_date": "2026-11-30",
     "last_episode_to_air": {
-        "air_date": "2026-11-30",
-        "episode_number": 9,
+        "air_date": "2026-12-07",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 7905980,
-        "name": "The Dark Summoner and the Holy Restraint",
-        "overview": "Roni has a big problem.",
+        "id": 7905981,
+        "name": "The Dark Summoner and Hartencia's Home",
+        "overview": "Nothing is as it seems at Haru's home. The mysterious merchant has taken an interest in her mother. Rescuing her may be more difficult than expected.",
         "production_code": null,
         "runtime": 12,
         "season_number": 1,
         "show_id": 335790,
-        "still_path": "/eN6g7vID5hctb5FUMs3v1RT5QJf.jpg",
+        "still_path": "/eSs8d9YZfYXQZr5WmjatbvKFjSj.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -58,17 +58,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-07",
-        "episode_number": 10,
+        "air_date": "2026-12-14",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7905981,
-        "name": "The Dark Summoner and Hartencia's Home",
-        "overview": "Nothing is as it seems at Haru's home. The mysterious merchant has taken an interest in her mother. Rescuing her may be more difficult than expected.",
-        "production_code": null,
-        "runtime": 12,
+        "id": 7905982,
+        "name": "Episode 11",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
         "season_number": 1,
         "show_id": 335790,
-        "still_path": "/eSs8d9YZfYXQZr5WmjatbvKFjSj.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -80,7 +80,7 @@
     "original_language": "ja",
     "original_name": "\u30c0\u30fc\u30af\u30b5\u30e2\u30ca\u30fc\u3068\u30c7\u30ad\u3066\u3044\u308b",
     "overview": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
-    "popularity": 17.2396,
+    "popularity": 23.8369,
     "poster_path": "/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
     "production_companies": [
         {

@@ -49,7 +49,21 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2026-12-23",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 7799385,
+        "name": "Christmas 2026",
+        "overview": "Greg Davies hosts a festive edition of the comedy music quiz, with guest captain Alesha Dixon joining regulars Noel Fielding and Jamali Maddix. Also joining the panel are comedian Rob Beckett, McFly's Danny Jones and singer/songwriter Anne-Marie.",
+        "production_code": null,
+        "runtime": 45,
+        "season_number": 6,
+        "show_id": 133855,
+        "still_path": "/tCfmGWnM6RfJmWLbutZaev3Jqt0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 50,
     "number_of_seasons": 6,
     "origin_country": [
@@ -58,7 +72,7 @@
     "original_language": "en",
     "original_name": "Never Mind the Buzzcocks",
     "overview": "The iconic pop culture panel show featuring host Greg Davies, who is  joined by regulars Noel Fielding & Jamali Maddix for music-themed mayhem.",
-    "popularity": 11.6695,
+    "popularity": 12.2293,
     "poster_path": "/igVqtCRxZJwGCtZnMetujHHAlE1.jpg",
     "production_companies": [
         {
@@ -136,7 +150,7 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
+            "air_date": "2026-12-23",
             "episode_count": 6,
             "id": 543200,
             "name": "Series 6",

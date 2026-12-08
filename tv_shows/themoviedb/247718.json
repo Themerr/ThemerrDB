@@ -43,7 +43,7 @@
         "season_number": 2,
         "show_id": 247718,
         "still_path": "/h8SkZGUipXUPuCrHTeIn1A1ff0f.jpg",
-        "vote_average": 9.198,
+        "vote_average": 9.2,
         "vote_count": 48
     },
     "name": "MobLand",
@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "MobLand",
     "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-    "popularity": 218.8678,
+    "popularity": 204.5063,
     "poster_path": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
     "production_companies": [
         {
@@ -144,7 +144,7 @@
         },
         {
             "air_date": null,
-            "episode_count": 0,
+            "episode_count": 1,
             "id": 558925,
             "name": "Season 3",
             "overview": "",
@@ -170,7 +170,7 @@
     "tagline": "Chaos reigns.",
     "type": "Scripted",
     "vote_average": 8.678,
-    "vote_count": 1365,
+    "vote_count": 1368,
     "youtube_theme_added": 1790376728,
     "youtube_theme_added_by": "108456101",
     "youtube_theme_edited": 1790376728,

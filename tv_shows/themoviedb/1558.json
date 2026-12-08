@@ -11,20 +11,20 @@
             "profile_path": null
         },
         {
-            "credit_id": "52570cd3760ee3776a083d30",
-            "gender": 2,
-            "id": 34481,
-            "name": "Matt Williams",
-            "original_name": "Matt Williams",
-            "profile_path": "/1mbCNRJNfouQRjXeEGj6zZsQbUY.jpg"
-        },
-        {
             "credit_id": "52570cd3760ee3776a083d3a",
             "gender": 2,
             "id": 34483,
             "name": "David McFadzean",
             "original_name": "David McFadzean",
             "profile_path": null
+        },
+        {
+            "credit_id": "52570cd3760ee3776a083d30",
+            "gender": 2,
+            "id": 34481,
+            "name": "Matt Williams",
+            "original_name": "Matt Williams",
+            "profile_path": "/1mbCNRJNfouQRjXeEGj6zZsQbUY.jpg"
         }
     ],
     "episode_run_time": [

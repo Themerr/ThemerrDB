@@ -3,14 +3,6 @@
     "backdrop_path": "/bhG1XJ1fubbZkLnoBAxNrzzGXOg.jpg",
     "created_by": [
         {
-            "credit_id": "52570edd760ee3776a0a5c73",
-            "gender": 1,
-            "id": 1214544,
-            "name": "Ann Donahue",
-            "original_name": "Ann Donahue",
-            "profile_path": "/loRNThhBJCx3FJi2RQvX519WD1j.jpg"
-        },
-        {
             "credit_id": "52570edd760ee3776a0a5c79",
             "gender": 2,
             "id": 1039314,
@@ -25,6 +17,14 @@
             "name": "Carol Mendelsohn",
             "original_name": "Carol Mendelsohn",
             "profile_path": "/8PlgEHno8Mvg4wqireq7ZQY6Y3a.jpg"
+        },
+        {
+            "credit_id": "52570edd760ee3776a0a5c73",
+            "gender": 1,
+            "id": 1214544,
+            "name": "Ann Donahue",
+            "original_name": "Ann Donahue",
+            "profile_path": "/loRNThhBJCx3FJi2RQvX519WD1j.jpg"
         }
     ],
     "episode_run_time": [
@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "CSI: Miami",
     "overview": "The show follows Crime Scene Investigators working for the Miami-Dade Police Department as they use physical evidence, similar to their Las Vegas counterparts, to solve grisly murders. The series mixes deduction, gritty subject matter, and character-driven drama in the same vein as the original series in the CSI franchise, except that the Miami CSIs are cops first, scientists second.",
-    "popularity": 165.8932,
+    "popularity": 171.9435,
     "poster_path": "/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
     "production_companies": [
         {

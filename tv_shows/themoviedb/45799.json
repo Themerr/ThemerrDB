@@ -1,7 +1,16 @@
 {
     "adult": false,
     "backdrop_path": "/bYo6FuWOWJuZTu7dqo5H3M1b7z4.jpg",
-    "created_by": [],
+    "created_by": [
+        {
+            "credit_id": "6b17cd80e58ea1612917403e",
+            "gender": 0,
+            "id": 3890664,
+            "name": "GoRA",
+            "original_name": "GoRA",
+            "profile_path": null
+        }
+    ],
     "episode_run_time": [
         25
     ],
@@ -62,7 +71,7 @@
     "original_language": "ja",
     "original_name": "K",
     "overview": "Shiro is an easygoing teenager content with just being a student\u2014until his seemingly perfect life is halted when a bloodthirsty clan, glowing red with fire, attempts to kill him in the streets. Unbeknownst to Shiro, he is suspected of murdering a member of their clan and will need a miracle to escape their vengeance. Miraculously, a young man named Kurou Yatogami swings in and aids Shiro in his getaway, only to reveal he's also after Shiro's life. Now a hunted man, Shiro will have to evade the clans of seven powerful kings and desperately try to prove his innocence\u2014before it\u2019s too late!",
-    "popularity": 17.0382,
+    "popularity": 16.9105,
     "poster_path": "/52eQfCm8yGEQHNZefyHr6uIysqt.jpg",
     "production_companies": [
         {
@@ -121,7 +130,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.107,
+    "vote_average": 7.1,
     "vote_count": 103,
     "youtube_theme_added": 1783457078,
     "youtube_theme_added_by": "275524737",
