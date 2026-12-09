@@ -38,8 +38,8 @@
         "season_number": 20,
         "show_id": 10222,
         "still_path": "/7O1Rwvtzk7lFBCpTKgbTdcKUxk0.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 6.0,
+        "vote_count": 1
     },
     "name": "The Real Housewives of Orange County",
     "networks": [
@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Orange County",
     "overview": "A view into the lives of several women and their families who live in one of the wealthiest communities in the country with the viewer taken \"inside the gates\" to show their lives aren't always perfect.",
-    "popularity": 37.5586,
+    "popularity": 54.1845,
     "poster_path": "/ahyf6NXilQ8Ea8C9iX8wkWLlQfY.jpg",
     "production_companies": [
         {
@@ -280,7 +280,7 @@
             "overview": "",
             "poster_path": "/83vIpTK43pDnKXEtM3Lz5jdAeWw.jpg",
             "season_number": 19,
-            "vote_average": 7.3
+            "vote_average": 6.9
         },
         {
             "air_date": "2026-07-09",
@@ -290,7 +290,7 @@
             "overview": "",
             "poster_path": "/sfi2RX1cTabvDxiHPL22Usz6ZWt.jpg",
             "season_number": 20,
-            "vote_average": 8.7
+            "vote_average": 6.6
         },
         {
             "air_date": null,

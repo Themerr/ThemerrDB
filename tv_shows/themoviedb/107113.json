@@ -41,21 +41,21 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2025-10-28",
+    "last_air_date": "2026-12-08",
     "last_episode_to_air": {
-        "air_date": "2025-10-28",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "id": 6402109,
-        "name": "The House Always...",
-        "overview": "With the clock ticking, the trio doubles down to bring \"new\" and \"old\" forces together to bring down a killer \u2014 ending in one explosive showdown and the reveals they've been chasing all season.",
-        "production_code": "5DWB10",
-        "runtime": 41,
-        "season_number": 5,
+        "air_date": "2026-12-08",
+        "episode_number": 2,
+        "episode_type": "standard",
+        "id": 8151095,
+        "name": "The Girl with the Curls",
+        "overview": "After a disturbing discovery and a disastrous prison visit, the trio dig deeper into Cinda Canning's final investigation. As clues pull them from the tabloids to a royal estate, the trio begin to question everything they thought they knew about the case\u2026 and realize they may not be the only ones searching for answers.",
+        "production_code": null,
+        "runtime": 37,
+        "season_number": 6,
         "show_id": 107113,
-        "still_path": "/jBKTVhX4N9hO901Z3lpoSdKJ5Rh.jpg",
-        "vote_average": 9.3,
-        "vote_count": 89
+        "still_path": "/b9pw99Cr6dTBxz8dFFS07XcXEuI.jpg",
+        "vote_average": 9.1,
+        "vote_count": 8
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -67,19 +67,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 1,
+        "air_date": "2026-12-15",
+        "episode_number": 3,
         "episode_type": "standard",
-        "id": 7726833,
-        "name": "The Changing of the Guard",
-        "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed \u2013 London \u2013 the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building\u2026",
-        "production_code": "6DWB01",
-        "runtime": 39,
+        "id": 8151097,
+        "name": "The Hothouse Flower",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
         "season_number": 6,
         "show_id": 107113,
-        "still_path": "/ub2xfuziAu2pCeghchQlibmfd46.jpg",
-        "vote_average": 8.2,
-        "vote_count": 4
+        "still_path": null,
+        "vote_average": 10.0,
+        "vote_count": 6
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 84.1744,
+    "popularity": 129.7681,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -132,7 +132,7 @@
             "overview": "When a grisly death occurs inside their exclusive Upper West Side apartment building, three strangers who share an obsession with true crime suspect murder and employ their precise knowledge of true crime to investigate the truth. As they record a podcast of their own to document the case, the three unravel the complex secrets of the building which stretch back years. Perhaps even more explosive are the lies they tell one another. Soon, the endangered trio comes to realize a killer might be living amongst them as they race to decipher the mounting clues before it\u2019s too late.",
             "poster_path": "/lxCmHIN7TTO0sxeAmgDYxqzq8Ob.jpg",
             "season_number": 1,
-            "vote_average": 9.1
+            "vote_average": 9.2
         },
         {
             "air_date": "2022-06-28",
@@ -182,7 +182,7 @@
             "overview": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
             "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
             "season_number": 6,
-            "vote_average": 9.0
+            "vote_average": 9.6
         }
     ],
     "softcore": false,
@@ -197,7 +197,7 @@
     "tagline": "The building always wins.",
     "type": "Scripted",
     "vote_average": 8.4,
-    "vote_count": 2366,
+    "vote_count": 2369,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1719501899,

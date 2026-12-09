@@ -75,16 +75,30 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-02-01",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8235820,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 15,
+        "show_id": 111474,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 90,
-    "number_of_seasons": 14,
+    "number_of_seasons": 15,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "Gabby's Dollhouse",
     "overview": "This colorful series leads preschoolers room to room through a fantastical dollhouse of delightful mini-worlds and irresistible kitty characters.",
-    "popularity": 18.6691,
+    "popularity": 18.7184,
     "poster_path": "/lyLvpLsC2WzBFZm2cIEn3VgKwEf.jpg",
     "production_companies": [
         {
@@ -101,16 +115,6 @@
         }
     ],
     "seasons": [
-        {
-            "air_date": "2025-09-26",
-            "episode_count": 1,
-            "id": 435674,
-            "name": "Specials",
-            "overview": "",
-            "poster_path": "/qjMpwmBJY5VIBoh0DGypXhT6HHu.jpg",
-            "season_number": 0,
-            "vote_average": 0.0
-        },
         {
             "air_date": "2021-01-05",
             "episode_count": 10,
@@ -250,6 +254,16 @@
             "poster_path": "/e863qSFDLv23AuC7CC6rbMkmMOy.jpg",
             "season_number": 14,
             "vote_average": 0.0
+        },
+        {
+            "air_date": "2027-02-01",
+            "episode_count": 1,
+            "id": 563493,
+            "name": "Season 15",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 15,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -278,7 +292,7 @@
     "status": "Returning Series",
     "tagline": "Get ready for cat-tastic surprises!",
     "type": "Scripted",
-    "vote_average": 7.968,
+    "vote_average": 8.0,
     "vote_count": 109,
     "youtube_theme_added": 1719444216,
     "youtube_theme_added_by": "88998541",

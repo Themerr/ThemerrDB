@@ -43,19 +43,19 @@
     ],
     "last_air_date": "2026-11-17",
     "last_episode_to_air": {
-        "air_date": "2026-12-01",
-        "episode_number": 7,
-        "episode_type": "standard",
-        "id": 8103224,
-        "name": "Lucky Shot",
-        "overview": "When a freelance nightcrawler videographer turns up dead, NCIS discovers he secretly recorded evidence linked to a deadly cover-up, sending the team down a dangerous path toward a conspiracy that reaches far beyond a routine homicide investigation.",
+        "air_date": "2026-12-08",
+        "episode_number": 8,
+        "episode_type": "mid_season",
+        "id": 8103227,
+        "name": "The Chair",
+        "overview": "After a U.S. operative is taken hostage, Director DiNozzo goes back through the case file, questioning whether he made the right call, but the case isn\u2019t quite as closed as it looks.",
         "production_code": "",
         "runtime": 43,
         "season_number": 24,
         "show_id": 4614,
-        "still_path": "/fGnWlrSqN2ELHth2WfKEZzsliGs.jpg",
-        "vote_average": 9.2,
-        "vote_count": 2
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "NCIS",
     "networks": [
@@ -67,12 +67,12 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 8,
-        "episode_type": "mid_season",
-        "id": 8103227,
-        "name": "The Chair",
-        "overview": "After a U.S. operative is taken hostage, Director DiNozzo goes back through the case file, questioning whether he made the right call, but the case isn\u2019t quite as closed as it looks.",
+        "air_date": "2027-01-12",
+        "episode_number": 9,
+        "episode_type": "standard",
+        "id": 8157014,
+        "name": "Episode 9",
+        "overview": "",
         "production_code": "",
         "runtime": 43,
         "season_number": 24,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "NCIS",
     "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-    "popularity": 369.5127,
+    "popularity": 408.3511,
     "poster_path": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
     "production_companies": [
         {
@@ -366,7 +366,7 @@
             "overview": "",
             "poster_path": "/oy8CuB0chcBmnAuzJZA5pB1yEc1.jpg",
             "season_number": 24,
-            "vote_average": 8.9
+            "vote_average": 9.0
         }
     ],
     "softcore": false,
@@ -380,8 +380,8 @@
     "status": "Returning Series",
     "tagline": "Back in force.",
     "type": "Scripted",
-    "vote_average": 7.605,
-    "vote_count": 2636,
+    "vote_average": 7.604,
+    "vote_count": 2637,
     "youtube_theme_added": 1717383878,
     "youtube_theme_added_by": "67849115",
     "youtube_theme_edited": 1717383878,

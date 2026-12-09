@@ -62,13 +62,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2027-02-22",
+        "air_date": "2027-02-21",
         "episode_number": 1,
         "episode_type": "standard",
         "id": 8139057,
         "name": "Episode 1",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 4,
         "show_id": 211684,
@@ -84,7 +84,7 @@
     "original_language": "en",
     "original_name": "The Walking Dead: Daryl Dixon",
     "overview": "After washing ashore in France, Daryl struggles to piece together how he got there and why, as he navigates a fractured, walker-infested landscape to find his way home. During his journey, Daryl has to protect a young boy, Laurent, who is seen as a messiah, while facing new, dangerous walker variants and the \"Power of the Living\" paramilitary group, as the connections he forms along the way complicate his plan to return home.",
-    "popularity": 28.0055,
+    "popularity": 29.8058,
     "poster_path": "/sP5QdW9FN18XWcA4ROz3MPAQBTx.jpg",
     "production_companies": [
         {
@@ -162,7 +162,7 @@
             "vote_average": 8.4
         },
         {
-            "air_date": "2027-02-22",
+            "air_date": "2027-02-21",
             "episode_count": 1,
             "id": 542252,
             "name": "Season 4",

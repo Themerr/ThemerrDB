@@ -1,7 +1,16 @@
 {
     "adult": false,
     "backdrop_path": "/AhlihKYnLZmNZiIItB4RBZoJHP8.jpg",
-    "created_by": [],
+    "created_by": [
+        {
+            "credit_id": "6b188539337e90fbeb770b57",
+            "gender": 2,
+            "id": 572711,
+            "name": "Sheldon Reynolds",
+            "original_name": "Sheldon Reynolds",
+            "profile_path": null
+        }
+    ],
     "episode_run_time": [
         25
     ],
@@ -59,8 +68,8 @@
     ],
     "original_language": "en",
     "original_name": "Sherlock Holmes",
-    "overview": "The first American television series of Sherlock Holmes adventures aired in syndication in the fall of 1954. The 39 half-hour mostly original stories were produced by Sheldon Reynolds and filmed in France by Guild Films, starring Ronald Howard as Holmes and Howard Marion Crawford as Watson. Archie Duncan appeared in many episodes as Inspector Lestrade. Richard Larke, billed as Kenneth Richards, played Sgt. Wilkins in about fifteen episodes. The series' associate producer, Nicole Milinaire, was one of the first women to attain a senior production role in a television series.",
-    "popularity": 7.5692,
+    "overview": "The first American television adaptation of Sherlock Holmes aired in syndication in the fall of 1954. The 39 half-hour mostly original stories were produced by Sheldon Reynolds and filmed in France by Guild Films, starring Ronald Howard as Holmes and Howard Marion Crawford as Watson.",
+    "popularity": 8.1421,
     "poster_path": "/eroaHmsBZXTsL64oo72Yi3eJaiz.jpg",
     "production_companies": [
         {

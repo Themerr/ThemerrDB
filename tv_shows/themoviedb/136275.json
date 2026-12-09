@@ -25,7 +25,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-05",
+    "last_air_date": "2026-12-03",
     "last_episode_to_air": {
         "air_date": "2026-12-03",
         "episode_number": 6,
@@ -38,8 +38,8 @@
         "season_number": 5,
         "show_id": 136275,
         "still_path": "/jMBHOpY0vddNBwTONK1IfsreTEg.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "The Madame Blanc Mysteries",
     "networks": [
@@ -72,8 +72,8 @@
     ],
     "original_language": "en",
     "original_name": "The Madame Blanc Mysteries",
-    "overview": "Jean White is an antiques dealer who runs a successful business with her husband, Rory. But when he suddenly dies and leaves her nearly penniless, Jean relocates to their one remaining asset - a cottage in French antiques hub Saint Victoire - and begins investigating Rory's mysterious death.",
-    "popularity": 16.363,
+    "overview": "Antiques dealer Jean White runs a successful business with her husband, Rory. However, when he abruptly dies and leaves her nearly penniless, Jean relocates to their one remaining asset \u2014 a cottage in French antiquing hub Saint Victoire \u2014 and begins investigating Rory's mysterious death.",
+    "popularity": 18.164,
     "poster_path": "/xq5fDpCoxvKs5kIfuvUZRYj8Ycs.jpg",
     "production_companies": [
         {
@@ -97,54 +97,54 @@
     ],
     "seasons": [
         {
-            "air_date": "2021-10-16",
+            "air_date": "2021-10-15",
             "episode_count": 6,
             "id": 215470,
-            "name": "Season 1",
+            "name": "Series 1",
             "overview": "",
             "poster_path": "/llbeZqiPFe9ZqyJQnqZxcNC4CRE.jpg",
             "season_number": 1,
             "vote_average": 6.0
         },
         {
-            "air_date": "2022-12-22",
+            "air_date": "2022-12-21",
             "episode_count": 7,
             "id": 320995,
-            "name": "Season 2",
+            "name": "Series 2",
             "overview": "",
             "poster_path": "/orKjlTklXJ6vHRJ8kFdmxQuGVBu.jpg",
             "season_number": 2,
             "vote_average": 6.0
         },
         {
-            "air_date": "2023-12-22",
+            "air_date": "2023-12-21",
             "episode_count": 7,
             "id": 369122,
-            "name": "Season 3",
+            "name": "Series 3",
             "overview": "",
             "poster_path": "/bBXaBebIHWPYXR0yLR1CjeFQ0v2.jpg",
             "season_number": 3,
             "vote_average": 7.4
         },
         {
-            "air_date": "2024-12-24",
+            "air_date": "2024-12-23",
             "episode_count": 8,
             "id": 434864,
-            "name": "Season 4",
+            "name": "Series 4",
             "overview": "",
             "poster_path": "/xq5fDpCoxvKs5kIfuvUZRYj8Ycs.jpg",
             "season_number": 4,
             "vote_average": 6.6
         },
         {
-            "air_date": "2026-10-29",
+            "air_date": "2026-10-28",
             "episode_count": 7,
             "id": 553751,
-            "name": "Season 5",
+            "name": "Series 5",
             "overview": "",
             "poster_path": "/mljQZd6LRCKT2V0Bd04GaFuRMB4.jpg",
             "season_number": 5,
-            "vote_average": 8.0
+            "vote_average": 4.7
         }
     ],
     "softcore": false,

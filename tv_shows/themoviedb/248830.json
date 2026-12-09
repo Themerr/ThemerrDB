@@ -31,30 +31,6 @@
     ],
     "last_air_date": "2026-12-01",
     "last_episode_to_air": {
-        "air_date": "2026-12-01",
-        "episode_number": 6,
-        "episode_type": "standard",
-        "id": 7705049,
-        "name": "Jung and the Restless",
-        "overview": "After some turbulence, Santi starts to spiral. Pryce works on his mental game. Mitts gets a surprise visitor.",
-        "production_code": null,
-        "runtime": 41,
-        "season_number": 2,
-        "show_id": 248830,
-        "still_path": "/bNalr8wvIMQUzh6ZFqsSoGyDyBg.jpg",
-        "vote_average": 9.0,
-        "vote_count": 4
-    },
-    "name": "Stick",
-    "networks": [
-        {
-            "id": 2552,
-            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
-            "name": "Apple TV",
-            "origin_country": ""
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-08",
         "episode_number": 7,
         "episode_type": "standard",
@@ -69,6 +45,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Stick",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-15",
+        "episode_number": 8,
+        "episode_type": "standard",
+        "id": 7705053,
+        "name": "Fast Greens Do Not Hold",
+        "overview": "Pryce digs deep into his childhood memories, hoping to unpack what's been holding him back.",
+        "production_code": null,
+        "runtime": 34,
+        "season_number": 2,
+        "show_id": 248830,
+        "still_path": "/64yNqnjtxUdloxqv6hTFmTjd2dl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
     "origin_country": [
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Stick",
     "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi\u2014a teenage phenom with immense potential\u2014and maybe save himself.",
-    "popularity": 44.5281,
+    "popularity": 47.1998,
     "poster_path": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
     "production_companies": [
         {
@@ -144,8 +144,8 @@
     "status": "Returning Series",
     "tagline": "Take another swing.",
     "type": "Scripted",
-    "vote_average": 7.362,
-    "vote_count": 156,
+    "vote_average": 7.347,
+    "vote_count": 157,
     "youtube_theme_added": 1795745336,
     "youtube_theme_added_by": "257256710",
     "youtube_theme_edited": 1795745336,

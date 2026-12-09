@@ -33,11 +33,11 @@
     ],
     "last_air_date": "2026-10-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-07",
-        "episode_number": 241,
+        "air_date": "2026-12-08",
+        "episode_number": 242,
         "episode_type": "standard",
-        "id": 7804937,
-        "name": "Episode 241",
+        "id": 7804938,
+        "name": "Episode 242",
         "overview": "",
         "production_code": null,
         "runtime": 20,
@@ -57,11 +57,11 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 242,
+        "air_date": "2026-12-09",
+        "episode_number": 243,
         "episode_type": "standard",
-        "id": 7804938,
-        "name": "Episode 242",
+        "id": 7804940,
+        "name": "Episode 243",
         "overview": "",
         "production_code": null,
         "runtime": 20,
@@ -79,7 +79,7 @@
     "original_language": "fr",
     "original_name": "Plus belle la vie, encore plus belle",
     "overview": "",
-    "popularity": 75.6323,
+    "popularity": 87.4367,
     "poster_path": "/ps0WuyL384MahVCxysxOfF1fhgq.jpg",
     "production_companies": [
         {

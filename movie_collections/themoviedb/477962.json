@@ -1,14 +1,14 @@
 {
     "backdrop_path": "/zTlvziOLzdUqUqQ3KZ4W9ex4sBD.jpg",
     "id": 477962,
-    "name": "It Collection",
+    "name": "IT Collection",
     "original_language": "en",
-    "original_name": "It Collection",
+    "original_name": "IT Collection",
     "overview": "A two-part adaptation of Stephen King's iconic novel of the same name. Seven children in Derry, Maine are terrorized by an eponymous being, only to face their own personal demons in the process. This entity returns to haunt the children every 27 years. The second installment, It Chapter Two, follows the group 27 years after the events of the first film.",
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/6LVSrgm83UYWlrLTCVGmWhFKYO0.jpg",
+            "backdrop_path": "/8moTOzunF7p40oR5XhlDvJckOSW.jpg",
             "genre_ids": [
                 27,
                 53,
@@ -17,16 +17,16 @@
             "id": 474350,
             "media_type": "movie",
             "original_language": "en",
-            "original_title": "It Chapter Two",
+            "original_title": "IT Chapter Two",
             "overview": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
-            "popularity": 16.3282,
+            "popularity": 16.0757,
             "poster_path": "/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
             "release_date": "2019-09-04",
             "softcore": false,
-            "title": "It Chapter Two",
+            "title": "IT Chapter Two",
             "video": false,
             "vote_average": 6.825,
-            "vote_count": 10049
+            "vote_count": 10051
         },
         {
             "adult": false,
@@ -39,16 +39,16 @@
             "id": 346364,
             "media_type": "movie",
             "original_language": "en",
-            "original_title": "It",
+            "original_title": "IT",
             "overview": "In a small town in Maine, seven children known as The Losers Club come face to face with life problems, bullies and a monster that takes the shape of a clown called Pennywise.",
-            "popularity": 13.1824,
+            "popularity": 12.7061,
             "poster_path": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
             "release_date": "2017-09-06",
             "softcore": false,
-            "title": "It",
+            "title": "IT",
             "video": false,
             "vote_average": 7.241,
-            "vote_count": 20980
+            "vote_count": 20984
         }
     ],
     "poster_path": "/tZ55C7gPExwzvBLCsZMqFZMbB2I.jpg",

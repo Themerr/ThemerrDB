@@ -41,7 +41,7 @@
         "id": 7423225,
         "name": "The NS Board",
         "overview": "Ned and Detrick try to put out a story, but it'll require sacrifices; Esmeralda exposes prejudice.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 27,
         "season_number": 2,
         "show_id": 253941,
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Paper",
     "overview": "The documentary crew that immortalized Dunder Mifflin's Scranton branch is in search of a new subject when they discover a historic Toledo newspaper, The Truth Teller, and the eager publisher trying to revive it.",
-    "popularity": 21.2719,
+    "popularity": 22.4702,
     "poster_path": "/ySA5MvhoxTdezNUMe0ifPmhxH4w.jpg",
     "production_companies": [
         {
@@ -128,8 +128,8 @@
     "status": "Returning Series",
     "tagline": "Finally some good news.",
     "type": "Scripted",
-    "vote_average": 7.153,
-    "vote_count": 121,
+    "vote_average": 7.152,
+    "vote_count": 122,
     "youtube_theme_added": 1776475026,
     "youtube_theme_added_by": "121971714",
     "youtube_theme_edited": 1776475026,
