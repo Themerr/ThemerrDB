@@ -1,0 +1,102 @@
+{
+    "adult": false,
+    "backdrop_path": "/eTTgz3yrGxe1SOaYsXhnLcyMpsZ.jpg",
+    "created_by": [
+        {
+            "credit_id": "525343dd19c29579400b3493",
+            "gender": 2,
+            "id": 1214371,
+            "name": "Gene Levitt",
+            "original_name": "Gene Levitt",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        60
+    ],
+    "first_air_date": "1998-09-26",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 180,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1999-01-23",
+    "last_episode_to_air": {
+        "air_date": "1999-01-23",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 11248,
+        "name": "Heroes",
+        "overview": "Actors Dirk and Bobby come to the island to have a chance to be heroes as the stars of their former series, Hard Squad They find themselves back in set as their characters except now they're in real life fighting crime, which isn't as easy. They opt to \"\"retire\"\" when things get too tough, but come back when their former co-star Cassie gets kidnapped by the actor who played their informant on the show, who wants revenge for their poor treatment of him...\n\nLinda insists her husband Jeremy, who insists they have a son, ends up pregnant! He and Roarke end up in a golf match with Linda and Ariel to see who will end up carrying the child...",
+        "production_code": "",
+        "runtime": 60,
+        "season_number": 1,
+        "show_id": 180,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Fantasy Island",
+    "networks": [
+        {
+            "id": 2,
+            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "name": "ABC",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Fantasy Island",
+    "overview": "Mr. Roarke and his three assistants run a tropical paradise where guests come in to have their wildest dreams and fantasies come true.",
+    "popularity": 8.2931,
+    "poster_path": "/6KqXJr6J2bDBCwvMkRpsZxKYQiB.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "1998-09-26",
+            "episode_count": 13,
+            "id": 593,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 17,
+    "youtube_theme_added": 1796782858,
+    "youtube_theme_added_by": "45623083",
+    "youtube_theme_edited": 1796782858,
+    "youtube_theme_edited_by": "45623083",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=G5Ee5To1Ofs"
+}
