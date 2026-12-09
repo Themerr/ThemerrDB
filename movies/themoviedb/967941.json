@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/l8pwO23MCvqYumzozpxynCNfck1.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/oXIhFH4m4ONWScQx6TrbUdPzMv9.jpg",
+        "id": 968080,
+        "name": "Wicked Collection",
+        "poster_path": "/b9xo966oVIrFtpevhLQ9XILcXTh.jpg"
+    },
+    "budget": 150000000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.wickedmovie.com",
+    "id": 967941,
+    "imdb_id": "tt19847976",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Wicked: For Good",
+    "overview": "As an angry mob rises against the Wicked Witch, Glinda and Elphaba must unite one last time with honesty and empathy to fulfill their shared destiny and change the fate of Oz forever.",
+    "popularity": 13.1221,
+    "poster_path": "/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 2527,
+            "logo_path": "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+            "name": "Marc Platt Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-11-19",
+    "revenue": 540810238,
+    "runtime": 137,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "You will be changed.",
+    "title": "Wicked: For Good",
+    "video": false,
+    "vote_average": 6.575,
+    "vote_count": 1267,
+    "youtube_theme_added": 1796779909,
+    "youtube_theme_added_by": "335733346",
+    "youtube_theme_edited": 1796779909,
+    "youtube_theme_edited_by": "335733346",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=6vgUsEa5FMs"
+}
