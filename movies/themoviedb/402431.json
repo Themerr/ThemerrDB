@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/oXIhFH4m4ONWScQx6TrbUdPzMv9.jpg",
+        "id": 968080,
+        "name": "Wicked Collection",
+        "poster_path": "/b9xo966oVIrFtpevhLQ9XILcXTh.jpg"
+    },
+    "budget": 150000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://www.wickedmovie.com",
+    "id": 402431,
+    "imdb_id": "tt1262426",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Wicked",
+    "overview": "In the land of Oz, ostracized and misunderstood green-skinned Elphaba is forced to share a room with the popular aristocrat Glinda at Shiz University, and the two's unlikely friendship is tested as they begin to fulfill their respective destinies as Glinda the Good and the Wicked Witch of the West.",
+    "popularity": 23.8309,
+    "poster_path": "/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 2527,
+            "logo_path": "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+            "name": "Marc Platt Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-11-20",
+    "revenue": 764205567,
+    "runtime": 162,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Everyone deserves the chance to fly.",
+    "title": "Wicked",
+    "video": false,
+    "vote_average": 6.902,
+    "vote_count": 3381,
+    "youtube_theme_added": 1796781193,
+    "youtube_theme_added_by": "335733346",
+    "youtube_theme_edited": 1796781193,
+    "youtube_theme_edited_by": "335733346",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=p5VMtKyjSfM"
+}
