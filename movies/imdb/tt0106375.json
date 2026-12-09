@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/wN5EnpDUmrusp73qD0fZsOXtqVh.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/lubfcMgjVw5Gtfz8CuAqBRM4DeK.jpg",
+        "id": 168880,
+        "name": "Beethoven Collection",
+        "poster_path": "/vE7lMSgyAUG4eFHZj17nLw15qWM.jpg"
+    },
+    "budget": 15000000,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 10438,
+    "imdb_id": "tt0106375",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Beethoven's 2nd",
+    "overview": "Beethoven is back -- and this time, he has a whole brood with him now that he's met his canine match, Missy, and fathered a family. The only problem is that Missy's owner, Regina, wants to sell the puppies and tear the clan apart. It's up to Beethoven and the Newton kids to save the day and keep everyone together.",
+    "popularity": 3.1299,
+    "poster_path": "/biH5hW1BRfEr13oCizuAzpdBf2l.jpg",
+    "production_companies": [
+        {
+            "id": 8816,
+            "logo_path": "/r5Kmkdz8rp2EXdP5bcyxmW1X3tE.png",
+            "name": "Northern Lights Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1993-12-14",
+    "revenue": 118243066,
+    "runtime": 89,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The Newton Family is going to the dogs...",
+    "title": "Beethoven's 2nd",
+    "video": false,
+    "vote_average": 5.561,
+    "vote_count": 1097,
+    "youtube_theme_added": 1796776198,
+    "youtube_theme_added_by": "2750628",
+    "youtube_theme_edited": 1796776198,
+    "youtube_theme_edited_by": "2750628",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=s0zDOvez5mI"
+}
