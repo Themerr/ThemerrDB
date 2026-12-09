@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/jS5KPExNR7ehI89ekBmiX2R79Ba.jpg",
+    "created_by": [
+        {
+            "credit_id": "6b138718acf972e9e6de02b1",
+            "gender": 2,
+            "id": 1220701,
+            "name": "Max Mutchnick",
+            "original_name": "Max Mutchnick",
+            "profile_path": "/7w5iuobYSUbVX1lxEnKzOQ3QlAu.jpg"
+        },
+        {
+            "credit_id": "6b138721727ed1cea2082d11",
+            "gender": 2,
+            "id": 1220702,
+            "name": "David Kohan",
+            "original_name": "David Kohan",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2015-06-16",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.tbs.com/shows/clipped.html",
+    "id": 62771,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2015-08-18",
+    "last_episode_to_air": {
+        "air_date": "2015-08-18",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 1087312,
+        "name": "Reunion",
+        "overview": "The gang relives their adolescence at their high school reunion. Meanwhile, Joy is stuck at the barbershop keeping Lonnie company while he waits for his date.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 62771,
+        "still_path": "/dGUYeu0l1ihUPERbSHii1NttVAM.jpg",
+        "vote_average": 6.5,
+        "vote_count": 2
+    },
+    "name": "Clipped",
+    "networks": [
+        {
+            "id": 68,
+            "logo_path": "/65r0kR6MfOBYF0gEQsJGM6v5fEG.png",
+            "name": "TBS",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Clipped",
+    "overview": "Clipped centers on a group of barbershop coworkers who all went to high school together but ran in very different crowds. Now they find themselves working together at Buzzy's, a barbershop in Charlestown, Massachusetts.",
+    "popularity": 4.4406,
+    "poster_path": "/cQqhmXvfB0QQl7fLz5Pila7zbuY.jpg",
+    "production_companies": [
+        {
+            "id": 29347,
+            "logo_path": "/eJjnf008uDj3LZ3Fu8M8FKCkl6N.png",
+            "name": "Warner Horizon Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 36505,
+            "logo_path": null,
+            "name": "KoMut Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2015-06-16",
+            "episode_count": 10,
+            "id": 67062,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/bekSsIn1JkRAsQrAKfBzm6cPzo1.jpg",
+            "season_number": 1,
+            "vote_average": 5.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 4.6,
+    "vote_count": 23,
+    "youtube_theme_added": 1796782653,
+    "youtube_theme_added_by": "344495139",
+    "youtube_theme_edited": 1796782653,
+    "youtube_theme_edited_by": "344495139",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=OS3dlDa8EOM"
+}
