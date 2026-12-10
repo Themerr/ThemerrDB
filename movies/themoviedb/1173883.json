@@ -1,0 +1,68 @@
+{
+    "adult": false,
+    "backdrop_path": "/sLz8bkdZdV5AQHXitgsADb0sQfU.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/f50mMx0PqxdZqK5FbjadUrj1lF1.jpg",
+        "id": 832241,
+        "name": "The Ex-Files Collection",
+        "poster_path": "/sv9EO7OlMRpHqitijzp5CCura9g.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://trinitycineasia.com/in-cinemas/the-ex-files-4-marriage-plan/",
+    "id": 1173883,
+    "imdb_id": "tt26911640",
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_title": "\u524d\u4efb4\uff1a\u82f1\u5e74\u65e9\u5a5a",
+    "overview": "Two friends stumble their way through marriage. Feeling exhausted, they start to question if getting married must be the ultimate goal of relationships.",
+    "popularity": 1.2162,
+    "poster_path": "/ehZGJ8c8glLVVCzbimecYfjhtT0.jpg",
+    "production_companies": [
+        {
+            "id": 3393,
+            "logo_path": "/rv37YfhPg03ugK252E4oXMzgvks.png",
+            "name": "Huayi Brothers Pictures",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "release_date": "2023-09-28",
+    "revenue": 0,
+    "runtime": 129,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Ex-Files 4: Marriage Plan",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 17,
+    "youtube_theme_added": 1796860852,
+    "youtube_theme_added_by": "49958451",
+    "youtube_theme_edited": 1796860852,
+    "youtube_theme_edited_by": "49958451",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=PDfN6Rze6IU"
+}
