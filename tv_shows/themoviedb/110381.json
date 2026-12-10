@@ -29,30 +29,6 @@
     ],
     "last_air_date": "2026-11-25",
     "last_episode_to_air": {
-        "air_date": "2026-12-02",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 7924109,
-        "name": "Lei Down the Law",
-        "overview": "On day two in Maui, Heather\u2019s behavior comes under scrutiny. Angie finally opens up to Mary about the struggles in her marriage. Bronwyn, Angie and Whitney find themselves in hot water. Quai sticks up for herself.",
-        "production_code": "",
-        "runtime": null,
-        "season_number": 7,
-        "show_id": 110381,
-        "still_path": "/k69AxkrPNpqmdM9uw0hzGm4lbUx.jpg",
-        "vote_average": 9.0,
-        "vote_count": 3
-    },
-    "name": "The Real Housewives of Salt Lake City",
-    "networks": [
-        {
-            "id": 74,
-            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
-            "name": "Bravo",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-09",
         "episode_number": 13,
         "episode_type": "standard",
@@ -67,6 +43,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Real Housewives of Salt Lake City",
+    "networks": [
+        {
+            "id": 74,
+            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
+            "name": "Bravo",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-16",
+        "episode_number": 14,
+        "episode_type": "standard",
+        "id": 8125300,
+        "name": "Roast Redux",
+        "overview": "The ladies split up to explore the island on their final day in Maui and everyone has different feelings about events surrounding the previous night's roast. New information about someone\u2019s marriage comes to light. Despite a peaceful start to their luau, a rebuttal to the previous night\u2019s roast opens new wounds.",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 7,
+        "show_id": 110381,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 128,
     "number_of_seasons": 7,
     "origin_country": [
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Salt Lake City",
     "overview": "Fueled by multi-million-dollar businesses and brands, a hidden social circle of successful women have created their own paradise in the majestic mountains of Utah.",
-    "popularity": 20.967,
+    "popularity": 19.465,
     "poster_path": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
     "production_companies": [
         {
