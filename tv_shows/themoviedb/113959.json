@@ -1,0 +1,132 @@
+{
+    "adult": false,
+    "backdrop_path": "/8UuyKCIaX0MqcECmcgPxFCANkq4.jpg",
+    "created_by": [
+        {
+            "credit_id": "681d125a41c91d7b2f88c403",
+            "gender": 2,
+            "id": 15344,
+            "name": "J.J. Abrams",
+            "original_name": "J.J. Abrams",
+            "profile_path": "/k4IWd2RV5kY1kAL2VgKQwFvnCLP.jpg"
+        },
+        {
+            "credit_id": "681d126bd83a0d2a3401eaf5",
+            "gender": 1,
+            "id": 1539831,
+            "name": "LaToya Morgan",
+            "original_name": "LaToya Morgan",
+            "profile_path": "/bSmB4SmYg21XRI8FhaWYzSOLFMB.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-05-15",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.max.com/shows/duster/44cf11c4-1a5f-439b-85d0-3b8114616493",
+    "id": 113959,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-07-03",
+    "last_episode_to_air": {
+        "air_date": "2025-07-03",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 6060407,
+        "name": "66 Reno Split",
+        "overview": "After discovering the truth about Jim and Nina, Saxton makes plans to destroy them \u2013 and his mob rivals \u2013 once and for all.",
+        "production_code": "",
+        "runtime": 54,
+        "season_number": 1,
+        "show_id": 113959,
+        "still_path": "/haQzIm5rflWGoDeIhlXXAXwhI1v.jpg",
+        "vote_average": 4.7,
+        "vote_count": 10
+    },
+    "name": "Duster",
+    "networks": [
+        {
+            "id": 6783,
+            "logo_path": "/rAb4M1LjGpWASxpk6Va791A7Nkw.png",
+            "name": "Max",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Duster",
+    "overview": "In 1972, the first Black female FBI agent heads to the Southwest and recruits a gutsy getaway driver in a bold effort to take down a growing crime syndicate.",
+    "popularity": 10.0066,
+    "poster_path": "/wYBsKEFU0qHdhSI9QtQjL8HELMn.jpg",
+    "production_companies": [
+        {
+            "id": 11461,
+            "logo_path": "/p9FoEt5shEKRWRKVIlvFaEmRnun.png",
+            "name": "Bad Robot",
+            "origin_country": "US"
+        },
+        {
+            "id": 1957,
+            "logo_path": "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+            "name": "Warner Bros. Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 193566,
+            "logo_path": "/mI6yzj2P56XP8LS8pqbYIqQIeB2.png",
+            "name": "TinkerToy Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-05-15",
+            "episode_count": 8,
+            "id": 170741,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/wYBsKEFU0qHdhSI9QtQjL8HELMn.jpg",
+            "season_number": 1,
+            "vote_average": 5.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Everyone needs an inside man.",
+    "type": "Scripted",
+    "vote_average": 6.505,
+    "vote_count": 93,
+    "youtube_theme_added": 1797030569,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030569,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wnN5UIpREwk"
+}
