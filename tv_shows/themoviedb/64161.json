@@ -1,0 +1,116 @@
+{
+    "adult": false,
+    "backdrop_path": "/qOc17x6DDOnYGkxpvemtEdD5ESW.jpg",
+    "created_by": [
+        {
+            "credit_id": "5b61ea6992514140640181c3",
+            "gender": 0,
+            "id": 2097380,
+            "name": "Andr\u00e9s Salgado",
+            "original_name": "Andr\u00e9s Salgado",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5b61ea77c3a368189401e487",
+            "gender": 2,
+            "id": 55259,
+            "name": "Paul Rodr\u00edguez",
+            "original_name": "Paul Rodr\u00edguez",
+            "profile_path": "/e6VaplhEMi8uh3xOl8PThkaAVI8.jpg"
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2015-10-14",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.telemundo.com/series-y-novelas/celia",
+    "id": 64161,
+    "in_production": false,
+    "languages": [
+        "es"
+    ],
+    "last_air_date": "2016-02-08",
+    "last_episode_to_air": {
+        "air_date": "2016-02-08",
+        "episode_number": 80,
+        "episode_type": "finale",
+        "id": 1535223,
+        "name": "Episode 80",
+        "overview": "",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 64161,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Celia",
+    "networks": [
+        {
+            "id": 193,
+            "logo_path": "/mieMBXx82qgY8nmnyaH0rY2D943.png",
+            "name": "Telemundo",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 80,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "CO",
+        "US"
+    ],
+    "original_language": "es",
+    "original_name": "Celia",
+    "overview": "\"Celia\" tells the story of one of the legends of Latin music's most internationally known: Celia Cruz.",
+    "popularity": 10.7445,
+    "poster_path": "/fgcmTqdvc0W9D5FOSatGMBDtyIR.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "CO",
+            "name": "Colombia"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2015-10-14",
+            "episode_count": 80,
+            "id": 71375,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 1.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.902,
+    "vote_count": 133,
+    "youtube_theme_added": 1797030909,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030909,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cW0XXJEvvnI"
+}
