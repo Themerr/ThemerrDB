@@ -1,0 +1,59 @@
+{
+    "adult": false,
+    "backdrop_path": "/dBs0ouAly4e0gKzwzoJeFRGynwU.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 18906,
+    "imdb_id": "tt1082051",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Mus\u00e9e haut, mus\u00e9e bas",
+    "overview": "Un conservateur terroris\u00e9 par les plantes vertes, une m\u00e8re plastifi\u00e9e pour \u00eatre expos\u00e9e, un ballet de Saintes Vierges, des gardiens \u00e9puis\u00e9s par Rodin, un ministre perdu dans une exposition de sexes, une voiture disparue au parking Rembrandt, des provinciaux amoureux des Impressionnistes, touristes galopins galopant d'une salle \u00e0 l'autre, passager clandestin dans l'art premier, Picasso, Gauguin, Warhol, ils sont tous l\u00e0 dans ce petit monde qui ressemble au grand, dans ce mus\u00e9e pas si imaginaire que \u00e7a, valsant la com\u00e9die humaine jusqu'au burlesque.",
+    "popularity": 1.0957,
+    "poster_path": "/7NUXp9JS3w7QxQzMZq1r7XZtLkf.jpg",
+    "production_companies": [
+        {
+            "id": 7286,
+            "logo_path": null,
+            "name": "Epith\u00e8te Films",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2008-11-19",
+    "revenue": 0,
+    "runtime": 93,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "A Day at the Museum",
+    "video": false,
+    "vote_average": 4.524,
+    "vote_count": 45,
+    "youtube_theme_added": 1797026646,
+    "youtube_theme_added_by": "49812856",
+    "youtube_theme_edited": 1797026646,
+    "youtube_theme_edited_by": "49812856",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ndgo1eSasLw"
+}
