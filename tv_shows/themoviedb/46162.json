@@ -1,0 +1,116 @@
+{
+    "adult": false,
+    "backdrop_path": "/7sIhKIufEWofnVUILtGWUOjgwEv.jpg",
+    "created_by": [
+        {
+            "credit_id": "5bfa2e70c3a3687d7800f4f0",
+            "gender": 2,
+            "id": 1244781,
+            "name": "Walcyr Carrasco",
+            "original_name": "Walcyr Carrasco",
+            "profile_path": "/jHccyieekvEgdubgoavpvbkURJN.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2012-06-18",
+    "genres": [
+        {
+            "id": 10766,
+            "name": "Soap"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://gshow.globo.com/novelas/gabriela/index.html",
+    "id": 46162,
+    "in_production": false,
+    "languages": [
+        "pt"
+    ],
+    "last_air_date": "2012-10-26",
+    "last_episode_to_air": {
+        "air_date": "2012-10-26",
+        "episode_number": 77,
+        "episode_type": "finale",
+        "id": 1656922,
+        "name": "Chapter 77",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 46162,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Gabriela",
+    "networks": [
+        {
+            "id": 60,
+            "logo_path": "/7N475chL4D4klhabYVxT89X28Ej.png",
+            "name": "TV Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 77,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "BR"
+    ],
+    "original_language": "pt",
+    "original_name": "Gabriela",
+    "overview": "Na\u00efve and provocative Gabriela is a raggedy migrant worker who arrives in town to mesmerize all with her playful and simple, yet raw sensuality. Set in 1925, the story unravels in Ilh\u00e9us, a quiet northeastern coastal city thriving with cocoa crops and aspirations for progress, even though the traditional ways still rule. ",
+    "popularity": 14.2439,
+    "poster_path": "/dOw8Gl2ZcBqiLasDucca5YJ4sBj.jpg",
+    "production_companies": [
+        {
+            "id": 46430,
+            "logo_path": "/tQZIt59BLw3b0b6rHJRqv4Dvrpd.png",
+            "name": "Est\u00fadios Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BR",
+            "name": "Brazil"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-06-18",
+            "episode_count": 77,
+            "id": 54534,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/dOw8Gl2ZcBqiLasDucca5YJ4sBj.jpg",
+            "season_number": 1,
+            "vote_average": 8.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.331,
+    "vote_count": 59,
+    "youtube_theme_added": 1797026828,
+    "youtube_theme_added_by": "132591222",
+    "youtube_theme_edited": 1797026828,
+    "youtube_theme_edited_by": "132591222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZPdN8-y6JXI"
+}
