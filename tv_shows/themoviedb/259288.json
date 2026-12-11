@@ -1,0 +1,118 @@
+{
+    "adult": false,
+    "backdrop_path": "/z1MKvQJVVMbt1svoV3zjh6cRUTv.jpg",
+    "created_by": [
+        {
+            "credit_id": "67c94a78fb4402dce103483e",
+            "gender": 1,
+            "id": 1183550,
+            "name": "Song Chae-yun",
+            "original_name": "\uc1a1\ucc44\uc724",
+            "profile_path": "/mblmnCsf0qzHTcZdzncRhN3UDwN.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-02-10",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/82036243",
+    "id": 259288,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-03-06",
+    "last_episode_to_air": {
+        "air_date": "2025-03-06",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 5959093,
+        "name": "Episode 16",
+        "overview": "Leading up to the exam, Je-i and Seul-gi craft a final, defiant plan - but there are high risks for everyone involved.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 1,
+        "show_id": 259288,
+        "still_path": "/hAi6KXsJjo8GvPsFwJOHRka4Gj8.jpg",
+        "vote_average": 8.2,
+        "vote_count": 4
+    },
+    "name": "Friendly Rivalry",
+    "networks": [
+        {
+            "id": 6974,
+            "logo_path": "/25nOxCA61fxWDexZ6M6qfb9cWql.png",
+            "name": "U+ Mobile TV",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc120\uc758\uc758 \uacbd\uc7c1",
+    "overview": "A high-teen mystery thriller about a close relationship between teenage girls in a harsher survival competition than entrance examinations.",
+    "popularity": 9.4191,
+    "poster_path": "/qBQl7x6qSqeuYdgq7rkctm1L4gW.jpg",
+    "production_companies": [
+        {
+            "id": 186649,
+            "logo_path": "/drUn9QIaCOsI2LMOwDjprdybHKB.png",
+            "name": "YLAB",
+            "origin_country": "KR"
+        },
+        {
+            "id": 197847,
+            "logo_path": "/rQSRMgP4K1NlHaKA0zaQEGLn7um.png",
+            "name": "STUDIO X+U",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-02-10",
+            "episode_count": 16,
+            "id": 402462,
+            "name": "Season 1",
+            "overview": "In a school for elite students, two teens form a complicated bond in the face of ruthless competition, unforgiving expectations and deceptive promises.",
+            "poster_path": "/mdgfj0vRYr8ydGTgYGSl3HkGkUk.jpg",
+            "season_number": 1,
+            "vote_average": 9.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "The story of us who never learned how to lose.",
+    "type": "Scripted",
+    "vote_average": 8.712,
+    "vote_count": 130,
+    "youtube_theme_added": 1797030414,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030414,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=g_j7GNgH2Xk"
+}
