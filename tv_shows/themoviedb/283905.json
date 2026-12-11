@@ -1,0 +1,187 @@
+{
+    "adult": false,
+    "backdrop_path": "/krbKWrBEOjPdUmp1CGRgRVnLsrs.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2026-04-11",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://kamiina-botan.com",
+    "id": 283905,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-06-27",
+    "last_episode_to_air": {
+        "air_date": "2026-06-27",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7135895,
+        "name": "Episode 12",
+        "overview": "Kanade and Chin-Lan exchange Christmas gifts. Botan and Ibuki take a hot spring trip to Echigo-Yuzawa.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 283905,
+        "still_path": "/oJGa2XtCMBVnx8Nteffu54LXzz9.jpg",
+        "vote_average": 9.7,
+        "vote_count": 3
+    },
+    "name": "Botan Kamiina Fully Blossoms When Drunk",
+    "networks": [
+        {
+            "id": 343,
+            "logo_path": "/9rNqtDYAnD6yTOutvHI3synSEs2.png",
+            "name": "Gunma TV",
+            "origin_country": "JP"
+        },
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 715,
+            "logo_path": "/yhFNPfWqQTOj8olwR4Gk2H5397X.png",
+            "name": "Teletama",
+            "origin_country": "JP"
+        },
+        {
+            "id": 861,
+            "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+            "name": "BS11",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2478,
+            "logo_path": "/2v82HpzoKRveJEJcGHkeTcktMRM.png",
+            "name": "Tochigi TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u4e0a\u4f0a\u90a3\u307c\u305f\u3093\u3001\u9154\u3078\u308b\u59ff\u306f\u767e\u5408\u306e\u82b1",
+    "overview": "New university life, new dormmates\u2026and a whole new world of drinks! Botan Kamiina takes her first sip of alcohol after spotting the quiet dorm leader, Ibuki Tonami, enjoying a highball alone. From shochu to whisky, Botan shares the joy of drinking with friends, while Ibuki slowly learns that some pleasures are better when shared.",
+    "popularity": 8.4004,
+    "poster_path": "/bYwXdvv8o2csyVXDRmSgeWIij0f.jpg",
+    "production_companies": [
+        {
+            "id": 224212,
+            "logo_path": "/88W2hvQ8t88YaDEU0cSv9yctdHw.png",
+            "name": "Soigne",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2883,
+            "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+            "name": "Aniplex",
+            "origin_country": "JP"
+        },
+        {
+            "id": 157002,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "Tokyo MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 62866,
+            "logo_path": "/uYawQ0Lb8smRXNNCoq8gTHG92Pz.png",
+            "name": "Futabasha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 134892,
+            "logo_path": "/euHs3v7wg48dr580eeilS1gZStQ.png",
+            "name": "ABEMA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 43682,
+            "logo_path": "/3OTFn2ZFNtfPdPCamfmdyrUy1fI.png",
+            "name": "SANKYO",
+            "origin_country": "JP"
+        },
+        {
+            "id": 256882,
+            "logo_path": null,
+            "name": "SEIBU RAILWAY",
+            "origin_country": "JP"
+        },
+        {
+            "id": 118502,
+            "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+            "name": "BS11",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3466,
+            "logo_path": "/lmCg0zarmM52wrmsZRUY0QlPKLh.png",
+            "name": "movic",
+            "origin_country": "JP"
+        },
+        {
+            "id": 225584,
+            "logo_path": "/sl4baSg3dQLHgVN9F7OVr62Hvxe.png",
+            "name": "Yostar",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-04-11",
+            "episode_count": 12,
+            "id": 441827,
+            "name": "Season 1",
+            "overview": "Botan Kamiina is a 20-year-old freshman who has just moved into a rather unique all-female dormitory to start her college life. There, she encounters an eccentric group of roommates who share one passionate bond: an absolute love for drinking and gourmet bar snacks. Initially timid and reserved, Botan's ordinary campus life takes a vibrant turn when her seniors introduce her to the delightful world of alcohol. With every glass poured, the drinks act as a catalyst, allowing Botan's true, uninhibited personality to beautifully \"blossom.\" Thus begins a heartwarming and hilarious slice-of-life comedy about friendship, laughter, and unforgettable drunken nights among girls.",
+            "poster_path": "/bYwXdvv8o2csyVXDRmSgeWIij0f.jpg",
+            "season_number": 1,
+            "vote_average": 8.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.593,
+    "vote_count": 27,
+    "youtube_theme_added": 1797026446,
+    "youtube_theme_added_by": "181850865",
+    "youtube_theme_edited": 1797026446,
+    "youtube_theme_edited_by": "181850865",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UR9vPF-yIXk"
+}
