@@ -1,0 +1,131 @@
+{
+    "adult": false,
+    "backdrop_path": "/8zUCrXWKOe7h6xPKJnEFubZfjKe.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2022-04-05",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 93879,
+    "in_production": false,
+    "languages": [
+        "zh"
+    ],
+    "last_air_date": "2022-04-29",
+    "last_episode_to_air": {
+        "air_date": "2022-04-29",
+        "episode_number": 45,
+        "episode_type": "finale",
+        "id": 3651128,
+        "name": "Episode 45",
+        "overview": "",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 1,
+        "show_id": 93879,
+        "still_path": "/pclCxq6X69zg5qI7AqsQatJCYUl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Glory of the Special Forces",
+    "networks": [
+        {
+            "id": 1419,
+            "logo_path": "/w2TeR3fvPZ9a617tNIF1oOfyPtk.png",
+            "name": "Youku",
+            "origin_country": "CN"
+        },
+        {
+            "id": 989,
+            "logo_path": "/wjsSZVTf5oQDZEnW62rJ3OVCn1L.png",
+            "name": "Zhejiang Television",
+            "origin_country": "CN"
+        },
+        {
+            "id": 1056,
+            "logo_path": "/neufSFU0ZrXxA3c0JRNpuNXzLdx.png",
+            "name": "Dragon Television",
+            "origin_country": "CN"
+        },
+        {
+            "id": 1330,
+            "logo_path": "/fNxBFqWr7eWEgNeBDvvCxsSItXx.png",
+            "name": "iQiyi",
+            "origin_country": "CN"
+        },
+        {
+            "id": 2007,
+            "logo_path": "/6Lfll43wYG2eyereOBjpYFRSGs4.png",
+            "name": "Tencent Video",
+            "origin_country": "CN"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 45,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "\u7279\u6218\u8363\u8000",
+    "overview": "Yan Poyue, a high school student who comes from a family of soldiers. He forgoes the university entrance examinations and joins the armed police force in order to prove his worth to his father.",
+    "popularity": 10.1361,
+    "poster_path": "/hok7iwxSDXWgHnRGx5UAxpTXOkN.jpg",
+    "production_companies": [
+        {
+            "id": 198290,
+            "logo_path": null,
+            "name": "Yuekai Film & Television",
+            "origin_country": ""
+        },
+        {
+            "id": 118421,
+            "logo_path": "/wz8YaGvQNZh77tPUfGo6iRe4neW.png",
+            "name": "Youhug \u8000\u5ba2\u4f20\u5a92",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-04-05",
+            "episode_count": 45,
+            "id": 132797,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/kyMbc4w0U5vdEnataPCs4AVnKxP.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.444,
+    "vote_count": 9,
+    "youtube_theme_added": 1797030208,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030208,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MxqiS53W7Zo"
+}
