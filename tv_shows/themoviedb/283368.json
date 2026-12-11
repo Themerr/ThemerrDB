@@ -1,0 +1,120 @@
+{
+    "adult": false,
+    "backdrop_path": "/5t6D3ZSq0tARcJwYN5nFGLvllCi.jpg",
+    "created_by": [
+        {
+            "credit_id": "679ba74c4448da3d2abd958c",
+            "gender": 2,
+            "id": 80602,
+            "name": "Tyler Perry",
+            "original_name": "Tyler Perry",
+            "profile_path": "/8KU0OizemVLrERXt5HJIa0PAkIN.jpg"
+        },
+        {
+            "credit_id": "6808ee84b6c63d270faaec59",
+            "gender": 1,
+            "id": 5390892,
+            "name": "Niya Palmer",
+            "original_name": "Niya Palmer",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-05-22",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81784283",
+    "id": 283368,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-08-14",
+    "last_episode_to_air": {
+        "air_date": "2025-08-14",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 6166438,
+        "name": "State of Emergency",
+        "overview": "With the governorship on the line, Antoinette and her colleagues are called to testify in a chaotic State Senate hearing.",
+        "production_code": "",
+        "runtime": 34,
+        "season_number": 1,
+        "show_id": 283368,
+        "still_path": "/6iH48dskNHDel2rtwEhS04D5GAv.jpg",
+        "vote_average": 1.0,
+        "vote_count": 5
+    },
+    "name": "Miss Governor",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Miss Governor",
+    "overview": "As she tries to shine in politics, Mississippi's first Black lieutenant governor must manage her zany family and overcome a boss who's stuck in the past.",
+    "popularity": 7.6203,
+    "poster_path": "/xI5URJDLJMfTsdn5PHoJUjeeHOz.jpg",
+    "production_companies": [
+        {
+            "id": 3096,
+            "logo_path": "/fkZTZ4veYYr3lwr2riVrVAOfeqD.png",
+            "name": "Tyler Perry Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-05-22",
+            "episode_count": 16,
+            "id": 440433,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/nS87Oi1VqLrVgahMqCcvJZgTOba.jpg",
+            "season_number": 1,
+            "vote_average": 1.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "She's not one of them.",
+    "type": "Scripted",
+    "vote_average": 4.205,
+    "vote_count": 22,
+    "youtube_theme_added": 1797029132,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029132,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=DVDCNmdi7QI"
+}
