@@ -1,0 +1,142 @@
+{
+    "adult": false,
+    "backdrop_path": "/8l1BN0IIjHmRyW0oDfUfs3F6F4N.jpg",
+    "created_by": [
+        {
+            "credit_id": "6874cdbff86ecae728c5c0df",
+            "gender": 1,
+            "id": 2353093,
+            "name": "Sim Na-yeon",
+            "original_name": "\uc2ec\ub098\uc5f0",
+            "profile_path": "/tEUsE7BEo6rIbEpw6qGb64Yub9h.jpg"
+        },
+        {
+            "credit_id": "6874cde41e2d400fe0705a4d",
+            "gender": 0,
+            "id": 2326348,
+            "name": "Lee Dae-il",
+            "original_name": "\uc774\ub300\uc77c",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        69
+    ],
+    "first_air_date": "2025-05-31",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://tv.jtbc.co.kr/goodboy",
+    "id": 231280,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-07-20",
+    "last_episode_to_air": {
+        "air_date": "2025-07-20",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 5899870,
+        "name": "We Are the Champions",
+        "overview": "Amidst the chaos, Dong-joo and Team Inseong begin their decisive battle to determine the fate of the city. Carrying the weight of everyone's hopes and expectations on their backs, will they be able to achieve the ultimate victory and emerge as true heroes?",
+        "production_code": "",
+        "runtime": 71,
+        "season_number": 1,
+        "show_id": 231280,
+        "still_path": "/jeYHnY7xSIiDifEZ4Ap9pXDV9XC.jpg",
+        "vote_average": 9.0,
+        "vote_count": 3
+    },
+    "name": "Good Boy",
+    "networks": [
+        {
+            "id": 885,
+            "logo_path": "/44I4aVlasm8Blb8WPGXTkMYuZJF.png",
+            "name": "JTBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uad7f\ubcf4\uc774",
+    "overview": "Olympic medalists join the police force through a special recruitment program, trading medals for badges as they tackle violent crimes and injustices with their athletic skills.",
+    "popularity": 12.788,
+    "poster_path": "/59MAdHaHepsz3uDCU1LyoNQcLlT.jpg",
+    "production_companies": [
+        {
+            "id": 106996,
+            "logo_path": "/stmGVs6UmgfqE9BYNB5lXjy5gQm.png",
+            "name": "Studio & New",
+            "origin_country": "KR"
+        },
+        {
+            "id": 75153,
+            "logo_path": "/c1bxm2BUK7rJAVChNzJr8iyWarx.png",
+            "name": "Drama House",
+            "origin_country": "KR"
+        },
+        {
+            "id": 164046,
+            "logo_path": "/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png",
+            "name": "SLL",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-05-31",
+            "episode_count": 16,
+            "id": 350002,
+            "name": "Season 1",
+            "overview": "After 11 years, the police revive their special recruitment for former national athletes. Once hailed as heroes, these world-class medalists now face harsh realities. Despite financial struggles, unexpected tragedies, and discrimination within the force, the athletes, each with their own story, reunite as a special task force to take on major crimes with the grit and skills they honed as athletes.",
+            "poster_path": "/8FNRww84pPWCWByAzsUJjtm60HB.jpg",
+            "season_number": 1,
+            "vote_average": 9.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "A different purpose with the same heart of gold.",
+    "type": "Scripted",
+    "vote_average": 8.642,
+    "vote_count": 204,
+    "youtube_theme_added": 1797030251,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030251,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_3ywc_dj_Vk"
+}
