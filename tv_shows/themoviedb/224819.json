@@ -1,0 +1,132 @@
+{
+    "adult": false,
+    "backdrop_path": "/mrofWp3zypeH2Et5YuvwfMFe0ZK.jpg",
+    "created_by": [
+        {
+            "credit_id": "69403ce2fb8c65393feec9c4",
+            "gender": 2,
+            "id": 1587503,
+            "name": "Kim Hong-sun",
+            "original_name": "\uae40\ud64d\uc120",
+            "profile_path": "/kjehP5zlFejz4ApseX4NM4JLtx5.jpg"
+        },
+        {
+            "credit_id": "69403d4b8acd844ec904870e",
+            "gender": 1,
+            "id": 2491550,
+            "name": "Kim Jin-a",
+            "original_name": "\uae40\uc9c4\uc544",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-05-16",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81708925",
+    "id": 224819,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-05-16",
+    "last_episode_to_air": {
+        "air_date": "2025-05-16",
+        "episode_number": 11,
+        "episode_type": "finale",
+        "id": 6139491,
+        "name": "Forever and After",
+        "overview": "The truth about Hongrang is revealed, but enemies remain. In the end, will he be able to save Jae-yi and free himself from the shackles of his past?",
+        "production_code": "",
+        "runtime": 62,
+        "season_number": 1,
+        "show_id": 224819,
+        "still_path": "/dXOhusS4AYmiDdP7jcTicJcbz4s.jpg",
+        "vote_average": 8.0,
+        "vote_count": 2
+    },
+    "name": "Dear Hongrang",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 11,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ud0c4\uae08",
+    "overview": "When a long-missing heir returns with lost memories, love and suspicion entwine. Is he truly Hongrang, or a stranger disturbing hearts and family ties?",
+    "popularity": 6.4884,
+    "poster_path": "/mWGil4jL1jaCoZkZuaNThh0aoVC.jpg",
+    "production_companies": [
+        {
+            "id": 113584,
+            "logo_path": "/8BSD4OLpa5DnXdXYX4jwf5cyb6D.png",
+            "name": "Acemaker Movieworks",
+            "origin_country": "KR"
+        },
+        {
+            "id": 126207,
+            "logo_path": null,
+            "name": "H house",
+            "origin_country": "KR"
+        },
+        {
+            "id": 86418,
+            "logo_path": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+            "name": "Studio Dragon",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-05-16",
+            "episode_count": 11,
+            "id": 337639,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/hvCLH6nrM6b62oV8f4m7AKaBUWK.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.445,
+    "vote_count": 64,
+    "youtube_theme_added": 1797030724,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797030724,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dQAuza7q1Wo"
+}
