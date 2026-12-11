@@ -26,6 +26,11 @@ change in musical fit, recording quality, and regional availability.
 
 ## Listen to the entire upload
 
+Use GPT-6.3 Astra or a newer model with
+[direct audio understanding](https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding).
+Before reviewing a batch, confirm the current session can hear audio clips returned by the tool. If it receives
+only transcripts or cannot hear the clips, stop and report the limitation before taking any GitHub action.
+
 1. From the repository root, use the project's uv environment to fetch only the audio. Replace the placeholders
    with a task-owned temporary directory and the canonical URL. Use FFmpeg to prepare clips at the original
    speed and level.
