@@ -1,0 +1,110 @@
+{
+    "adult": false,
+    "backdrop_path": "/wDjoR40ues797wYVeJYB1Vx5pUC.jpg",
+    "created_by": [
+        {
+            "credit_id": "64057e31383df200d906dc77",
+            "gender": 0,
+            "id": 3770441,
+            "name": "Lee Seon-Hye",
+            "original_name": "Lee Seon-Hye",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        70
+    ],
+    "first_air_date": "2022-10-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://program.imbc.com/MayIhelpyou",
+    "id": 209275,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2022-12-22",
+    "last_episode_to_air": {
+        "air_date": "2022-12-22",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 3970434,
+        "name": "Episode 16",
+        "overview": "",
+        "production_code": "",
+        "runtime": 67,
+        "season_number": 1,
+        "show_id": 209275,
+        "still_path": "/rQuoKB2oZ1WVJ93R2BjJZuZLSkd.jpg",
+        "vote_average": 7.5,
+        "vote_count": 2
+    },
+    "name": "May I Help You?",
+    "networks": [
+        {
+            "id": 97,
+            "logo_path": "/pOSCKaZhndUFYtxHXjQOV6xJi1s.png",
+            "name": "MBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc77c\ub2f9\ubc31\uc9d1\uc0ac",
+    "overview": "Baek Dong Joo, a newly hired funeral director, has the uncanny gift, or curse, to momentarily resurrect and talk to the recently deceased. She has to grant their last wishes or have her days be filled with a series of bad luck and accidents. And helping the little boy that first terrified her when he came to life will lead her down a path she never could have expected.\n\nKim Tae Hee works as a man for hire. Employed by his uncle Vincent running the newly opened errand service company \u201cA Dime A Job\u201d he can be hired for any odd (but legal) task.  One day, Kim Tae Hee encounters Baek Dong Joo, when he is hired by her boyfriend to break up with her in his stead. After that, their paths continue to cross, and by the virtue of their jobs, their fates get intertwined deeper and deeper in a series of life and death situations, surrounding the wishes of the people who had died, and the painful past it is going to unravel for both of them.",
+    "popularity": 10.4956,
+    "poster_path": "/5raBam3P9PypmcNsK7RDgyC5wAm.jpg",
+    "production_companies": [
+        {
+            "id": 83678,
+            "logo_path": "/hoDNSx2wCIrzS4GnzRdieqKCb7F.png",
+            "name": "iWill Media",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-10-19",
+            "episode_count": 16,
+            "id": 306824,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/5raBam3P9PypmcNsK7RDgyC5wAm.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.9,
+    "vote_count": 58,
+    "youtube_theme_added": 1797029012,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029012,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=23MmPMN_s34"
+}
