@@ -1,0 +1,120 @@
+{
+    "adult": false,
+    "backdrop_path": "/mp2AFsWsuyxCzenJh3DTKw7z4jG.jpg",
+    "created_by": [
+        {
+            "credit_id": "698ece417d9107d4655914ce",
+            "gender": 2,
+            "id": 4168795,
+            "name": "Kim Jang-han",
+            "original_name": "\uae40\uc7a5\ud55c",
+            "profile_path": "/sLVob9m050AwLidZF0e1EjJZtFB.jpg"
+        },
+        {
+            "credit_id": "698ece463b01c38686b68a9d",
+            "gender": 1,
+            "id": 3214314,
+            "name": "Mo Ji-hye",
+            "original_name": "\ubaa8\uc9c0\ud61c",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-08-07",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/82048302",
+    "id": 291496,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-08-07",
+    "last_episode_to_air": {
+        "air_date": "2026-08-07",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7023170,
+        "name": "Episode 12",
+        "overview": "Tae-ha confronts Sang-gil to save his grandmother. Despite Sang-gil's constant threats, will Tae-ha and Eun-sae stay happily stuck together forever?",
+        "production_code": "",
+        "runtime": 52,
+        "season_number": 1,
+        "show_id": 291496,
+        "still_path": "/myEJ9DicIez9ZlpdsU8twnJ4b7C.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Our Sticky Love",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc774\ub7f0 \uc5ff\uac19\uc740 \uc0ac\ub791",
+    "overview": "An ambitious prosecutor loses her memory and moves in with a boxing coach who claims to be her boyfriend. Can this sticky situation turn into real love?",
+    "popularity": 15.2049,
+    "poster_path": "/tSZ4aFpTGc8Oj52SuzPUUZ7WKL0.jpg",
+    "production_companies": [
+        {
+            "id": 83914,
+            "logo_path": "/nFcR2kd7vl5O3TITQs6x39BNo6Y.png",
+            "name": "Studio S",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-08-07",
+            "episode_count": 12,
+            "id": 456445,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/3jX4SBvZOckYEejx01LPbvGnS33.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "No past. No proof. He's my only clue!",
+    "type": "Miniseries",
+    "vote_average": 8.7,
+    "vote_count": 146,
+    "youtube_theme_added": 1797029409,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029409,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ojVz8oAq-nQ"
+}
