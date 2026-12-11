@@ -1,0 +1,104 @@
+{
+    "adult": false,
+    "backdrop_path": "/vx5Mla7OfNzibnVat2HQuqGrUkc.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 1075,
+    "imdb_id": "tt0118843",
+    "origin_country": [
+        "FR",
+        "DE",
+        "YU"
+    ],
+    "original_language": "sr",
+    "original_title": "Crna ma\u010dka, beli ma\u010dor",
+    "overview": "A small-time hustler makes a deal with a notorious gangster to whom he owes money: marry his teenage son to the latter's daughter. However, the young lovers are not as agreeable.",
+    "popularity": 4.1512,
+    "poster_path": "/xxQ9jgYf3xhbUTW98VtCjA1wMLv.jpg",
+    "production_companies": [
+        {
+            "id": 105,
+            "logo_path": "/pyiNvPJYGz4W2SImgULoG2sn4y4.png",
+            "name": "CiBy 2000",
+            "origin_country": "FR"
+        },
+        {
+            "id": 140,
+            "logo_path": "/ooz5b0ov3PLfBoOJyMmdoffVuHs.png",
+            "name": "Pandora Film",
+            "origin_country": "DE"
+        },
+        {
+            "id": 653,
+            "logo_path": null,
+            "name": "Komuna",
+            "origin_country": "CS"
+        },
+        {
+            "id": 83,
+            "logo_path": "/9OQ0rm55xtlgX7KcAKMUePJSrQc.png",
+            "name": "France 2 Cin\u00e9ma",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "YU",
+            "name": "Yugoslavia"
+        },
+        {
+            "iso_3166_1": "CS",
+            "name": "Serbia and Montenegro"
+        }
+    ],
+    "release_date": "1998-06-01",
+    "revenue": 353734,
+    "runtime": 127,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Bulgarian",
+            "iso_639_1": "bg",
+            "name": "\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438"
+        },
+        {
+            "english_name": "Serbian",
+            "iso_639_1": "sr",
+            "name": "\u0441\u0440\u043f\u0441\u043a\u0438"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Black Cat, White Cat",
+    "video": false,
+    "vote_average": 7.637,
+    "vote_count": 871,
+    "youtube_theme_added": 1797033145,
+    "youtube_theme_added_by": "47943558",
+    "youtube_theme_edited": 1797033145,
+    "youtube_theme_edited_by": "47943558",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=s05ziGI_Yqc"
+}
