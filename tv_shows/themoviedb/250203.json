@@ -62,7 +62,7 @@
         "season_number": 1,
         "show_id": 250203,
         "still_path": "/stIpsoQiCZLA2ChFWmo7aHWyxAO.jpg",
-        "vote_average": 8.0,
+        "vote_average": 4.833,
         "vote_count": 3
     },
     "name": "Brothers",
@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Brothers",
     "overview": "Hollywood actors Matthew McConaughey and Woody Harrelson have been best friends for years, but a shocking family secret suggests their connection might be closer.",
-    "popularity": 17.9836,
+    "popularity": 13.2308,
     "poster_path": "/jD7ZQpDEZzAVReJzkOtmuFoIl2m.jpg",
     "production_companies": [
         {
@@ -126,7 +126,7 @@
             "overview": "Best friends Matthew McConaughey and Woody Harrelson uncover a shocking family secret.",
             "poster_path": "/vpr2tUmIpYdVm0EAySs8lwPs0mQ.jpg",
             "season_number": 1,
-            "vote_average": 7.3
+            "vote_average": 6.5
         }
     ],
     "softcore": false,

@@ -24,19 +24,19 @@
     ],
     "last_air_date": "2026-11-18",
     "last_episode_to_air": {
-        "air_date": "2026-12-02",
-        "episode_number": 48,
+        "air_date": "2026-12-09",
+        "episode_number": 49,
         "episode_type": "standard",
-        "id": 7833087,
-        "name": "December 2, 2026",
-        "overview": "AEW World Champion Will Ospreay returns to respond to MJF. The Young Bucks and Motor City Machine Guns join forces against FTR and The Kasper Brothers. Marina Shafir challenges AEW Women's World Champion Mercedes Mon\u00e9 in a No Holds Barred match. TBS Champion Queen Aminata defends her title against Billie Starkz.",
+        "id": 7833090,
+        "name": "December 9, 2026: Winter Is Coming 2026",
+        "overview": "AEW Dynamite: Winter Is Coming. Featured attraction: a Mixed Mayhem in Mexico match pitting the Death Riders (Jon Moxley, Marina Shafir, Gabe Kidd, Claudio Castagnoli & Wheeler Yuta) against The Cut (Mercedes Mon\u00e9, Austin Gunn, Colten Gunn, David Finlay & Clark Connors). Also on the card: Continental Classic action with Orange Cassidy vs. Kevin Knight in the Gold League, Jay White vs. Konosuke Takeshita and Brody King vs. Bandido in the Blue League, while MJF and Kyle Fletcher speak ahead of their AEW World Championship Ladder Match at Worlds End.",
         "production_code": null,
-        "runtime": 133,
+        "runtime": null,
         "season_number": 8,
         "show_id": 91555,
-        "still_path": "/67YQzg2tk7cuMjzipnqw9PyIvmG.jpg",
-        "vote_average": 8.0,
-        "vote_count": 2
+        "still_path": "/kjIPF45ko0obmNG8lcX5IBzJ5Os.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "All Elite Wrestling: Dynamite",
     "networks": [
@@ -54,17 +54,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-09",
-        "episode_number": 49,
+        "air_date": "2026-12-16",
+        "episode_number": 50,
         "episode_type": "standard",
-        "id": 7833090,
-        "name": "December 9, 2026: Winter Is Coming 2026",
-        "overview": "AEW Dynamite: Winter Is Coming. Featured attraction: a Mixed Mayhem in Mexico match pitting the Death Riders (Jon Moxley, Marina Shafir, Gabe Kidd, Claudio Castagnoli & Wheeler Yuta) against The Cut (Mercedes Mon\u00e9, Austin Gunn, Colten Gunn, David Finlay & Clark Connors). Also on the card: Continental Classic action with Orange Cassidy vs. Kevin Knight in the Gold League, Jay White vs. Konosuke Takeshita and Brody King vs. Bandido in the Blue League, while MJF and Kyle Fletcher speak ahead of their AEW World Championship Ladder Match at Worlds End.",
-        "production_code": null,
+        "id": 7833092,
+        "name": "December 16, 2026",
+        "overview": "",
+        "production_code": "",
         "runtime": null,
         "season_number": 8,
         "show_id": 91555,
-        "still_path": "/kjIPF45ko0obmNG8lcX5IBzJ5Os.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 179.604,
+    "popularity": 147.7818,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {

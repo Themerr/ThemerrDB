@@ -56,16 +56,30 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-06",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8238733,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 3,
+        "show_id": 279603,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 14,
-    "number_of_seasons": 2,
+    "number_of_seasons": 3,
     "origin_country": [
         "GB"
     ],
     "original_language": "en",
     "original_name": "Patience",
     "overview": "Patience Evans works in the Criminal Records Office in the city of York. She views the world in a unique way because she has a special gift \u2013 she is autistic. Patience has a special interest in solving puzzles and a secret fascination and talent for criminology\u2014her unique perspective allows her to connect the dots through clues in a way others simply cannot.\n\nDetective Inspector Bea Metcalf recognizes her talents and takes her under her wing. Patience helps the police tackle a series of challenging cases by bringing her unique insight to crimefighting.",
-    "popularity": 12.0735,
+    "popularity": 12.4365,
     "poster_path": "/kJAKX5QVCbQYxrdlq0jFUA45zuj.jpg",
     "production_companies": [
         {
@@ -111,6 +125,16 @@
             "poster_path": "/wAi1iY2p0ihpQGvBszWxjStElG6.jpg",
             "season_number": 2,
             "vote_average": 8.4
+        },
+        {
+            "air_date": "2027-01-06",
+            "episode_count": 8,
+            "id": 563655,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 3,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,

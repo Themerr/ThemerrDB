@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "American Pie",
             "video": false,
-            "vote_average": 6.7,
-            "vote_count": 8934
+            "vote_average": 6.693,
+            "vote_count": 8937
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "American Pie 2",
             "video": false,
             "vote_average": 6.39,
-            "vote_count": 5773
+            "vote_count": 5775
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "American Wedding",
             "video": false,
-            "vote_average": 6.227,
-            "vote_count": 4599
+            "vote_average": 6.228,
+            "vote_count": 4601
         },
         {
             "adult": false,
@@ -87,7 +87,7 @@
             "title": "American Reunion",
             "video": false,
             "vote_average": 6.418,
-            "vote_count": 5093
+            "vote_count": 5094
         }
     ],
     "poster_path": "/twY1eM88fu8CCGVtem5ItlrgeDA.jpg",

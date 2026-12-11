@@ -37,7 +37,7 @@
         "id": 6754980,
         "name": "Lock and Load",
         "overview": "Margo has her day in court.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 41,
         "season_number": 1,
         "show_id": 245318,
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Margo's Got Money Troubles",
     "overview": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward.",
-    "popularity": 22.4244,
+    "popularity": 18.6418,
     "poster_path": "/fRR0Ho2c1nFJQiXWg4LNIgRPbg0.jpg",
     "production_companies": [
         {
@@ -120,8 +120,8 @@
     "status": "Returning Series",
     "tagline": "Everyone's got a side hustle.",
     "type": "Scripted",
-    "vote_average": 7.826,
-    "vote_count": 215,
+    "vote_average": 7.8,
+    "vote_count": 216,
     "youtube_theme_added": 1790716075,
     "youtube_theme_added_by": "93882479",
     "youtube_theme_edited": 1790716075,

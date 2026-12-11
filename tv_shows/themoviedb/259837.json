@@ -25,6 +25,14 @@
             "name": "Huh Dah-joong",
             "original_name": "\ud5c8\ub2e4\uc911",
             "profile_path": null
+        },
+        {
+            "credit_id": "6b1a7ce3e69f9cc20b0fcd43",
+            "gender": 0,
+            "id": 6730579,
+            "name": "Nayi Manzil",
+            "original_name": "Nayi Manzil",
+            "profile_path": null
         }
     ],
     "episode_run_time": [
@@ -109,12 +117,34 @@
             "logo_path": null,
             "name": "Nangman Crew",
             "origin_country": "KR"
+        },
+        {
+            "id": 323022,
+            "logo_path": null,
+            "name": "Nayi Manzil",
+            "origin_country": ""
+        },
+        {
+            "id": 294105,
+            "logo_path": null,
+            "name": "AA Group of Production",
+            "origin_country": ""
+        },
+        {
+            "id": 317135,
+            "logo_path": null,
+            "name": "HairCog Media",
+            "origin_country": ""
         }
     ],
     "production_countries": [
         {
             "iso_3166_1": "KR",
             "name": "South Korea"
+        },
+        {
+            "iso_3166_1": "PK",
+            "name": "Pakistan"
         }
     ],
     "seasons": [
@@ -140,7 +170,7 @@
     "status": "Ended",
     "tagline": "Zero skills. Maximum chaos.",
     "type": "Miniseries",
-    "vote_average": 8.709,
+    "vote_average": 8.7,
     "vote_count": 304,
     "youtube_theme_added": 1795495113,
     "youtube_theme_added_by": "220218854",

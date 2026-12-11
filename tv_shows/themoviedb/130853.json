@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+    "backdrop_path": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
     "created_by": [
         {
             "credit_id": "630f11f612425c0085394cec",
@@ -43,7 +43,7 @@
         "show_id": 130853,
         "still_path": "/thuXq1G1HjV9WFg09xuBVdXGmgn.jpg",
         "vote_average": 8.8,
-        "vote_count": 2
+        "vote_count": 5
     },
     "name": "Bad Monkey",
     "networks": [
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Bad Monkey",
     "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "popularity": 87.1409,
+    "popularity": 91.061,
     "poster_path": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
     "production_companies": [
         {
@@ -118,7 +118,7 @@
             "overview": "After Andrew Yancy witnesses the murder of Florida's finest fixer, an ambitious state attorney pairs him up with a strait-laced forensic accountant to solve the crime. Eager to regain his detective's badge, Yancy finds himself embroiled in a turf war between rival criminal organizations as he navigates a variety of Florida oddballs, including an erudite mob boss, his unhinged son and a hard-edged young woman who needs Yancy's protection. Meanwhile, Yancy contends with his aging father; unresolved romantic tension with Dr. Rosa Campensino, who launches her own investigation into a mysterious rash; and a bombastic animal relocation specialist whose business threatens the local environment.",
             "poster_path": "/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
             "season_number": 2,
-            "vote_average": 8.6
+            "vote_average": 8.7
         }
     ],
     "softcore": false,

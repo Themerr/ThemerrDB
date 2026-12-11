@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-12-02",
     "last_episode_to_air": {
-        "air_date": "2026-12-02",
-        "episode_number": 11,
+        "air_date": "2026-12-09",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 8088074,
-        "name": "My Fangs Feel a Little Sharp Today",
-        "overview": "As the final seven castaways vie for position, a boat arrives with an invitation for one person to embark on a mysterious journey. Then, secret advantages shake up tribal council.",
+        "id": 8088075,
+        "name": "My Time Is Up",
+        "overview": "A strong alliance fractures when one member feels betrayed and vows revenge. Then, another castaway tries to mend fences after making a potentially fatal misstep in their game. The long-awaited family visit brings tears and renewed resolve in the penultimate episode of the season.",
         "production_code": null,
-        "runtime": 65,
+        "runtime": 64,
         "season_number": 51,
         "show_id": 14658,
-        "still_path": "/bI91xPLWFrQTwU9HdcLhoqBTTUM.jpg",
-        "vote_average": 4.75,
-        "vote_count": 4
+        "still_path": "/pa1JF9RmdIbCuANNcxBgMZ1JHWj.jpg",
+        "vote_average": 1.0,
+        "vote_count": 1
     },
     "name": "Survivor",
     "networks": [
@@ -59,17 +59,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-09",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 8088075,
-        "name": "My Time Is Up",
-        "overview": "A strong alliance fractures when one member feels betrayed and vows revenge. Then, another castaway tries to mend fences after making a potentially fatal misstep in their game. The long-awaited family visit brings tears and renewed resolve in the penultimate episode of the season.",
+        "air_date": "2026-12-16",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 8093187,
+        "name": "Heavy is the Head That Wears the Crown",
+        "overview": "One castaway will be crowned Sole Survivor and awarded the $1 million prize, on the season 51 finale, followed by the After Show hosted by Jeff Probst.",
         "production_code": null,
         "runtime": null,
         "season_number": 51,
         "show_id": 14658,
-        "still_path": null,
+        "still_path": "/3DEDryraGq39W5b38WahlcDbhjj.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Survivor",
     "overview": "A reality show contest where sixteen or more castaways split between two or more \u201cTribes\u201d are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for \u201cImmunity\u201d, forcing the other tribe to attend \u201cTribal Council\u201d, where they must vote off one of their players.",
-    "popularity": 163.8582,
+    "popularity": 145.7201,
     "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
     "production_companies": [
         {
@@ -662,7 +662,7 @@
             "overview": "21 new Castaways are set to embark on the adventure of a lifetime. Stranded on the beaches of Fiji they\u2019re tasked with forming a new society, adapting to their surroundings, and navigating an unpredictable social game to ensure their torch stays lit. The Open Era will test their endurance, strategy, and willpower in pursuit of the title of Sole Survivor and the $1 million grand prize.",
             "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
             "season_number": 51,
-            "vote_average": 3.3
+            "vote_average": 3.1
         }
     ],
     "softcore": false,

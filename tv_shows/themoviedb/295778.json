@@ -26,21 +26,21 @@
         "en",
         "es"
     ],
-    "last_air_date": "2026-12-02",
+    "last_air_date": "2026-12-09",
     "last_episode_to_air": {
-        "air_date": "2026-12-02",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 7900816,
-        "name": "My Worthless Peon",
-        "overview": "J.D. welcomes a familiar face back to the hospital, while Elliot tries to manage her stress. Meanwhile, Turk hits the basketball court with Blake, only to find his age is catching up with him.",
-        "production_code": "2AUP09",
+        "air_date": "2026-12-09",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 7900817,
+        "name": "My Wonderful Life",
+        "overview": "Over Christmas, J.D. and Dr. Cox work together on a tricky case. Meanwhile, Elliot manages an ER overflowing with patients and a surprising amount of holiday cheer.",
+        "production_code": "2AUP10",
         "runtime": 22,
         "season_number": 2,
         "show_id": 295778,
-        "still_path": "/8VwcOy8HZK8cNA6fvCAhrE3HY8c.jpg",
-        "vote_average": 8.6,
-        "vote_count": 7
+        "still_path": "/pMHAOxljL7Lql1UhNwr6qPkdiZW.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "name": "Scrubs",
     "networks": [
@@ -51,21 +51,7 @@
             "origin_country": "US"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-09",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "id": 7900817,
-        "name": "My Wonderful Life",
-        "overview": "Over Christmas, J.D. and Dr. Cox work together on a tricky case. Meanwhile, Elliot manages an ER overflowing with patients and a surprising amount of holiday cheer.",
-        "production_code": "2AUP10",
-        "runtime": null,
-        "season_number": 2,
-        "show_id": 295778,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 19,
     "number_of_seasons": 2,
     "origin_country": [
@@ -74,7 +60,7 @@
     "original_language": "en",
     "original_name": "Scrubs",
     "overview": "J.D. & Turk scrub in together for the first time in a long time\u2013medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
-    "popularity": 36.1864,
+    "popularity": 36.2033,
     "poster_path": "/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
     "production_companies": [
         {
@@ -121,7 +107,7 @@
             "overview": "",
             "poster_path": "/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
             "season_number": 2,
-            "vote_average": 7.9
+            "vote_average": 8.1
         }
     ],
     "softcore": false,
@@ -141,7 +127,7 @@
     "tagline": "Co-operation.",
     "type": "Scripted",
     "vote_average": 7.7,
-    "vote_count": 142,
+    "vote_count": 143,
     "youtube_theme_added": 1795461211,
     "youtube_theme_added_by": "241897264",
     "youtube_theme_edited": 1795461211,

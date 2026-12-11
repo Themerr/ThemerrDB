@@ -11,9 +11,7 @@
             "profile_path": "/odtGjmUkKzISuNe8tXDra7orzkl.jpg"
         }
     ],
-    "episode_run_time": [
-        30
-    ],
+    "episode_run_time": [],
     "first_air_date": "2003-10-23",
     "genres": [
         {
@@ -58,12 +56,6 @@
     "name": "Martin Mystery",
     "networks": [
         {
-            "id": 46,
-            "logo_path": "/nXrfHqHOtLcrSKPz2do1duM3cwT.png",
-            "name": "YTV",
-            "origin_country": "CA"
-        },
-        {
             "id": 682,
             "logo_path": "/uMMKGhrUmfXtE5SXLCyNtH6gJsV.png",
             "name": "Canal J",
@@ -79,7 +71,7 @@
     "original_language": "fr",
     "original_name": "Martin Myst\u00e8re",
     "overview": "Martin Mystery has a passion for all things paranormal. When he's not at school, this teenage lover of supernatural ooze works undercover for a secret bureau specialising in mysterious phenomena. Together with his older stepsister Diana, Java (a massive caveman lost in time) and Billy (a small green hovering creature), he checks out weird wonders. Martin is always bursting with energy and seldom thinks before he leaps. Diana is his guardian angel \u2013 a straight-A student, she brings the brains to their missions. Seen a zombie, alien or ghost? Call Martin Mystery.",
-    "popularity": 7.4627,
+    "popularity": 7.5451,
     "poster_path": "/eZksOXfkkToLJutZ8NaMVRFGrCA.jpg",
     "production_companies": [
         {
@@ -158,7 +150,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.776,
+    "vote_average": 6.8,
     "vote_count": 76,
     "youtube_theme_added": 1780953327,
     "youtube_theme_added_by": "265349956",

@@ -50,8 +50,8 @@
         "season_number": 1,
         "show_id": 215522,
         "still_path": "/5gehmKACoKd7RXi2sWxvteyZJsc.jpg",
-        "vote_average": 5.9,
-        "vote_count": 15
+        "vote_average": 5.875,
+        "vote_count": 16
     },
     "name": "We Were Liars",
     "networks": [
@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "We Were Liars",
     "overview": "One year after a mysterious accident left her with amnesia, 17-year-old Cadence returns to Beechwood, an island off Martha's Vineyard, seeking answers. As three generations of the distinguished Sinclair family gather at their private summer utopia, no one will talk about the accident \u2013 neither her childhood friends \"The Liars\" nor her first love Gat, forcing her to uncover the truth herself.",
-    "popularity": 17.5309,
+    "popularity": 16.3647,
     "poster_path": "/3RQoNwSkJkh92KL2TwpMlHP5FkT.jpg",
     "production_companies": [
         {
@@ -108,7 +108,7 @@
             "overview": "",
             "poster_path": "/3RQoNwSkJkh92KL2TwpMlHP5FkT.jpg",
             "season_number": 1,
-            "vote_average": 5.8
+            "vote_average": 6.0
         }
     ],
     "softcore": false,
@@ -119,11 +119,11 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "In Production",
     "tagline": "The truth will pull you under.",
     "type": "Scripted",
-    "vote_average": 7.2,
-    "vote_count": 198,
+    "vote_average": 0.0,
+    "vote_count": 0,
     "youtube_theme_added": 1790703905,
     "youtube_theme_added_by": "93882479",
     "youtube_theme_edited": 1790703905,

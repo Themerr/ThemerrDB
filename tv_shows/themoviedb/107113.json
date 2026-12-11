@@ -54,8 +54,8 @@
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/b9pw99Cr6dTBxz8dFFS07XcXEuI.jpg",
-        "vote_average": 9.1,
-        "vote_count": 8
+        "vote_average": 8.909,
+        "vote_count": 11
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -79,7 +79,7 @@
         "show_id": 107113,
         "still_path": null,
         "vote_average": 10.0,
-        "vote_count": 6
+        "vote_count": 8
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 129.7681,
+    "popularity": 132.0627,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -162,7 +162,7 @@
             "overview": "The trio investigates the mysterious murder of Sazz Pataki, Charles' stunt double, whose death raises questions about whether Sazz or Charles was the intended victim. The Arconia residents find themselves entangled in Hollywood drama as a studio adapts their podcast into a movie, leading to new faces and on-set chaos. As the action ramps up, the amateur sleuths return to New York, diving into the twisted lives of the Arconia's West Tower residents.",
             "poster_path": "/ckPkFmS5dtnBWJdhd1vqvprBKIp.jpg",
             "season_number": 4,
-            "vote_average": 9.3
+            "vote_average": 9.4
         },
         {
             "air_date": "2025-09-09",
@@ -172,7 +172,7 @@
             "overview": "After their beloved doorman, Lester, dies under suspicious circumstances, Charles, Oliver, and Mabel refuse to believe it was an accident. Their investigation plunges them into the shadowy corners of New York and beyond - where the trio uncovers a dangerous web of secrets connecting powerful billionaires, old-school mobsters, and the mysterious residents of the Arconia. The trio discovers a deeper divide between their storied city they thought they knew and the new New York evolving around them - one where the old mob fights to hold on as newer, even more dangerous players emerge.",
             "poster_path": "/1yjFVQZuW8aofZ5Cgol8iImsVFp.jpg",
             "season_number": 5,
-            "vote_average": 9.5
+            "vote_average": 9.6
         },
         {
             "air_date": "2026-12-08",
@@ -182,7 +182,7 @@
             "overview": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
             "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
             "season_number": 6,
-            "vote_average": 9.6
+            "vote_average": 9.4
         }
     ],
     "softcore": false,
@@ -197,7 +197,7 @@
     "tagline": "The building always wins.",
     "type": "Scripted",
     "vote_average": 8.4,
-    "vote_count": 2369,
+    "vote_count": 2370,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1719501899,

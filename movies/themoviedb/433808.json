@@ -56,10 +56,6 @@
         {
             "iso_3166_1": "US",
             "name": "United States"
-        },
-        {
-            "iso_3166_1": "RO",
-            "name": "Romania"
         }
     ],
     "release_date": "2017-10-11",
@@ -82,8 +78,8 @@
     "tagline": "Your darkest dream awaits you.",
     "title": "The Ritual",
     "video": false,
-    "vote_average": 6.312,
-    "vote_count": 3689,
+    "vote_average": 6.313,
+    "vote_count": 3692,
     "youtube_theme_added": 1675710814,
     "youtube_theme_added_by": "15357950",
     "youtube_theme_edited": 1675710814,

@@ -7,6 +7,10 @@
         {
             "id": 99,
             "name": "Documentary"
+        },
+        {
+            "id": 36,
+            "name": "History"
         }
     ],
     "homepage": "https://www.jodorowskysdune.com",
@@ -17,9 +21,9 @@
         "US"
     ],
     "original_language": "en",
-    "original_title": "Jodorowsky's Dune",
+    "original_title": "Jodorowsky\u2019s Dune",
     "overview": "In 1974, Chilean-French director Alejandro Jodorowsky embarked on the quixotic project of adapting Frank Herbert's influential novel Dune (1969) for the big screen. After investing two years, and millions of dollars, the gigantic project ended in failure; but the artists Jodorowsky brought together to carry it out continued to work together, and ended up laying the foundations for modern science fiction cinema.",
-    "popularity": 2.4693,
+    "popularity": 3.0353,
     "poster_path": "/maxjevZcGbfrp55XRk4gcZGeJVd.jpg",
     "production_companies": [
         {
@@ -85,10 +89,10 @@
     ],
     "status": "Released",
     "tagline": "What is to give light must endure burning",
-    "title": "Jodorowsky's Dune",
+    "title": "Jodorowsky\u2019s Dune",
     "video": false,
-    "vote_average": 7.821,
-    "vote_count": 794,
+    "vote_average": 7.8,
+    "vote_count": 795,
     "youtube_theme_added": 1694969434,
     "youtube_theme_added_by": "5408803",
     "youtube_theme_edited": 1694969434,

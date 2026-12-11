@@ -27,30 +27,6 @@
     ],
     "last_air_date": "2026-12-03",
     "last_episode_to_air": {
-        "air_date": "2026-12-03",
-        "episode_number": 6,
-        "episode_type": "standard",
-        "id": 8047860,
-        "name": "Ashes to Ashes",
-        "overview": "A cricket match turns deadly when Harry dies after being struck by Jeremy's delivery. Jean suspects foul play and questions everyone at the club, where players and spectators have alibis. Meanwhile, Lou fears Trevor's girlfriend Glenda is connected to his family's past, while his bond with Gloria continues to deepen.",
-        "production_code": null,
-        "runtime": 45,
-        "season_number": 5,
-        "show_id": 136275,
-        "still_path": "/jMBHOpY0vddNBwTONK1IfsreTEg.jpg",
-        "vote_average": 7.0,
-        "vote_count": 1
-    },
-    "name": "The Madame Blanc Mysteries",
-    "networks": [
-        {
-            "id": 99,
-            "logo_path": "/tAOMutfVve2or2LTYQfIa42sc33.png",
-            "name": "5",
-            "origin_country": "GB"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-10",
         "episode_number": 7,
         "episode_type": "standard",
@@ -65,6 +41,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Madame Blanc Mysteries",
+    "networks": [
+        {
+            "id": 99,
+            "logo_path": "/tAOMutfVve2or2LTYQfIa42sc33.png",
+            "name": "5",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 35,
     "number_of_seasons": 5,
     "origin_country": [
@@ -73,7 +59,7 @@
     "original_language": "en",
     "original_name": "The Madame Blanc Mysteries",
     "overview": "Antiques dealer Jean White runs a successful business with her husband, Rory. However, when he abruptly dies and leaves her nearly penniless, Jean relocates to their one remaining asset \u2014 a cottage in French antiquing hub Saint Victoire \u2014 and begins investigating Rory's mysterious death.",
-    "popularity": 15.8864,
+    "popularity": 17.8543,
     "poster_path": "/xq5fDpCoxvKs5kIfuvUZRYj8Ycs.jpg",
     "production_companies": [
         {

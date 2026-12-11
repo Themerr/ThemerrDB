@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Cold Mountain",
     "overview": "In this classic story of love and devotion set against the backdrop of the American Civil War, a wounded Confederate soldier named W.P. Inman deserts his unit and travels across the South, aiming to return to his young wife, Ada, who he left behind to tend their farm. As Inman makes his perilous journey home, Ada struggles to keep their home intact with the assistance of Ruby, a mysterious drifter sent to help her by a kindly neighbor.",
-    "popularity": 6.6405,
+    "popularity": 6.0388,
     "poster_path": "/j0AJeeR5CQPDFh0otyWyCWREHO8.jpg",
     "production_companies": [
         {
@@ -47,18 +47,6 @@
             "origin_country": "US"
         },
         {
-            "id": 1370,
-            "logo_path": "/uch218gB4XWNz3JNhlc65A5Q207.png",
-            "name": "Castel Film",
-            "origin_country": "RO"
-        },
-        {
-            "id": 10102,
-            "logo_path": "/hdJq0LbqmBx6FJqnfTtfqvAsAkV.png",
-            "name": "Cattleya",
-            "origin_country": "IT"
-        },
-        {
             "id": 715,
             "logo_path": "/yDo2dtvQ45dtZb1r2lhIwufz42s.png",
             "name": "Bona Fide Productions",
@@ -69,14 +57,6 @@
         {
             "iso_3166_1": "US",
             "name": "United States"
-        },
-        {
-            "iso_3166_1": "RO",
-            "name": "Romania"
-        },
-        {
-            "iso_3166_1": "IT",
-            "name": "Italy"
         }
     ],
     "release_date": "2003-12-24",
@@ -94,8 +74,8 @@
     "tagline": "Find your way home.",
     "title": "Cold Mountain",
     "video": false,
-    "vote_average": 6.938,
-    "vote_count": 2078,
+    "vote_average": 6.9,
+    "vote_count": 2079,
     "youtube_theme_added": 1699741172,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_edited": 1699741172,

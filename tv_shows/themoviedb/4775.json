@@ -52,16 +52,30 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-08",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8241572,
+        "name": "Episode 1",
+        "overview": "Team captains Lee Mack and David Mitchell are joined by guest panellists Joe Wilkinson, Harry Aikines-Aryeetey, Kelly Cates and Donna Preston.",
+        "production_code": "",
+        "runtime": 28,
+        "season_number": 20,
+        "show_id": 4775,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 184,
-    "number_of_seasons": 19,
+    "number_of_seasons": 20,
     "origin_country": [
         "GB"
     ],
     "original_language": "en",
     "original_name": "Would I Lie to You?",
     "overview": "A comedic panel show featuring team captains Lee Mack and David Mitchell plus two guests per side, hosted by Rob Brydon (formerly Angus Deayton). Each person must reveal embarrassing facts and outrageous lies during a series of different rounds including \"Home Truths\", \"This Is My...\" and \"Quickfire Lies\". It is up to the opposing team to tell tall tales from fantastic facts.",
-    "popularity": 56.136,
+    "popularity": 51.2211,
     "poster_path": "/cFaW1pAjZpQ90I42Nj4f27tAdS7.jpg",
     "production_companies": [
         {
@@ -277,6 +291,16 @@
             "poster_path": null,
             "season_number": 19,
             "vote_average": 10.0
+        },
+        {
+            "air_date": "2027-01-08",
+            "episode_count": 1,
+            "id": 563805,
+            "name": "Series 20",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 20,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -290,7 +314,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Reality",
-    "vote_average": 7.843,
+    "vote_average": 7.8,
     "vote_count": 137,
     "youtube_theme_added": 1788459792,
     "youtube_theme_added_by": "28492134",

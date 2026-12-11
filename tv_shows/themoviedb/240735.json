@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/cKzcoQtJCdtZJDGVnhpdME9GtV8.jpg",
+    "backdrop_path": "/gWgZHYNs2Hb5iZw4ozgcwQvPulA.jpg",
     "created_by": [
         {
             "credit_id": "656a672c568463015162abd2",
@@ -27,19 +27,19 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-07-02",
+    "last_air_date": "2026-12-10",
     "last_episode_to_air": {
-        "air_date": "2026-07-02",
-        "episode_number": 16,
+        "air_date": "2026-12-10",
+        "episode_number": 1,
         "episode_type": "standard",
-        "id": 7436200,
-        "name": "Very Important Bonus Content (Season 3)",
-        "overview": "Here are all the moments left on the cutting room floor from season 3 of Very Important People.",
-        "production_code": "",
-        "runtime": 41,
-        "season_number": 3,
+        "id": 8174426,
+        "name": "Johnny Cupid",
+        "overview": "Johnny Cupid (Ben Schwartz) is looking for a comeback \u2013 and the perfect match.",
+        "production_code": null,
+        "runtime": 32,
+        "season_number": 4,
         "show_id": 240735,
-        "still_path": "/uQR2vSBfgL039pO4fDcl1QgvafV.jpg",
+        "still_path": "/aWXTE2WcFCnGrR6Y6kOgYotogsC.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -53,13 +53,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 1,
+        "air_date": "2026-12-24",
+        "episode_number": 2,
         "episode_type": "standard",
-        "id": 8174426,
-        "name": "Johnny Cupid",
-        "overview": "Johnny Cupid (Ben Schwartz) is looking for a comeback \u2013 and the perfect match.",
-        "production_code": null,
+        "id": 8174427,
+        "name": "Episode 2",
+        "overview": "",
+        "production_code": "",
         "runtime": null,
         "season_number": 4,
         "show_id": 240735,
@@ -75,8 +75,8 @@
     "original_language": "en",
     "original_name": "Very Important People",
     "overview": "Comedians are given makeovers to be transformed into someone completely new, and then have a fully-improvised interview with host Vic Michaelis.",
-    "popularity": 26.5449,
-    "poster_path": "/tsmzCvow4TN9R9MGkiNhsAs0rZW.jpg",
+    "popularity": 22.1684,
+    "poster_path": "/aSFobr0lugnxJLmb7ssSINLXORI.jpg",
     "production_companies": [
         {
             "id": 216446,
@@ -138,7 +138,7 @@
             "id": 557032,
             "name": "Season 4",
             "overview": "Get ready for more fun, hard-hitting questions, wild interviews, and of course more Vic.",
-            "poster_path": "/gqGZtDYgG1lZXasxUU1QoOlUlWp.jpg",
+            "poster_path": "/qnPesRhwNG8IJNJLBH5EGywicXs.jpg",
             "season_number": 4,
             "vote_average": 0.0
         }

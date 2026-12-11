@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Mirrors",
     "overview": "An ex-cop and his family are the target of an evil force that is using mirrors as a gateway into their home.",
-    "popularity": 4.3358,
+    "popularity": 5.0513,
     "poster_path": "/bt5a4ThyLpLTsia2e2ZTLzQjXO0.jpg",
     "production_companies": [
         {
@@ -53,19 +53,9 @@
             "logo_path": null,
             "name": "ASAF",
             "origin_country": ""
-        },
-        {
-            "id": 1370,
-            "logo_path": "/uch218gB4XWNz3JNhlc65A5Q207.png",
-            "name": "Castel Film",
-            "origin_country": "RO"
         }
     ],
     "production_countries": [
-        {
-            "iso_3166_1": "RO",
-            "name": "Romania"
-        },
         {
             "iso_3166_1": "US",
             "name": "United States"
@@ -86,8 +76,8 @@
     "tagline": "There is evil...On the other side.",
     "title": "Mirrors",
     "video": false,
-    "vote_average": 6.318,
-    "vote_count": 2190,
+    "vote_average": 6.321,
+    "vote_count": 2192,
     "youtube_theme_added": 1694833043,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_edited": 1694833043,
