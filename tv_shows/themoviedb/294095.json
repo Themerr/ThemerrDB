@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
+    "created_by": [
+        {
+            "credit_id": "6a1cce3f4e2f76ef9c88018a",
+            "gender": 1,
+            "id": 1248206,
+            "name": "Kim Eun-hee",
+            "original_name": "\uae40\uc740\ud76c",
+            "profile_path": "/hpD4tMq2MvgEYikQHb4V76TqP6f.jpg"
+        },
+        {
+            "credit_id": "6a1cce73919f394b1bdd0157",
+            "gender": 0,
+            "id": 6255233,
+            "name": "YOON",
+            "original_name": "YOON",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6afca4af9355d5365f5a08ae",
+            "gender": 0,
+            "id": 3856407,
+            "name": "Kim Ji-hoon",
+            "original_name": "Kim Ji-hoon",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-07-31",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://program.imbc.com/abonafidekiller",
+    "id": 294095,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-09-12",
+    "last_episode_to_air": {
+        "air_date": "2026-09-12",
+        "episode_number": 14,
+        "episode_type": "finale",
+        "id": 7423143,
+        "name": "Episode 14",
+        "overview": "Leila is identified as Kingfisher, but inconsistencies arise. Meanwhile, Bo-na realizes that Tae-sung knew about her identity as Kingfisher. He confesses his love, but she leaves. During her absence, Tae-sung tries to clear Kingfisher\u2019s name, shifting public opinion. He finds Bo-na, convinces her to reconcile, promising to learn her completely.",
+        "production_code": "",
+        "runtime": 76,
+        "season_number": 1,
+        "show_id": 294095,
+        "still_path": "/gbFc1Dnqhi958Y608BbmkzrtGGx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "A Bona Fide Killer",
+    "networks": [
+        {
+            "id": 97,
+            "logo_path": "/pOSCKaZhndUFYtxHXjQOV6xJi1s.png",
+            "name": "MBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc720\ubd80\ub140 \ud0ac\ub7ec",
+    "overview": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
+    "popularity": 8.1561,
+    "poster_path": "/e9ziA4Y6md4Ytr62r5y9vRdv4ll.jpg",
+    "production_companies": [
+        {
+            "id": 36225,
+            "logo_path": "/haNfBy6ZS1a1teY9JXNHHkFhZEj.png",
+            "name": "Bon Factory",
+            "origin_country": "KR"
+        },
+        {
+            "id": 140692,
+            "logo_path": "/blHOMOg29qc8GmSaiOWYNsxe0vC.png",
+            "name": "Baram Pictures",
+            "origin_country": "KR"
+        },
+        {
+            "id": 306063,
+            "logo_path": null,
+            "name": "Studio PIM",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-07-31",
+            "episode_count": 14,
+            "id": 461437,
+            "name": "Season 1",
+            "overview": "A legendary vigilante must balance her job with her role as a mother \u2013 can she hide from her journalist husband and a detective hunting her?",
+            "poster_path": "/u2lBLMgnALtgU8hQ3gCR2UrPPq6.jpg",
+            "season_number": 1,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "The perfect housewife. The perfect double life.",
+    "type": "Miniseries",
+    "vote_average": 8.4,
+    "vote_count": 24,
+    "youtube_theme_added": 1797031192,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031192,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wlwFTKPnLHE"
+}
