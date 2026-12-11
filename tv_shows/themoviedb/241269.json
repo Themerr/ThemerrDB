@@ -1,0 +1,106 @@
+{
+    "adult": false,
+    "backdrop_path": "/atPVFcn6Wfp6nv4T6BxQwAAxKRV.jpg",
+    "created_by": [
+        {
+            "credit_id": "685bf5366aa41d2fb2c9d061",
+            "gender": 2,
+            "id": 1697441,
+            "name": "Pablo T\u00e9bar",
+            "original_name": "Pablo T\u00e9bar",
+            "profile_path": "/9XN7j6KxfLo5cz1rNBzhmp6FKl7.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-03-13",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81026305",
+    "id": 241269,
+    "in_production": false,
+    "languages": [
+        "es"
+    ],
+    "last_air_date": "2025-01-03",
+    "last_episode_to_air": {
+        "air_date": "2025-01-03",
+        "episode_number": 7,
+        "episode_type": "finale",
+        "id": 5821026,
+        "name": "The Heist",
+        "overview": "As the bandits work to recapture the Tear of Fire, Regina has other devastating plans. A well-laid trap leads the bandits to a life-changing outcome.",
+        "production_code": "",
+        "runtime": 39,
+        "season_number": 2,
+        "show_id": 241269,
+        "still_path": "/yIlnnfPPrTtDGYUzlxD153Pt8u8.jpg",
+        "vote_average": 8.0,
+        "vote_count": 5
+    },
+    "name": "Bandidos",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 14,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "MX"
+    ],
+    "original_language": "es",
+    "original_name": "Bandidos",
+    "overview": "A gang of skilled misfits ventures to uncover a long-hidden Mayan treasure. Their strategy? Hazy. Their dynamic? Off. Luckily, they're pretty ingenious.",
+    "popularity": 10.2601,
+    "poster_path": "/2yXMGkZ8l8oXbmBp4YmDNYz7D5w.jpg",
+    "production_companies": [],
+    "production_countries": [],
+    "seasons": [
+        {
+            "air_date": "2024-03-13",
+            "episode_count": 7,
+            "id": 369231,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/2yXMGkZ8l8oXbmBp4YmDNYz7D5w.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "2025-01-03",
+            "episode_count": 7,
+            "id": 432423,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/5FCco65wIuxPK4eNtk5jqJajlU9.jpg",
+            "season_number": 2,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "A Mayan treasure never seen before... until now.",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 157,
+    "youtube_theme_added": 1797031786,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031786,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8PK0klT7_yk"
+}
