@@ -1,0 +1,58 @@
+{
+    "backdrop_path": "/h3EaoLd3ZyYyx5ME9dWTXcmTMCM.jpg",
+    "id": 1314623,
+    "name": "The Devil Wears Prada Collection",
+    "original_language": "en",
+    "original_name": "The Devil Wears Prada Collection",
+    "overview": "A na\u00efve Midwesterner arrives in the Big Apple to intern at a fashion magazine, where she discovers the cutthroat world of the industry.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 350,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Devil Wears Prada",
+            "overview": "A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.",
+            "popularity": 23.6276,
+            "poster_path": "/8912AsVuS7Sj915apArUFbv6F9L.jpg",
+            "release_date": "2006-06-29",
+            "softcore": false,
+            "title": "The Devil Wears Prada",
+            "video": false,
+            "vote_average": 7.429,
+            "vote_count": 14535
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1314481,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "The Devil Wears Prada 2",
+            "overview": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
+            "popularity": 18.9992,
+            "poster_path": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+            "release_date": "2026-04-29",
+            "softcore": false,
+            "title": "The Devil Wears Prada 2",
+            "video": false,
+            "vote_average": 6.991,
+            "vote_count": 2643
+        }
+    ],
+    "poster_path": "/nlzKiU0L5Rt3eCsUrN6mDtynEQ9.jpg",
+    "youtube_theme_added": 1797032848,
+    "youtube_theme_added_by": "12687832",
+    "youtube_theme_edited": 1797032848,
+    "youtube_theme_edited_by": "12687832",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qP0FDIxSmUQ"
+}
