@@ -1,0 +1,168 @@
+{
+    "adult": false,
+    "backdrop_path": "/pwVdtsxH3FCdCMHwtZNKrqh15sR.jpg",
+    "created_by": [
+        {
+            "credit_id": "634307d725b955007a8b2721",
+            "gender": 2,
+            "id": 87836,
+            "name": "Chico Anysio",
+            "original_name": "Chico Anysio",
+            "profile_path": "/bMaqjBMwqGDi5QqFOZEJNAfBeb0.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1990-08-04",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 100819,
+    "in_production": false,
+    "languages": [
+        "pt"
+    ],
+    "last_air_date": "1992-05-22",
+    "last_episode_to_air": {
+        "air_date": "1992-05-22",
+        "episode_number": 16,
+        "episode_type": "standard",
+        "id": 2197844,
+        "name": "Episode 16",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 100819,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Escolinha do Professor Raimundo",
+    "networks": [
+        {
+            "id": 60,
+            "logo_path": "/7N475chL4D4klhabYVxT89X28Ej.png",
+            "name": "TV Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 7,
+    "origin_country": [
+        "BR"
+    ],
+    "original_language": "pt",
+    "original_name": "Escolinha do Professor Raimundo",
+    "overview": "'Escolinha do Professor Raimundo' was a comedy program starring Chico Anysio, the unforgettable Professor Raimundo Nonato, and which brought together some of the biggest names in Brazilian comedy. Marked by informality and improvisation, the School was a landmark, immortalized catchphrases like \"And the salary, huh?\" and paved the way for new and established talents. Created in 1952 by radio host and comedian Haroldo Barbosa for R\u00e1dio Mayrink Veiga, the School arrived on TV five years later as a segment of the program Noites Cariocas, on TV Rio. For 38 years, the School was a segment hosted by Chico Anysio in various comedy programs. In 1990, it premiered as an independent program on Globo and became a classic of Brazilian television.",
+    "popularity": 3.7977,
+    "poster_path": "/sLtLSg0FWZFkrNBoYzbqoxHHlCI.jpg",
+    "production_companies": [
+        {
+            "id": 46430,
+            "logo_path": "/tQZIt59BLw3b0b6rHJRqv4Dvrpd.png",
+            "name": "Est\u00fadios Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BR",
+            "name": "Brazil"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1990-08-04",
+            "episode_count": 16,
+            "id": 145765,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535025,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535026,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535027,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 4,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535028,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 5,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535029,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 6,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 535030,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 7,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.6,
+    "vote_count": 9,
+    "youtube_theme_added": 1797026779,
+    "youtube_theme_added_by": "132591222",
+    "youtube_theme_edited": 1797026779,
+    "youtube_theme_edited_by": "132591222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mEv6jy67iNA"
+}
