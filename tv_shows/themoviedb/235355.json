@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/A4X2JVnABZeZpMAWcI0eBHvLYAl.jpg",
+    "created_by": [
+        {
+            "credit_id": "650a93f41b5ae500e17c4316",
+            "gender": 2,
+            "id": 1691328,
+            "name": "Shin Won-ho",
+            "original_name": "\uc2e0\uc6d0\ud638",
+            "profile_path": "/2skcn2e1GDFo5DLgJK3R4IDGXCz.jpg"
+        },
+        {
+            "credit_id": "650a9413aede5900e1a9fd3b",
+            "gender": 1,
+            "id": 1691327,
+            "name": "Lee Woo-jung",
+            "original_name": "\uc774\uc6b0\uc815",
+            "profile_path": "/wf3PwOoGnLTrKGby594IYeDm46Z.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-04-12",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://tvn.cjenm.com/ko/resident-playbook",
+    "id": 235355,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-05-18",
+    "last_episode_to_air": {
+        "air_date": "2025-05-18",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 5989236,
+        "name": "Episode 12",
+        "overview": "As their first year nears its end, the residents face the hospital's never-ending bustle \u2014 especially Yi-young, who finds herself at a crossroads.",
+        "production_code": "",
+        "runtime": 100,
+        "season_number": 1,
+        "show_id": 235355,
+        "still_path": "/zZkt3ZYC1oChhAYHdF3Zqa1eJ72.jpg",
+        "vote_average": 7.5,
+        "vote_count": 2
+    },
+    "name": "Resident Playbook",
+    "networks": [
+        {
+            "id": 866,
+            "logo_path": "/4iJILrndsUAvriueBVHe8u0nVqo.png",
+            "name": "tvN",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc5b8\uc820\uac00\ub294 \uc2ac\uae30\ub85c\uc6b8 \uc804\uacf5\uc758\uc0dd\ud65c",
+    "overview": "First-year OBGYN residents at Yulje Medical Center navigate the chaos of their work and personal lives, all in their quest to become exceptional doctors.",
+    "popularity": 12.4449,
+    "poster_path": "/bB5Tu1Rzq6guKsMhV59aszN9c0a.jpg",
+    "production_companies": [
+        {
+            "id": 129223,
+            "logo_path": "/g8ZH9kXJfUM2LzhZzfGmg7pfYGW.png",
+            "name": "Egg is Coming",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-04-21",
+            "episode_count": 2,
+            "id": 458008,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/icFeJPuDoqijbC0hayVVW4W9XpX.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2025-04-12",
+            "episode_count": 12,
+            "id": 357673,
+            "name": "Season 1",
+            "overview": "A story that depicts the lives of people at Jongno Yulje Medical Center. The professors, OB/GYN residents, and the friendships between these people are told, including a first year OB/GYN resident.",
+            "poster_path": "/t7yzNoqXWkww8mSjEgYHIBekQDR.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "The doctors of tomorrow and their unpredictable journey.",
+    "type": "Scripted",
+    "vote_average": 8.134,
+    "vote_count": 71,
+    "youtube_theme_added": 1797028080,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028080,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZGcgCSmofZk"
+}
