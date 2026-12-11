@@ -1,0 +1,71 @@
+{
+    "adult": false,
+    "backdrop_path": "/pAOLiapALC7Q5pcCPDTA6P9pRuv.jpg",
+    "belongs_to_collection": null,
+    "budget": 1000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "http://www.theofficialjohncarpenter.com/the-fog/",
+    "id": 790,
+    "imdb_id": "tt0080749",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Fog",
+    "overview": "Strange things begin to occur as a tiny California coastal town prepares to commemorate its centenary. Inanimate objects spring eerily to life; Rev. Malone stumbles upon a dark secret about the town's founding; radio announcer Stevie witnesses a mystical fire; and hitchhiker Elizabeth discovers the mutilated corpse of a fisherman. Then a mysterious iridescent fog descends upon the village, and more people start to die.",
+    "popularity": 7.2191,
+    "poster_path": "/12EeSboRofP3CI4SPmMFNNXCbtY.jpg",
+    "production_companies": [
+        {
+            "id": 494,
+            "logo_path": "/ioc65azmsAeL1XQN4dFnrpdJoMO.png",
+            "name": "AVCO Embassy Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 495,
+            "logo_path": null,
+            "name": "EDI",
+            "origin_country": "US"
+        },
+        {
+            "id": 498,
+            "logo_path": null,
+            "name": "Debra Hill Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1980-02-01",
+    "revenue": 21448830,
+    "runtime": 90,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "What you can't see won't hurt you...it'll kill you!",
+    "title": "The Fog",
+    "video": false,
+    "vote_average": 6.748,
+    "vote_count": 1884,
+    "youtube_theme_added": 1797031998,
+    "youtube_theme_added_by": "291252574",
+    "youtube_theme_edited": 1797031998,
+    "youtube_theme_edited_by": "291252574",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iuCYsxO0fLQ"
+}
