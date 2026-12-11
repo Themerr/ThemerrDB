@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/lqwwGkwJHtz9QgKtz4zeY19YgDg.jpg",
+    "belongs_to_collection": null,
+    "budget": 20000000,
+    "genres": [
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://a24films.com/films/materialists",
+    "id": 1136867,
+    "imdb_id": "tt30253473",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Materialists",
+    "overview": "A young, ambitious New York City matchmaker finds herself torn between the perfect match and her imperfect ex.",
+    "popularity": 9.7404,
+    "poster_path": "/eDo0pNruy0Qgj6BdTyHIR4cxHY8.jpg",
+    "production_companies": [
+        {
+            "id": 41077,
+            "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+            "name": "A24",
+            "origin_country": "US"
+        },
+        {
+            "id": 1422,
+            "logo_path": "/rIB6DuimR1qgLE14cBwpMABC2xx.png",
+            "name": "Killer Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 158407,
+            "logo_path": "/zUj7hFnsY8y1hVPfiZYnDtcGTHe.png",
+            "name": "2AM",
+            "origin_country": "US"
+        },
+        {
+            "id": 142269,
+            "logo_path": "/ggrWFqk5mPMks0vE3aCy3l9e0dv.png",
+            "name": "IPR.VC",
+            "origin_country": "FI"
+        },
+        {
+            "id": 103376,
+            "logo_path": "/zAyfGEx1LJOkwNTrHugnWHzLRE.png",
+            "name": "Access Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "FI",
+            "name": "Finland"
+        }
+    ],
+    "release_date": "2025-06-12",
+    "revenue": 107949056,
+    "runtime": 116,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Some people just want more.",
+    "title": "Materialists",
+    "video": false,
+    "vote_average": 6.234,
+    "vote_count": 1555,
+    "youtube_theme_added": 1797031959,
+    "youtube_theme_added_by": "170107945",
+    "youtube_theme_edited": 1797031959,
+    "youtube_theme_edited_by": "170107945",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mt7R1J7j6rg"
+}
