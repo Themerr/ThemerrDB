@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/p1ntnKJwn1URGv1xpU6NN33Y11O.jpg",
+    "created_by": [
+        {
+            "credit_id": "69dc77c92b1dadc8d5d937cc",
+            "gender": 1,
+            "id": 1992503,
+            "name": "Kang Hyun-joo",
+            "original_name": "\uac15\ud604\uc8fc",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-08",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://programs.sbs.co.kr/drama/wickedworld/",
+    "id": 303143,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-06-20",
+    "last_episode_to_air": {
+        "air_date": "2026-06-20",
+        "episode_number": 14,
+        "episode_type": "finale",
+        "id": 7146147,
+        "name": "My Royal Nemesis",
+        "overview": "Dan-sim's choice sends her back to the Joseon era, leaving Se-gye heartbroken and alone in the modern world. Will fate allow them to reunite?",
+        "production_code": "",
+        "runtime": 74,
+        "season_number": 1,
+        "show_id": 303143,
+        "still_path": "/t7l9IqDuqf18H6uHL4iQGA6LDVC.jpg",
+        "vote_average": 8.3,
+        "vote_count": 3
+    },
+    "name": "My Royal Nemesis",
+    "networks": [
+        {
+            "id": 156,
+            "logo_path": "/uHQFPvRTlpgaIFQVN8eKWEnFOll.png",
+            "name": "SBS",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 14,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uba4b\uc9c4 \uc2e0\uc138\uacc4",
+    "overview": "A Joseon-era villain doomed to die opens her eyes in modern-day Seoul \u2014 where a ruthless chaebol heir may be her last chance to rewrite her fate.",
+    "popularity": 12.2299,
+    "poster_path": "/rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg",
+    "production_companies": [
+        {
+            "id": 83914,
+            "logo_path": "/nFcR2kd7vl5O3TITQs6x39BNo6Y.png",
+            "name": "Studio S",
+            "origin_country": "KR"
+        },
+        {
+            "id": 125785,
+            "logo_path": "/mKggf3wW57fHdffiOr9ItObOFYD.png",
+            "name": "Gil Pictures",
+            "origin_country": "KR"
+        },
+        {
+            "id": 86418,
+            "logo_path": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+            "name": "Studio Dragon",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-05-08",
+            "episode_count": 14,
+            "id": 480167,
+            "name": "Season 1",
+            "overview": "A legendary Joseon villainess reincarnated in a modern actress\u2019s body clashes with a cold-blooded chaebol heir, sparking a chaotic love-hate romance across centuries.",
+            "poster_path": "/43w97nHPnDDGmyrYVJrEze6N5rr.jpg",
+            "season_number": 1,
+            "vote_average": 8.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "The Villainess Meets a New World.",
+    "type": "Scripted",
+    "vote_average": 8.7,
+    "vote_count": 118,
+    "youtube_theme_added": 1797028862,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028862,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=z-gWKj-IOv0"
+}
