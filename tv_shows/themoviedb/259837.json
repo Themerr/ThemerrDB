@@ -25,14 +25,6 @@
             "name": "Huh Dah-joong",
             "original_name": "\ud5c8\ub2e4\uc911",
             "profile_path": null
-        },
-        {
-            "credit_id": "6b1a7ce3e69f9cc20b0fcd43",
-            "gender": 0,
-            "id": 6730579,
-            "name": "Nayi Manzil",
-            "original_name": "Nayi Manzil",
-            "profile_path": null
         }
     ],
     "episode_run_time": [
@@ -97,7 +89,7 @@
     "original_language": "ko",
     "original_name": "\uc6d0\ub354\ud480\uc2a4",
     "overview": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
-    "popularity": 13.9976,
+    "popularity": 13.561,
     "poster_path": "/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
     "production_companies": [
         {
@@ -122,18 +114,6 @@
             "id": 323022,
             "logo_path": null,
             "name": "Nayi Manzil",
-            "origin_country": ""
-        },
-        {
-            "id": 294105,
-            "logo_path": null,
-            "name": "AA Group of Production",
-            "origin_country": ""
-        },
-        {
-            "id": 317135,
-            "logo_path": null,
-            "name": "HairCog Media",
             "origin_country": ""
         }
     ],

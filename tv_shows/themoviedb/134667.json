@@ -35,19 +35,19 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-03",
+    "last_air_date": "2026-12-10",
     "last_episode_to_air": {
-        "air_date": "2026-12-03",
-        "episode_number": 9,
+        "air_date": "2026-12-10",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 7894806,
-        "name": "A Rescue Mission Gone Awry",
-        "overview": "A rescue mission quickly gets out of hand.",
+        "id": 7894807,
+        "name": "The Princess Inspires Her People",
+        "overview": "Princess Sellimea rallies her people against King Suarez.",
         "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 134667,
-        "still_path": "/iPbJaUjhaquPKBjuxYa0CR5RiOd.jpg",
+        "still_path": "/lzUTHh513tT4BYpSdFXvW94m7eR.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -67,17 +67,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 10,
+        "air_date": "2026-12-17",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7894807,
-        "name": "The Princess Inspires Her People",
-        "overview": "Princess Sellimea rallies her people against King Suarez.",
+        "id": 7894809,
+        "name": "Teacher Gets Outsworded",
+        "overview": "They've finally breached the palace. Now, the final battles await.",
         "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 134667,
-        "still_path": "/lzUTHh513tT4BYpSdFXvW94m7eR.jpg",
+        "still_path": "/zBv3fIFLts4b0aO53rEQWhv9OSE.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -89,7 +89,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u5263\u3067\u3057\u305f",
     "overview": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
-    "popularity": 20.84,
+    "popularity": 19.7641,
     "poster_path": "/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
     "production_companies": [
         {

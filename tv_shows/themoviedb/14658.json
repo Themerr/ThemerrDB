@@ -46,8 +46,8 @@
         "season_number": 51,
         "show_id": 14658,
         "still_path": "/pa1JF9RmdIbCuANNcxBgMZ1JHWj.jpg",
-        "vote_average": 1.0,
-        "vote_count": 1
+        "vote_average": 4.0,
+        "vote_count": 2
     },
     "name": "Survivor",
     "networks": [
@@ -662,7 +662,7 @@
             "overview": "21 new Castaways are set to embark on the adventure of a lifetime. Stranded on the beaches of Fiji they\u2019re tasked with forming a new society, adapting to their surroundings, and navigating an unpredictable social game to ensure their torch stays lit. The Open Era will test their endurance, strategy, and willpower in pursuit of the title of Sole Survivor and the $1 million grand prize.",
             "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
             "season_number": 51,
-            "vote_average": 3.1
+            "vote_average": 3.3
         }
     ],
     "softcore": false,
@@ -676,8 +676,8 @@
     "status": "Returning Series",
     "tagline": "Outwit, outplay, outlast.",
     "type": "Reality",
-    "vote_average": 7.3,
-    "vote_count": 465,
+    "vote_average": 7.244,
+    "vote_count": 466,
     "youtube_theme_added": 1795989310,
     "youtube_theme_added_by": "63773570",
     "youtube_theme_edited": 1795989310,

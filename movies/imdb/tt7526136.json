@@ -77,6 +77,11 @@
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
         }
     ],
     "status": "Released",
@@ -84,7 +89,7 @@
     "title": "Heart of the Beast",
     "video": false,
     "vote_average": 7.923,
-    "vote_count": 1486,
+    "vote_count": 1493,
     "youtube_theme_added": 1795374758,
     "youtube_theme_added_by": "81909801",
     "youtube_theme_edited": 1795374758,

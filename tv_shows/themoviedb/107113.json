@@ -54,8 +54,8 @@
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/b9pw99Cr6dTBxz8dFFS07XcXEuI.jpg",
-        "vote_average": 8.909,
-        "vote_count": 11
+        "vote_average": 8.786,
+        "vote_count": 14
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -79,7 +79,7 @@
         "show_id": 107113,
         "still_path": null,
         "vote_average": 10.0,
-        "vote_count": 8
+        "vote_count": 9
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 132.0627,
+    "popularity": 128.7669,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -196,8 +196,8 @@
     "status": "Returning Series",
     "tagline": "The building always wins.",
     "type": "Scripted",
-    "vote_average": 8.4,
-    "vote_count": 2370,
+    "vote_average": 8.385,
+    "vote_count": 2373,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1719501899,

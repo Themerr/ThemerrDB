@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-12-03",
     "last_episode_to_air": {
-        "air_date": "2026-12-03",
-        "episode_number": 4,
+        "air_date": "2026-12-10",
+        "episode_number": 5,
         "episode_type": "standard",
-        "id": 8124913,
-        "name": "Episode 4",
-        "overview": "Calder must test Paddy\u2019s theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme\u2019s world is upended by an accusation from Peter.",
+        "id": 8172712,
+        "name": "Episode 5",
+        "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily.",
         "production_code": "",
-        "runtime": 58,
+        "runtime": 57,
         "season_number": 11,
         "show_id": 46923,
-        "still_path": "/4aMRQTO4Ku9LECVbDTEDn4WAwle.jpg",
-        "vote_average": 3.667,
-        "vote_count": 3
+        "still_path": "/uHmmDDIXJceoa1Lq2YxhoLMZzjf.jpg",
+        "vote_average": 1.0,
+        "vote_count": 1
     },
     "name": "Shetland",
     "networks": [
@@ -65,17 +65,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 5,
-        "episode_type": "standard",
-        "id": 8172712,
-        "name": "Episode 5",
-        "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily.",
-        "production_code": "",
-        "runtime": 57,
+        "air_date": "2026-12-17",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 8172713,
+        "name": "Episode 6",
+        "overview": "A confession from Emily throws new light on Linden\u2019s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder.",
+        "production_code": null,
+        "runtime": 58,
         "season_number": 11,
         "show_id": 46923,
-        "still_path": "/uHmmDDIXJceoa1Lq2YxhoLMZzjf.jpg",
+        "still_path": "/drhZIA55vqJerqpGcZWjxXOn45S.jpg",
         "vote_average": 1.0,
         "vote_count": 1
     },
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Shetland",
     "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-    "popularity": 57.7564,
+    "popularity": 56.2558,
     "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
     "production_companies": [
         {
@@ -228,7 +228,7 @@
             "overview": "DI Ruth Calder and DI Tosh McIntosh investigate the disappearance of local GP Dr Raymond Linden after his car is dredged from the water with skeletal remains in the boot. The six-episode mystery uncovers links to Linden\u2019s past and the people around him, while a separate crisis puts Tosh in danger.",
             "poster_path": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
             "season_number": 11,
-            "vote_average": 2.5
+            "vote_average": 2.3
         }
     ],
     "softcore": false,

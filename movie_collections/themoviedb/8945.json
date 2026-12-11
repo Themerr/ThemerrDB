@@ -26,7 +26,7 @@
             "title": "Mad Max 2",
             "video": false,
             "vote_average": 7.396,
-            "vote_count": 4446
+            "vote_count": 4448
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Mad Max Beyond Thunderdome",
             "video": false,
-            "vote_average": 6.219,
-            "vote_count": 3485
+            "vote_average": 6.22,
+            "vote_count": 3487
         },
         {
             "adult": false,
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "Mad Max",
             "video": false,
-            "vote_average": 6.683,
-            "vote_count": 5252
+            "vote_average": 6.682,
+            "vote_count": 5254
         },
         {
             "adult": false,
@@ -91,8 +91,8 @@
             "softcore": false,
             "title": "Mad Max: Fury Road",
             "video": false,
-            "vote_average": 7.643,
-            "vote_count": 25092
+            "vote_average": 7.644,
+            "vote_count": 25098
         },
         {
             "adult": false,
@@ -136,7 +136,7 @@
             "title": "Furiosa: A Mad Max Saga",
             "video": false,
             "vote_average": 7.436,
-            "vote_count": 5477
+            "vote_count": 5480
         }
     ],
     "poster_path": "/tRxkZboyyXnFgCthoViWBwISZ0r.jpg",

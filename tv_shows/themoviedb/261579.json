@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/ig8RyPKbHsueuFDIFVXIlqNCcCq.jpg",
+    "backdrop_path": "/ay8uvMrQNQcChIDMyfw60eAziQv.jpg",
     "created_by": [
         {
             "credit_id": "66bd0102c2fddd06c28262b6",
@@ -60,7 +60,7 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 15,
-    "number_of_seasons": 1,
+    "number_of_seasons": 2,
     "origin_country": [
         "US"
     ],
@@ -68,7 +68,7 @@
     "original_name": "Secret Level",
     "overview": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
     "popularity": 19.3522,
-    "poster_path": "/tXMi6tb1owDAALnFFqnWjjd26if.jpg",
+    "poster_path": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
     "production_companies": [
         {
             "id": 210099,
@@ -109,6 +109,16 @@
             "poster_path": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
             "season_number": 1,
             "vote_average": 6.8
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 563893,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -122,7 +132,7 @@
     "status": "Returning Series",
     "tagline": "A revolutionary gaming anthology series.",
     "type": "Scripted",
-    "vote_average": 7.391,
+    "vote_average": 7.4,
     "vote_count": 628,
     "youtube_theme_added": 1795496011,
     "youtube_theme_added_by": "91066652",

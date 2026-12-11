@@ -43,8 +43,8 @@
         "season_number": 1,
         "show_id": 118357,
         "still_path": "/7p1scBDa5XyRjzhp4yBhFUEI6mo.jpg",
-        "vote_average": 8.381,
-        "vote_count": 42
+        "vote_average": 8.419,
+        "vote_count": 43
     },
     "name": "1883",
     "networks": [
@@ -117,7 +117,7 @@
             "overview": "",
             "poster_path": "/waLbm384SQDwLTCn6ttPqQS5kfV.jpg",
             "season_number": 1,
-            "vote_average": 7.9
+            "vote_average": 8.0
         }
     ],
     "softcore": false,

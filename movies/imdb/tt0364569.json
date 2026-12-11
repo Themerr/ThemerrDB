@@ -1,12 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
-    "belongs_to_collection": {
-        "backdrop_path": "/b6elu2cz2Be9PqgX0MzggMCH4fk.jpg",
-        "id": 4689,
-        "name": "Sympathy for Mr. Vengeance",
-        "poster_path": "/uj42ubGbgVL65T10SvPVr0p9mJc.jpg"
-    },
+    "belongs_to_collection": null,
     "budget": 3000000,
     "genres": [
         {
@@ -27,7 +22,7 @@
     "original_language": "ko",
     "original_title": "\uc62c\ub4dc\ubcf4\uc774",
     "overview": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
-    "popularity": 19.507,
+    "popularity": 18.8519,
     "poster_path": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
     "production_companies": [
         {
@@ -70,8 +65,8 @@
     "tagline": "15 years of imprisonment, five days of vengeance.",
     "title": "Oldboy",
     "video": false,
-    "vote_average": 8.233,
-    "vote_count": 10512,
+    "vote_average": 8.2,
+    "vote_count": 10516,
     "youtube_theme_added": 1721854908,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_edited": 1721854908,

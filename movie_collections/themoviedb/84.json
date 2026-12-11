@@ -25,7 +25,7 @@
             "title": "Raiders of the Lost Ark",
             "video": false,
             "vote_average": 7.93,
-            "vote_count": 14334
+            "vote_count": 14339
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "Indiana Jones and the Temple of Doom",
             "video": false,
             "vote_average": 7.31,
-            "vote_count": 10614
+            "vote_count": 10618
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "Indiana Jones and the Last Crusade",
             "video": false,
-            "vote_average": 7.86,
-            "vote_count": 11636
+            "vote_average": 7.859,
+            "vote_count": 11639
         },
         {
             "adult": false,
@@ -88,7 +88,7 @@
             "title": "Indiana Jones and the Kingdom of the Crystal Skull",
             "video": false,
             "vote_average": 6.029,
-            "vote_count": 9452
+            "vote_count": 9454
         },
         {
             "adult": false,
@@ -109,7 +109,7 @@
             "title": "Indiana Jones and the Dial of Destiny",
             "video": false,
             "vote_average": 6.485,
-            "vote_count": 4544
+            "vote_count": 4546
         }
     ],
     "poster_path": "/lpxDrACKJhbbGOlwVMNz5YCj6SI.jpg",

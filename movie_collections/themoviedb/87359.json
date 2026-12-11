@@ -26,7 +26,7 @@
             "title": "Mission: Impossible",
             "video": false,
             "vote_average": 7.038,
-            "vote_count": 10552
+            "vote_count": 10553
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Mission: Impossible II",
             "video": false,
-            "vote_average": 6.139,
-            "vote_count": 8028
+            "vote_average": 6.138,
+            "vote_count": 8029
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Mission: Impossible III",
             "video": false,
             "vote_average": 6.768,
-            "vote_count": 8057
+            "vote_count": 8058
         },
         {
             "adult": false,
@@ -91,8 +91,8 @@
             "softcore": false,
             "title": "Mission: Impossible - Ghost Protocol",
             "video": false,
-            "vote_average": 7.1,
-            "vote_count": 11245
+            "vote_average": 7.123,
+            "vote_count": 11246
         },
         {
             "adult": false,
@@ -113,7 +113,7 @@
             "title": "Mission: Impossible - Rogue Nation",
             "video": false,
             "vote_average": 7.228,
-            "vote_count": 10178
+            "vote_count": 10179
         },
         {
             "adult": false,
@@ -134,7 +134,7 @@
             "title": "Mission: Impossible - Fallout",
             "video": false,
             "vote_average": 7.455,
-            "vote_count": 9636
+            "vote_count": 9638
         },
         {
             "adult": false,
@@ -155,8 +155,8 @@
             "softcore": false,
             "title": "Mission: Impossible - The Final Reckoning",
             "video": false,
-            "vote_average": 7.163,
-            "vote_count": 3408
+            "vote_average": 7.2,
+            "vote_count": 3409
         },
         {
             "adult": false,
@@ -178,7 +178,7 @@
             "title": "Mission: Impossible - Dead Reckoning Part One",
             "video": false,
             "vote_average": 7.497,
-            "vote_count": 5589
+            "vote_count": 5591
         }
     ],
     "poster_path": "/geEjCGfdmRAA1skBPwojcdvnZ8A.jpg",

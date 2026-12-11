@@ -38,8 +38,8 @@
         "id": 2431759,
         "name": "My Dear Friends",
         "overview": "As the fight atop the airship draws to a close, the Doppelganger's true intentions become clear. Following the battle, the members of Scavenger seek to regain their former glory, while the circle of Mikoto's friends becomes more interconnected.",
-        "production_code": "",
-        "runtime": 23,
+        "production_code": null,
+        "runtime": 26,
         "season_number": 3,
         "show_id": 30977,
         "still_path": "/d4LG0LHEzGGga0S8aQfTRNVe65c.jpg",
@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u3068\u3042\u308b\u79d1\u5b66\u306e\u8d85\u96fb\u78c1\u7832",
     "overview": "Misaka's electro-manipulation skills - and her delightfully destructive railgun projectile movement - make her a rock star in Academy City. The techno-metropolis is filled with supernaturally powerful students known as Espers, including Misaka's flirtatious friend and roommate, Shirai Kuroko. She uses her teleportation skills as a member of the Judgment law enforcement team, fighting crime alongside fellow agent Uiharu. Joined by their friend Saten, a spunky Level 0 Esper, Misaka, Kuroko, and Uiharu have a blast taking on danger whenever and wherever it arises.",
-    "popularity": 58.3114,
+    "popularity": 53.6407,
     "poster_path": "/dZt1dqw0K4JGhwcqTh8yExHYK9w.jpg",
     "production_companies": [
         {
@@ -126,7 +126,7 @@
             "vote_average": 6.5
         },
         {
-            "air_date": "2013-04-11",
+            "air_date": "2013-04-12",
             "episode_count": 24,
             "id": 42531,
             "name": "A Certain Scientific Railgun S",
@@ -136,7 +136,7 @@
             "vote_average": 6.5
         },
         {
-            "air_date": "2020-01-09",
+            "air_date": "2020-01-10",
             "episode_count": 25,
             "id": 123586,
             "name": "A Certain Scientific Railgun T",
@@ -167,7 +167,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.4,
+    "vote_average": 7.378,
     "vote_count": 139,
     "youtube_theme_added": 1778606039,
     "youtube_theme_added_by": "30657709",

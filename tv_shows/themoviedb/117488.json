@@ -50,8 +50,8 @@
         "season_number": 4,
         "show_id": 117488,
         "still_path": "/i5jcgW2Wf9kKKW5PvBmRVy4aC7f.jpg",
-        "vote_average": 8.9,
-        "vote_count": 6
+        "vote_average": 9.071,
+        "vote_count": 7
     },
     "name": "Yellowjackets",
     "networks": [
@@ -73,13 +73,13 @@
         "episode_number": 4,
         "episode_type": "standard",
         "id": 7984828,
-        "name": "Feed on the Weak",
+        "name": "Burnout",
         "overview": "You better bring your a-game tonight, because DJ Nietzsche is in the house at Wiskayok's most existential karaoke joint. Meanwhile, Misty attends a dinner party, and Natalie tries walking a straighter edge.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 60,
         "season_number": 4,
         "show_id": 117488,
-        "still_path": null,
+        "still_path": "/9kibyTfOC5wKOiEPQIiygrMlCdY.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -184,7 +184,7 @@
             "overview": "Rescue draws closer to the teens\u2019 wilderness location, but the survivors\u2019 long-awaited salvation threatens to expose their darkest secrets. In the present-day timeline, an old flame has a homecoming of her own, returning to town with a hidden agenda. Happy returns? Not in the Yellowjackets\u2019 world.",
             "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
             "season_number": 4,
-            "vote_average": 8.7
+            "vote_average": 8.8
         }
     ],
     "softcore": false,
@@ -198,7 +198,7 @@
     "status": "Returning Series",
     "tagline": "We hear the wilderness and it hears us.",
     "type": "Scripted",
-    "vote_average": 7.429,
+    "vote_average": 7.4,
     "vote_count": 1097,
     "youtube_theme_added": 1790208394,
     "youtube_theme_added_by": "34431195",

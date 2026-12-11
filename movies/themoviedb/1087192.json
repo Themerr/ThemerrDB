@@ -49,6 +49,12 @@
             "logo_path": "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
             "name": "Marc Platt Productions",
             "origin_country": "US"
+        },
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -72,8 +78,8 @@
     "tagline": "The legend is real.",
     "title": "How to Train Your Dragon",
     "video": false,
-    "vote_average": 7.9,
-    "vote_count": 3293,
+    "vote_average": 7.915,
+    "vote_count": 3296,
     "youtube_theme_added": 1796091421,
     "youtube_theme_added_by": "124202980",
     "youtube_theme_edited": 1796091421,
