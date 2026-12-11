@@ -1,0 +1,62 @@
+{
+    "backdrop_path": "/bNLLjc6NT80FmFknvHn8demDHhl.jpg",
+    "id": 248534,
+    "name": "Batman: The Dark Knight Returns Collection",
+    "original_language": "en",
+    "original_name": "Batman: The Dark Knight Returns Collection",
+    "overview": "Batman: The Dark Knight Returns is a two-part animated superhero film, an adaptation of the 1986 comic book \"The Dark Knight Returns\" by Frank Miller.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/1YaG52CwGY3pKh76OBlwX0ymncg.jpg",
+            "genre_ids": [
+                878,
+                28,
+                16,
+                9648
+            ],
+            "id": 123025,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Batman: The Dark Knight Returns, Part 1",
+            "overview": "Batman has not been seen for ten years. A new breed of criminal ravages Gotham City, forcing 55-year-old Bruce Wayne back into the cape and cowl. But, does he still have what it takes to fight crime in a new era?",
+            "popularity": 5.3504,
+            "poster_path": "/rVr2Tdp2LcL3DheXUrVN345Myhg.jpg",
+            "release_date": "2012-09-25",
+            "softcore": false,
+            "title": "Batman: The Dark Knight Returns, Part 1",
+            "video": false,
+            "vote_average": 7.7,
+            "vote_count": 1784
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9Eh5xzWTpJeZM1FGCblWKZ8GTpw.jpg",
+            "genre_ids": [
+                878,
+                28,
+                16,
+                9648
+            ],
+            "id": 142061,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Batman: The Dark Knight Returns, Part 2",
+            "overview": "Batman has stopped the reign of terror that The Mutants had cast upon his city.  Now an old foe wants a reunion and the government wants The Man of Steel to put a stop to Batman.",
+            "popularity": 5.5497,
+            "poster_path": "/d1TqoVkyL4x0dlu9w3F9Ah4LjNv.jpg",
+            "release_date": "2013-01-03",
+            "softcore": false,
+            "title": "Batman: The Dark Knight Returns, Part 2",
+            "video": false,
+            "vote_average": 7.934,
+            "vote_count": 1677
+        }
+    ],
+    "poster_path": "/5IsknQ6brdqMwxDbPEiXhEskxI0.jpg",
+    "youtube_theme_added": 1797033420,
+    "youtube_theme_added_by": "363320151",
+    "youtube_theme_edited": 1797033420,
+    "youtube_theme_edited_by": "363320151",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iKHUF7e0hK0"
+}
