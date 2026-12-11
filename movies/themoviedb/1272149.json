@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/zwSDvbnN51JqU1ULzPnEc22DkqV.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/9WuJ3iHkCEm5jtxIRwRAp45QZjL.jpg",
+        "id": 8936,
+        "name": "Bridget Jones Collection",
+        "poster_path": "/9VUsbuTMFoRgUgK0z3pEWmkujFe.jpg"
+    },
+    "budget": 50000000,
+    "genres": [
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.peacocktv.com/stream-movies/bridget-jones-mad-about-the-boy",
+    "id": 1272149,
+    "imdb_id": "tt32063050",
+    "origin_country": [
+        "FR",
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Bridget Jones: Mad About the Boy",
+    "overview": "Bridget Jones navigates life as a widow and single mum with the help of her family, friends, and former lover, Daniel. Back to work and on the apps, she's pursued by a younger man and maybe \u2013 just maybe \u2013 her son's science teacher.",
+    "popularity": 8.7098,
+    "poster_path": "/e5VR3nhLYG60znxaqU84wv4VSCb.jpg",
+    "production_companies": [
+        {
+            "id": 694,
+            "logo_path": "/5LEHONGkZBIoWvp1ygHOF8iyi1M.png",
+            "name": "StudioCanal",
+            "origin_country": "FR"
+        },
+        {
+            "id": 14,
+            "logo_path": "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+            "name": "Miramax",
+            "origin_country": "US"
+        },
+        {
+            "id": 10163,
+            "logo_path": "/16KWBMmfPX0aJzDExDrPxSLj0Pg.png",
+            "name": "Working Title",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2025-02-12",
+    "revenue": 140433351,
+    "runtime": 124,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "She's starting a new chapter. Just as she is.",
+    "title": "Bridget Jones: Mad About the Boy",
+    "video": false,
+    "vote_average": 6.322,
+    "vote_count": 626,
+    "youtube_theme_added": 1797031388,
+    "youtube_theme_added_by": "170107945",
+    "youtube_theme_edited": 1797031388,
+    "youtube_theme_edited_by": "170107945",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=gd493XVuA6A"
+}
