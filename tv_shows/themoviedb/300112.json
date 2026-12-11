@@ -1,0 +1,139 @@
+{
+    "adult": false,
+    "backdrop_path": "/4ZqDVtJAG1NK7tWTUETlxE973Fl.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2026-07-02",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://anime.bang-dream.com/yumemita/",
+    "id": 300112,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-09-10",
+    "last_episode_to_air": {
+        "air_date": "2026-09-10",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7452656,
+        "name": "Mugendai MewType",
+        "overview": "Even the feelings that were hidden are turned into songs as they are. Remaining different, yet standing in the same place. From this stage, it's going to get even more fun. That voice will spread everywhere.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 300112,
+        "still_path": "/eidZ3djAC4J11beobpX4dRSxIhx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "BanG Dream! YUME\u221eMITA",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30d0\u30f3\u30c9\u30ea\uff01 \u3086\u3081\u221e\u307f\u305f",
+    "overview": "Suddenly thrown together, a group of girls are now debuting as the virtual band, Mugendai Mewtype. They\u2019ve got talent and personality, but no clue how to perform as one. Can they survive, let alone make it to the top in this unforgiving music world?",
+    "popularity": 3.9739,
+    "poster_path": "/cjBrbolU9S3VqfzGBEpHmXzlESz.jpg",
+    "production_companies": [
+        {
+            "id": 273494,
+            "logo_path": "/qH2b9iAqUacGrQ8z4PGTXpK1YB6.png",
+            "name": "NICHICALINE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 42196,
+            "logo_path": "/nQNmHvcmaT0zk1Rf0TYtLYO5MpI.png",
+            "name": "Bushiroad",
+            "origin_country": "JP"
+        },
+        {
+            "id": 157002,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "Tokyo MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 60197,
+            "logo_path": "/D5B8l99tlFJGoMpYJk1kqxYdey.png",
+            "name": "Good Smile Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 303309,
+            "logo_path": "/ePc4KjZGJt8162td0Pp32vpejLY.png",
+            "name": "HoriPro International",
+            "origin_country": "JP"
+        },
+        {
+            "id": 50906,
+            "logo_path": "/b334NexgTgoJiKPaDxxoWPq0kd3.png",
+            "name": "Ultra Super Pictures",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-07-02",
+            "episode_count": 13,
+            "id": 473897,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/ggV3AH6p4j7DeJOoH0DmdFBdAcT.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.6,
+    "vote_count": 8,
+    "youtube_theme_added": 1797026341,
+    "youtube_theme_added_by": "181850865",
+    "youtube_theme_edited": 1797026341,
+    "youtube_theme_edited_by": "181850865",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=9TTfyS5r3Ps"
+}
