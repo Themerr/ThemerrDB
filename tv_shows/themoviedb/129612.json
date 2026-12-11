@@ -1,0 +1,123 @@
+{
+    "adult": false,
+    "backdrop_path": "/yG5FpiueqbU3pQUgmldnD4LNYc9.jpg",
+    "created_by": [
+        {
+            "credit_id": "616dbe6ee004a600425dfc89",
+            "gender": 1,
+            "id": 1895987,
+            "name": "Vanessa Gazy",
+            "original_name": "Vanessa Gazy",
+            "profile_path": "/omTkfGlj9KdqrxuF2m6t70q3C5.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-08-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81045829",
+    "id": 129612,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2022-08-19",
+    "last_episode_to_air": {
+        "air_date": "2022-08-19",
+        "episode_number": 7,
+        "episode_type": "finale",
+        "id": 3853740,
+        "name": "Falls",
+        "overview": "On the run and with nowhere left to hide, Leni and Gina must finally face their past \u2014 and each other.",
+        "production_code": "",
+        "runtime": 40,
+        "season_number": 1,
+        "show_id": 129612,
+        "still_path": "/fV3MEcnclISbngaQzF6T9UGht5H.jpg",
+        "vote_average": 4.8,
+        "vote_count": 10
+    },
+    "name": "Echoes",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 7,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "AU",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Echoes",
+    "overview": "Identical twins Leni and Gina have secretly switched places for years. But when one sister disappears, both of their lives start to fall apart.",
+    "popularity": 5.2681,
+    "poster_path": "/hz8YGIZETHJhXYWGaHsFPVwU4YU.jpg",
+    "production_companies": [
+        {
+            "id": 157790,
+            "logo_path": null,
+            "name": "Endemol Shine Banks Australia",
+            "origin_country": "AU"
+        },
+        {
+            "id": 308556,
+            "logo_path": null,
+            "name": "That Kid Ed",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-08-19",
+            "episode_count": 7,
+            "id": 203237,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/procM7GHbmVxcmWOQDqQFRbPD9V.jpg",
+            "season_number": 1,
+            "vote_average": 6.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Two sisters. Two lives. One secret.",
+    "type": "Miniseries",
+    "vote_average": 6.585,
+    "vote_count": 217,
+    "youtube_theme_added": 1797031002,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797031002,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=DSyhOhYcQEg"
+}
