@@ -1,0 +1,132 @@
+{
+    "adult": false,
+    "backdrop_path": "/pzyFcIQ7T6uUaqATeWdSpqLP83V.jpg",
+    "created_by": [
+        {
+            "credit_id": "63b2c2ab5ad76b00ae919337",
+            "gender": 0,
+            "id": 3281942,
+            "name": "Seong Choy",
+            "original_name": "Seong Choy",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        70
+    ],
+    "first_air_date": "2021-10-30",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://tv.jtbc.joins.com/inspectorkoo",
+    "id": 129475,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2021-12-12",
+    "last_episode_to_air": {
+        "air_date": "2021-12-12",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 3223816,
+        "name": "Episode 12",
+        "overview": "Santa is held hostage by Yi-kyung, who reveals his identity to a disbelieving Kyung-yi. Yong-suk's plans blow up in her face.",
+        "production_code": "",
+        "runtime": 66,
+        "season_number": 1,
+        "show_id": 129475,
+        "still_path": "/k4CZpHekjFBeQPdDUE9X9CSU2pl.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Inspector Koo",
+    "networks": [
+        {
+            "id": 885,
+            "logo_path": "/44I4aVlasm8Blb8WPGXTkMYuZJF.png",
+            "name": "JTBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uad6c\uacbd\uc774",
+    "overview": "A reclusive ex-cop reenters the game as an insurance investigator, searching for clues in crime scenes perfectly staged by a serial killer in her midst.",
+    "popularity": 6.1495,
+    "poster_path": "/ihAWMJ3K9J7WwA3ph57lxCLsQGA.jpg",
+    "production_companies": [
+        {
+            "id": 15975,
+            "logo_path": "/ewSxMJt8IeFHSOqfyKn1scZoOur.png",
+            "name": "KEYEAST",
+            "origin_country": "KR"
+        },
+        {
+            "id": 86981,
+            "logo_path": "/bS5ofUgzygOa5BE8sY3of7v8RmP.png",
+            "name": "JTBC Studios",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-10-30",
+            "episode_count": 12,
+            "id": 202962,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lbYBNUmHsxmtDQihYotO86VBcbI.jpg",
+            "season_number": 1,
+            "vote_average": 8.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "A never-before-seen inspector.",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 163,
+    "youtube_theme_added": 1797025278,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797025278,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ml8WWkJ0ySY"
+}
