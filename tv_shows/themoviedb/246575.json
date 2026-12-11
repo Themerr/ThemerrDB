@@ -1,0 +1,152 @@
+{
+    "adult": false,
+    "backdrop_path": "/nul9rs5kiOaEoMKVkVfaSMIU7KK.jpg",
+    "created_by": [
+        {
+            "credit_id": "679af746b23629e7f8fbc878",
+            "gender": 1,
+            "id": 1236787,
+            "name": "Sally Bradford McKenna",
+            "original_name": "Sally Bradford McKenna",
+            "profile_path": null
+        },
+        {
+            "credit_id": "679af76eb00d3bad92bd7291",
+            "gender": 1,
+            "id": 1224454,
+            "name": "Nahnatchka Khan",
+            "original_name": "Nahnatchka Khan",
+            "profile_path": "/lIr3fOt0OZgDlVBvyvIdWhzz2.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-12-19",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.peacocktv.com/stream-tv/laid",
+    "id": 246575,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2024-12-19",
+    "last_episode_to_air": {
+        "air_date": "2024-12-19",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 5695622,
+        "name": "Il Mostro del Sesso",
+        "overview": "Ruby must decide who she loves the most while also learning some news that points the case in a whole new direction.",
+        "production_code": "",
+        "runtime": 33,
+        "season_number": 1,
+        "show_id": 246575,
+        "still_path": "/twOUgJNOXeTcOG95hfTnd4g9cCK.jpg",
+        "vote_average": 4.2,
+        "vote_count": 4
+    },
+    "name": "Laid",
+    "networks": [
+        {
+            "id": 3353,
+            "logo_path": "/gIAcGTjKKr0KOHL5s4O36roJ8p7.png",
+            "name": "Peacock",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Laid",
+    "overview": "A woman finds out her former lovers are dying in unusual ways and must go back through her sex timeline to confront her past in order to move forward.",
+    "popularity": 6.6429,
+    "poster_path": "/3I7Hi6cZFgQqxmq4KipRBzvmay9.jpg",
+    "production_companies": [
+        {
+            "id": 26727,
+            "logo_path": "/jeTxdjXhzgKZyLr3l9MllkTn3fy.png",
+            "name": "Universal Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 1302,
+            "logo_path": "/zC3b70ixHh89qJIikLQPEvLqbPM.png",
+            "name": "Davis Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 66393,
+            "logo_path": null,
+            "name": "Fierce Baby Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 6237,
+            "logo_path": "/xfpb8Q8tVU0ZeQ6AUmi27jBRxra.png",
+            "name": "Porchlight Films",
+            "origin_country": "AU"
+        },
+        {
+            "id": 96496,
+            "logo_path": "/3BmTWbzRYtesfxvaB9s61j7zXgu.png",
+            "name": "All3Media International",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-12-19",
+            "episode_count": 8,
+            "id": 379492,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/3I7Hi6cZFgQqxmq4KipRBzvmay9.jpg",
+            "season_number": 1,
+            "vote_average": 4.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "A love story with a body count.",
+    "type": "Scripted",
+    "vote_average": 5.222,
+    "vote_count": 27,
+    "youtube_theme_added": 1797025384,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797025384,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=o3aGVnp-_T0"
+}
