@@ -1,0 +1,118 @@
+{
+    "adult": false,
+    "backdrop_path": "/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg",
+    "created_by": [
+        {
+            "credit_id": "69c9e3cb73d822c0918aa6b1",
+            "gender": 1,
+            "id": 6060817,
+            "name": "Yoo A-in",
+            "original_name": "\uc720\uc9c0\uc6d0",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-04-10",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://program.imbc.com/perfectcrown",
+    "id": 278573,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2026-05-16",
+    "last_episode_to_air": {
+        "air_date": "2026-05-16",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7022302,
+        "name": "Episode 12",
+        "overview": "No barrier is unbreakable, only those who wish it so. Can they leap beyond and shape their destiny?",
+        "production_code": null,
+        "runtime": 74,
+        "season_number": 1,
+        "show_id": 278573,
+        "still_path": "/osYja5t4SgBaFSIFStXhZ6uXB1h.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Perfect Crown",
+    "networks": [
+        {
+            "id": 97,
+            "logo_path": "/pOSCKaZhndUFYtxHXjQOV6xJi1s.png",
+            "name": "MBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "21\uc138\uae30 \ub300\uad70\ubd80\uc778",
+    "overview": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny.",
+    "popularity": 17.2079,
+    "poster_path": "/ocXkHSslrSWMz2ZJGl5MjF6dQr3.jpg",
+    "production_companies": [
+        {
+            "id": 26511,
+            "logo_path": "/muK9W0KLV8KfEnR7MYu0YpfpdnO.png",
+            "name": "MBC",
+            "origin_country": "KR"
+        },
+        {
+            "id": 139214,
+            "logo_path": "/1aHsO2tVEdJfIBYCy0G4VpWYDY8.png",
+            "name": "Kakao Entertainment",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-04-10",
+            "episode_count": 12,
+            "id": 431465,
+            "name": "Season 1",
+            "overview": "A class-defying romance between a prince with nothing but status and a woman who lacks only that.",
+            "poster_path": "/erENjfVjcGOSnBiGJnI79JkTOHL.jpg",
+            "season_number": 1,
+            "vote_average": 9.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "A royal deal\u2026 that changed everything.",
+    "type": "Scripted",
+    "vote_average": 8.936,
+    "vote_count": 249,
+    "youtube_theme_added": 1797028319,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028319,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5YBuIGtCwuw"
+}
