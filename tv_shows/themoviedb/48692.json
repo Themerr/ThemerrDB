@@ -1,0 +1,162 @@
+{
+    "adult": false,
+    "backdrop_path": "/loCzAjlZ7QeVgdfrdcPK35hT9Fu.jpg",
+    "created_by": [
+        {
+            "credit_id": "5b7e5757c3a368341a010d49",
+            "gender": 2,
+            "id": 15868,
+            "name": "Uli Edel",
+            "original_name": "Uli Edel",
+            "profile_path": "/d4UsOWPEgbNsuaQ7MUMPW11MYbe.jpg"
+        }
+    ],
+    "episode_run_time": [
+        135
+    ],
+    "first_air_date": "2002-12-27",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "",
+    "id": 48692,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2002-12-28",
+    "last_episode_to_air": {
+        "air_date": "2002-12-28",
+        "episode_number": 2,
+        "episode_type": "finale",
+        "id": 1556636,
+        "name": "Episode 2",
+        "overview": "",
+        "production_code": "",
+        "runtime": 90,
+        "season_number": 1,
+        "show_id": 48692,
+        "still_path": "/8c47BoIuHcBvi0S0h5rxKb9GKKI.jpg",
+        "vote_average": 5.0,
+        "vote_count": 1
+    },
+    "name": "Julius Caesar",
+    "networks": [
+        {
+            "id": 41,
+            "logo_path": "/6ISsKwa2XUhSC6oBtHZjYf6xFqv.png",
+            "name": "TNT",
+            "origin_country": "US"
+        },
+        {
+            "id": 308,
+            "logo_path": "/nGl2dDGonksWY4fTzPPdkK3oNyq.png",
+            "name": "Das Erste",
+            "origin_country": "DE"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Julius Caesar",
+    "overview": "Twenty year-old Julius Caesar flees Rome for his life during the reign of Sulla but through skill and ambition rises four decades later to become Rome's supreme dictator.",
+    "popularity": 4.9594,
+    "poster_path": "/6nso5Ljvy4e2uR1xt3wWC7MCeIr.jpg",
+    "production_companies": [
+        {
+            "id": 5461,
+            "logo_path": null,
+            "name": "De Angelis Group",
+            "origin_country": "IT"
+        },
+        {
+            "id": 974,
+            "logo_path": null,
+            "name": "Five Mile River Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 72304,
+            "logo_path": null,
+            "name": "Victory Media Group",
+            "origin_country": "US"
+        },
+        {
+            "id": 678,
+            "logo_path": "/AbIc38dGx4b8dhKS7oeRL6aXFDv.png",
+            "name": "Turner Network Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 986,
+            "logo_path": "/qDV8nLH9pjElZSnPmg29mzzNlTo.png",
+            "name": "ARD Degeto",
+            "origin_country": "DE"
+        },
+        {
+            "id": 264626,
+            "logo_path": null,
+            "name": "Global Entertainment Productions Holland BV",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "NL",
+            "name": "Netherlands"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2002-12-27",
+            "episode_count": 2,
+            "id": 108304,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/mwdxwF4f99Fhky0Dc3GQREgfIvO.jpg",
+            "season_number": 1,
+            "vote_average": 5.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "His time has come.",
+    "type": "Miniseries",
+    "vote_average": 6.132,
+    "vote_count": 19,
+    "youtube_theme_added": 1797029999,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029999,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5zrjL6NiGoo"
+}
