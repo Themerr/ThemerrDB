@@ -1,0 +1,150 @@
+{
+    "adult": false,
+    "backdrop_path": "/vvIWqE39bzyUcnZFVXe3xUqNaJR.jpg",
+    "created_by": [
+        {
+            "credit_id": "6953843bb112fd556de41ae2",
+            "gender": 1,
+            "id": 1594488,
+            "name": "Karina Holden",
+            "original_name": "Karina Holden",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6953844c22d62acac1e41aee",
+            "gender": 2,
+            "id": 2015754,
+            "name": "Cian O'Clery",
+            "original_name": "Cian O'Clery",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-05-18",
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 10764,
+            "name": "Reality"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81338328",
+    "id": 200731,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-04-01",
+    "last_episode_to_air": {
+        "air_date": "2026-04-01",
+        "episode_number": 7,
+        "episode_type": "finale",
+        "id": 7099215,
+        "name": "Episode 7",
+        "overview": "Familiar faces gather to celebrate Madison and Tyler's big news. James and Shelley spend quality time in Cape Cod. Connor finds comfort in his pals.",
+        "production_code": "",
+        "runtime": 54,
+        "season_number": 4,
+        "show_id": 200731,
+        "still_path": "/cZP0mtmo0TvSDKFcybhmObPreag.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Love on the Spectrum",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 27,
+    "number_of_seasons": 4,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Love on the Spectrum",
+    "overview": "In this romantic docuseries, people on the autism spectrum look for love and navigate the changing world of dating and relationships.",
+    "popularity": 5.3103,
+    "poster_path": "/7QnZq8yGLCHk4gFSsPRjAsAa4m1.jpg",
+    "production_companies": [
+        {
+            "id": 33438,
+            "logo_path": "/geKQwKBQr4XOHDCmBzWjP3UwVjJ.png",
+            "name": "Northern Pictures",
+            "origin_country": "AU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-05-18",
+            "episode_count": 6,
+            "id": 291543,
+            "name": "Season 1",
+            "overview": "In this romantic docuseries, people on the autism spectrum look for love and navigate the changing world of dating and relationships.",
+            "poster_path": "/q2AWBGL5q4cNC8AJBhtVDg0kwSr.jpg",
+            "season_number": 1,
+            "vote_average": 8.8
+        },
+        {
+            "air_date": "2024-01-19",
+            "episode_count": 7,
+            "id": 370790,
+            "name": "Season 2",
+            "overview": "Single people with autism \u2014 including new romantic hopefuls and familiar faces \u2014 search for the perfect partner in this dating docuseries.",
+            "poster_path": "/1A8dp3G8DmoHGn3j8lZ7sOBFu66.jpg",
+            "season_number": 2,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "2025-04-02",
+            "episode_count": 7,
+            "id": 387489,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/2GFp99xZtvEqMhVHREecAdcDbnL.jpg",
+            "season_number": 3,
+            "vote_average": 10.0
+        },
+        {
+            "air_date": "2026-04-01",
+            "episode_count": 7,
+            "id": 503604,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/qmM7nGdIaEieuIhdKFKqKIHRKx6.jpg",
+            "season_number": 4,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Reality",
+    "vote_average": 7.856,
+    "vote_count": 52,
+    "youtube_theme_added": 1797029283,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029283,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=lhGxH53-dAc"
+}
