@@ -1,0 +1,138 @@
+{
+    "adult": false,
+    "backdrop_path": "/jEDILaZtJOqNTEnFqWnYsCEVHpr.jpg",
+    "created_by": [
+        {
+            "credit_id": "5d964dcd35818f1cb0d6f9c2",
+            "gender": 2,
+            "id": 68844,
+            "name": "Hayden Schlossberg",
+            "original_name": "Hayden Schlossberg",
+            "profile_path": "/kLkKtht08e9Z451RpD5l5ebpwZu.jpg"
+        },
+        {
+            "credit_id": "5d964dc935818f1cb0d6f9bf",
+            "gender": 2,
+            "id": 68843,
+            "name": "Jon Hurwitz",
+            "original_name": "Jon Hurwitz",
+            "profile_path": "/fl3yAMOLbQFF86m8amwH2Ufntjs.jpg"
+        },
+        {
+            "credit_id": "5d964dd2075288002d3ee51a",
+            "gender": 2,
+            "id": 347335,
+            "name": "Josh Heald",
+            "original_name": "Josh Heald",
+            "profile_path": "/gAGqe7l5VMTdVZuah2YczbXOJUl.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2023-11-30",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81413928",
+    "id": 94244,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2023-11-30",
+    "last_episode_to_air": {
+        "air_date": "2023-11-30",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 4693022,
+        "name": "Last Call",
+        "overview": "The mission kicks into high gear when the squad learns shocking news about the nuke. It's all hands on deck to stop the explosion before it's too late.",
+        "production_code": "",
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 94244,
+        "still_path": "/yEfJ7G37EYMYSQT0JIoohcQ4t9x.jpg",
+        "vote_average": 8.6,
+        "vote_count": 5
+    },
+    "name": "Obliterated",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Obliterated",
+    "overview": "A special forces team thwarts a deadly plot in Sin City and parties accordingly. But when the real threat emerges, they must sober up to save Las Vegas.",
+    "popularity": 16.8187,
+    "poster_path": "/tWPAKr5RaZCQ1jaO2VRmvcIOrKh.jpg",
+    "production_companies": [
+        {
+            "id": 11073,
+            "logo_path": "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+            "name": "Sony Pictures Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 153809,
+            "logo_path": "/oT0IslUSMj660A2dNwxADv8V0rP.png",
+            "name": "Counterbalance Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-11-30",
+            "episode_count": 8,
+            "id": 133507,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/gL0W7WCakiXoEs2e0Cy4axSYOJW.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Even heroes get hangovers.",
+    "type": "Scripted",
+    "vote_average": 6.947,
+    "vote_count": 246,
+    "youtube_theme_added": 1797028608,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797028608,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=SM7BlwFpsEI"
+}
