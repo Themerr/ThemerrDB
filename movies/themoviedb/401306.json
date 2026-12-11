@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/wmMP0nmUtK27U7c18qdLz7zkPtM.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/1h1CErIdTrWY3I6Zs0ACUIwN1ik.jpg",
+        "id": 93287,
+        "name": "Seventh Company Collection",
+        "poster_path": "/tdxOH3rOheCi3RLbSx5cNlleMnr.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10752,
+            "name": "War"
+        }
+    ],
+    "homepage": "",
+    "id": 401306,
+    "imdb_id": "tt0075007",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "On a retrouv\u00e9 la 7\u00e8me compagnie !",
+    "overview": "The second part of the Seventh Company adventures.",
+    "popularity": 1.6904,
+    "poster_path": "/6df3QdLZc5xCOvGekKn5gzPYNiY.jpg",
+    "production_companies": [
+        {
+            "id": 45441,
+            "logo_path": null,
+            "name": "Gaumont Production",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1975-12-10",
+    "revenue": 0,
+    "runtime": 80,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Czech",
+            "iso_639_1": "cs",
+            "name": "\u010de\u0161tina"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Seventh Company Has Been Found",
+    "video": false,
+    "vote_average": 7.261,
+    "vote_count": 327,
+    "youtube_theme_added": 1797026732,
+    "youtube_theme_added_by": "49812856",
+    "youtube_theme_edited": 1797026732,
+    "youtube_theme_edited_by": "49812856",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=9i_9XpqqfUg"
+}
