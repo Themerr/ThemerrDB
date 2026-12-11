@@ -1,0 +1,138 @@
+{
+    "adult": false,
+    "backdrop_path": "/iDnZoZvv220H6pigUWt3BlfPdxQ.jpg",
+    "created_by": [
+        {
+            "credit_id": "6929dd3ea298fb991b30db78",
+            "gender": 0,
+            "id": 5844578,
+            "name": "Ban Ji-woon",
+            "original_name": "Ban Ji-woon",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        64
+    ],
+    "first_air_date": "2025-11-06",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.tving.com/contents/P001776344",
+    "id": 256226,
+    "in_production": false,
+    "languages": [
+        "ny",
+        "ko"
+    ],
+    "last_air_date": "2025-12-04",
+    "last_episode_to_air": {
+        "air_date": "2025-12-04",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6660644,
+        "name": "The Final X",
+        "overview": "Ah-jin\u2019s deepest darkest secrets are revealed just as she rises to the very top.",
+        "production_code": "",
+        "runtime": 56,
+        "season_number": 1,
+        "show_id": 256226,
+        "still_path": "/sd7Y6oQS2vEFF9QqV2FEPbzXdFA.jpg",
+        "vote_average": 9.1,
+        "vote_count": 4
+    },
+    "name": "Dear X",
+    "networks": [
+        {
+            "id": 3897,
+            "logo_path": "/cfMtt9sNl2bDyHuoPSZouEqDB9N.png",
+            "name": "TVING",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uce5c\uc560\ud558\ub294 X",
+    "overview": "Behind a beautiful face hides a cruel nature\u2014Baek Ah-jin, who sees through and manipulates others' hearts. After stepping on the sacrifices of many to reach the top, everything begins to change the moment she arrives there. A woman wearing a mask to escape hell and climb to the highest place. And the story of the Xs being brutally crushed by her.",
+    "popularity": 13.9141,
+    "poster_path": "/j2w2PZ5JHEv0HUXwrhsToYiTP4r.jpg",
+    "production_companies": [
+        {
+            "id": 116360,
+            "logo_path": "/mAdUKZhvKTEzjSWYWnt0U46OVpa.png",
+            "name": "Monster Union",
+            "origin_country": "KR"
+        },
+        {
+            "id": 273270,
+            "logo_path": null,
+            "name": "Siwoo Company",
+            "origin_country": ""
+        },
+        {
+            "id": 86418,
+            "logo_path": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+            "name": "Studio Dragon",
+            "origin_country": "KR"
+        },
+        {
+            "id": 128404,
+            "logo_path": "/dP3usmr6di1jMPH738rvbxdkmSQ.png",
+            "name": "CJ ENM",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-11-06",
+            "episode_count": 12,
+            "id": 397185,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/wfntYNjE8ZsfFKniWY07maFNJbj.jpg",
+            "season_number": 1,
+            "vote_average": 8.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chichewa",
+            "iso_639_1": "ny",
+            "name": ""
+        },
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "\"X\" Marks Her Next Victim.",
+    "type": "Scripted",
+    "vote_average": 8.6,
+    "vote_count": 139,
+    "youtube_theme_added": 1797025131,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797025131,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=71oWQNkjWL0"
+}
