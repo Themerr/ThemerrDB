@@ -1,0 +1,151 @@
+{
+    "adult": false,
+    "backdrop_path": "/2BqnTNccU5Kfgv5nCrSTBYDdiL5.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2015-07-02",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "http://chaosdragon.red",
+    "id": 63089,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2015-09-17",
+    "last_episode_to_air": {
+        "air_date": "2015-09-17",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 1104651,
+        "name": "One Chance in a Million",
+        "overview": "",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 63089,
+        "still_path": "/13V4j6z3kGsPFy3TIkVeosklFov.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
+    },
+    "name": "Chaos Dragon: Sekiryuu Sen'eki",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30b1\u30a4\u30aa\u30b9\u30c9\u30e9\u30b4\u30f3 \u8d64\u7adc\u6226\u5f79",
+    "overview": "The story takes place in Huanli (the Year of Dazzling) 3015. Donatia and Kouran, two countries fighting for supremacy, are causing the world to be torn apart due to the constant war. Amidst the strife is the island country Nil Kamui, which has lost its independence. Red Dragon, the guardian god of Nil Kamui, goes out of control. Will the island country be able to regain its independence?",
+    "popularity": 6.8302,
+    "poster_path": "/43N8CQpjwTStpWyael57Xhs7nH1.jpg",
+    "production_companies": [
+        {
+            "id": 56949,
+            "logo_path": "/7lPULuu10HlQEpmO2DvAWWlVQsq.png",
+            "name": "CONNECT",
+            "origin_country": "JP"
+        },
+        {
+            "id": 34525,
+            "logo_path": "/j9D2XIsKOSu6DHQCDd4Jue5gl00.png",
+            "name": "SILVER LINK.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        },
+        {
+            "id": 36342,
+            "logo_path": "/3xYrMZn6SrupK4R83EUgNPjzqj4.png",
+            "name": "Sammy",
+            "origin_country": "JP"
+        },
+        {
+            "id": 113750,
+            "logo_path": "/A3QVZ9Ah0yI2d2GiXUFpdlbTgyr.png",
+            "name": "SEGA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 60197,
+            "logo_path": "/D5B8l99tlFJGoMpYJk1kqxYdey.png",
+            "name": "Good Smile Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 59118,
+            "logo_path": "/9nTCEBgGaaI5swkv8gy2vny0Mb5.png",
+            "name": "Kodansha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4719,
+            "logo_path": "/b3smsDQQ2UEwqToJbVTlT4kgXBk.png",
+            "name": "Sotsu",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2015-07-02",
+            "episode_count": 12,
+            "id": 68192,
+            "name": "Season 1",
+            "overview": "In the year 3015, the great nations Danatia and Kouran divide the world in a cold war as they fight for supremacy. Amidst this standoff is the island country Nil Kamui, which has lost its independence. Red Dragon, the guardian god of Nil Kamui, goes out of control. Will the island country manage to regain its independence?",
+            "poster_path": "/2NNArCk5dTCyX3e6gKBPKkemUrC.jpg",
+            "season_number": 1,
+            "vote_average": 9.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.7,
+    "vote_count": 33,
+    "youtube_theme_added": 1797032133,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797032133,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=4fbHIzO9D84"
+}
