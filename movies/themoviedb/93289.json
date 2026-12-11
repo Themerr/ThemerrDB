@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/sf3LLFDjkZIABUnHi2tIY02az5r.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/1h1CErIdTrWY3I6Zs0ACUIwN1ik.jpg",
+        "id": 93287,
+        "name": "Seventh Company Collection",
+        "poster_path": "/tdxOH3rOheCi3RLbSx5cNlleMnr.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10752,
+            "name": "War"
+        }
+    ],
+    "homepage": "",
+    "id": 93289,
+    "imdb_id": "tt0070356",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Mais o\u00f9 est donc pass\u00e9e la 7\u00e8me compagnie ?",
+    "overview": "1940: During the chaotic running fights of the French army the 7th company disappears - nobody knows they've been taken captive. Only their scouting patrol, three witty but lazy guys, can escape and now wanders around behind the German lines. They'd like to just stay out the fights, but a Lieutenant urges them to use a captured truck to break through to their troops.",
+    "popularity": 2.2136,
+    "poster_path": "/clSsWDMsUJ49ptNkhJ0yLWyPXlU.jpg",
+    "production_companies": [
+        {
+            "id": 7961,
+            "logo_path": null,
+            "name": "Gaumont International",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1973-05-24",
+    "revenue": 0,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Now Where Did the Seventh Company Get to?",
+    "video": false,
+    "vote_average": 7.288,
+    "vote_count": 404,
+    "youtube_theme_added": 1797026689,
+    "youtube_theme_added_by": "49812856",
+    "youtube_theme_edited": 1797026689,
+    "youtube_theme_edited_by": "49812856",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=e5wt71pRA_Y"
+}
