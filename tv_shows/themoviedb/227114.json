@@ -1,0 +1,150 @@
+{
+    "adult": false,
+    "backdrop_path": "/kPOm8uBC7ajkjCWC0NM2lRbhRLs.jpg",
+    "created_by": [
+        {
+            "credit_id": "646e5339ea39490117142657",
+            "gender": 1,
+            "id": 4078907,
+            "name": "Steph Cha",
+            "original_name": "Steph Cha",
+            "profile_path": null
+        },
+        {
+            "credit_id": "646e532f894ed600bf772d5d",
+            "gender": 2,
+            "id": 1216134,
+            "name": "Ken Woodruff",
+            "original_name": "Ken Woodruff",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-08-13",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.amazon.com/dp/B0FDK7VRFF",
+    "id": 227114,
+    "in_production": false,
+    "languages": [
+        "en",
+        "ko"
+    ],
+    "last_air_date": "2025-08-13",
+    "last_episode_to_air": {
+        "air_date": "2025-08-13",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 6291051,
+        "name": "Annyeong",
+        "overview": "David pursues Rebecca after she's captured by Juno and Caddis operatives, leading to a high-speed chase and brutal ambush at an abandoned factory site.",
+        "production_code": "BTFY106",
+        "runtime": 49,
+        "season_number": 1,
+        "show_id": 227114,
+        "still_path": "/5wR23XiJu0NvOzY6OMx9mrW7sGj.jpg",
+        "vote_average": 6.8,
+        "vote_count": 13
+    },
+    "name": "Butterfly",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Butterfly",
+    "overview": "David Jung, a mysterious former US intelligence operative living in hiding in South Korea, has his life blown to pieces when the consequences of an impossible decision from his past come back to haunt him, and he finds himself hunted by Rebecca, a deadly young assassin, and Caddis, the sinister spy organization she works for.",
+    "popularity": 12.127,
+    "poster_path": "/8x1W0TR2VIe7ORaRI9zwDqeJn9q.jpg",
+    "production_companies": [
+        {
+            "id": 90375,
+            "logo_path": "/n1DLv6P0RaxqvJRnOXPRNuqDwfQ.png",
+            "name": "3AD",
+            "origin_country": "US"
+        },
+        {
+            "id": 122178,
+            "logo_path": "/fDbVQowlf20UGZUTFIxNRMVkB8W.png",
+            "name": "BOOM! Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 102745,
+            "logo_path": null,
+            "name": "The Amel Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 6831,
+            "logo_path": "/fWSI4EjIDEEzCNJC8OTPX9Pdbxv.png",
+            "name": "Big Indie Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-08-13",
+            "episode_count": 6,
+            "id": 342296,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/fTpD8cg1xkxO17iCSWFAxUBWdCV.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.2,
+    "vote_count": 157,
+    "youtube_theme_added": 1797029456,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797029456,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=G-giBCxd1A0"
+}
