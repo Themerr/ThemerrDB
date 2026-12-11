@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/rhrBU761a5B4w7hhpA9og3fNBCH.jpg",
+    "belongs_to_collection": null,
+    "budget": 4100000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 8440,
+    "imdb_id": "tt0293007",
+    "origin_country": [
+        "BR",
+        "AR"
+    ],
+    "original_language": "pt",
+    "original_title": "Carandiru",
+    "overview": "When a doctor decides to carry out an AIDS prevention program inside Latin America\u2019s largest prison: the Casa de Deten\u00e7\u00e3o de S\u00e3o Paulo \u2013 Carandiru, he meets the future victims of one of the darkest days in Brazilian history.",
+    "popularity": 2.0428,
+    "poster_path": "/bkq8RsbCb7ugW0ZmsD8SYEvQWSp.jpg",
+    "production_companies": [
+        {
+            "id": 37352,
+            "logo_path": null,
+            "name": "Oscar Kramer",
+            "origin_country": "AR"
+        },
+        {
+            "id": 2433,
+            "logo_path": "/fVqsWV3nnSBKbT9krbWrdcORWRu.png",
+            "name": "Petrobras",
+            "origin_country": "BR"
+        },
+        {
+            "id": 2434,
+            "logo_path": null,
+            "name": "HB Filmes",
+            "origin_country": "BR"
+        },
+        {
+            "id": 77682,
+            "logo_path": null,
+            "name": "Columbia TriStar Filmes do Brasil",
+            "origin_country": "BR"
+        },
+        {
+            "id": 13969,
+            "logo_path": "/pFh6R6D4wpztG5aSblu14TtrR57.png",
+            "name": "Globo Filmes",
+            "origin_country": "BR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BR",
+            "name": "Brazil"
+        },
+        {
+            "iso_3166_1": "AR",
+            "name": "Argentina"
+        }
+    ],
+    "release_date": "2003-04-11",
+    "revenue": 10781635,
+    "runtime": 145,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Inside here nobody is guilty. Do you believe that?",
+    "title": "Carandiru",
+    "video": false,
+    "vote_average": 7.586,
+    "vote_count": 648,
+    "youtube_theme_added": 1797027072,
+    "youtube_theme_added_by": "132591222",
+    "youtube_theme_edited": 1797027072,
+    "youtube_theme_edited_by": "132591222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=H5idlMXWozE"
+}
