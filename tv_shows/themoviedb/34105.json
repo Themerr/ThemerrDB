@@ -1,0 +1,110 @@
+{
+    "adult": false,
+    "backdrop_path": "/v3w1ttzuqoBWaJ17w8lv4AATMdo.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "1995-10-27",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 34105,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "1996-06-28",
+    "last_episode_to_air": {
+        "air_date": "1996-06-28",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 781900,
+        "name": "Animation is Fun!",
+        "overview": "Chie is a cel-painter at the animation studio where Kintaro works as an errand-boy. Production difficulties ensue, and Kintaro must rely on old friends to pull things through.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 1,
+        "show_id": 34105,
+        "still_path": "/7LEeKwj0jmOea8yxRRNGURgLjFX.jpg",
+        "vote_average": 7.667,
+        "vote_count": 12
+    },
+    "name": "Golden Boy",
+    "networks": [],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "GOLDEN BOY \u3055\u3059\u3089\u3044\u306e\u304a\u52c9\u5f37\u91ce\u90ce",
+    "overview": "Kintaro Oe is a 25-year-old boy who left Tokyo University and now lives a simple life, traveling by bicycle to learn everything he can about the world.",
+    "popularity": 12.3128,
+    "poster_path": "/ahkQ6qnqouwZw7nro2YDEYLzrNn.jpg",
+    "production_companies": [
+        {
+            "id": 6559,
+            "logo_path": null,
+            "name": "APPP Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2918,
+            "logo_path": "/gyEWUBWwqrm3H5T2hkERD9LxpOq.png",
+            "name": "Shueisha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3560,
+            "logo_path": "/yOsrKcVSpC9ofAkE6hJjvC8sW9u.png",
+            "name": "KSS",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1995-10-27",
+            "episode_count": 6,
+            "id": 44899,
+            "name": "Season 1",
+            "overview": "Kintaro, despite having met the requirements for a law degree, left Tokyo University without graduating. Golden Boy depicts his living the life of a free spirit, roaming Japan from town to town, job to job. During his travels, Kintaro meets several women whose lives he dramatically changes, despite poor first impressions. He constantly observes and studies the people and events around him, recording his findings in a notebook he carries on his belt.",
+            "poster_path": "/pokADwIuqVDxS05NrClF9S5TPmU.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "He's got a lust for life... and anything female!",
+    "type": "Video",
+    "vote_average": 8.159,
+    "vote_count": 552,
+    "youtube_theme_added": 1797026549,
+    "youtube_theme_added_by": "91066652",
+    "youtube_theme_edited": 1797026549,
+    "youtube_theme_edited_by": "91066652",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UKnVex8Hlcg"
+}
