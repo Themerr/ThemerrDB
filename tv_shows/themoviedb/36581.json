@@ -1,0 +1,164 @@
+{
+    "adult": false,
+    "backdrop_path": "/cxqRRYXiDPi6YRbCFbiJDAbbuxt.jpg",
+    "created_by": [
+        {
+            "credit_id": "6266761ef794ad004ff09fc1",
+            "gender": 2,
+            "id": 222332,
+            "name": "Tetsuro Amino",
+            "original_name": "\u30a2\u30df\u30ce\u30c6\u30c4\u30ed\u30fc",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2010-07-09",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "http://www.okiagari.net/",
+    "id": 36581,
+    "in_production": false,
+    "languages": [
+        "en",
+        "ja"
+    ],
+    "last_air_date": "2010-12-31",
+    "last_episode_to_air": {
+        "air_date": "2010-12-31",
+        "episode_number": 22,
+        "episode_type": "finale",
+        "id": 828651,
+        "name": "The Final Hunt",
+        "overview": "The mountain is on fire and threatens to engulf the entire town.  At the same time the final Shiki make their final effort to escape.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 36581,
+        "still_path": "/paFsgFneSR4XybQL5nxvqDSdRty.jpg",
+        "vote_average": 10.0,
+        "vote_count": 2
+    },
+    "name": "Shiki",
+    "networks": [
+        {
+            "id": 1,
+            "logo_path": "/4x4GsmRmSLLL0RVNKsoqAVH43tz.png",
+            "name": "Fuji TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 22,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u5c4d\u9b3c",
+    "overview": "Sotobamura is a small village with around 1300 residents; so small the village isn't even connected to a single highway. An isolated village in which old customs, such as the burial of the dead, are still practiced. One day, the bodies of three people are found dead. Although Ozaki Toshio, the village's lone doctor, feels uncertain, he treats the deaths as a normal occurrence. However, in the days following, the villagers start to die one after the other.",
+    "popularity": 17.0588,
+    "poster_path": "/zsWbTnNwNjqWvgZ9gqTcK9WLoWy.jpg",
+    "production_companies": [
+        {
+            "id": 88185,
+            "logo_path": "/7KGVmlLGv6hoon8UkqE7ls7z4op.png",
+            "name": "Daume",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2883,
+            "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+            "name": "Aniplex",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3341,
+            "logo_path": "/dTG5dXE1kU2mpmL9BNnraffckLU.png",
+            "name": "Fuji Television Network",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2918,
+            "logo_path": "/gyEWUBWwqrm3H5T2hkERD9LxpOq.png",
+            "name": "Shueisha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        },
+        {
+            "id": 92437,
+            "logo_path": "/oarjkRxQ0i0mzXkvBerbDaUaYbM.png",
+            "name": "DAX Production",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2011-05-25",
+            "episode_count": 11,
+            "id": 47604,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/9KvayaTkwnPxYBU9U4fxPz7DLUV.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2010-07-09",
+            "episode_count": 22,
+            "id": 47603,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/jHOsSh6S0wkgrghAJZmEZN64BSo.jpg",
+            "season_number": 1,
+            "vote_average": 8.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.956,
+    "vote_count": 238,
+    "youtube_theme_added": 1797074187,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074187,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Dqtm2DrcKWg"
+}
