@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/xSqaVqkbeSaPmeEyurWBaTSkgL9.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://a24films.com/films/a-different-man",
+    "id": 989662,
+    "imdb_id": "tt21097228",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "A Different Man",
+    "overview": "Aspiring actor Edward undergoes a radical medical procedure to drastically transform his appearance. But his new dream face quickly turns into a nightmare.",
+    "popularity": 5.1478,
+    "poster_path": "/lZZKTEvo92u1J5pm7QoEA5yN3du.jpg",
+    "production_companies": [
+        {
+            "id": 41077,
+            "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+            "name": "A24",
+            "origin_country": "US"
+        },
+        {
+            "id": 1422,
+            "logo_path": "/rIB6DuimR1qgLE14cBwpMABC2xx.png",
+            "name": "Killer Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 107116,
+            "logo_path": null,
+            "name": "Grand Motel Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-08-24",
+    "revenue": 1169365,
+    "runtime": 112,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "A Different Man",
+    "video": false,
+    "vote_average": 6.887,
+    "vote_count": 552,
+    "youtube_theme_added": 1797047195,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047195,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qD40xQVnidw"
+}
