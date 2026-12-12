@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/u5IhDThM1SClL4pkCUp8hOmsDQJ.jpg",
+    "belongs_to_collection": null,
+    "budget": 5000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        }
+    ],
+    "homepage": "",
+    "id": 335,
+    "imdb_id": "tt0064116",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "C'era una volta il West",
+    "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
+    "popularity": 12.2932,
+    "poster_path": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+    "production_companies": [
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 218,
+            "logo_path": null,
+            "name": "Rafran Cinematografica",
+            "origin_country": "IT"
+        },
+        {
+            "id": 25287,
+            "logo_path": null,
+            "name": "San Marco",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1968-12-21",
+    "revenue": 5380118,
+    "runtime": 166,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "There were three men in her life. One to take her\u2026 one to love her \u2014and one to kill her.",
+    "title": "Once Upon a Time in the West",
+    "video": false,
+    "vote_average": 8.259,
+    "vote_count": 5181,
+    "youtube_theme_added": 1797041547,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041547,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=1SN1JgKAqbE"
+}
