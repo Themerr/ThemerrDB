@@ -1,0 +1,75 @@
+{
+    "adult": false,
+    "backdrop_path": "/cXpkDrZWK8amdYXzf24LH67Vftn.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 529983,
+    "imdb_id": "tt5862166",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Poison Rose",
+    "overview": "A down-on-his-luck PI is hired by his old flame to investigate a murder. But while the case at first appears routine, it slowly reveals itself to be a complex interwoven web of crimes, suspects and dead bodies.",
+    "popularity": 3.1989,
+    "poster_path": "/gSzyUmg719TgAxarFZYWjLLMqvS.jpg",
+    "production_companies": [
+        {
+            "id": 90573,
+            "logo_path": null,
+            "name": "March On Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 7406,
+            "logo_path": null,
+            "name": "JTP Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 1020,
+            "logo_path": "/kuUIHNwMec4dwOLghDhhZJzHZTd.png",
+            "name": "Millennium Media",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2019-05-23",
+    "revenue": 323754,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A private eye. A public murder. A perfect crime.",
+    "title": "The Poison Rose",
+    "video": false,
+    "vote_average": 4.723,
+    "vote_count": 386,
+    "youtube_theme_added": 1797047492,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047492,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=glTF2YQ8eA8"
+}
