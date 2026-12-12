@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/kXodjrgzRTtQo6CnAkHbhlzZlcj.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257549119c29531db124b52",
+            "gender": 1,
+            "id": 3850,
+            "name": "Astrid Lindgren",
+            "original_name": "Astrid Lindgren",
+            "profile_path": "/4hfhciGbcV7WnukejAPWsn49O1w.jpg"
+        },
+        {
+            "credit_id": "554f710d92514162f2001820",
+            "gender": 2,
+            "id": 55006,
+            "name": "Olle Hellbom",
+            "original_name": "Olle Hellbom",
+            "profile_path": "/9FUybKg3vh5no9B8IpXfHpyiNBV.jpg"
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "1969-02-08",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "",
+    "id": 3714,
+    "in_production": false,
+    "languages": [
+        "sv"
+    ],
+    "last_air_date": "1969-05-03",
+    "last_episode_to_air": {
+        "air_date": "1969-05-03",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 1021627,
+        "name": "Pippi Goes on Board",
+        "overview": "Now Pippi is going to board the \u2018Hoppetossa\u2019 and leave Tommy and Annika. Pippi tries to console them, but it is simply not possible.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 3714,
+        "still_path": "/aNdQe920vnq3ItDwPyLOrroTRKR.jpg",
+        "vote_average": 6.0,
+        "vote_count": 5
+    },
+    "name": "Pippi Longstocking",
+    "networks": [
+        {
+            "id": 356,
+            "logo_path": "/zFb3TsNzVC8STlkSzbnF1FTHXTA.png",
+            "name": "SVT1",
+            "origin_country": "SE"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "SE"
+    ],
+    "original_language": "sv",
+    "original_name": "Pippi L\u00e5ngstrump",
+    "overview": "The adventures of Pippi Longstocking, an eccentric, super-strong, redheaded moppet and her best friends Tommy and Annika.",
+    "popularity": 10.9812,
+    "poster_path": "/bCMX9FK7fD6BncwsTFBhGAVvgTA.jpg",
+    "production_companies": [
+        {
+            "id": 41269,
+            "logo_path": null,
+            "name": "Nord Art AB",
+            "origin_country": ""
+        },
+        {
+            "id": 9138,
+            "logo_path": "/k7txH8XTs9BZwmTK6Drhjvt2ipu.png",
+            "name": "Sveriges Radio",
+            "origin_country": "SE"
+        },
+        {
+            "id": 609,
+            "logo_path": null,
+            "name": "Iduna Film Produktiongesellschaft",
+            "origin_country": "DE"
+        },
+        {
+            "id": 78544,
+            "logo_path": null,
+            "name": "Nord Art",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "SE",
+            "name": "Sweden"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1969-02-08",
+            "episode_count": 13,
+            "id": 63134,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/9UbNinmN7Zl0mIeDDKRFcza5ZCg.jpg",
+            "season_number": 1,
+            "vote_average": 6.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Swedish",
+            "iso_639_1": "sv",
+            "name": "Svenska"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.352,
+    "vote_count": 192,
+    "youtube_theme_added": 1797034957,
+    "youtube_theme_added_by": "9823805",
+    "youtube_theme_edited": 1797034957,
+    "youtube_theme_edited_by": "9823805",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Dw88frvlOCA"
+}
