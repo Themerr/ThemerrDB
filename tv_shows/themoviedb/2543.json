@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/mMsOXipsdhRxxDvdNGQZk02yOa0.jpg",
+    "created_by": [
+        {
+            "credit_id": "55d05799c3a3681bee006e33",
+            "gender": 2,
+            "id": 61821,
+            "name": "Robert S. Baker",
+            "original_name": "Robert S. Baker",
+            "profile_path": "/9TuhBC9K5uQwBDtULBmc9At9j1z.jpg"
+        }
+    ],
+    "episode_run_time": [
+        49
+    ],
+    "first_air_date": "1971-09-17",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 2543,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1972-02-25",
+    "last_episode_to_air": {
+        "air_date": "1972-02-25",
+        "episode_number": 24,
+        "episode_type": "finale",
+        "id": 197173,
+        "name": "Someone Waiting",
+        "overview": "Brett resumes race car driving, only to become the target of someone who is willing to kill him in order to make him stop.",
+        "production_code": "",
+        "runtime": 49,
+        "season_number": 1,
+        "show_id": 2543,
+        "still_path": "/ubrSe1NGtnECBdMyxuZQ1vqI0O8.jpg",
+        "vote_average": 7.143,
+        "vote_count": 7
+    },
+    "name": "The Persuaders!",
+    "networks": [
+        {
+            "id": 9,
+            "logo_path": "/oz9pjTHnBUmlju8OkaTymhKbh6C.png",
+            "name": "ITV1",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 24,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Persuaders!",
+    "overview": "An English aristocrat and an American millionaire come together to tackle crime.",
+    "popularity": 19.8477,
+    "poster_path": "/jDzoUNUwVKIPMaf67wAg4Nby3oo.jpg",
+    "production_companies": [
+        {
+            "id": 1155,
+            "logo_path": "/rKTzFu5woCo8k0u9ML7mWeLY541.png",
+            "name": "ITC Entertainment",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1974-02-22",
+            "episode_count": 5,
+            "id": 8127,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/A4PioB7EUhkEp5SO0IAZljJCVBq.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1971-09-17",
+            "episode_count": 24,
+            "id": 8126,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/sqcNWic2SZb7i6tvzhsHAs2Ao9p.jpg",
+            "season_number": 1,
+            "vote_average": 7.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "A pair of Playboys with nothing in common but trouble!",
+    "type": "Scripted",
+    "vote_average": 7.656,
+    "vote_count": 141,
+    "youtube_theme_added": 1797034733,
+    "youtube_theme_added_by": "9823805",
+    "youtube_theme_edited": 1797034733,
+    "youtube_theme_edited_by": "9823805",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=b6Ljwz7SueY"
+}
