@@ -1,0 +1,75 @@
+{
+    "adult": false,
+    "backdrop_path": "/wofTDrrNvySkjrv2v34jqpPZAP6.jpg",
+    "belongs_to_collection": null,
+    "budget": 90000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://tv.apple.com/movie/umc.cmc.4p7gv4trt1rt0kuiwzmitibiv",
+    "id": 1236470,
+    "imdb_id": "tt21103218",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Lost Bus",
+    "overview": "A determined father risks everything to rescue a dedicated teacher and her students from a raging wildfire.",
+    "popularity": 6.4869,
+    "poster_path": "/4IPxzGlE17fJAwUTMul4opMeutA.jpg",
+    "production_companies": [
+        {
+            "id": 3172,
+            "logo_path": "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
+            "name": "Blumhouse Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 134167,
+            "logo_path": "/5FsrPc1N52tT6ApJhFUlTOrkjlE.png",
+            "name": "Comet Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 194232,
+            "logo_path": "/oE7H93u8sy5vvW5EH3fpCp68vvB.png",
+            "name": "Apple Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-09-19",
+    "revenue": 0,
+    "runtime": 130,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Inspired by a true story of survival.",
+    "title": "The Lost Bus",
+    "video": false,
+    "vote_average": 7.026,
+    "vote_count": 895,
+    "youtube_theme_added": 1797049921,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049921,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qAQftJQTtfM"
+}
