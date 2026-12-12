@@ -1,0 +1,124 @@
+{
+    "adult": false,
+    "backdrop_path": "/dyDxxLRTwqGFNOCtLbpxD1QLlfJ.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ouB7lVkdGJgHq776dmWE6GTZeaA.jpg",
+        "id": 661031,
+        "name": "Pok\u00e9mon (Alternate Continuity) Collection",
+        "poster_path": "/caRQp2qsUFHQ0NYpEfxA8Pm2Gl4.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 436931,
+    "imdb_id": "tt6595896",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u5287\u5834\u7248 \u30dd\u30b1\u30c3\u30c8\u30e2\u30f3\u30b9\u30bf\u30fc \u30ad\u30df\u306b\u304d\u3081\u305f\uff01",
+    "overview": "Ash Ketchum wakes up late one morning after having broken his alarm clock in his sleep. He eventually makes it to Professor Oak's lab, but is told that the three starter Pok\u00e9mon, Bulbasaur, Squirtle, and Charmander, have already been taken by Trainers who were on time. However, Oak reveals that he has one more Pok\u00e9mon, an Electric-type named Pikachu. Despite its volatile and feisty personality, as well as its refusal to get inside a Pok\u00e9 Ball, Ash happily takes Pikachu for his journey.",
+    "popularity": 5.2426,
+    "poster_path": "/7vWiCtO1pa0oSG6QTyVKd8eyLLk.jpg",
+    "production_companies": [
+        {
+            "id": 5372,
+            "logo_path": "/tPtJc2rCOTHEzJQPStT6m3dI0eK.png",
+            "name": "OLM",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12653,
+            "logo_path": null,
+            "name": "Pikachu Project",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9149,
+            "logo_path": "/isLUpud9N56ifftJZ4XvzwBBpoG.png",
+            "name": "Shogakukan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12655,
+            "logo_path": "/dfGqf2NoMVPrDywDL90D5HAhBlW.png",
+            "name": "Shogakukan-Shueisha Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 12654,
+            "logo_path": "/hBWpNb7x4R77xxltwNtM0ANboW6.png",
+            "name": "The Pok\u00e9mon Company",
+            "origin_country": "JP"
+        },
+        {
+            "id": 13070,
+            "logo_path": "/ks2FscpAGYlfj4ZawdQF5vgtWyM.png",
+            "name": "TakaraTomy",
+            "origin_country": "JP"
+        },
+        {
+            "id": 8157,
+            "logo_path": "/pEqcMX1aG3JvtDgfh2wNZJLCcb4.png",
+            "name": "jeki",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2017-07-15",
+    "revenue": 37552144,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Pok\u00e9mon the Movie: I Choose You!",
+    "video": false,
+    "vote_average": 7.095,
+    "vote_count": 701,
+    "youtube_theme_added": 1797041211,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041211,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MQ5IVh8buu8"
+}
