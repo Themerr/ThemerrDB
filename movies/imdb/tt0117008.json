@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/t3HVA7XdVnQneMjI5hYjEhXmHY3.jpg",
+    "belongs_to_collection": null,
+    "budget": 36000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 10830,
+    "imdb_id": "tt0117008",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Matilda",
+    "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her.",
+    "popularity": 11.7095,
+    "poster_path": "/wYoDpWInsBEVSmWStnRH06ddoyk.jpg",
+    "production_companies": [
+        {
+            "id": 216,
+            "logo_path": "/iKPzC6YxqNAk6fMoTtFhIF5p6yw.png",
+            "name": "Jersey Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 559,
+            "logo_path": "/eC0bWHVjnjUducyA6YFoEFqnPMC.png",
+            "name": "TriStar Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1996-08-02",
+    "revenue": 33500000,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Somewhere inside all of us is the power to change the world.",
+    "title": "Matilda",
+    "video": false,
+    "vote_average": 7.193,
+    "vote_count": 5073,
+    "youtube_theme_added": 1797049432,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049432,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=OzrMIwlqhE0"
+}
