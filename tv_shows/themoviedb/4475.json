@@ -1,0 +1,113 @@
+{
+    "adult": false,
+    "backdrop_path": "/fVKQKeneq02vTBbUwJj5Bg6GgwK.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        95
+    ],
+    "first_air_date": "2006-12-17",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.skyone.co.uk/hogfather/",
+    "id": 4475,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2006-12-18",
+    "last_episode_to_air": {
+        "air_date": "2006-12-18",
+        "episode_number": 2,
+        "episode_type": "finale",
+        "id": 1068217,
+        "name": "Part 2",
+        "overview": "Lord Downey, the Head of The Assassins\u2019 Guild, is approached with a proposal: enlist the ruthless Mr. Teatime to kill the Hogfather. When the Hogfather disappears, Death is summoned to fill the fat man\u2019s shoes, and a further plan to outwit the Auditors is underway. But who can stop them? Death\u2019s adopted granddaughter and mild-mannered governess Susan Sto-Helit? Mustrum Ridcully, Head of the Unseen University? Ridcully\u2019s motley band of wizards? Hex, the thinking engine?",
+        "production_code": "",
+        "runtime": 95,
+        "season_number": 1,
+        "show_id": 4475,
+        "still_path": "/hALZIq2YqUTDK9hysgASrZ9kOIn.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Hogfather",
+    "networks": [
+        {
+            "id": 214,
+            "logo_path": "/zmQgfjL8dTYq4AZWjxmxagyhLef.png",
+            "name": "Sky One",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Hogfather",
+    "overview": "On the night before Hogswatch, the holiday where children anticipate presents from the beloved Hogfather, Death notices that the Hogfather's life-timer is lying broken on the floor of his castle. Could it be that Hogswatch will not happen this year?",
+    "popularity": 4.727,
+    "poster_path": "/krLr7RT4W3l7Pv89eYAl7ZyERTO.jpg",
+    "production_companies": [
+        {
+            "id": 3126,
+            "logo_path": null,
+            "name": "The Mob",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2006-12-17",
+            "episode_count": 2,
+            "id": 60211,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/14YvHNN5n3E0aklS0URNG7IBM1F.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Expect the unexpected.",
+    "type": "Miniseries",
+    "vote_average": 7.339,
+    "vote_count": 28,
+    "youtube_theme_added": 1797039364,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797039364,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UqTYcKoueRY"
+}
