@@ -1,0 +1,76 @@
+{
+    "adult": false,
+    "backdrop_path": "/cU9HXBinAA0Q67pWlsj0kpKfsG3.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/l3PLRZySX7u3S61I6OJQ0asVO1j.jpg",
+        "id": 680435,
+        "name": "Code Geass: Lelouch of the Rebellion Collection",
+        "poster_path": "/mQTE9F6Sfdia9FgnPeDhlEi2KzE.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "http://www.geass.jp/L-geass/",
+    "id": 477776,
+    "imdb_id": "tt8100900",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30b3\u30fc\u30c9\u30ae\u30a2\u30b9 \u53cd\u9006\u306e\u30eb\u30eb\u30fc\u30b7\u30e5\u2160 \u8208\u9053",
+    "overview": "The world is at war. Lelouch Lamperouge, an exiled prince, encounters a strange girl known as C.C., who gifts him with a great power. With this ability, Lelouch can get anyone to do as he wills. But the power of Geass: is it a blessing\u2026or a curse?",
+    "popularity": 2.233,
+    "poster_path": "/lRfTNdwfcXnECZXeZswMOSV3q36.jpg",
+    "production_companies": [
+        {
+            "id": 3153,
+            "logo_path": "/yKZ9UarLSu9Y4Gpw33nKRQOPM7z.png",
+            "name": "SUNRISE",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2017-10-21",
+    "revenue": 639812,
+    "runtime": 135,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The birth of a demon, and the beginning of a rebellion",
+    "title": "Code Geass: Lelouch of the Rebellion I - Initiation",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 45,
+    "youtube_theme_added": 1797042087,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797042087,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=G8CFuZ9MseQ"
+}
