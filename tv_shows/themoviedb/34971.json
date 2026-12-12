@@ -30,30 +30,6 @@
     ],
     "last_air_date": "2026-12-05",
     "last_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 2,
-        "episode_type": "standard",
-        "id": 8178020,
-        "name": "Vaults in the Box?!",
-        "overview": "The buyers travel to Redlands for a vault auction, where Dusty demonstrates his virtuoso skills and Dave\u2019s unit ends up being music to HIS ears as well.",
-        "production_code": null,
-        "runtime": 42,
-        "season_number": 19,
-        "show_id": 34971,
-        "still_path": "/xvZSTvXlcfNOIRiYSEXEjw7HtPX.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Storage Wars",
-    "networks": [
-        {
-            "id": 129,
-            "logo_path": "/ptSTdU4GPNJ1M8UVEOtA0KgtuNk.png",
-            "name": "A&E",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-11",
         "episode_number": 3,
         "episode_type": "standard",
@@ -68,6 +44,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Storage Wars",
+    "networks": [
+        {
+            "id": 129,
+            "logo_path": "/ptSTdU4GPNJ1M8UVEOtA0KgtuNk.png",
+            "name": "A&E",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 371,
     "number_of_seasons": 19,
     "origin_country": [
@@ -76,7 +62,7 @@
     "original_language": "en",
     "original_name": "Storage Wars",
     "overview": "When rent is not paid on a storage locker for three months in California, the contents can be sold by an auctioneer as a single lot of items in the form of a cash-only auction. The show follows professional buyers who purchase the contents based only on a five-minute inspection of what they can see from the door when it is open. The goal is to turn a profit on the merchandise.",
-    "popularity": 25.6775,
+    "popularity": 25.9706,
     "poster_path": "/aI4HWTpEnps1lDyxy5vScazpxDy.jpg",
     "production_companies": [
         {

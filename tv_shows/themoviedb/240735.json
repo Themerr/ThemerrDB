@@ -57,10 +57,10 @@
         "episode_number": 2,
         "episode_type": "standard",
         "id": 8174427,
-        "name": "Episode 2",
-        "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "name": "Purple and the Green",
+        "overview": "Storybook duo (Angela Giarratana & Jeremy Culhane) face a final chapter... and teach Vic a lesson.",
+        "production_code": null,
+        "runtime": 31,
         "season_number": 4,
         "show_id": 240735,
         "still_path": null,
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Very Important People",
     "overview": "Comedians are given makeovers to be transformed into someone completely new, and then have a fully-improvised interview with host Vic Michaelis.",
-    "popularity": 22.1684,
+    "popularity": 23.7498,
     "poster_path": "/aSFobr0lugnxJLmb7ssSINLXORI.jpg",
     "production_companies": [
         {

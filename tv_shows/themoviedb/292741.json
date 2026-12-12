@@ -41,13 +41,13 @@
         "id": 7480260,
         "name": "Under and Alone",
         "overview": "Saga strikes a dangerous deal with Jurek, while Ida's buried memories provide long-awaited answers.",
-        "production_code": "43",
-        "runtime": 42,
+        "production_code": null,
+        "runtime": 43,
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg",
-        "vote_average": 7.1,
-        "vote_count": 4
+        "vote_average": 8.35,
+        "vote_count": 10
     },
     "name": "Nocturne",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 48.1805,
+    "popularity": 59.6644,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -130,7 +130,7 @@
             "overview": "",
             "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "season_number": 1,
-            "vote_average": 6.5
+            "vote_average": 6.6
         }
     ],
     "softcore": false,
@@ -144,8 +144,8 @@
     "status": "Returning Series",
     "tagline": "Outthink the killer. Outrun the lies.",
     "type": "Scripted",
-    "vote_average": 7.6,
-    "vote_count": 85,
+    "vote_average": 7.593,
+    "vote_count": 86,
     "youtube_theme_added": 1797028564,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_edited": 1797028564,

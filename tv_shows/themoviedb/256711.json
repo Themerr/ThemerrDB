@@ -41,19 +41,19 @@
     ],
     "last_air_date": "2026-12-04",
     "last_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 8,
+        "air_date": "2026-12-11",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 8188251,
-        "name": "What You Know",
-        "overview": "Danger follows Sarah and Megan who approach unlikely allies. Mounting debts put pressure on Tom.",
+        "id": 8188252,
+        "name": "What You Have",
+        "overview": "The trial begins as Rudy, Deck and Bruiser race to find evidence before an explosive stand-off.",
         "production_code": null,
-        "runtime": 43,
+        "runtime": null,
         "season_number": 2,
         "show_id": 256711,
-        "still_path": "/tR8osRUcYT98GgTIInGYv1uezDz.jpg",
-        "vote_average": 9.0,
-        "vote_count": 5
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "The Rainmaker",
     "networks": [
@@ -65,12 +65,12 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 8188252,
-        "name": "What You Have",
-        "overview": "The trial begins as Rudy, Deck and Bruiser race to find evidence before an explosive stand-off.",
+        "air_date": "2026-12-18",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 8188899,
+        "name": "Who You Are",
+        "overview": "Without their most important piece of evidence, time is running out for Rudy, Bruiser, and Deck. While Victor fears for his future, Sarah is pressured to make a deal that jeopardizes Rudy's case. Ultimately, Rudy has to go all in on a risky move.",
         "production_code": null,
         "runtime": null,
         "season_number": 2,
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "The Rainmaker",
     "overview": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
-    "popularity": 34.0874,
+    "popularity": 33.9092,
     "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
     "production_companies": [
         {

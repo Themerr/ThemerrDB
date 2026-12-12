@@ -76,6 +76,12 @@
             "origin_country": "US"
         },
         {
+            "id": 191,
+            "logo_path": "/hDshGefbigrvUnGeRlqSQzUtsJB.png",
+            "name": "TVOntario",
+            "origin_country": "CA"
+        },
+        {
             "id": 9757,
             "logo_path": null,
             "name": "pbs kids",
@@ -421,7 +427,7 @@
     "status": "Ended",
     "tagline": "What a wonderful kind of day!",
     "type": "Scripted",
-    "vote_average": 6.974,
+    "vote_average": 7.0,
     "vote_count": 196,
     "youtube_theme_added": 1795319796,
     "youtube_theme_added_by": "13478274",

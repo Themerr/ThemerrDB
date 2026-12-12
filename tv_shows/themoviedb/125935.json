@@ -38,8 +38,8 @@
         "season_number": 6,
         "show_id": 125935,
         "still_path": "/80AvewBQRs0NRPi0eEnH2TCGMHG.jpg",
-        "vote_average": 6.0,
-        "vote_count": 2
+        "vote_average": 6.667,
+        "vote_count": 3
     },
     "name": "Abbott Elementary",
     "networks": [
@@ -57,7 +57,7 @@
         "id": 7964326,
         "name": "Episode 9",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 6,
         "show_id": 125935,
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
             "season_number": 6,
-            "vote_average": 6.8
+            "vote_average": 6.9
         }
     ],
     "softcore": false,

@@ -35,30 +35,6 @@
     ],
     "last_air_date": "2026-12-04",
     "last_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 7499442,
-        "name": "Storm Front",
-        "overview": "Dwight braces for a storm as he fights to keep his operation running.",
-        "production_code": "",
-        "runtime": 35,
-        "season_number": 4,
-        "show_id": 153312,
-        "still_path": "/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg",
-        "vote_average": 9.2,
-        "vote_count": 22
-    },
-    "name": "Tulsa King",
-    "networks": [
-        {
-            "id": 4330,
-            "logo_path": "/fi83B1oztoS47xxcemFdPMhIzK.png",
-            "name": "Paramount+",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-11",
         "episode_number": 9,
         "episode_type": "standard",
@@ -70,6 +46,30 @@
         "season_number": 4,
         "show_id": 153312,
         "still_path": "/nLaYJU972p8eiIOAk91b3uZaiCY.jpg",
+        "vote_average": 9.214,
+        "vote_count": 7
+    },
+    "name": "Tulsa King",
+    "networks": [
+        {
+            "id": 4330,
+            "logo_path": "/fi83B1oztoS47xxcemFdPMhIzK.png",
+            "name": "Paramount+",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-18",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 7499444,
+        "name": "Exit Interview",
+        "overview": "Dwight's empire is on the brink - but a brutal double-cross shifts the balance of power, forcing him towards a dangerous new throne.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 4,
+        "show_id": 153312,
+        "still_path": "/3mH3EqrA5dct6MIRqt1SX3DYtY5.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Tulsa King",
     "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-    "popularity": 199.6017,
+    "popularity": 214.3167,
     "poster_path": "/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
     "production_companies": [
         {
@@ -196,7 +196,7 @@
     "status": "Returning Series",
     "tagline": "Storms break. Kings don't.",
     "type": "Scripted",
-    "vote_average": 8.32,
+    "vote_average": 8.3,
     "vote_count": 3007,
     "youtube_theme_added": 1791746552,
     "youtube_theme_added_by": "7787007",

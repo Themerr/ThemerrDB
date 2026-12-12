@@ -24,17 +24,17 @@
     ],
     "last_air_date": "2026-10-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 8124693,
-        "name": "Episode 9",
-        "overview": "Katherine Ryan hosts, with guest panellists presenter, producer and novelist Richard Osman, and journalist and presenter Cathy Newman.",
-        "production_code": "",
-        "runtime": 34,
+        "air_date": "2026-12-11",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 8146730,
+        "name": "Episode 10",
+        "overview": "Martin Clunes hosts, with guests comedian and actor Ross Noble, and playwright and producer Lucy Prebble joining team captains Ian Hislop and Sue Perkins (standing in for Paul Merton).",
+        "production_code": null,
+        "runtime": 29,
         "season_number": 72,
         "show_id": 797,
-        "still_path": "/lHbGaAzm8EllDa9vagqa869tywk.jpg",
+        "still_path": "/7ITNCX923Lld5Gsy0RiSrx1w9nU.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -53,21 +53,7 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "id": 8146730,
-        "name": "Episode 10",
-        "overview": "Martin Clunes hosts, with guests comedian and actor Ross Noble, and playwright and producer Lucy Prebble joining team captains Ian Hislop and Paul Merton.",
-        "production_code": null,
-        "runtime": 29,
-        "season_number": 72,
-        "show_id": 797,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 652,
     "number_of_seasons": 72,
     "origin_country": [
@@ -76,7 +62,7 @@
     "original_language": "en",
     "original_name": "Have I Got News for You",
     "overview": "Hilarious, totally-irreverent, near-slanderous political quiz show, based mainly on news stories from the last week or so, that leaves no party, personality or action unscathed in pursuit of laughs.",
-    "popularity": 116.9783,
+    "popularity": 136.9884,
     "poster_path": "/gYrG6F8OXBa8C0Lfx10XaZsHKaw.jpg",
     "production_companies": [
         {

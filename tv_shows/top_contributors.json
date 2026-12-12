@@ -12,6 +12,20 @@
       "contributions": 403
     },
     {
+      "user_id": "7787007",
+      "login": "dan2804",
+      "name": "dan2804",
+      "avatar_url": "https://github.com/dan2804.png?size=96",
+      "contributions": 138
+    },
+    {
+      "user_id": "220218854",
+      "login": "supervo87",
+      "name": "supervo87",
+      "avatar_url": "https://github.com/supervo87.png?size=96",
+      "contributions": 117
+    },
+    {
       "user_id": "175335713",
       "login": "sebrilax",
       "name": "sebrilax",
@@ -24,20 +38,6 @@
       "name": "Lurking Ninja",
       "avatar_url": "https://github.com/LurkingNinja.png?size=96",
       "contributions": 75
-    },
-    {
-      "user_id": "275524737",
-      "login": "snofflene",
-      "name": "snofflene",
-      "avatar_url": "https://github.com/snofflene.png?size=96",
-      "contributions": 73
-    },
-    {
-      "user_id": "42013603",
-      "login": "ReenigneArcher",
-      "name": "Dave Lane",
-      "avatar_url": "https://github.com/ReenigneArcher.png?size=96",
-      "contributions": 72
     }
   ]
 }

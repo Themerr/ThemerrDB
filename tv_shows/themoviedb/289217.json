@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/xaToO3TYQcUgOZnY3hC1MGJAeR0.jpg",
+    "backdrop_path": "/gIhcN8Q13RB9AAw5Cgcy6h7UC8e.jpg",
     "created_by": [],
     "episode_run_time": [
         24
@@ -30,7 +30,7 @@
         "id": 6614408,
         "name": "I Want to Be a Family",
         "overview": "Enji and Suzume get an invitation to continue research at a facility in America and Alma suggests they accept.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 289217,
@@ -62,7 +62,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30eb\u30de\u3061\u3083\u3093\u306f\u5bb6\u65cf\u306b\u306a\u308a\u305f\u3044",
     "overview": "She's small. She's sweet. She's\u2026capable of obliterating a tank in under three seconds?! Built by Enji and Suzume, two underappreciated genius scientists, Alma is the ultimate self-learning AI. There\u2019s just one thing: She thinks they\u2019re her mom and dad! Now as unexpected co-parents, the duo must hide their budding romantic feelings while taking on the messiest experiment of all: family life!",
-    "popularity": 11.542,
+    "popularity": 14.9668,
     "poster_path": "/n73fDZchQ1xdD6XWFuajHFjIWzi.jpg",
     "production_companies": [
         {
@@ -150,7 +150,7 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 7.6,
-    "vote_count": 15,
+    "vote_count": 16,
     "youtube_theme_added": 1792884254,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_edited": 1792884254,
