@@ -1,0 +1,199 @@
+{
+    "adult": false,
+    "backdrop_path": "/8Ep5ppQvqFvaMQrX3ENmM4jpNPI.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2003-04-06",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.tv-tokyo.co.jp/anime/sonic_x",
+    "id": 10926,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2009-08-06",
+    "last_episode_to_air": {
+        "air_date": "2009-08-06",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 440633,
+        "name": "So Long Sonic",
+        "overview": "After the galaxy is saved, Sonic and his friends recalls memorable moments and anticipate their future.",
+        "production_code": "",
+        "runtime": 78,
+        "season_number": 3,
+        "show_id": 10926,
+        "still_path": "/jhNUxBYRGo0FGo6ioCG44FZcbWN.jpg",
+        "vote_average": 9.4,
+        "vote_count": 5
+    },
+    "name": "Sonic X",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 252,
+            "logo_path": "/zFZ5KCuvx7K0vP9XgGcidfXjuUd.png",
+            "name": "TV Aichi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 822,
+            "logo_path": "/gOlBe3BMo5WJHeUlWBBfKawgdiO.png",
+            "name": "TVQ",
+            "origin_country": "JP"
+        },
+        {
+            "id": 824,
+            "logo_path": "/6foQmoPac7WCDnDuDbuCZklmDuA.png",
+            "name": "TV Osaka",
+            "origin_country": "JP"
+        },
+        {
+            "id": 938,
+            "logo_path": "/f12LLqBVFnDVIY8HidhWEitI77c.png",
+            "name": "TVh",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2064,
+            "logo_path": "/qi4L1ffRabF5LJqVimCaaUYpeSj.png",
+            "name": "TSC",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3046,
+            "logo_path": null,
+            "name": "Yahoo! D\u014dga",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6349,
+            "logo_path": "/yZRBCpjsFDmXrw3yahyez2tVwEv.png",
+            "name": "DMM.com",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 78,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30bd\u30cb\u30c3\u30afX",
+    "overview": "After getting stranded on Earth, Sonic and his friends team up with 12-year-old Chris Thorndyke to collect all the Chaos Emeralds and defeat the evil Dr. Eggman.",
+    "popularity": 24.1687,
+    "poster_path": "/1EFqCQv0td8LMogXCpNEAW3uxgL.jpg",
+    "production_companies": [
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 31029,
+            "logo_path": "/hJBg4AKIAV0FdP6dFt4akwvOysY.png",
+            "name": "Sonic Team",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7164,
+            "logo_path": "/vHsaqTkQ2ZTbdqrCA272YahoVlg.png",
+            "name": "TMS Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 113750,
+            "logo_path": "/A3QVZ9Ah0yI2d2GiXUFpdlbTgyr.png",
+            "name": "SEGA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3035,
+            "logo_path": "/oi0rqK6jBfG4TbGuczGlVqFAtPL.png",
+            "name": "4Kids Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2003-04-06",
+            "episode_count": 26,
+            "id": 21312,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/kP6kmJgy2hPDdAEasvIdFh6okXH.jpg",
+            "season_number": 1,
+            "vote_average": 7.9
+        },
+        {
+            "air_date": "2003-10-05",
+            "episode_count": 26,
+            "id": 21313,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/s6SPXKslkbQE3iBWyWdNQLVuAyR.jpg",
+            "season_number": 2,
+            "vote_average": 8.4
+        },
+        {
+            "air_date": "2009-08-06",
+            "episode_count": 26,
+            "id": 21314,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/sZe6IQ8dhe7bcDxcExaUzbfpAcc.jpg",
+            "season_number": 3,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.606,
+    "vote_count": 320,
+    "youtube_theme_added": 1797052772,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052772,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Z9G1Mf6TZRs"
+}
