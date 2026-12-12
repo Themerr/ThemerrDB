@@ -1,0 +1,160 @@
+{
+    "adult": false,
+    "backdrop_path": "/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
+    "created_by": [
+        {
+            "credit_id": "6790d6a3de44a20986774a4b",
+            "gender": 2,
+            "id": 1610592,
+            "name": "Pol Rodr\u00edguez",
+            "original_name": "Pol Rodr\u00edguez",
+            "profile_path": "/g954BPNREtnfOJY8S9puS6pyDk.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-05-22",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.hbomax.com/es/es/shows/ravalear/19b8211f-7c94-41fa-9cf5-395b45da8a3d",
+    "id": 282696,
+    "in_production": false,
+    "languages": [
+        "ar",
+        "ca",
+        "es",
+        "en",
+        "ur"
+    ],
+    "last_air_date": "2026-06-26",
+    "last_episode_to_air": {
+        "air_date": "2026-06-26",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 7115154,
+        "name": "42 iconic locations",
+        "overview": "A key revelation will give the family one last chance to take on Eurohome and prevent the disappearance of Can Mosques.",
+        "production_code": "",
+        "runtime": 39,
+        "season_number": 1,
+        "show_id": 282696,
+        "still_path": "/7zmkvKpTJGQ980o73Zks907ccDf.jpg",
+        "vote_average": 6.0,
+        "vote_count": 1
+    },
+    "name": "Ravalear: Not for Sale",
+    "networks": [
+        {
+            "id": 8304,
+            "logo_path": "/gqWI9y0owo9sxgzZD7TXOeILYI9.png",
+            "name": "HBO Max",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "ca",
+    "original_name": "Ravalejar",
+    "overview": "In Barcelona\u2019s Raval neighbourhood, the family-run restaurant \u201cCan Mosques\u201d faces eviction after an investment fund buys the building. The family\u2019s fight to survive escalates, pushing them to cross any and all boundaries.",
+    "popularity": 4.592,
+    "poster_path": "/4kHnq56sxfhNJbFGd0kNJGcIQVu.jpg",
+    "production_companies": [
+        {
+            "id": 7543,
+            "logo_path": "/iwpC48igJhzUS8U1jE1c3tpb9Eq.png",
+            "name": "Arcadia Motion Pictures",
+            "origin_country": "ES"
+        },
+        {
+            "id": 251096,
+            "logo_path": null,
+            "name": "Supernova",
+            "origin_country": ""
+        },
+        {
+            "id": 211922,
+            "logo_path": "/jXI0xZEJabWaYtfqWxXyKuJJxzX.png",
+            "name": "3Cat",
+            "origin_country": "ES"
+        },
+        {
+            "id": 19037,
+            "logo_path": "/tceh2aAORA5JxIZSLQ1GkzTBZDL.png",
+            "name": "uMedia",
+            "origin_country": "BE"
+        },
+        {
+            "id": 53196,
+            "logo_path": null,
+            "name": "Eter Pictures",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-05-22",
+            "episode_count": 6,
+            "id": 439215,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/9u61xd0Cs2h9ikMFz0dImASctFx.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Urdu",
+            "iso_639_1": "ur",
+            "name": "\u0627\u0631\u062f\u0648"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 8.8,
+    "vote_count": 10,
+    "youtube_theme_added": 1797045157,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797045157,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jnY7PqY0lPE"
+}
