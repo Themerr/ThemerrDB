@@ -1,0 +1,99 @@
+{
+    "adult": false,
+    "backdrop_path": "/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
+    "belongs_to_collection": null,
+    "budget": 65000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        }
+    ],
+    "homepage": "https://www.searchlightpictures.com/a-complete-unknown",
+    "id": 661539,
+    "imdb_id": "tt11563598",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "A Complete Unknown",
+    "overview": "New York, early 1960s. Against the backdrop of a vibrant music scene and tumultuous cultural upheaval, an enigmatic 19-year-old from Minnesota arrives in the West Village with his guitar and revolutionary talent, destined to change the course of American music.",
+    "popularity": 10.6612,
+    "poster_path": "/llWl3GtNoXosbvYboelmoT459NM.jpg",
+    "production_companies": [
+        {
+            "id": 123328,
+            "logo_path": "/rWle9OfyIp3Icg0sikmboQwCyhI.png",
+            "name": "Veritas Entertainment Group",
+            "origin_country": "US"
+        },
+        {
+            "id": 167684,
+            "logo_path": "/kzQwU2H6woBFti9cqjr9BrVXrst.png",
+            "name": "Range Media Partners",
+            "origin_country": "US"
+        },
+        {
+            "id": 99132,
+            "logo_path": "/oKjgNvaMndJiBmcngrSWPWb8VYO.png",
+            "name": "The Picture Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 138755,
+            "logo_path": null,
+            "name": "Turnpike Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 246289,
+            "logo_path": null,
+            "name": "White Water",
+            "origin_country": "US"
+        },
+        {
+            "id": 127929,
+            "logo_path": "/7DLKyL15ETI9645XSr9JcbMV79c.png",
+            "name": "Searchlight Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 22213,
+            "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+            "name": "TSG Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-12-25",
+    "revenue": 140508652,
+    "runtime": 141,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The ballad of a true original.",
+    "title": "A Complete Unknown",
+    "video": false,
+    "vote_average": 7.06,
+    "vote_count": 1655,
+    "youtube_theme_added": 1797053044,
+    "youtube_theme_added_by": "72080798",
+    "youtube_theme_edited": 1797053044,
+    "youtube_theme_edited_by": "72080798",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UVTO52-N5HY"
+}
