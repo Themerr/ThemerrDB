@@ -39,8 +39,8 @@
         "season_number": 5,
         "show_id": 76757,
         "still_path": "/ycUgCZ3I2O8xurX69rZmRdrd6JJ.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.0,
+        "vote_count": 1
     },
     "name": "Golden Kamuy",
     "networks": [
@@ -183,7 +183,7 @@
             "overview": "",
             "poster_path": "/nbMZfcgDagxWvH8WdBI5Bh1NYkw.jpg",
             "season_number": 5,
-            "vote_average": 0.0
+            "vote_average": 8.0
         }
     ],
     "softcore": false,

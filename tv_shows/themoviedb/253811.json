@@ -24,32 +24,8 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-04",
+    "last_air_date": "2026-12-11",
     "last_episode_to_air": {
-        "air_date": "2026-12-04",
-        "episode_number": 10,
-        "episode_type": "standard",
-        "id": 7901229,
-        "name": "What Can Be Seen",
-        "overview": "Senritsu has always loved music, but his ability cost him his chance at a career as a musician. Still determined to reach people with his music, he lets out a shout that drives Kogasaki back. On the other floors, the captains and vice-captains move to repel the Oni.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 2,
-        "show_id": 253811,
-        "still_path": "/iwcYD2wszxh9S3ok6zlB5rbStOQ.jpg",
-        "vote_average": 7.0,
-        "vote_count": 1
-    },
-    "name": "Tougen Anki",
-    "networks": [
-        {
-            "id": 57,
-            "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
-            "name": "Nippon TV",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-11",
         "episode_number": 11,
         "episode_type": "standard",
@@ -64,6 +40,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Tougen Anki",
+    "networks": [
+        {
+            "id": 57,
+            "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
+            "name": "Nippon TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-18",
+        "episode_number": 12,
+        "episode_type": "mid_season",
+        "id": 7901231,
+        "name": "The Warm-up Is Over",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 253811,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 48,
     "number_of_seasons": 2,
     "origin_country": [
@@ -72,7 +72,7 @@
     "original_language": "ja",
     "original_name": "\u6843\u6e90\u6697\u9b3c",
     "overview": "After a Momotaro assassin suddenly kills his adoptive father, Shiki vows to avenge him. But first, he must learn to control his newly awakened Oni blood.",
-    "popularity": 24.2117,
+    "popularity": 27.0948,
     "poster_path": "/vnasRNhwT5M3OvTAMzYn4i5fQcT.jpg",
     "production_companies": [
         {
@@ -155,7 +155,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.648,
+    "vote_average": 7.6,
     "vote_count": 122,
     "youtube_theme_added": 1792870633,
     "youtube_theme_added_by": "305393226",

@@ -4,11 +4,11 @@ title: Approval Leaderboard
 permalink: /approval_leaderboard.html
 ---
 
-7,779 total approvals · 7,779 attributed · 0 unattributed · Updated 2026-12-12 UTC
+7,870 total approvals · 7,870 attributed · 0 unattributed · Updated 2026-12-12 UTC
 
 | Approver | Approvals | Last approval |
 | --- | ---: | --- |
-| <a href="https://github.com/ReenigneArcher">@ReenigneArcher</a> | 2,902 | Today |
+| <a href="https://github.com/ReenigneArcher">@ReenigneArcher</a> | 2,993 | Today |
 | <a href="https://github.com/jjnether">@jjnether</a> | 2,286 | 2 years ago |
 | <a href="https://github.com/OcifferAction">@OcifferAction</a> | 1,514 | 2 years ago |
 | <a href="https://github.com/LuckyNoS7evin">@LuckyNoS7evin</a> | 558 | 1 month ago |

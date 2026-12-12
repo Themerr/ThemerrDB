@@ -45,7 +45,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-04",
+    "last_air_date": "2026-12-11",
     "last_episode_to_air": {
         "air_date": "2026-12-11",
         "episode_number": 8,
@@ -58,8 +58,8 @@
         "season_number": 3,
         "show_id": 103540,
         "still_path": "/yzDQF94rTV8vHQeowDU2QN4TwvH.jpg",
-        "vote_average": 4.833,
-        "vote_count": 3
+        "vote_average": 4.083,
+        "vote_count": 6
     },
     "name": "Percy Jackson and the Olympians",
     "networks": [
@@ -154,7 +154,7 @@
             "overview": "The stakes are higher than ever before as Percy is faced with the sudden disappearance of Annabeth and the impending Great Prophecy provided by the Oracle of Delphi, dictating the fate of Olympus. As foretold by the Oracle of Delphi, one demigod child of the \"Big Three\" is fated to raise Olympus to new heights or bring it crashing into ruin, with their own life hanging in the balance.",
             "poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
             "season_number": 3,
-            "vote_average": 6.5
+            "vote_average": 6.2
         }
     ],
     "softcore": false,
