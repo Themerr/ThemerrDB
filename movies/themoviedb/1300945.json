@@ -1,0 +1,108 @@
+{
+    "adult": false,
+    "backdrop_path": "/ch8ck4dxosMqp2lvIVYOdHVeKNp.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": null,
+        "id": 1610850,
+        "name": "Silent Universe Collection",
+        "poster_path": "/uKThqY2oRYSHOPxYryTp2550fuZ.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 1300945,
+    "imdb_id": "tt32553390",
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_title": "\u9ed8\u6740",
+    "overview": "Chen Yutong, a girl's middle school student, was bullied at school, but her mother Li Han was unable to save her daughter from the \"hell.\" Everyone around her turned a blind eye, and a collective silence brewed greater violence.",
+    "popularity": 2.6272,
+    "poster_path": "/uKThqY2oRYSHOPxYryTp2550fuZ.jpg",
+    "production_companies": [
+        {
+            "id": 197030,
+            "logo_path": "/z9xtT1e3HunOnZUm3uGYb59eL7v.png",
+            "name": "Tao Piao Piao \u6dd8\u7968\u7968",
+            "origin_country": "CN"
+        },
+        {
+            "id": 160606,
+            "logo_path": null,
+            "name": "Tianjin Maoyan Weiying Culture Media \u5929\u6d25\u732b\u773c\u5fae\u5f71\u6587\u5316\u4f20\u5a92",
+            "origin_country": "CN"
+        },
+        {
+            "id": 230795,
+            "logo_path": null,
+            "name": "Shanghai Zuizhizhengyi Film",
+            "origin_country": "CN"
+        },
+        {
+            "id": 230796,
+            "logo_path": null,
+            "name": "Shanghai Haimu Film Group",
+            "origin_country": "CN"
+        },
+        {
+            "id": 230797,
+            "logo_path": null,
+            "name": "Beijing Maoma Culture",
+            "origin_country": "CN"
+        },
+        {
+            "id": 230798,
+            "logo_path": null,
+            "name": "Xiamen Junshi No. 1 Film",
+            "origin_country": "CN"
+        },
+        {
+            "id": 78952,
+            "logo_path": "/zRBHUxapVA1FLR3dSa0xcLvzn1D.png",
+            "name": "Wanda Pictures",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "release_date": "2024-07-03",
+    "revenue": 192856689,
+    "runtime": 119,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "You commit countless evils, and I will kill without hesitation.",
+    "title": "A Place Called Silence",
+    "video": false,
+    "vote_average": 7.692,
+    "vote_count": 78,
+    "youtube_theme_added": 1797047151,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047151,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=k8C94_rU5_U"
+}
