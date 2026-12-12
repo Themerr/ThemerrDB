@@ -1,0 +1,112 @@
+{
+    "adult": false,
+    "backdrop_path": "/xte6dUGLvFss0ZJIau9avtrfTQR.jpg",
+    "belongs_to_collection": null,
+    "budget": 3000000,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 453191,
+    "imdb_id": "tt5851904",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Le Grand M\u00e9chant Renard et autres contes...",
+    "overview": "The countryside isn't always as calm and peaceful as it's made out to be, and the animals on this farm are particularly agitated: a fox who mothers a family of chicks, a rabbit who plays the stork, and a duck who wants to be Santa Claus.",
+    "popularity": 2.3878,
+    "poster_path": "/3Nib5a3p2O7yPFSTTNwChp0cnsh.jpg",
+    "production_companies": [
+        {
+            "id": 89705,
+            "logo_path": "/9lUhHbMr32wzkDgaOMNrzIu66YC.png",
+            "name": "Folivari",
+            "origin_country": "FR"
+        },
+        {
+            "id": 34069,
+            "logo_path": "/i8ALsnHxQ5JsQdoiHY1vxEmoEnJ.png",
+            "name": "Panique!",
+            "origin_country": "BE"
+        },
+        {
+            "id": 694,
+            "logo_path": "/5LEHONGkZBIoWvp1ygHOF8iyi1M.png",
+            "name": "StudioCanal",
+            "origin_country": "FR"
+        },
+        {
+            "id": 792,
+            "logo_path": "/cRhBQP1FFNugNxKkO1pUgeD2Rkr.png",
+            "name": "RTBF",
+            "origin_country": "BE"
+        },
+        {
+            "id": 130330,
+            "logo_path": "/ihoaENiDTpOqtjMp1VFnPXZ6Pun.png",
+            "name": "OUFtivi",
+            "origin_country": "BE"
+        },
+        {
+            "id": 119267,
+            "logo_path": "/b9Gw1Oz0d7rdxmpbJPQC0zQpmxw.png",
+            "name": "VOO & Be tv",
+            "origin_country": "BE"
+        },
+        {
+            "id": 95061,
+            "logo_path": "/gAt0ztKNX5gKyzNmIdaVxI5aoHv.png",
+            "name": "Shelter Prod",
+            "origin_country": "BE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        }
+    ],
+    "release_date": "2017-06-21",
+    "revenue": 19030780,
+    "runtime": 83,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Big Bad Fox and Other Tales",
+    "video": false,
+    "vote_average": 7.715,
+    "vote_count": 331,
+    "youtube_theme_added": 1797034022,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797034022,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ppgz_OR0ffs"
+}
