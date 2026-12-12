@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/8vdJJjtbaPnfAgqyvLtFwlCSNdi.jpg",
+    "belongs_to_collection": null,
+    "budget": 55000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 9374,
+    "imdb_id": "tt0104070",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Death Becomes Her",
+    "overview": "Madeline is married to Ernest, who was once her arch-rival Helen's fianc\u00e9. After recovering from a mental breakdown, Helen vows to kill Madeline and steal back Ernest. Unfortunately for everyone, the introduction of a magic potion causes things to be a great deal more complicated than a mere murder plot.",
+    "popularity": 8.6462,
+    "poster_path": "/kkWxyyyWFK5KNk9WVwQuGEC9H9H.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 43910,
+            "logo_path": "/4vBNkWPpdD7v9ouzXi7MzDpO6Sq.png",
+            "name": "South Side Amusement Company",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1992-07-30",
+    "revenue": 149000000,
+    "runtime": 104,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "In one small bottle... The fountain of youth. The secret of eternal life. The power of an ancient potion. Sometimes it works... sometimes it doesn't.",
+    "title": "Death Becomes Her",
+    "video": false,
+    "vote_average": 6.805,
+    "vote_count": 3200,
+    "youtube_theme_added": 1797050080,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050080,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ymX1laOjLqI"
+}
