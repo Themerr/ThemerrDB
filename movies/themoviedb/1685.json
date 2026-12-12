@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/gxz2lWaekGbVu8ODCi2qeZyBX1g.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/wBiFfCAuYzuSOl0sFnkQMB5BEZx.jpg",
+        "id": 1709,
+        "name": "Planet of the Apes (Original) Collection",
+        "poster_path": "/keo1Vvsh1gbY7G7QqCzFGy4DVTP.jpg"
+    },
+    "budget": 3000000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 1685,
+    "imdb_id": "tt0065462",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Beneath the Planet of the Apes",
+    "overview": "The sole survivor of an interplanetary rescue mission lands on the planet of the apes, and uncovers a horrible secret beneath the surface.",
+    "popularity": 5.3708,
+    "poster_path": "/szHCeYwi4ubewuYnlnz0YGqWnQC.jpg",
+    "production_companies": [
+        {
+            "id": 12943,
+            "logo_path": null,
+            "name": "APJAC Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1970-04-23",
+    "revenue": 18999718,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The bizarre world of \"Planet of the Apes\" was only the beginning...",
+    "title": "Beneath the Planet of the Apes",
+    "video": false,
+    "vote_average": 6.141,
+    "vote_count": 1562,
+    "youtube_theme_added": 1797051785,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051785,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MDHOQiGCoUg"
+}
