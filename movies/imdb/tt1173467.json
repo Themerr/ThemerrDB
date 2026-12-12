@@ -1,0 +1,47 @@
+{
+    "adult": false,
+    "backdrop_path": null,
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [],
+    "homepage": "",
+    "id": 317196,
+    "imdb_id": "tt1173467",
+    "origin_country": [
+        "HU"
+    ],
+    "original_language": "hu",
+    "original_title": "Bahrtalo! J\u00f3 szerencs\u00e9t!",
+    "overview": "How to hit the Jackpot? This question is not a simple one to answer for anybody. But it is even harder to solve for the two friends from this film, the \"big hat\" Gypsy, and his Hungarian body - both of them Transylvanians. Many times they don't succeed, but even if they do, their success don't last long. But they know something not all of us know: how to enjoy life. In this neorealistic comedy even if the situations are set up by the director, the two main characters are playing themselves, and solving the problems in their own way. In fact the camera follows the adventures of a real friendship in different countries, through different cultures.",
+    "popularity": 0.2176,
+    "poster_path": "/vQEoY8MlEMSOKXzebUjsd3HuYVd.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "RO",
+            "name": "Romania"
+        }
+    ],
+    "release_date": "2008-05-15",
+    "revenue": 0,
+    "runtime": 80,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Hungarian",
+            "iso_639_1": "hu",
+            "name": "magyar"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Bahrtalo! J\u00f3 szerencs\u00e9t!",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "youtube_theme_added": 1797044038,
+    "youtube_theme_added_by": "47943558",
+    "youtube_theme_edited": 1797044038,
+    "youtube_theme_edited_by": "47943558",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=FiXeFep3_LY"
+}
