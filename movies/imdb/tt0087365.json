@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/m7kARS3kMIEFaTtTeSY8w8GHtaF.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 11002,
+    "imdb_id": "tt0087365",
+    "origin_country": [
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Greystoke: The Legend of Tarzan, Lord of the Apes",
+    "overview": "A shipping disaster in the 19th Century has stranded a man and woman in the wilds of Africa. The lady is pregnant, and gives birth to a son in their tree house. Soon after, a family of apes stumble across the house and in the ensuing panic, both parents are killed. A female ape takes the tiny boy as a replacement for her own dead infant, and raises him as her son. Twenty years later, Captain Phillippe D'Arnot discovers the man who thinks he is an ape. Evidence in the tree house leads him to believe that he is the direct descendant of the Earl of Greystoke, and thus takes it upon himself to return the man to civilization.",
+    "popularity": 3.9729,
+    "poster_path": "/rdtEIdzqJTVhSLsjuR4U9t1KKxp.jpg",
+    "production_companies": [
+        {
+            "id": 13730,
+            "logo_path": "/jmG8XC8xbeDp4J13tgxxJEXoVmz.png",
+            "name": "Edgar Rice Burroughs",
+            "origin_country": "US"
+        },
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 76488,
+            "logo_path": null,
+            "name": "WEA Records",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1984-03-30",
+    "revenue": 45858563,
+    "runtime": 143,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Greystoke: The Legend of Tarzan, Lord of the Apes",
+    "video": false,
+    "vote_average": 6.4,
+    "vote_count": 530,
+    "youtube_theme_added": 1797041465,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041465,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZaJiYNiH1r4"
+}
