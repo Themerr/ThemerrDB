@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/1YaG52CwGY3pKh76OBlwX0ymncg.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/bNLLjc6NT80FmFknvHn8demDHhl.jpg",
+        "id": 248534,
+        "name": "Batman: The Dark Knight Returns Collection",
+        "poster_path": "/5IsknQ6brdqMwxDbPEiXhEskxI0.jpg"
+    },
+    "budget": 3500000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 123025,
+    "imdb_id": "tt2313197",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Batman: The Dark Knight Returns, Part 1",
+    "overview": "Batman has not been seen for ten years. A new breed of criminal ravages Gotham City, forcing 55-year-old Bruce Wayne back into the cape and cowl. But, does he still have what it takes to fight crime in a new era?",
+    "popularity": 5.2784,
+    "poster_path": "/rVr2Tdp2LcL3DheXUrVN345Myhg.jpg",
+    "production_companies": [
+        {
+            "id": 4811,
+            "logo_path": "/7xym5CnL4LcMPaWpp51cN1v73AR.png",
+            "name": "Warner Premiere",
+            "origin_country": "US"
+        },
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 429,
+            "logo_path": "/4Y00XuSMuP1gimd0jP6JT57QbCI.png",
+            "name": "DC",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2012-09-25",
+    "revenue": 0,
+    "runtime": 76,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Old heroes never die. They just get darker.",
+    "title": "Batman: The Dark Knight Returns, Part 1",
+    "video": false,
+    "vote_average": 7.7,
+    "vote_count": 1784,
+    "youtube_theme_added": 1797051989,
+    "youtube_theme_added_by": "160120921",
+    "youtube_theme_edited": 1797051989,
+    "youtube_theme_edited_by": "160120921",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=oR9z9KeH6Yw"
+}
