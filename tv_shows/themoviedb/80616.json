@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/snFImD0BfsFJSuTDuUKAc5u6t0O.jpg",
+    "created_by": [
+        {
+            "credit_id": "5b3e3358925141145b007cf7",
+            "gender": 2,
+            "id": 7314,
+            "name": "Nick Park",
+            "original_name": "Nick Park",
+            "profile_path": "/C51kzgPopTjOkLewW9Pt8f2YIG.jpg"
+        }
+    ],
+    "episode_run_time": [
+        2,
+        3,
+        4
+    ],
+    "first_air_date": "2002-10-15",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://wallaceandgromit.com/films/cracking-contraptions",
+    "id": 80616,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2002-10-22",
+    "last_episode_to_air": {
+        "air_date": "2002-10-22",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 1515653,
+        "name": "Shopper 13",
+        "overview": "When Wallace's new remote-controlled shopping machine, carrying essential cheese supplies, goes wrong Shaun the sheep is sent out to try and rescue the mission.",
+        "production_code": "",
+        "runtime": 3,
+        "season_number": 1,
+        "show_id": 80616,
+        "still_path": "/1Wi9VeSKlVyFvVh3oKVJohTDWPy.jpg",
+        "vote_average": 8.0,
+        "vote_count": 3
+    },
+    "name": "Wallace & Gromit's Cracking Contraptions",
+    "networks": [
+        {
+            "id": 4,
+            "logo_path": "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+            "name": "BBC One",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Wallace & Gromit's Cracking Contraptions",
+    "overview": "A look at some of Wallace's labour-saving mechanical marvels that rarely work as planned. Having problems getting to sleep? Then try the Snoozatron \u2013 it plumps your pillows, plays you soothing music and deposits a teddy into your arms. Or how about taking the strain out of mealtimes with the help of the Autochef, a robot that will cook your eggs just how you like them. Or perhaps you might like to try the Christmas Cardomatic, an ingenious way to create a very unique greetings card!",
+    "popularity": 4.6351,
+    "poster_path": "/vpEk64myGeCCCmnG7r9EiBymfZt.jpg",
+    "production_companies": [
+        {
+            "id": 297,
+            "logo_path": "/8ixoR3cvroUqNDLjaX6AZmJIdRY.png",
+            "name": "Aardman",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2002-10-22",
+            "episode_count": 1,
+            "id": 109219,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2002-10-15",
+            "episode_count": 10,
+            "id": 105914,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/vpEk64myGeCCCmnG7r9EiBymfZt.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.25,
+    "vote_count": 26,
+    "youtube_theme_added": 1797053248,
+    "youtube_theme_added_by": "144793400",
+    "youtube_theme_edited": 1797053248,
+    "youtube_theme_edited_by": "144793400",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_wTBGbg1ZZk"
+}
