@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/yPmLNEl9tC9RBO5c95L2R67uxGR.jpg",
+    "belongs_to_collection": null,
+    "budget": 60000000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 2657,
+    "imdb_id": "tt0120789",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Pleasantville",
+    "overview": "Geeky teenager David and his popular twin sister, Jennifer, get sucked into the black-and-white world of a 1950s TV sitcom called \"Pleasantville,\" and find a world where everything is peachy keen all the time. But when Jennifer's modern attitude disrupts Pleasantville's peaceful but boring routine, she literally brings color into its life.",
+    "popularity": 5.7268,
+    "poster_path": "/sjnRihb0OdmtD5GBe5lfdfBjSxo.jpg",
+    "production_companies": [
+        {
+            "id": 12,
+            "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+            "name": "New Line Cinema",
+            "origin_country": "US"
+        },
+        {
+            "id": 1163,
+            "logo_path": null,
+            "name": "Larger Than Life Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 4286,
+            "logo_path": null,
+            "name": "Juno Pix",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1998-09-17",
+    "revenue": 49800000,
+    "runtime": 124,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Nothing is as simple as black and white.",
+    "title": "Pleasantville",
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 2032,
+    "youtube_theme_added": 1797048985,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048985,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=1bfSMtZLrr4"
+}
