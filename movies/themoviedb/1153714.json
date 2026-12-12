@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/4rLaMBcCJ1pMq72vCulBMPsbAyh.jpg",
+    "belongs_to_collection": null,
+    "budget": 15000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://a24films.com/films/death-of-a-unicorn",
+    "id": 1153714,
+    "imdb_id": "tt28443655",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Death of a Unicorn",
+    "overview": "A father and daughter accidentally hit and kill a unicorn while en route to a weekend retreat, where his billionaire boss seeks to exploit the creature\u2019s miraculous curative properties.",
+    "popularity": 8.1664,
+    "poster_path": "/xWlF2i51zUq7BUq4iJte1g9NyIM.jpg",
+    "production_companies": [
+        {
+            "id": 41077,
+            "logo_path": "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+            "name": "A24",
+            "origin_country": "US"
+        },
+        {
+            "id": 123620,
+            "logo_path": "/ePRhZ3yb09Ya6WMzCCBYopwIYbE.png",
+            "name": "Square Peg",
+            "origin_country": "US"
+        },
+        {
+            "id": 89386,
+            "logo_path": "/vZB7mZWZ0uL4qmDeisrkGb0ce2y.png",
+            "name": "Secret Engine",
+            "origin_country": "US"
+        },
+        {
+            "id": 114130,
+            "logo_path": "/4qWbeq1VqAH1RSCBFvCNkkY5Qi8.png",
+            "name": "Ley Line Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 255801,
+            "logo_path": null,
+            "name": "Monoceros Media",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-03-17",
+    "revenue": 16423085,
+    "runtime": 107,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Payback is a beast.",
+    "title": "Death of a Unicorn",
+    "video": false,
+    "vote_average": 6.338,
+    "vote_count": 1010,
+    "youtube_theme_added": 1797042943,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797042943,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ofcafUPmaBo"
+}
