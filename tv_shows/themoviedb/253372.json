@@ -1,0 +1,156 @@
+{
+    "adult": false,
+    "backdrop_path": "/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+    "created_by": [
+        {
+            "credit_id": "6875cd06b589b8b1db7c51eb",
+            "gender": 2,
+            "id": 1291030,
+            "name": "Benjamin Cavell",
+            "original_name": "Benjamin Cavell",
+            "profile_path": "/rumaFod7gzuOZbkQh9oYbtShPZc.jpg"
+        }
+    ],
+    "episode_run_time": [
+        58
+    ],
+    "first_air_date": "2025-07-13",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.mgmplus.com/series/the-institute",
+    "id": 253372,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-29",
+    "last_episode_to_air": {
+        "air_date": "2026-12-06",
+        "episode_number": 5,
+        "episode_type": "standard",
+        "id": 7888765,
+        "name": "The Scraper",
+        "overview": "Tim's investigation takes a dangerous and unexpected turn. Nolan and the Director work to keep the Institute from collapsing. Luke discovers the rabbit hole goes deeper than he\u2019d ever imagined.",
+        "production_code": null,
+        "runtime": 43,
+        "season_number": 2,
+        "show_id": 253372,
+        "still_path": "/stFcZbQg6MVS1BjL6pqknJblK0J.jpg",
+        "vote_average": 8.75,
+        "vote_count": 10
+    },
+    "name": "The Institute",
+    "networks": [
+        {
+            "id": 6219,
+            "logo_path": "/89TXvQzvoKvyqD9EEogohzMJ8D6.png",
+            "name": "MGM+",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-13",
+        "episode_number": 6,
+        "episode_type": "standard",
+        "id": 7888767,
+        "name": "Hinge",
+        "overview": "Luke and Kalisha enlist an unlikely ally in their race against the clock; Tim and George scramble to reach their friends before it's too late.",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 253372,
+        "still_path": "/9qTkVBraiaW0knHA4rn8klVJpm1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Institute",
+    "overview": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won\u2019t last, as his story and Luke\u2019s are destined to collide.",
+    "popularity": 21.1742,
+    "poster_path": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+    "production_companies": [
+        {
+            "id": 190164,
+            "logo_path": "/1ZjUvqLGbp5vUcY235LAvQyI6N3.png",
+            "name": "MGM+ Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 143790,
+            "logo_path": "/vjN8hZQ03y1RGj9PUuGlak69UGY.png",
+            "name": "Spyglass Media Group",
+            "origin_country": "US"
+        },
+        {
+            "id": 267875,
+            "logo_path": null,
+            "name": "Sashajo Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 267876,
+            "logo_path": null,
+            "name": "Nomadicfilm",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-07-13",
+            "episode_count": 8,
+            "id": 391947,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/7JXZdWifaa6wL0XLRi0GJOlOA8y.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "2026-11-08",
+            "episode_count": 8,
+            "id": 547058,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+            "season_number": 2,
+            "vote_average": 8.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.5,
+    "vote_count": 234,
+    "youtube_theme_added": 1797038111,
+    "youtube_theme_added_by": "169986222",
+    "youtube_theme_edited": 1797038111,
+    "youtube_theme_edited_by": "169986222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7mxGdL5HjNc"
+}
