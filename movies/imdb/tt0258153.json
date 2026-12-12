@@ -1,0 +1,83 @@
+{
+    "adult": false,
+    "backdrop_path": "/pc3GErXMuP9Uol3pPc6Tk5TwWwP.jpg",
+    "belongs_to_collection": null,
+    "budget": 10000000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 9296,
+    "imdb_id": "tt0258153",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "S1m0ne",
+    "overview": "The career of a disillusioned producer, who is desperate for a hit, is endangered when his star walks off the film set. Forced to think fast, the producer decides to digitally create an actress \"Simone\" to sub for the star \u2014 the first totally believable synthetic actress.",
+    "popularity": 4.0019,
+    "poster_path": "/mdHEOCSGPvwa9pYiV1ZDZ1ihj42.jpg",
+    "production_companies": [
+        {
+            "id": 27465,
+            "logo_path": null,
+            "name": "Niccol Films",
+            "origin_country": ""
+        },
+        {
+            "id": 12,
+            "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+            "name": "New Line Cinema",
+            "origin_country": "US"
+        },
+        {
+            "id": 216,
+            "logo_path": "/iKPzC6YxqNAk6fMoTtFhIF5p6yw.png",
+            "name": "Jersey Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2002-08-23",
+    "revenue": 19576023,
+    "runtime": 117,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A star is... created.",
+    "title": "S1m0ne",
+    "video": false,
+    "vote_average": 5.998,
+    "vote_count": 1069,
+    "youtube_theme_added": 1797048096,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048096,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pKo9-U95gaU"
+}
