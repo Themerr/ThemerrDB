@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/rk93UkcE9kw6cHiaYFcWQvNUuuq.jpg",
+    "created_by": [
+        {
+            "credit_id": "6919d8d557e51d6fe73a6154",
+            "gender": 0,
+            "id": 1848553,
+            "name": "Mario Ruggeri",
+            "original_name": "Mario Ruggeri",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6919d94ec4ea5b5c2e3a5273",
+            "gender": 0,
+            "id": 2050680,
+            "name": "Eleonora Cimpanelli",
+            "original_name": "Eleonora Cimpanelli",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6919d95af2781b680931d83f",
+            "gender": 1,
+            "id": 550304,
+            "name": "Chiara Laudani",
+            "original_name": "Chiara Laudani",
+            "profile_path": "/AdrCeClH6Gs7FZBfl2YSULG4Npj.jpg"
+        },
+        {
+            "credit_id": "6919d9664194ebdee1ac32b7",
+            "gender": 0,
+            "id": 5820815,
+            "name": "Sergio Leszczynski",
+            "original_name": "Sergio Leszczynski",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6919d972aebdc1993d8777c1",
+            "gender": 2,
+            "id": 567786,
+            "name": "Alessandro Sermoneta",
+            "original_name": "Alessandro Sermoneta",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-11-12",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81481336",
+    "id": 301001,
+    "in_production": false,
+    "languages": [
+        "it"
+    ],
+    "last_air_date": "2025-11-12",
+    "last_episode_to_air": {
+        "air_date": "2025-11-12",
+        "episode_number": 7,
+        "episode_type": "finale",
+        "id": 6539353,
+        "name": "Episode 7",
+        "overview": "The future of Playmen hangs in the balance. As Elsa desperately looks for a new angle to use in the trial, Adelina gets distracted by a family emergency.",
+        "production_code": "",
+        "runtime": 59,
+        "season_number": 1,
+        "show_id": 301001,
+        "still_path": "/6CQQdbEDY3XRfBy61amBxIyeKf1.jpg",
+        "vote_average": 2.6,
+        "vote_count": 5
+    },
+    "name": "Mrs Playmen",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 7,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_name": "Mrs Playmen",
+    "overview": "Betrayed by her husband, a woman must step up and run an erotic magazine that becomes a symbol of empowerment in '70s Rome. Inspired by true events.",
+    "popularity": 6.6109,
+    "poster_path": "/aLwRvsuKhMjrCrAUUuw61cSuiOi.jpg",
+    "production_companies": [
+        {
+            "id": 274611,
+            "logo_path": "/acNQigZKStV3hnnSAx0LgmNr51u.png",
+            "name": "Aurora TV",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-11-12",
+            "episode_count": 7,
+            "id": 475887,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/aLwRvsuKhMjrCrAUUuw61cSuiOi.jpg",
+            "season_number": 1,
+            "vote_average": 4.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.1,
+    "vote_count": 37,
+    "youtube_theme_added": 1797045872,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797045872,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=tO-O7q3-mzA"
+}
