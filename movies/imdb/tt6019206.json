@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
+    "belongs_to_collection": null,
+    "budget": 60000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.lionsgate.com/movies/kill-bill-the-whole-bloody-affair",
+    "id": 414419,
+    "imdb_id": "tt6019206",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Kill Bill: The Whole Bloody Affair",
+    "overview": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life.  After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
+    "popularity": 10.9852,
+    "poster_path": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+    "production_companies": [
+        {
+            "id": 14,
+            "logo_path": "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+            "name": "Miramax",
+            "origin_country": "US"
+        },
+        {
+            "id": 59,
+            "logo_path": "/b1tj5EWcFQLYaQrw1D9V4s8kUgN.png",
+            "name": "A Band Apart",
+            "origin_country": "US"
+        },
+        {
+            "id": 39121,
+            "logo_path": null,
+            "name": "Super Cool ManChu",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2011-03-27",
+    "revenue": 347500000,
+    "runtime": 254,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Cantonese",
+            "iso_639_1": "cn",
+            "name": "\u5e7f\u5dde\u8bdd / \u5ee3\u5dde\u8a71"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The 4th film by Quentin Tarantino. Uncut, unrated, and shown in its entirety.",
+    "title": "Kill Bill: The Whole Bloody Affair",
+    "video": false,
+    "vote_average": 8.111,
+    "vote_count": 1515,
+    "youtube_theme_added": 1797041301,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041301,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ebMrRxK5S3U"
+}
