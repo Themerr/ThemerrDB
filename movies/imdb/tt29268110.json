@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/iR79ciqhtaZ9BE7YFA1HpCHQgX4.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/fKhwWPMFuUbbMBD7mgZMbHKa6aw.jpg",
+        "id": 1100788,
+        "name": "Smile Collection",
+        "poster_path": "/nWiM6F3n2t9HYZfa2ZgVKijCPBY.jpg"
+    },
+    "budget": 28000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.smile.movie",
+    "id": 1100782,
+    "imdb_id": "tt29268110",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Smile 2",
+    "overview": "About to embark on a new world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her dark past to regain control of her life before it spirals out of control.",
+    "popularity": 12.7507,
+    "poster_path": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
+    "production_companies": [
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 12292,
+            "logo_path": "/5J93SHsuvIV32AE9oSbMi02pqw9.png",
+            "name": "Temple Hill Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 231315,
+            "logo_path": null,
+            "name": "Bad Feeling",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-10-16",
+    "revenue": 138128854,
+    "runtime": 127,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's the last thing you'll see.",
+    "title": "Smile 2",
+    "video": false,
+    "vote_average": 6.596,
+    "vote_count": 2494,
+    "youtube_theme_added": 1797048015,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797048015,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=2OHwko0ATLM"
+}
