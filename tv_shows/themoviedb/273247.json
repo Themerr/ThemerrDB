@@ -1,0 +1,132 @@
+{
+    "adult": false,
+    "backdrop_path": "/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg",
+    "created_by": [
+        {
+            "credit_id": "66fc6b974955b4a206f1a074",
+            "gender": 2,
+            "id": 1052583,
+            "name": "Sterlin Harjo",
+            "original_name": "Sterlin Harjo",
+            "profile_path": "/qUk3bIwhVSL2Yek4XbCSENPvskD.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-09-23",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.fxnetworks.com/shows/the-lowdown",
+    "id": 273247,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-25",
+    "last_episode_to_air": {
+        "air_date": "2026-11-25",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7675417,
+        "name": "The Tower",
+        "overview": "Hasta luego.",
+        "production_code": null,
+        "runtime": 55,
+        "season_number": 2,
+        "show_id": 273247,
+        "still_path": "/uK09cMppLwjf4WMYwOIgyapM1F8.jpg",
+        "vote_average": 8.5,
+        "vote_count": 4
+    },
+    "name": "The Lowdown",
+    "networks": [
+        {
+            "id": 88,
+            "logo_path": "/aexGjtcs42DgRtZh7zOxayiry4J.png",
+            "name": "FX",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Lowdown",
+    "overview": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
+    "popularity": 21.3337,
+    "poster_path": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
+    "production_companies": [
+        {
+            "id": 15990,
+            "logo_path": "/5cT4zwHA66uNAr2p3CcBDLddXu2.png",
+            "name": "FX Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 234793,
+            "logo_path": "/7NSFSNf6EhNzjnwh8McDxhbzooG.png",
+            "name": "Crazy Eagle Media",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-09-23",
+            "episode_count": 8,
+            "id": 421547,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/aPd3Zn6c3iAMwhr79TPTtb6ovzF.jpg",
+            "season_number": 1,
+            "vote_average": 6.3
+        },
+        {
+            "air_date": "2026-10-14",
+            "episode_count": 8,
+            "id": 536194,
+            "name": "Season 2",
+            "overview": "In a world where truth lies buried beneath layers of power and deception, season 2 pushes deeper into the cost of uncovering what others are desperate to keep hidden. As new conspiracies emerge, alliances fracture, and every revelation carries dangerous consequences. Ethan Hawke leads with quiet intensity, Keith David commands every scene with authority, Ryan Kiera Armstrong delivers striking emotional depth, and Mahershala Ali brings layered gravitas\u2014elevating each moment with tension and nuance. Dark, gripping, and intellectually charged, the second season is a high-stakes drama about truth, loyalty, and the price of digging too deep.",
+            "poster_path": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
+            "season_number": 2,
+            "vote_average": 8.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Unearthing lies is a dirty business.",
+    "type": "Scripted",
+    "vote_average": 6.955,
+    "vote_count": 89,
+    "youtube_theme_added": 1797037596,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037596,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=feAQ8hWJHBM"
+}
