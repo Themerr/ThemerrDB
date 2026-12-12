@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/bazlsLkNuhy3IuhviepqvlMm2hV.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "https://www.warnerbros.com/movies/superman-man-tomorrow",
+    "id": 618354,
+    "imdb_id": "tt11079116",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Superman: Man of Tomorrow",
+    "overview": "It\u2019s the dawn of a new age of heroes, and Metropolis has just met its first. But as Daily Planet intern Clark Kent \u2013 working alongside reporter Lois Lane \u2013 secretly wields his alien powers of flight, super-strength and x-ray vision in the battle for good, there\u2019s even greater trouble on the horizon.",
+    "popularity": 3.7377,
+    "poster_path": "/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
+    "production_companies": [
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 429,
+            "logo_path": "/4Y00XuSMuP1gimd0jP6JT57QbCI.png",
+            "name": "DC",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2020-08-23",
+    "revenue": 0,
+    "runtime": 87,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Before he was the Man of Steel, he was the Man of Tomorrow.",
+    "title": "Superman: Man of Tomorrow",
+    "video": false,
+    "vote_average": 7.031,
+    "vote_count": 530,
+    "youtube_theme_added": 1797047764,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047764,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=xAiHI7wRAhM"
+}
