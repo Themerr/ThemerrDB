@@ -1,0 +1,119 @@
+{
+    "adult": false,
+    "backdrop_path": "/jmJTiXzUcfCRCNw3cX6XOZtehgF.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2022-07-28",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://morfonica-anime.bang-dream.com/",
+    "id": 203340,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2022-07-29",
+    "last_episode_to_air": {
+        "air_date": "2022-07-29",
+        "episode_number": 2,
+        "episode_type": "finale",
+        "id": 3759996,
+        "name": "Shining days",
+        "overview": "Mashiro is feeling down from her encounter with her old classmates.\n\nOthers in Morfonica try to help her out.\n\nSummer vacation starts, and they carry out \"Tsukinomori Camp\" to make a new song.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 203340,
+        "still_path": "/rKdSWVoP54a5HiUPHmyXLML0Rgo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "BanG Dream! Morfonication",
+    "networks": [
+        {
+            "id": 247,
+            "logo_path": "/i9YpTodhXMOAYo0TZrP0UrHeunc.png",
+            "name": "YouTube",
+            "origin_country": ""
+        },
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "BanG Dream! Morfonication",
+    "overview": "Two special episodes featuring the violin rock band Morfonica.\n\nThe Morfonica members are excited for the concert-packed summer vacation. Meanwhile, Toko secretly plans what she calls the \"Summer Morfonica Plan\" with Nanami and Tsukushi.",
+    "popularity": 1.8371,
+    "poster_path": "/jKffjqgZPNG19WzDivyLMs7IYHR.jpg",
+    "production_companies": [
+        {
+            "id": 42196,
+            "logo_path": "/nQNmHvcmaT0zk1Rf0TYtLYO5MpI.png",
+            "name": "Bushiroad",
+            "origin_country": "JP"
+        },
+        {
+            "id": 43363,
+            "logo_path": "/ua3hvrsryhmCGFFWJu9sEBXj92b.png",
+            "name": "Sanzigen",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-07-28",
+            "episode_count": 2,
+            "id": 296054,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/xlbiZmPKrrm0xmp8LcNppS9aZlJ.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 4.3,
+    "vote_count": 6,
+    "youtube_theme_added": 1797051863,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051863,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=6C4NOz-t3QA"
+}
