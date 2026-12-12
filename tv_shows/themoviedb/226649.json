@@ -1,0 +1,134 @@
+{
+    "adult": false,
+    "backdrop_path": "/5QGKzs3uE1mOBAiPGXMzHipVMpv.jpg",
+    "created_by": [
+        {
+            "credit_id": "671e704434c0fabd681cfb73",
+            "gender": 1,
+            "id": 2593233,
+            "name": "Park Ji-sook",
+            "original_name": "Park Ji-sook",
+            "profile_path": null
+        },
+        {
+            "credit_id": "67ea4ebeb5997a0261e56481",
+            "gender": 2,
+            "id": 1407537,
+            "name": "Jin Hyuk",
+            "original_name": "\uc9c4\ud601",
+            "profile_path": "/mubwhoMoQQBy8uun7oC3PKM2RbM.jpg"
+        }
+    ],
+    "episode_run_time": [
+        70
+    ],
+    "first_air_date": "2024-11-30",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://tv.jtbc.co.kr/taleofladyok",
+    "id": 226649,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-01-26",
+    "last_episode_to_air": {
+        "air_date": "2025-01-26",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 5761308,
+        "name": "The Final Chapter of the Novel",
+        "overview": "Tae-young goes to the disease village and runs into Yoon-gyeom by surprise. There, Tae-young struggles to figure out Bak Jun-gi's scheme. Meanwhile, the people to Cheongsu County are shocked at Tae-young and Seung-hwi's news, and Do-gyeom is busy trying to find a way to save Tae-young. Seung-hwi, who is left in prison all alone, begins writing his last book dedicated to Tae-young.",
+        "production_code": "",
+        "runtime": 76,
+        "season_number": 1,
+        "show_id": 226649,
+        "still_path": "/mOjUc544FZjFQrjV9NgvlyJ36fr.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
+    },
+    "name": "The Tale of Lady Ok",
+    "networks": [
+        {
+            "id": 885,
+            "logo_path": "/44I4aVlasm8Blb8WPGXTkMYuZJF.png",
+            "name": "JTBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc625\uc528\ubd80\uc778\uc804",
+    "overview": "The fierce survival and success of a female slave in the Joseon Dynasty, and the story of a woman whose name, identity, and even her husband were all fake.",
+    "popularity": 6.6964,
+    "poster_path": "/3cfo9NH2wZ0fm8TbiN7L8NREM0Q.jpg",
+    "production_companies": [
+        {
+            "id": 164046,
+            "logo_path": "/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png",
+            "name": "SLL",
+            "origin_country": "KR"
+        },
+        {
+            "id": 286491,
+            "logo_path": "/3jwxfltDQkpbCDKiL12oLvuRmmu.png",
+            "name": "Copus Korea",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-02-01",
+            "episode_count": 1,
+            "id": 440776,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2024-11-30",
+            "episode_count": 16,
+            "id": 341190,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/eWurs8rsUPkJz4EbyyiQspD3zHz.jpg",
+            "season_number": 1,
+            "vote_average": 6.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.6,
+    "vote_count": 31,
+    "youtube_theme_added": 1797037919,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037919,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-pd8Muy5jdo"
+}
