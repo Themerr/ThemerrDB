@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/xNlNH4Rv0Grba4HR2XIZwgWUFlE.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/lZAYIKtiZKEH5n3Wwubh1kozTbJ.jpg",
+        "id": 1214258,
+        "name": "Digimon Adventure (Short Film) Collection",
+        "poster_path": "/81o0VQxEQ4hmwaBiWcxqT7hYh5k.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 97787,
+    "imdb_id": "tt2049430",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6620\u753b \u30c7\u30b8\u30e2\u30f3\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc",
+    "overview": "Two children receive a strange egg that hatches into their very first Digimon, leading to the night that would change their lives forever.",
+    "popularity": 2.2525,
+    "poster_path": "/tn65LMkjjFFRdhwV2eSFH3WRlwA.jpg",
+    "production_companies": [
+        {
+            "id": 5542,
+            "logo_path": "/ayE4LIqoAWotavo7xdvYngwqGML.png",
+            "name": "Toei Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1999-03-06",
+    "revenue": 20000000,
+    "runtime": 20,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "You never forget your first Digimon.",
+    "title": "Digimon Adventure",
+    "video": false,
+    "vote_average": 7.485,
+    "vote_count": 103,
+    "youtube_theme_added": 1797051332,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051332,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=XV2TfYSgXT4"
+}
