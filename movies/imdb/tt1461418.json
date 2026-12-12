@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/tNtZdMP0OmxXvzA9lpZc9l5V2NC.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/uAsJBnUgCX1Tzl68sJLUGt6REgS.jpg",
+        "id": 129748,
+        "name": "The Gruffalo Collection",
+        "poster_path": "/fAbFSN22r0JVGAGsZUTqv35yAj6.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10770,
+            "name": "TV Movie"
+        }
+    ],
+    "homepage": "",
+    "id": 28118,
+    "imdb_id": "tt1461418",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "The Gruffalo",
+    "overview": "The magical tale of a mouse who sets foot on a woodland adventure in search of a nut. Encountering predators who all wish to eat him - Fox, Owl and Snake - the brave mouse creates a terrifying, imaginary monster to frighten them away. But what will the mouse do when he meets this frightful monster for real?",
+    "popularity": 3.798,
+    "poster_path": "/bB1kAXPFwF63WW6SgHsqluEBVPR.jpg",
+    "production_companies": [
+        {
+            "id": 5644,
+            "logo_path": "/uuj37wq2xE3Vru17BOs86ScNRc5.png",
+            "name": "Magic Light Pictures",
+            "origin_country": "GB"
+        },
+        {
+            "id": 131988,
+            "logo_path": null,
+            "name": "Orange Eyes",
+            "origin_country": "GB"
+        },
+        {
+            "id": 21388,
+            "logo_path": null,
+            "name": "Studio Soi",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "release_date": "2009-12-25",
+    "revenue": 0,
+    "runtime": 27,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Gruffalo",
+    "video": false,
+    "vote_average": 7.353,
+    "vote_count": 364,
+    "youtube_theme_added": 1797074465,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074465,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=higDV5X3504"
+}
