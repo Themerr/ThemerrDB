@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/3v2JfPAr1dP23hGTkG44dRYGri6.jpg",
+    "created_by": [
+        {
+            "credit_id": "69bb09ed5facb99df0673c2d",
+            "gender": 2,
+            "id": 1083501,
+            "name": "Gustavo Lipsztein",
+            "original_name": "Gustavo Lipsztein",
+            "profile_path": "/yK3pcpio841g2LvdmXS3FcYrrcF.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-03-18",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81696429",
+    "id": 292474,
+    "in_production": false,
+    "languages": [
+        "en",
+        "pt",
+        "ru"
+    ],
+    "last_air_date": "2026-03-18",
+    "last_episode_to_air": {
+        "air_date": "2026-03-18",
+        "episode_number": 5,
+        "episode_type": "finale",
+        "id": 7012098,
+        "name": "You Have to Trust Someone",
+        "overview": "One month into the crisis, tragedy unfolds, dividing the community's sympathies. Can a series of bold actions bring the nightmare closer to an end?",
+        "production_code": "",
+        "runtime": 65,
+        "season_number": 1,
+        "show_id": 292474,
+        "still_path": "/pXywA762FppJeWv79Qe76rSL6vm.jpg",
+        "vote_average": 7.167,
+        "vote_count": 12
+    },
+    "name": "Radioactive Emergency",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "BR"
+    ],
+    "original_language": "pt",
+    "original_name": "Emerg\u00eancia Radioativa",
+    "overview": "Physicists and doctors race to contain a massive radiological disaster and save thousands of lives.",
+    "popularity": 8.4289,
+    "poster_path": "/7UHXlpFXFSj1qmd2PTsr3uMvpXX.jpg",
+    "production_companies": [
+        {
+            "id": 4243,
+            "logo_path": "/1HE2IvZ6DLRHHl7ZCk5tXzzj6jD.png",
+            "name": "Gullane Entretenimento",
+            "origin_country": "BR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BR",
+            "name": "Brazil"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-03-17",
+            "episode_count": 5,
+            "id": 458291,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/7UHXlpFXFSj1qmd2PTsr3uMvpXX.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Based on the Real-Life Cesium-137 Accident.",
+    "type": "Miniseries",
+    "vote_average": 8.0,
+    "vote_count": 162,
+    "youtube_theme_added": 1797045774,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797045774,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mmYA-ZDpRSY"
+}
