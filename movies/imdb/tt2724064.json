@@ -1,0 +1,92 @@
+{
+    "adult": false,
+    "backdrop_path": "/riGVdQS9gXy38VoSaXXBhmR6A4h.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/iJ7pFCD0xNUHkbSoTY60CDGfRjQ.jpg",
+        "id": 286023,
+        "name": "Sharknado Collection",
+        "poster_path": "/hRksZMEnCSkRruj4lZ4MRPT5x76.jpg"
+    },
+    "budget": 1000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 10770,
+            "name": "TV Movie"
+        }
+    ],
+    "homepage": "https://www.sharknado10th.com",
+    "id": 205321,
+    "imdb_id": "tt2724064",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Sharknado",
+    "overview": "A freak hurricane hits Los Angeles, causing man-eating sharks to be scooped up in tornadoes and flooding the city with shark-infested seawater. Surfer and bar-owner Fin sets out with his friends Baz and Nova to rescue his estranged wife April and teenage daughter Claudia.",
+    "popularity": 3.4599,
+    "poster_path": "/atEmHkVFTSGRYt2PeCiziQqbZnI.jpg",
+    "production_companies": [
+        {
+            "id": 6677,
+            "logo_path": "/iYfrkobwDhTOFJ4AXYPSLIEeaAT.png",
+            "name": "Syfy",
+            "origin_country": "US"
+        },
+        {
+            "id": 1311,
+            "logo_path": "/ic2bTizdzRLDVzAvN7MXdUg3WQV.png",
+            "name": "The Asylum",
+            "origin_country": "US"
+        },
+        {
+            "id": 22872,
+            "logo_path": null,
+            "name": "Southward Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2013-07-11",
+    "revenue": 0,
+    "runtime": 87,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Enough said.",
+    "title": "Sharknado",
+    "video": false,
+    "vote_average": 3.936,
+    "vote_count": 1780,
+    "youtube_theme_added": 1797039839,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797039839,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=1vmHziIi9pw"
+}
