@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/yCzHRwVrMauBTIZLlPeultQGMAT.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/mO7doOZpxTND8hEtsXMHgxynoin.jpg",
+        "id": 2248,
+        "name": "Torrente Collection",
+        "poster_path": "/8vZ79YP9XuRPDOb8SnMG71AayjQ.jpg"
+    },
+    "budget": 5500000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 1285,
+    "imdb_id": "tt0444505",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "Torrente 3: El protector",
+    "overview": "A popular and beautiful politician plans to expose the evil-doings of a multinational corporation. Hoping to silence her, the corporation's top executives decide to hire the most incompetent detective they can find to act as her bodyguard.",
+    "popularity": 2.1505,
+    "poster_path": "/l1RzG6SGfcAIftgCjaNNSfP7wEC.jpg",
+    "production_companies": [
+        {
+            "id": 7864,
+            "logo_path": "/l9efXIoHSP4jDw3YAz5mZZv0mKj.png",
+            "name": "Amiguetes Entertainment",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2005-09-30",
+    "revenue": 21779366,
+    "runtime": 91,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Torrente 3: The Protector",
+    "video": false,
+    "vote_average": 5.409,
+    "vote_count": 204,
+    "youtube_theme_added": 1797047375,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797047375,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=XVQVkZRXewA"
+}
