@@ -1,0 +1,60 @@
+{
+    "backdrop_path": "/hHeA75Sg2iLQOFVcEnvu1Y5tpjp.jpg",
+    "id": 466894,
+    "name": "Teen Titans Collection",
+    "original_language": "en",
+    "original_name": "Teen Titans Collection",
+    "overview": "This collection expands the story line of the Teen Titans within the DC Animated Movie Universe (DCAMU). Robin is sent by Batman to work with the Teen Titans after his volatile behavior botches up a Justice League mission. The Titans must then step up to face Trigon after he possesses the League and threatens to conquer the world.  Tara Markov is a girl who has power over earth and stone; she is also more than she seems. Is the newest Teen Titan an ally or a threat? And what are the mercenary Deathstroke's plans for the Titans?",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/lanjolLsav0NxKPZDpPTmoZPYSv.jpg",
+            "genre_ids": [
+                878,
+                16,
+                28
+            ],
+            "id": 408647,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Teen Titans: The Judas Contract",
+            "overview": "Tara Markov is a girl who has power over earth and stone; she is also more than she seems. Is the newest Teen Titan an ally or a threat? And what are the mercenary Deathstroke's plans for the Titans?",
+            "popularity": 3.612,
+            "poster_path": "/nuGIlNAJUati4qEAH1nrYKUA3xa.jpg",
+            "release_date": "2017-04-04",
+            "softcore": false,
+            "title": "Teen Titans: The Judas Contract",
+            "video": false,
+            "vote_average": 7.339,
+            "vote_count": 799
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kYFjRRu8DF7ccv0ioOFhlPL20Df.jpg",
+            "genre_ids": [
+                878,
+                28,
+                16
+            ],
+            "id": 379291,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Justice League vs. Teen Titans",
+            "overview": "Robin is sent by Batman to work with the Teen Titans after his volatile behavior botches up a Justice League mission. The Titans must then step up to face Trigon after he possesses the League and threatens to conquer the world.",
+            "popularity": 3.9496,
+            "poster_path": "/mrphHnLo1ywe7yGcA5WhYlx9v3n.jpg",
+            "release_date": "2016-03-26",
+            "softcore": false,
+            "title": "Justice League vs. Teen Titans",
+            "video": false,
+            "vote_average": 7.263,
+            "vote_count": 1080
+        }
+    ],
+    "poster_path": "/9A6vlFLgqCfv8YGRDC7yYGpdtQ4.jpg",
+    "youtube_theme_added": 1797071027,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071027,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=WPf1jv0UVrw"
+}
