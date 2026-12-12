@@ -1,0 +1,96 @@
+{
+    "adult": false,
+    "backdrop_path": "/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
+    "belongs_to_collection": null,
+    "budget": 11800000,
+    "genres": [
+        {
+            "id": 36,
+            "name": "History"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.sonyclassics.com/film/nuremberg",
+    "id": 1214931,
+    "imdb_id": "tt29567915",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Nuremberg",
+    "overview": "In postwar Germany, an American psychiatrist must determine whether Nazi prisoners are fit to go on trial for war crimes, and finds himself in a complex battle of intellect and ethics with Hermann G\u00f6ring, Hitler's right-hand man.",
+    "popularity": 11.5558,
+    "poster_path": "/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
+    "production_companies": [
+        {
+            "id": 86382,
+            "logo_path": "/yzQivYdNoLd95XtP5ccspiVMDeM.png",
+            "name": "Bluestone Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 10221,
+            "logo_path": "/99VfWRgKasZoyK9UVB39gnYvFrZ.png",
+            "name": "Walden Media",
+            "origin_country": "US"
+        },
+        {
+            "id": 166380,
+            "logo_path": "/w7jeLWAWm7lPzfIWDjYVIupbHNt.png",
+            "name": "Filmsquad",
+            "origin_country": "HU"
+        },
+        {
+            "id": 34982,
+            "logo_path": "/uvTmiRZzNfG88dVXi9hQ7eFNirq.png",
+            "name": "Mythology Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 282266,
+            "logo_path": null,
+            "name": "Titan Media",
+            "origin_country": "HU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "HU",
+            "name": "Hungary"
+        }
+    ],
+    "release_date": "2025-11-06",
+    "revenue": 37009109,
+    "runtime": 149,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Judgment is coming.",
+    "title": "Nuremberg",
+    "video": false,
+    "vote_average": 7.571,
+    "vote_count": 1619,
+    "youtube_theme_added": 1797040317,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040317,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=SW7FsQqsB2I"
+}
