@@ -1,0 +1,127 @@
+{
+    "adult": false,
+    "backdrop_path": "/6R8SQ1K9zxV7wvD8liDIptHI2TC.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-01-07",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://arne.asmik-ace.co.jp",
+    "id": 276110,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-03-25",
+    "last_episode_to_air": {
+        "air_date": "2026-03-25",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6821848,
+        "name": "All's Well That Ends Well",
+        "overview": "Lynn and friends battle their way through Dracula's soldiers as they race to rescue Arne before it's too late.",
+        "production_code": "",
+        "runtime": 22,
+        "season_number": 1,
+        "show_id": 276110,
+        "still_path": "/60V7Pcg2jV60AqnLSHuvYQveMue.jpg",
+        "vote_average": 6.0,
+        "vote_count": 1
+    },
+    "name": "The Case Book of Arne",
+    "networks": [
+        {
+            "id": 57,
+            "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
+            "name": "Nippon TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30a2\u30eb\u30cd\u306e\u4e8b\u4ef6\u7c3f",
+    "overview": "Louis Hartmann loses his father, a private detective investigating a string of murders, leaving him all alone. Rumor has it that the murders are the work of a Grave-Digger Vampire. Louis isn\u2019t keen on superstitions and vows to catch the culprit himself. That is, until a self-proclaimed detective, Arne Neunt\u00f6te, and his assistant, Lynn Reinwei\u00df, appear. A new door is about to open for Louis\u2026",
+    "popularity": 6.6447,
+    "poster_path": "/jflNqmsPxNW5Y15jgm3Bxj0CcKR.jpg",
+    "production_companies": [
+        {
+            "id": 34525,
+            "logo_path": "/j9D2XIsKOSu6DHQCDd4Jue5gl00.png",
+            "name": "SILVER LINK.",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3033,
+            "logo_path": "/AwgX2FHGJd54aSWfWJqptFvT1h.png",
+            "name": "Asmik Ace",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6755,
+            "logo_path": "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+            "name": "Nippon Television Network Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4673,
+            "logo_path": "/tXMheRYcKXCK1a90NRESqO1ibhQ.png",
+            "name": "King Records",
+            "origin_country": "JP"
+        },
+        {
+            "id": 285541,
+            "logo_path": "/rKsOhNa64yv2GXE77CrinIM9ijf.png",
+            "name": "Vaka",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-01-07",
+            "episode_count": 12,
+            "id": 426915,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/WnFIVd36nQvejgGoKnJZf2hvaF.jpg",
+            "season_number": 1,
+            "vote_average": 5.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.667,
+    "vote_count": 9,
+    "youtube_theme_added": 1797044734,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797044734,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IZNfAETIaEc"
+}
