@@ -1,0 +1,176 @@
+{
+    "adult": false,
+    "backdrop_path": "/AelRiewpDPxMiEALf8GtnHxle9b.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257239c760ee3776a239762",
+            "gender": 2,
+            "id": 1229450,
+            "name": "Glenn Eichler",
+            "original_name": "Glenn Eichler",
+            "profile_path": null
+        },
+        {
+            "credit_id": "55becd919251413e5b00589d",
+            "gender": 1,
+            "id": 1493002,
+            "name": "Susie Lewis",
+            "original_name": "Susie Lewis",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1997-03-03",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        }
+    ],
+    "homepage": "http://www.mtv.com/shows/daria",
+    "id": 2131,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2001-06-25",
+    "last_episode_to_air": {
+        "air_date": "2001-06-25",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 149729,
+        "name": "Boxing Daria",
+        "overview": "Daria becomes obsessed with a big carton. Who wouldn't?",
+        "production_code": "",
+        "runtime": 21,
+        "season_number": 5,
+        "show_id": 2131,
+        "still_path": "/pZvmTELMhUgvpmwAVVXQcI3EgTn.jpg",
+        "vote_average": 8.8,
+        "vote_count": 4
+    },
+    "name": "Daria",
+    "networks": [
+        {
+            "id": 33,
+            "logo_path": "/w4qtv7xBkSVsbOQdSzjUjlyOuSr.png",
+            "name": "MTV",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 65,
+    "number_of_seasons": 5,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Daria",
+    "overview": "After moving to a new town with her stressed-out parents and relentlessly popular little sister, Daria uses her acerbic wit and keen powers of observation to contend with the mind-numbingly ridiculous world of Lawndale High.",
+    "popularity": 19.322,
+    "poster_path": "/iEcFbXXnxUS60HT4yFQe7huuajA.jpg",
+    "production_companies": [
+        {
+            "id": 6042,
+            "logo_path": "/wV4AvjSJVklguZhXzIe8u9idzA2.png",
+            "name": "MTV Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 6043,
+            "logo_path": null,
+            "name": "MTV Networks",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1995-08-11",
+            "episode_count": 2,
+            "id": 6504,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/uYPMvE9OP3a7xRPG7i3rtGwv335.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1997-03-03",
+            "episode_count": 13,
+            "id": 6502,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/bdbyLJLu4Jq2Y9mRC59NyHbQ4k0.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        },
+        {
+            "air_date": "1998-02-16",
+            "episode_count": 13,
+            "id": 6500,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/6UlAcXoDnD1S5FwZEwtgx2hllXn.jpg",
+            "season_number": 2,
+            "vote_average": 8.4
+        },
+        {
+            "air_date": "1999-02-17",
+            "episode_count": 13,
+            "id": 6499,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/t9EgiIBj9IapsmO8e4mzdD87J9b.jpg",
+            "season_number": 3,
+            "vote_average": 7.4
+        },
+        {
+            "air_date": "2000-02-25",
+            "episode_count": 13,
+            "id": 6501,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/ufctJuef4dl3xtQQSaD0Y5F9GJZ.jpg",
+            "season_number": 4,
+            "vote_average": 7.5
+        },
+        {
+            "air_date": "2001-02-19",
+            "episode_count": 13,
+            "id": 6503,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/tse4uIbwSxrrQyGoFVFUcnxMabr.jpg",
+            "season_number": 5,
+            "vote_average": 7.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.236,
+    "vote_count": 709,
+    "youtube_theme_added": 1797036476,
+    "youtube_theme_added_by": "53127687",
+    "youtube_theme_edited": 1797036476,
+    "youtube_theme_edited_by": "53127687",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NO10nHd0dHQ"
+}
