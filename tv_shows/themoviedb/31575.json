@@ -1,0 +1,118 @@
+{
+    "adult": false,
+    "backdrop_path": "/mod0NUkN5XyJlO97O13yW0qfAeA.jpg",
+    "created_by": [
+        {
+            "credit_id": "52c455d1760ee333301e1b47",
+            "gender": 2,
+            "id": 1084906,
+            "name": "Nobuhiro Watsuki",
+            "original_name": "\u548c\u6708\u4f38\u5b8f",
+            "profile_path": "/qcLlNwtrjsfAr8CWd3V7M9pcEv.jpg"
+        }
+    ],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "2006-10-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.tv-tokyo.co.jp/anime/busourenkin/",
+    "id": 31575,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2007-03-28",
+    "last_episode_to_air": {
+        "air_date": "2007-03-28",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 757048,
+        "name": "Period",
+        "overview": "Tokiko attacks Papillion in an attempt to settle the debt Kazuki made with him. Papillion makes no move until she threatens the large flask behind, which contains something he wishes not to be destroyed. Tokiko, thinking its his weapon to destroy the world, manages to crack the flask open only to reveal a white kakugane, made in one month from scratch. As everyone watches, the moon shines a light like the sun, proving that Muto Kazuki still lives on. Using aid from the General and others, Buster Baron launches into space to retrieve Kazuki. But upon his return, Papillion chooses this time for his duel. What outcome will this duel between Papillion and the now human Kazuki be? What will happen to Victor? The end of Busou Renkin is here.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 31575,
+        "still_path": "/sFB8uYJDGUmL9c0IKhawrVVis71.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
+    },
+    "name": "Buso Renkin",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u6b66\u88c5\u932c\u91d1",
+    "overview": "The story begins when high school student Kazuki Muto is killed one night saving a mysterious girl from a monster, only to wake up in his school dorm, believing it to have been a dream; however, he soon finds out that dream wasn't a dream at all when a giant serpentine monster attacks him and his sister. Tokiko Tsumura, the girl he saved, explains that the monster is a homunculus. Kazuki had been attacked and killed by it when he was rescuing her; however, she, feeling responsible for him, revived him by placing a Kakugane medallion in his chest, serving as a replacement heart.",
+    "popularity": 14.6622,
+    "poster_path": "/dx4wVPrb5mHfbD9W98KmXJQFBV4.jpg",
+    "production_companies": [
+        {
+            "id": 5937,
+            "logo_path": "/yelUQVWP72Nw5DirciMc9dqdk60.png",
+            "name": "XEBEC",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2006-10-04",
+            "episode_count": 26,
+            "id": 43087,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/1sbkFqTcK7e64ETpl5r8ei4pEQk.jpg",
+            "season_number": 1,
+            "vote_average": 9.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.3,
+    "vote_count": 40,
+    "youtube_theme_added": 1797051629,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051629,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=B4y5MxIwc_E"
+}
