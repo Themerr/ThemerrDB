@@ -1,0 +1,206 @@
+{
+    "adult": false,
+    "backdrop_path": "/ypLoTftyF5EpGBxJas4PThIdiU4.jpg",
+    "created_by": [
+        {
+            "credit_id": "5258a144760ee34661655204",
+            "gender": 1,
+            "id": 57062,
+            "name": "I. Marlene King",
+            "original_name": "I. Marlene King",
+            "profile_path": "/1VDsa1wDDxd9imAsm6qi28avkne.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2010-06-08",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "http://freeform.go.com/shows/pretty-little-liars",
+    "id": 31917,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2017-06-27",
+    "last_episode_to_air": {
+        "air_date": "2017-06-27",
+        "episode_number": 20,
+        "episode_type": "finale",
+        "id": 1328760,
+        "name": "Till DeAth Do Us PArt",
+        "overview": "All is revealed as the ultimate endgame comes to light.",
+        "production_code": "",
+        "runtime": 89,
+        "season_number": 7,
+        "show_id": 31917,
+        "still_path": "/4IoXGT6ZwW1XgwWabyaIe2Yxdk4.jpg",
+        "vote_average": 7.0,
+        "vote_count": 6
+    },
+    "name": "Pretty Little Liars",
+    "networks": [
+        {
+            "id": 75,
+            "logo_path": "/p57JGkSUBdXbOtqkEKeTnfHn7kd.png",
+            "name": "ABC Family",
+            "origin_country": "US"
+        },
+        {
+            "id": 1267,
+            "logo_path": "/jk2Z7WH6JnHSZrxouYh4sireM3a.png",
+            "name": "Freeform",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 161,
+    "number_of_seasons": 7,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Pretty Little Liars",
+    "overview": "Based on the Pretty Little Liars series of young adult novels by Sara Shepard, the series follows the lives of four girls \u2014 Spencer, Hanna, Aria, and Emily \u2014 whose clique falls apart after the disappearance of their queen bee, Alison. One year later, they begin receiving messages from someone using the name \"A\" who threatens to expose their secrets \u2014 including long-hidden ones they thought only Alison knew.",
+    "popularity": 87.7403,
+    "poster_path": "/aUPbHiLS3hCHKjtLsncFa9g0viV.jpg",
+    "production_companies": [
+        {
+            "id": 75339,
+            "logo_path": null,
+            "name": "Russian Hill Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 29347,
+            "logo_path": "/eJjnf008uDj3LZ3Fu8M8FKCkl6N.png",
+            "name": "Warner Horizon Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 10067,
+            "logo_path": "/p1kZoVNfkVvk7xyJZEposRxcfh8.png",
+            "name": "Alloy Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 75340,
+            "logo_path": null,
+            "name": "Long Lake Media",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-08-28",
+            "episode_count": 11,
+            "id": 43395,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/ySbATUHENtC7CH0Niah53OgF4Ed.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2010-06-08",
+            "episode_count": 22,
+            "id": 43392,
+            "name": "Season 1",
+            "overview": "Rosewood is a perfect little town with a great many secrets, the ugliest of which belong to the four prettiest girls in town: Aria, Spencer, Hanna and Emily, friends whose darkest secrets are about to unravel. One year ago, Alison, the Queen Bee of the group, disappeared, and the girls stopped being each other's BFFs. Now they start getting messages from \"A\" saying things only Alison would know. \"A\" spills their secrets, watches their every move and makes some very scary threats. The girls reunite to discover what's going on: Is Alison back or is \"A\" someone else altogether? Share the mystery in season one of the enthralling new series based upon the New York Times bestselling series by Sara Shepard.",
+            "poster_path": "/sOsb7xDRJhE6ZifFA51XYGyjXCk.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        },
+        {
+            "air_date": "2011-06-14",
+            "episode_count": 25,
+            "id": 43393,
+            "name": "Season 2",
+            "overview": "Season two begins moments after the explosive season one finale and the girls are the talk of the town. Surprises and challenges will be in store for each, and \"A\" may succeed in her quest.\u00a0Emily, Hanna, Spencer, and Aria are crumbling under the constant pressure of A's relentless texts and the knowledge that A inexplicably knows every little detail of their lives, including their thoughts, and is watching and anticipating the girls' every move. Spencer's family is falling apart. Aria and Ezra's relationship gets even more complicated, and Aria's brother Mike finds himself in trouble with the law, while their parents find themselves tested like never before.",
+            "poster_path": "/4BikyFpJ9LnSxDXhuZF5QMFtKdl.jpg",
+            "season_number": 2,
+            "vote_average": 7.6
+        },
+        {
+            "air_date": "2012-06-05",
+            "episode_count": 24,
+            "id": 43394,
+            "name": "Season 3",
+            "overview": "Five months following the discovery that Mona Vanderwaal was the elusive \"A\" that had been creatively and relentlessly tormenting the four main characters, Aria Montgomery, Spencer Hastings, Hanna Marin, and Emily Fields for the past year. The first half of the season addresses the issue of whether or not Garrett Reynolds actually killed or was involved in the murder of the girls' former friend and queen bee, Alison DiLaurentis and who killed Maya St. Germain in the season two finale, while the second half deals with the reveal of another \"A\" and the fallout while the mysterious Red Coat stalks the girls.",
+            "poster_path": "/SY5tmoGpYQROS39dkCpct9t1Zb.jpg",
+            "season_number": 3,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2013-06-11",
+            "episode_count": 24,
+            "id": 43396,
+            "name": "Season 4",
+            "overview": "The season continues from where it left off in the third-season finale, where the girls were rescued from the burning building by who they believe is Alison. The girls begin looking for answers that could lead to Alison's whereabouts while dealing with the aftermath of Detective Wilden's murder and \"A\" intervening in their personal lives.",
+            "poster_path": "/x67TIFqCnFLLTVHi2vfxKFi1gPj.jpg",
+            "season_number": 4,
+            "vote_average": 7.7
+        },
+        {
+            "air_date": "2014-06-10",
+            "episode_count": 26,
+            "id": 61066,
+            "name": "Season 5",
+            "overview": "Following Alison DiLaurentis's shocking return to Rosewood after being presumed dead for two years, the Liars grapple with trust issues, fractured friendships, and the implications of her reappearance on their lives. Alison seeks to reclaim her place among them while facing suspicion over her role in previous events, including the disappearance of her mother, Jessica DiLaurentis, and other unsolved mysteries in the town.",
+            "poster_path": "/12mI4Ouuzf5DxGPMbUDAhNh5fzd.jpg",
+            "season_number": 5,
+            "vote_average": 6.5
+        },
+        {
+            "air_date": "2015-06-02",
+            "episode_count": 20,
+            "id": 66519,
+            "name": "Season 6",
+            "overview": "The girls may have gotten out of the Dollhouse but what happened to them during their time of captivity has lasting effects. With worried loved ones watching over them, the PLLs are home and trying to heal, with not much success. Even with suspected tormentor Andrew in custody, Aria, Emily, Hanna and Spencer fear they are far from safe. Meanwhile, Alison must deal with her past indiscretions and her notoriety around Rosewood.",
+            "poster_path": "/hZNspJIwIyHArydjH9aEIvEasza.jpg",
+            "season_number": 6,
+            "vote_average": 6.4
+        },
+        {
+            "air_date": "2016-06-21",
+            "episode_count": 20,
+            "id": 76310,
+            "name": "Season 7",
+            "overview": "After Hanna's shocking abduction by \"Uber A\", the PLLs and company desperately race against the clock to save one of their own. The only way to do this is by handing over evidence of Charlotte's real murderer to \"Uber A\". In order to do so, the girls must decide what blatant lines they are willing to cross that they have never breached before; and once they cross that line, there is no turning back.",
+            "poster_path": "/mLxhHoW45L4mNBLOPCItBz8JOey.jpg",
+            "season_number": 7,
+            "vote_average": 6.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Time to bring your A game.",
+    "type": "Scripted",
+    "vote_average": 7.945,
+    "vote_count": 2879,
+    "youtube_theme_added": 1797034534,
+    "youtube_theme_added_by": "42012448",
+    "youtube_theme_edited": 1797034534,
+    "youtube_theme_edited_by": "42012448",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=lDR0nICerNg"
+}
