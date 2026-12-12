@@ -1,0 +1,105 @@
+{
+    "adult": false,
+    "backdrop_path": "/40Dx3P1mllQq1jhgN3K8dlti6CS.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2026-09-04",
+    "genres": [
+        {
+            "id": 10764,
+            "name": "Reality"
+        }
+    ],
+    "homepage": "https://www.amazon.co.uk/gp/video/detail/B0HCNMDZDT",
+    "id": 329471,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-09-04",
+    "last_episode_to_air": {
+        "air_date": "2026-09-04",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 7576866,
+        "name": "Angola: Survive to Drive",
+        "overview": "Thomas, James and Francis head to Angola in a trio of deeply inappropriate track cars, in a bid to discover whether this corner of southern Africa is truly a hidden hotbed of back-to-basics motorsport. Will they discover racing in the wild desert? Or just a whole lot of sand and getting stuck?",
+        "production_code": "",
+        "runtime": 53,
+        "season_number": 1,
+        "show_id": 329471,
+        "still_path": "/anTdafnX5ilpjw0DXSWYJOygWtg.jpg",
+        "vote_average": 8.8,
+        "vote_count": 4
+    },
+    "name": "The Grand Tour",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Grand Tour",
+    "overview": "Welcome to The Grand Tour. The world's greatest motoring show reboots with new presenters - Thomas Holland, James Engelsman and Francis Bourgeois - and its trademark blend of global adventure, incredible vehicles, epic stunts and strong opinions.",
+    "popularity": 4.0473,
+    "poster_path": "/kq6XB6xmD86txW4UR32tT2JUiN9.jpg",
+    "production_companies": [
+        {
+            "id": 112365,
+            "logo_path": "/tNHrNHJeKkPQa9itpccf8e5iaQS.png",
+            "name": "Studio Lambert",
+            "origin_country": "GB"
+        },
+        {
+            "id": 308217,
+            "logo_path": null,
+            "name": "Clover Television",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-09-04",
+            "episode_count": 6,
+            "id": 531872,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/kq6XB6xmD86txW4UR32tT2JUiN9.jpg",
+            "season_number": 1,
+            "vote_average": 8.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Same show. New knobs.",
+    "type": "Reality",
+    "vote_average": 8.263,
+    "vote_count": 19,
+    "youtube_theme_added": 1797034780,
+    "youtube_theme_added_by": "363320151",
+    "youtube_theme_edited": 1797034780,
+    "youtube_theme_edited_by": "363320151",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3c1cI3GFdFo"
+}
