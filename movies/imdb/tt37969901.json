@@ -1,0 +1,76 @@
+{
+    "adult": false,
+    "backdrop_path": "/1I6QPJ2s6lch1WYO54Cv2j2Y8Z4.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/mO7doOZpxTND8hEtsXMHgxynoin.jpg",
+        "id": 2248,
+        "name": "Torrente Collection",
+        "poster_path": "/8vZ79YP9XuRPDOb8SnMG71AayjQ.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 1217584,
+    "imdb_id": "tt37969901",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "Torrente presidente",
+    "overview": "Years have passed since his last adventure, but Jos\u00e9 Luis Torrente, the most politically incorrect former cop in Spain, still sees himself as a national hero.",
+    "popularity": 2.7839,
+    "poster_path": "/yrDKwAdZRJjoQ9RZwzRGPpMC7U1.jpg",
+    "production_companies": [
+        {
+            "id": 91991,
+            "logo_path": "/ngEpBkH7nkFfyCCtvGhhIzPS1xF.png",
+            "name": "Bowfinger",
+            "origin_country": "ES"
+        },
+        {
+            "id": 281730,
+            "logo_path": "/udDPNCGoaOFah1VRTPKbCqoM5uK.png",
+            "name": "Atresmedia Cine",
+            "origin_country": "ES"
+        },
+        {
+            "id": 7864,
+            "logo_path": "/l9efXIoHSP4jDw3YAz5mZZv0mKj.png",
+            "name": "Amiguetes Entertainment",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2026-03-13",
+    "revenue": 0,
+    "runtime": 103,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Torrente for President",
+    "video": false,
+    "vote_average": 6.111,
+    "vote_count": 162,
+    "youtube_theme_added": 1797039797,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797039797,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5iUSJ3FK4io"
+}
