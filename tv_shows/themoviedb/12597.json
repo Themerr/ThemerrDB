@@ -1,0 +1,142 @@
+{
+    "adult": false,
+    "backdrop_path": "/vnTUrfmi1BEJ6nQbxgNdns9isP2.jpg",
+    "created_by": [
+        {
+            "credit_id": "5870b79b925141355e005e71",
+            "gender": 2,
+            "id": 1220630,
+            "name": "Antony Jay",
+            "original_name": "Antony Jay",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5870b7aac3a3684f0e006acf",
+            "gender": 2,
+            "id": 21217,
+            "name": "Jonathan Lynn",
+            "original_name": "Jonathan Lynn",
+            "profile_path": "/q1yanpd0HSPOENuyU267euwIdgY.jpg"
+        }
+    ],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "1986-01-09",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "http://www.bbc.co.uk/programmes/b00m01hr",
+    "id": 12597,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1988-01-28",
+    "last_episode_to_air": {
+        "air_date": "1988-01-28",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 484338,
+        "name": "The Tangled Web",
+        "overview": "Sir Humphrey has to decide if he will support the P.M. or inform Parliament when Hacker denies knowledge of a wiretap authorized by his office without his knowledge.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 2,
+        "show_id": 12597,
+        "still_path": "/rSrf5rkvTf3gN8nQJWs72LQhdOK.jpg",
+        "vote_average": 9.0,
+        "vote_count": 2
+    },
+    "name": "Yes, Prime Minister",
+    "networks": [
+        {
+            "id": 332,
+            "logo_path": "/7HVPn1p2w1nC5oRKBehXVHpss7e.png",
+            "name": "BBC Two",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Yes, Prime Minister",
+    "overview": "James Hacker MP the Government's bumbling minister  for Administrative Affairs is propelled along the corridors of power to the very pinnacle of politics - No. 10.  Could this have possibly have been managed by his trusted Permanent Private Secretary, the formidably political Sir Humphrey Appleby who must move to the \u201cTop Job\u201d in Downing Street to support him, together with his much put upon PPS Bernard Wolley. \n\nWhat could possibly go wrong?",
+    "popularity": 9.0012,
+    "poster_path": "/n0QRcx4P9ZJFGnTBbNt359MvUh0.jpg",
+    "production_companies": [
+        {
+            "id": 3324,
+            "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+            "name": "BBC",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 5,
+            "id": 23476,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/qOUQg0vi9jxMZmb0lROm8BrUNrf.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1986-01-09",
+            "episode_count": 8,
+            "id": 23478,
+            "name": "Series 1",
+            "overview": "Vision, integrity and a ruthless streak are the weapons of the political power. Unfortunately new Prime Minister Jim Hacker has none of these, but he does have the cowardice, desperation and a scheming, pragmatic Cabinet Secretary in Sir Humphrey...",
+            "poster_path": "/enPhgynExyL9x4se05O9mDT4o7k.jpg",
+            "season_number": 1,
+            "vote_average": 8.4
+        },
+        {
+            "air_date": "1987-12-03",
+            "episode_count": 8,
+            "id": 23479,
+            "name": "Series 2",
+            "overview": "If Prime Minister Jim Hacker has a fault (and god knows...), it is that he has ideas. Fortunately his Cabinet Secretary, Sir Humphrey makes sure they never come to fruition. Meanwhile poor Bernard, his Private Secretary, sits uneasily on the fence between them...",
+            "poster_path": "/ueU0N9TLmaaj80mce7Uh3oMTkli.jpg",
+            "season_number": 2,
+            "vote_average": 7.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.315,
+    "vote_count": 151,
+    "youtube_theme_added": 1797033715,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797033715,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=zdzJdGkpSug"
+}
