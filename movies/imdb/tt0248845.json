@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/uY5EB9VIX8lT03MdYcR9DzlhEGM.jpg",
+    "belongs_to_collection": null,
+    "budget": 6000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 13403,
+    "imdb_id": "tt0248845",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Hedwig and the Angry Inch",
+    "overview": "Raised a boy in East Berlin, Hedwig undergoes a personal transformation in order to emigrate to the U.S., where she reinvents herself as an 'internationally ignored' but divinely talented rock diva, inhabiting a 'beautiful gender of one'.",
+    "popularity": 2.6317,
+    "poster_path": "/jafIFAW8sHQkzWPGoMDR4892dFI.jpg",
+    "production_companies": [
+        {
+            "id": 12,
+            "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+            "name": "New Line Cinema",
+            "origin_country": "US"
+        },
+        {
+            "id": 1422,
+            "logo_path": "/rIB6DuimR1qgLE14cBwpMABC2xx.png",
+            "name": "Killer Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2001-07-20",
+    "revenue": 3660081,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "An anatomically incorrect rock odyssey.",
+    "title": "Hedwig and the Angry Inch",
+    "video": false,
+    "vote_average": 7.449,
+    "vote_count": 455,
+    "youtube_theme_added": 1797055574,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797055574,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=O8MnYqe5si4"
+}
