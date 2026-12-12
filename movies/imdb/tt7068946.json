@@ -1,0 +1,100 @@
+{
+    "adult": false,
+    "backdrop_path": "/yBDvgpyynDsbMyK21FoQu1c2wYR.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/p779p13IE06Wb2hfyosnI057uNx.jpg",
+        "id": 870339,
+        "name": "The Accountant Collection",
+        "poster_path": "/hHfiZBIxzMmkzFds6vkQEJIurIB.jpg"
+    },
+    "budget": 80000000,
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.amazon.com/salp/theaccountant2?hhf",
+    "id": 870028,
+    "imdb_id": "tt7068946",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Accountant\u00b2",
+    "overview": "When an old acquaintance is murdered, Wolff is compelled to solve the case. Realizing more extreme measures are necessary, Wolff recruits his estranged and highly lethal brother, Brax, to help. In partnership with Marybeth Medina, they uncover a deadly conspiracy, becoming targets of a ruthless network of killers who will stop at nothing to keep their secrets buried.",
+    "popularity": 10.0764,
+    "poster_path": "/lUvfTcOZiK0sdcX0WNLPbMyKjGm.jpg",
+    "production_companies": [
+        {
+            "id": 187968,
+            "logo_path": "/xdVAEg1biNrQw5nnMXKswPCRpkq.png",
+            "name": "Artists Equity",
+            "origin_country": "US"
+        },
+        {
+            "id": 106178,
+            "logo_path": null,
+            "name": "51 Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 5357,
+            "logo_path": "/19A0Ilxeh1bWMlyMtMgGzcNBn07.png",
+            "name": "Zero Gravity Management",
+            "origin_country": "US"
+        },
+        {
+            "id": 12425,
+            "logo_path": null,
+            "name": "Filmtribe",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-04-23",
+    "revenue": 103223366,
+    "runtime": 133,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Do you like puzzles?",
+    "title": "The Accountant\u00b2",
+    "video": false,
+    "vote_average": 7.057,
+    "vote_count": 2093,
+    "youtube_theme_added": 1797043024,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797043024,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Se5JbVBzFro"
+}
