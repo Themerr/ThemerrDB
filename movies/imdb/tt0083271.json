@@ -1,0 +1,83 @@
+{
+    "adult": false,
+    "backdrop_path": "/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/tUzaGA1ftDu16AxgWnsOzS78Uis.jpg",
+        "id": 140126,
+        "name": "Vabank Collection",
+        "poster_path": "/wv5QwkrmTB83v5m7caO2UdbjQla.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        }
+    ],
+    "homepage": "",
+    "id": 22257,
+    "imdb_id": "tt0083271",
+    "origin_country": [
+        "PL"
+    ],
+    "original_language": "pl",
+    "original_title": "Vabank",
+    "overview": "October 1934. Poland. Famous bank robber Kwinto decided to quit his dangerous criminal job, but after his friend's death, he changed his mind and organized a burglary of famous and well protected bank which belonged to his former partner in crime, backstabbing and double-crossing Kramer. Kwinto designs a clever plan not to only rob the Kramer's bank but to make it look like Kramer himself did it.",
+    "popularity": 0.9879,
+    "poster_path": "/37ebywpv1oe5xAnejnv4V58qc1C.jpg",
+    "production_companies": [
+        {
+            "id": 257646,
+            "logo_path": null,
+            "name": "Zesp\u00f3\u0142 Filmowy Kadr",
+            "origin_country": "PL"
+        },
+        {
+            "id": 19356,
+            "logo_path": "/9Ted1p5fSDVl12wJa3JgVagYNCr.png",
+            "name": "PRF \"Zespo\u0142y Filmowe\"",
+            "origin_country": "PL"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "PL",
+            "name": "Poland"
+        }
+    ],
+    "release_date": "1981-10-01",
+    "revenue": 0,
+    "runtime": 104,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Polish",
+            "iso_639_1": "pl",
+            "name": "polski"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Vabank",
+    "video": false,
+    "vote_average": 7.652,
+    "vote_count": 135,
+    "youtube_theme_added": 1797046373,
+    "youtube_theme_added_by": "42146233",
+    "youtube_theme_edited": 1797046373,
+    "youtube_theme_edited_by": "42146233",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=QHSwOpSYRr4"
+}
