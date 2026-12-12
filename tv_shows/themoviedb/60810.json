@@ -1,0 +1,133 @@
+{
+    "adult": false,
+    "backdrop_path": "/aaAy3CGWCrLAIvNMNv7XXoXXmsG.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2014-04-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.seikokutv.com",
+    "id": 60810,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2014-06-21",
+    "last_episode_to_air": {
+        "air_date": "2014-06-21",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 1378966,
+        "name": "The Star-Branded Dragonar",
+        "overview": "The ball is interrupted when Eco adopts her dragon form. Mordred reveals himself, and tries to possess Eco's dragon body. Can the others stop him?",
+        "production_code": null,
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 60810,
+        "still_path": "/yVjDsms188N1pGistQReKAqgHpq.jpg",
+        "vote_average": 8.7,
+        "vote_count": 3
+    },
+    "name": "Dragonar Academy",
+    "networks": [
+        {
+            "id": 173,
+            "logo_path": "/fERjndErEpveJmQZccJbJDi93rj.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u661f\u523b\u306e\u7adc\u9a0e\u58eb",
+    "overview": "In a land of dragons, where citizens called breeders tame their dragon pals, races of dragons are born from breeders who are given a Seikoku: a dragon star-shape brand. Learning to ride and tame dragons comes easy to most students at Ansarivan Dragonar Academy \u2014 except for first-year student Ash Blake, who is known by his fellow classmates as the \"number one problem child\".",
+    "popularity": 5.9544,
+    "poster_path": "/1syOtvPuMq31RcuWfBOpyzDkeY9.jpg",
+    "production_companies": [
+        {
+            "id": 92992,
+            "logo_path": "/hydfOd7NNZmaWTO5aHqC3eiTc3w.png",
+            "name": "C-Station",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 87086,
+            "logo_path": "/eAjcgCH2cxuo0oEMqRwU3g0izTv.png",
+            "name": "Sony Music Communications",
+            "origin_country": "JP"
+        },
+        {
+            "id": 17981,
+            "logo_path": "/8UABNMysukRi4udTHYxcNUMbPR1.png",
+            "name": "AT-X",
+            "origin_country": "JP"
+        },
+        {
+            "id": 248786,
+            "logo_path": null,
+            "name": "Tsukurunomori",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-04-05",
+            "episode_count": 12,
+            "id": 60792,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/8m19r5dTYEhm4UZTeJWYbj2Sy3P.jpg",
+            "season_number": 1,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 39,
+    "youtube_theme_added": 1797051209,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051209,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ha84uIavUwA"
+}
