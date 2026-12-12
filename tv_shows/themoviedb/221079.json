@@ -1,0 +1,126 @@
+{
+    "adult": false,
+    "backdrop_path": "/pzxIAuKHqQqCFOxh2ALmHUgXkOD.jpg",
+    "created_by": [
+        {
+            "credit_id": "696d6f2219252d2a9a7fa4a6",
+            "gender": 2,
+            "id": 52001,
+            "name": "Jon Bokenkamp",
+            "original_name": "Jon Bokenkamp",
+            "profile_path": "/dhH9oElislVwxUUyt9jTT7jA3OK.jpg"
+        },
+        {
+            "credit_id": "696d6f224b9aaafb8cf1202a",
+            "gender": 2,
+            "id": 57524,
+            "name": "Richard D'Ovidio",
+            "original_name": "Richard D'Ovidio",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-10-09",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://tv.apple.com/show/umc.cmc.6kmzwhcm9cj30piuuiymr4u7m",
+    "id": 221079,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-12-04",
+    "last_episode_to_air": {
+        "air_date": "2025-12-04",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 6404452,
+        "name": "Everything Trying",
+        "overview": "Sidney and Havlock risk it all to gain possession of the archive. Frank sets out on a life-saving mission.",
+        "production_code": "",
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 221079,
+        "still_path": "/oIxPIgs38rTzZj3bvcQqIrvdQzn.jpg",
+        "vote_average": 6.361,
+        "vote_count": 18
+    },
+    "name": "The Last Frontier",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 10,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Last Frontier",
+    "overview": "When a prison transport plane crashes in the remote Alaskan wilderness\u2014freeing dozens of violent inmates\u2014the region's lone marshal must protect the town he's vowed to keep safe.",
+    "popularity": 15.6256,
+    "poster_path": "/4S2gS1mECZ5wDRBVAZE6KWmJHI3.jpg",
+    "production_companies": [
+        {
+            "id": 194232,
+            "logo_path": "/oE7H93u8sy5vvW5EH3fpCp68vvB.png",
+            "name": "Apple Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 277467,
+            "logo_path": null,
+            "name": "Pickpocket Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-10-09",
+            "episode_count": 10,
+            "id": 330086,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/4S2gS1mECZ5wDRBVAZE6KWmJHI3.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "600,000 square miles. Nowhere to hide.",
+    "type": "Scripted",
+    "vote_average": 7.151,
+    "vote_count": 248,
+    "youtube_theme_added": 1797037486,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037486,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Zs4eNfMlXkI"
+}
