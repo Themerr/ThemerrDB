@@ -1,0 +1,159 @@
+{
+    "adult": false,
+    "backdrop_path": "/jv0TWYqsdAbbeTfUA8mtGaqb3OG.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        288
+    ],
+    "first_air_date": "2025-10-07",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://anime-gintama.com/ginpachi/",
+    "id": 222624,
+    "in_production": true,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2025-12-23",
+    "last_episode_to_air": {
+        "air_date": "2025-12-23",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6553991,
+        "name": "Old Times Talk in Reunions and Last Episode Recaps in Anime Are Just Filler for When You Have Nothing to Show or Talk About",
+        "overview": "Some time after graduating, Shinpachi decides to organize a reunion with the former students of class 3-Z.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 222624,
+        "still_path": "/ltnc0yTgWdkwB7MOI4bf01nuO4V.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "GINTAMA - Mr. Ginpachi's Zany Class",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 252,
+            "logo_path": "/zFZ5KCuvx7K0vP9XgGcidfXjuUd.png",
+            "name": "TV Aichi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 822,
+            "logo_path": "/gOlBe3BMo5WJHeUlWBBfKawgdiO.png",
+            "name": "TVQ",
+            "origin_country": "JP"
+        },
+        {
+            "id": 824,
+            "logo_path": "/6foQmoPac7WCDnDuDbuCZklmDuA.png",
+            "name": "TV Osaka",
+            "origin_country": "JP"
+        },
+        {
+            "id": 938,
+            "logo_path": "/f12LLqBVFnDVIY8HidhWEitI77c.png",
+            "name": "TVh",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2064,
+            "logo_path": "/qi4L1ffRabF5LJqVimCaaUYpeSj.png",
+            "name": "TSC",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "3\u5e74Z\u7d44\u9280\u516b\u5148\u751f",
+    "overview": "Class is in session\u2014and it\u2019s out of control! Sakata Ginpachi teaches Gintama High School\u2019s Class 3-Z, a ragtag bunch of idol otaku, stalkers, mayo guzzlers, sadists, and more. Fights break out, rules are ignored, and sanity is optional. Every day spirals into chaos, but Ginpachi somehow survives it all with nonchalance and almost zero effort. When the bell rings, chaos begins!",
+    "popularity": 8.4831,
+    "poster_path": "/nx7eCCvOWR9m9dw6LPOGMvFkoZO.jpg",
+    "production_companies": [
+        {
+            "id": 74440,
+            "logo_path": "/mf1nS1bfySc1XM5EmPZp4qsAOoy.png",
+            "name": "BN Pictures",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2918,
+            "logo_path": "/gyEWUBWwqrm3H5T2hkERD9LxpOq.png",
+            "name": "Shueisha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2883,
+            "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+            "name": "Aniplex",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-10-07",
+            "episode_count": 12,
+            "id": 333238,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/aqVpxLtb7V3gtQkJd5tNRPBW99e.jpg",
+            "season_number": 1,
+            "vote_average": 7.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 16,
+    "youtube_theme_added": 1797045524,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797045524,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=a8ZVyJiYpjQ"
+}
