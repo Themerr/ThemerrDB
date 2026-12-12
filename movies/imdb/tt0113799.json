@@ -1,0 +1,91 @@
+{
+    "adult": false,
+    "backdrop_path": "/hNf6J498veQVdq5FhHmL08ardwf.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "http://www.studio4c.co.jp/works/pages/01.html",
+    "id": 42994,
+    "imdb_id": "tt0113799",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "MEMORIES",
+    "overview": "Three back-to-back anime films by three different directors make up this sci-fi trilogy three years in the making.",
+    "popularity": 5.2087,
+    "poster_path": "/e0HIBRiKS5dWmXkxWvEh6JQZcc2.jpg",
+    "production_companies": [
+        {
+            "id": 528,
+            "logo_path": "/fO3Aof3lXQclYpBByYC8aneTXwA.png",
+            "name": "Bandai Visual",
+            "origin_country": "JP"
+        },
+        {
+            "id": 192,
+            "logo_path": "/93eAKlnQecDdMtucfOprzcjMw9V.png",
+            "name": "Shochiku",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3464,
+            "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
+            "name": "Madhouse",
+            "origin_country": "JP"
+        },
+        {
+            "id": 59118,
+            "logo_path": "/9nTCEBgGaaI5swkv8gy2vny0Mb5.png",
+            "name": "Kodansha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 10868,
+            "logo_path": "/9779IFPDaVxYmmWOHHfRyH17qnx.png",
+            "name": "STUDIO4\u2103",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1995-12-23",
+    "revenue": 0,
+    "runtime": 113,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Three unforgettable tales from the masters of anime.",
+    "title": "Memories",
+    "video": false,
+    "vote_average": 7.465,
+    "vote_count": 637,
+    "youtube_theme_added": 1797040776,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040776,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5sxA0FnYgPc"
+}
