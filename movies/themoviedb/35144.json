@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/wUvn8kcausADaBOAabm7X1pQtoi.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 35144,
+    "imdb_id": "tt0089385",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Journey of Natty Gann",
+    "overview": "America is in the depths of the Great Depression. Families drift apart when faraway jobs beckon. A courageous young girl confronts overwhelming odds when she embarks on a cross-country search for her father. During her odyssey, she forms a close bond with two diverse traveling companions: a magnificent, protective wolf, and a hardened drifter.",
+    "popularity": 2.6432,
+    "poster_path": "/z2eHb3ih4k9zannMKn3wmVvYAis.jpg",
+    "production_companies": [
+        {
+            "id": 2,
+            "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+            "name": "Walt Disney Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 10513,
+            "logo_path": null,
+            "name": "Lobell/Bergman Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 10531,
+            "logo_path": null,
+            "name": "Silver Screen Partners II",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1985-09-27",
+    "revenue": 9708373,
+    "runtime": 101,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The journey that made the impossible come true.",
+    "title": "The Journey of Natty Gann",
+    "video": false,
+    "vote_average": 6.822,
+    "vote_count": 185,
+    "youtube_theme_added": 1797040550,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797040550,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UZ-41YG4Q2U"
+}
