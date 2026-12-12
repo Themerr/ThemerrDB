@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/9h15FWJFZstTGLTUVbToCEFdH9F.jpg",
+    "created_by": [
+        {
+            "credit_id": "646bc5a254a098011b2c1e9b",
+            "gender": 2,
+            "id": 1224030,
+            "name": "Brad Falchuk",
+            "original_name": "Brad Falchuk",
+            "profile_path": "/kVMTpVi2I9UhlcJdBUWcq744Lgg.jpg"
+        },
+        {
+            "credit_id": "646bc5fea5046e016838035a",
+            "gender": 0,
+            "id": 4075498,
+            "name": "Byron Wu",
+            "original_name": "Byron Wu",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-01-04",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81389634",
+    "id": 227004,
+    "in_production": false,
+    "languages": [
+        "en",
+        "zh",
+        "ko"
+    ],
+    "last_air_date": "2024-01-04",
+    "last_episode_to_air": {
+        "air_date": "2024-01-04",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 4910665,
+        "name": "Protect the Family",
+        "overview": "The Suns' lives and legacy hang in the balance as old wounds and hard truths come to light. Bruce makes a choice that could change the family forever.",
+        "production_code": "",
+        "runtime": 55,
+        "season_number": 1,
+        "show_id": 227004,
+        "still_path": "/4Ov0AxByPUbNdDDZ9Oo2DcEror8.jpg",
+        "vote_average": 6.5,
+        "vote_count": 11
+    },
+    "name": "The Brothers Sun",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Brothers Sun",
+    "overview": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
+    "popularity": 10.3059,
+    "poster_path": "/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+    "production_companies": [
+        {
+            "id": 68682,
+            "logo_path": "/x4htMipi2e3QMQuyeLhrwlpxgKf.png",
+            "name": "Brad Falchuk Teley-vision",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-01-04",
+            "episode_count": 8,
+            "id": 341946,
+            "name": "The Brothers Sun",
+            "overview": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
+            "poster_path": "/sCez5Pq41ylO31BsveXsInp5nPw.jpg",
+            "season_number": 1,
+            "vote_average": 6.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Blood runs in the family.",
+    "type": "Scripted",
+    "vote_average": 7.549,
+    "vote_count": 246,
+    "youtube_theme_added": 1797037187,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037187,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=crIbT9se3pU"
+}
