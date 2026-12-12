@@ -1,0 +1,96 @@
+{
+    "adult": false,
+    "backdrop_path": "/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg",
+    "belongs_to_collection": null,
+    "budget": 1750000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 655,
+    "imdb_id": "tt0087884",
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "en",
+    "original_title": "Paris, Texas",
+    "overview": "A man wanders out of the desert not knowing who he is. His brother finds him, and helps to pull his memory back of the life he led before he walked out on his family and disappeared four years earlier.",
+    "popularity": 9.7635,
+    "poster_path": "/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg",
+    "production_companies": [
+        {
+            "id": 45,
+            "logo_path": "/tUkNOAjyTt9D56DUeQfmmAFvwYQ.png",
+            "name": "Road Movies",
+            "origin_country": "DE"
+        },
+        {
+            "id": 6116,
+            "logo_path": "/yCu2D15iD7lcYsBWqXjU65U9nkH.png",
+            "name": "Argos films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 46,
+            "logo_path": "/3xFdKHLXPGHEbrAkmsepGE8974Y.png",
+            "name": "WDR",
+            "origin_country": "DE"
+        },
+        {
+            "id": 181,
+            "logo_path": "/A8SjepJ332C0YMamdFEMco0nstt.png",
+            "name": "Channel Four Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 1448,
+            "logo_path": null,
+            "name": "Pro-ject Filmproduktion",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1984-07-16",
+    "revenue": 2181987,
+    "runtime": 145,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A place for dreams. A place for heartbreak. A place to pick up the pieces.",
+    "title": "Paris, Texas",
+    "video": false,
+    "vote_average": 8.085,
+    "vote_count": 2409,
+    "youtube_theme_added": 1797074500,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074500,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ParIMYd-QV0"
+}
