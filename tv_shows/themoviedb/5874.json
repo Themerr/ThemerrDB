@@ -1,0 +1,103 @@
+{
+    "adult": false,
+    "backdrop_path": "/945xlzkLBuCZaYnePn3sDlUP8LS.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "1985-12-01",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "http://anneofgreengables.com/films/anne-of-green-gables/",
+    "id": 5874,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1985-12-02",
+    "last_episode_to_air": {
+        "air_date": "1985-12-02",
+        "episode_number": 2,
+        "episode_type": "finale",
+        "id": 367208,
+        "name": "Anne of Green Gables (2)",
+        "overview": "Anne of Green Gables follows the life of an orphan called Anne Shirley from her childhood to her teenage years. At the beginning of the 20th century at Prince Edward Island, Matthew and Marilla Cuthbert, two middle aged brother and sister come to realize the need to get some help to run their Green Gables farm and decide to adopt an orphan boy. However, due to a mistake, a very special girl is sent to them. Anne's character is the opposite of Marilla's, and despite the initial decision to send the girl back, she decides to let her stay on trial. It won't take long for the girl to change Marilla's mind and make her aware that ever since Anne's arrival, their lives have changed for the best.",
+        "production_code": "",
+        "runtime": 95,
+        "season_number": 1,
+        "show_id": 5874,
+        "still_path": "/hdM1B5bI74hgEz4TJh5UBjRstJ5.jpg",
+        "vote_average": 8.2,
+        "vote_count": 4
+    },
+    "name": "Anne of Green Gables",
+    "networks": [
+        {
+            "id": 23,
+            "logo_path": "/zjgqkIvBURbwoHbHhmnzaTFyZgR.png",
+            "name": "CBC Television",
+            "origin_country": "CA"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 2,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "CA"
+    ],
+    "original_language": "en",
+    "original_name": "Anne of Green Gables",
+    "overview": "Anne Shirley, an orphan, is fostered by farmer Matthew Cuthbert and his sister Marilla, who were expecting a boy to be sent them to help with their farm work. They accept Anne, who quickly endears herself to them and to the local villagers.",
+    "popularity": 4.9149,
+    "poster_path": "/lqTuyQ78sienMLG44jEX7JeLYuk.jpg",
+    "production_companies": [
+        {
+            "id": 12296,
+            "logo_path": null,
+            "name": "Sullivan Entertainment",
+            "origin_country": "CA"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1985-12-01",
+            "episode_count": 2,
+            "id": 15930,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/hWf2IS4bKuI2GcDGpzRXIGvBgMY.jpg",
+            "season_number": 1,
+            "vote_average": 8.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Go back to the day that Anne was waiting at the train station...",
+    "type": "Miniseries",
+    "vote_average": 8.59,
+    "vote_count": 39,
+    "youtube_theme_added": 1797034115,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797034115,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=C4Ta5az-B6g"
+}
