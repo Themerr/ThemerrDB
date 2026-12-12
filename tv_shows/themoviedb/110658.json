@@ -1,0 +1,110 @@
+{
+    "adult": false,
+    "backdrop_path": "/a2ubMAlYy1BvOZh77dx6f6TgAqO.jpg",
+    "created_by": [
+        {
+            "credit_id": "5f7141271f748b003725ede3",
+            "gender": 1,
+            "id": 2187769,
+            "name": "Lee Ji-min",
+            "original_name": "\uc774\uc9c0\ubbfc",
+            "profile_path": "/jaH10Cqca7oFn6Zu2juU1TuGCtG.jpg"
+        }
+    ],
+    "episode_run_time": [
+        70
+    ],
+    "first_air_date": "2020-10-21",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.imbc.com/broad/tv/drama/thespieswholovedme/",
+    "id": 110658,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2020-12-17",
+    "last_episode_to_air": {
+        "air_date": "2020-12-17",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 2512693,
+        "name": "Episode 16",
+        "overview": "",
+        "production_code": "",
+        "runtime": 70,
+        "season_number": 1,
+        "show_id": 110658,
+        "still_path": "/y5awrMDayDTh92vYnpeeCvUiwa3.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
+    },
+    "name": "The Spies Who Loved Me",
+    "networks": [
+        {
+            "id": 97,
+            "logo_path": "/pOSCKaZhndUFYtxHXjQOV6xJi1s.png",
+            "name": "MBC",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ub098\ub97c \uc0ac\ub791\ud55c \uc2a4\ud30c\uc774",
+    "overview": "Is a suspenseful romantic comedy about a woman who inadvertently gets caught up in the world of espionage. Kang Ah Reum, a wedding dress designer who gets married twice, to two husbands who both harbor many secrets. Kang Ah Reum\u2019s first husband Jun Ji Hoon is a charming and unpredictable secret agent who works for Interpol. Meanwhile, her second husband Derek Hyun is a highly intelligent corporate spy with a competitive streak.",
+    "popularity": 4.5373,
+    "poster_path": "/mIeDVXWrGkMEm2wUe6FfSJWd61v.jpg",
+    "production_companies": [
+        {
+            "id": 115714,
+            "logo_path": null,
+            "name": "Story & Pictures Media",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-10-21",
+            "episode_count": 16,
+            "id": 164099,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/qIWoNKPFxY9AgAK2APXL20uC2NM.jpg",
+            "season_number": 1,
+            "vote_average": 7.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.4,
+    "vote_count": 13,
+    "youtube_theme_added": 1797037831,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037831,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=JEZji2Qt3yc"
+}
