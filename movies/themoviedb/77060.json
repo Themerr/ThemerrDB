@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/aPA8444jAYLrknwpbXkCPoWAsqb.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 10770,
+            "name": "TV Movie"
+        }
+    ],
+    "homepage": "",
+    "id": 77060,
+    "imdb_id": "tt0085932",
+    "origin_country": [
+        "SU"
+    ],
+    "original_language": "ru",
+    "original_title": "\u041c\u044d\u0440\u0438 \u041f\u043e\u043f\u043f\u0438\u043d\u0441, \u0434\u043e \u0441\u0432\u0438\u0434\u0430\u043d\u0438\u044f",
+    "overview": "A family hires a babysitter who seems to possess magical powers.",
+    "popularity": 1.3681,
+    "poster_path": "/lnoDwn5eA4bZuPghbVCoPT2p9nV.jpg",
+    "production_companies": [
+        {
+            "id": 14620,
+            "logo_path": "/zbQk1aw57z6LUOSQzb0MoZDLiUz.png",
+            "name": "Gosteleradio USSR",
+            "origin_country": "SU"
+        },
+        {
+            "id": 344,
+            "logo_path": "/xenuUvcunUNpbaDOYGhWZERaym7.png",
+            "name": "Mosfilm",
+            "origin_country": "SU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "SU",
+            "name": "Soviet Union"
+        }
+    ],
+    "release_date": "1983-06-06",
+    "revenue": 0,
+    "runtime": 141,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Mary Poppins, Goodbye",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 55,
+    "youtube_theme_added": 1797055044,
+    "youtube_theme_added_by": "2750628",
+    "youtube_theme_edited": 1797055044,
+    "youtube_theme_edited_by": "2750628",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5gxs2hh68I4"
+}
