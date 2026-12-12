@@ -1,0 +1,156 @@
+{
+    "adult": false,
+    "backdrop_path": "/qiSaiNLEzx0lK3AC93aweYx7rFx.jpg",
+    "created_by": [
+        {
+            "credit_id": "5d4f929d41eee100150ecd43",
+            "gender": 2,
+            "id": 37268,
+            "name": "Luke Davies",
+            "original_name": "Luke Davies",
+            "profile_path": "/yieAizYPr7PB6Pd0sIJ13h6Eg7B.jpg"
+        },
+        {
+            "credit_id": "5d4f92b0079a970017ad4270",
+            "gender": 2,
+            "id": 114334,
+            "name": "David Mich\u00f4d",
+            "original_name": "David Mich\u00f4d",
+            "profile_path": "/quitkLI98GpeMaqZI4ZSy8s9YWX.jpg"
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2019-05-17",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://www.hulu.com/catch22",
+    "id": 82744,
+    "in_production": false,
+    "languages": [
+        "en",
+        "it"
+    ],
+    "last_air_date": "2019-05-17",
+    "last_episode_to_air": {
+        "air_date": "2019-05-17",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 1664030,
+        "name": "Episode 6",
+        "overview": "Alive and intact, Yossarian is thwarted by an old adversary. Confronted by a devastating loss, he undergoes a transformation.",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 1,
+        "show_id": 82744,
+        "still_path": "/310ghGGrpH7Nk1lelsAUCH2tXpb.jpg",
+        "vote_average": 7.421,
+        "vote_count": 19
+    },
+    "name": "Catch-22",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Catch-22",
+    "overview": "Pianosa Island, Italy, World War II. Bombardier John Yossarian tries to fulfill his duty, maintain sanity and return home as soon as possible, but incompetence and bureaucracy constantly stand in his way.",
+    "popularity": 13.5202,
+    "poster_path": "/1huTLz8UaEeOLJNwqMKCQs76Bl5.jpg",
+    "production_companies": [
+        {
+            "id": 1782,
+            "logo_path": "/nv4AZ5WtnXMgku68e3l5Wc5zWqZ.png",
+            "name": "Smokehouse Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 10039,
+            "logo_path": "/b8w4LldQolMKiLZw4FQJBcXSDGI.png",
+            "name": "Anonymous Content",
+            "origin_country": "US"
+        },
+        {
+            "id": 166622,
+            "logo_path": null,
+            "name": "Lakeside Ultraviolet",
+            "origin_country": "US"
+        },
+        {
+            "id": 124854,
+            "logo_path": null,
+            "name": "Yoki",
+            "origin_country": "US"
+        },
+        {
+            "id": 228633,
+            "logo_path": "/of4mmVt6egYaO9oERJbuUxMOTkj.png",
+            "name": "Paramount Television Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-05-17",
+            "episode_count": 6,
+            "id": 110169,
+            "name": "Miniseries",
+            "overview": "Pianosa Island, Italy, World War II. Bombardier John Yossarian tries to fulfill his duty, maintain sanity and return home as soon as possible, but incompetence and bureaucracy constantly stand in his way.",
+            "poster_path": "/uo76Qb1Bmhs95OKuG4h9VdvVJMD.jpg",
+            "season_number": 1,
+            "vote_average": 7.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "There's only no way out.",
+    "type": "Miniseries",
+    "vote_average": 7.323,
+    "vote_count": 317,
+    "youtube_theme_added": 1797046033,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797046033,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Z946-xsAMlE"
+}
