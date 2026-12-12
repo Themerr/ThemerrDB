@@ -1,0 +1,89 @@
+{
+    "adult": false,
+    "backdrop_path": "/cT9ZfwoPDk8JbgkessmQgxAWiaM.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/7QTyZBjTxkMEIgfXvC18hqRF1Qb.jpg",
+        "id": 1071588,
+        "name": "M3GAN Collection",
+        "poster_path": "/bfySjLSXZnpDYyEIYlIebJE8AaZ.jpg"
+    },
+    "budget": 15000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.m3ganmovie.com",
+    "id": 1071585,
+    "imdb_id": "tt26342662",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "M3GAN 2.0",
+    "overview": "After the underlying tech for M3GAN is stolen and misused by a powerful defense contractor to create a military-grade weapon known as Amelia, M3GAN's creator Gemma realizes that the only option is to resurrect M3GAN and give her a few upgrades, making her faster, stronger, and more lethal.",
+    "popularity": 6.8878,
+    "poster_path": "/oekamLQrwlJjRNmfaBE4llIvkir.jpg",
+    "production_companies": [
+        {
+            "id": 3172,
+            "logo_path": "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
+            "name": "Blumhouse Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 76907,
+            "logo_path": "/ygMQtjsKX7BZkCQhQZY82lgnCUO.png",
+            "name": "Atomic Monster",
+            "origin_country": "US"
+        },
+        {
+            "id": 89115,
+            "logo_path": "/zQwTHJVIruUlGsa7zIdfXuSm9GG.png",
+            "name": "Divide / Conquer",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-06-25",
+    "revenue": 39173710,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Dutch; Flemish",
+            "iso_639_1": "nl",
+            "name": "Nederlands"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Miss me?",
+    "title": "M3GAN 2.0",
+    "video": false,
+    "vote_average": 7.091,
+    "vote_count": 1596,
+    "youtube_theme_added": 1797042858,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797042858,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=KoyBoXdOPlU"
+}
