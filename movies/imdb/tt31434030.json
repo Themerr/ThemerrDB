@@ -1,0 +1,107 @@
+{
+    "adult": false,
+    "backdrop_path": "/be5SIsRGMckO8tU9lrLcIik70Dy.jpg",
+    "belongs_to_collection": null,
+    "budget": 52000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "https://signature-entertainment.co.uk/distribution/titles/dracula",
+    "id": 1246049,
+    "imdb_id": "tt31434030",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Dracula",
+    "overview": "In late 15th-century Eastern Europe, Prince Vlad II\u2019s bride is brutally murdered. As a result, he renounces God and damns Heaven itself. Cursed with eternal life, Vlad is reborn as Dracula, an immortal warlord who defies fate in a blood-soaked crusade to wrench his lost love back from death.",
+    "popularity": 10.3642,
+    "poster_path": "/ykyRfv7JDofLxXLAwtLXaSuaFfM.jpg",
+    "production_companies": [
+        {
+            "id": 6896,
+            "logo_path": "/2Q89KvzxTKB5BAv9RqFIPI1qb7E.png",
+            "name": "EuropaCorp",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        },
+        {
+            "id": 2902,
+            "logo_path": "/vFmmYSgFp8eE6C34JVCXy9bJFmc.png",
+            "name": "SND",
+            "origin_country": "FR"
+        },
+        {
+            "id": 18626,
+            "logo_path": "/gb0xmYIKvNy2LnUOfLVglww7U0g.png",
+            "name": "Kinology",
+            "origin_country": "FR"
+        },
+        {
+            "id": 255253,
+            "logo_path": null,
+            "name": "Actarus Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 170748,
+            "logo_path": null,
+            "name": "LBP",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2025-07-30",
+    "revenue": 42415061,
+    "runtime": 130,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Romanian",
+            "iso_639_1": "ro",
+            "name": "Rom\u00e2n\u0103"
+        }
+    ],
+    "status": "Released",
+    "tagline": "He renounced his faith to become immortal. Passion, anger, vengeance, and hatred will be unleashed into the modern world.",
+    "title": "Dracula",
+    "video": false,
+    "vote_average": 7.272,
+    "vote_count": 1633,
+    "youtube_theme_added": 1797041926,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797041926,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=VYKWLgc43hw"
+}
