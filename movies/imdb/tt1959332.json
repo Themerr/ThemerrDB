@@ -1,0 +1,81 @@
+{
+    "adult": false,
+    "backdrop_path": "/ykIWktRVYmZGM2hqYPPGckOyK44.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 126277,
+    "imdb_id": "tt1959332",
+    "origin_country": [
+        "CA"
+    ],
+    "original_language": "en",
+    "original_title": "American Mary",
+    "overview": "A young medical student struggling to pay tuition is drawn into the shady world of underground body-modification.",
+    "popularity": 2.5675,
+    "poster_path": "/oHwyNKHm41Y6WPRCHL0zOzytGvL.jpg",
+    "production_companies": [
+        {
+            "id": 24901,
+            "logo_path": null,
+            "name": "IndustryWorks Pictures",
+            "origin_country": ""
+        },
+        {
+            "id": 24900,
+            "logo_path": null,
+            "name": "430 Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 24899,
+            "logo_path": "/6cbo8F8Fj8DF0ZaM9WCPXrWujd7.png",
+            "name": "Twisted Twins Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 4061,
+            "logo_path": null,
+            "name": "Evolution Pictures",
+            "origin_country": "CA"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "2013-01-11",
+    "revenue": 0,
+    "runtime": 102,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Appearances are everything.",
+    "title": "American Mary",
+    "video": false,
+    "vote_average": 6.285,
+    "vote_count": 636,
+    "youtube_theme_added": 1797052099,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052099,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pvb1vpUFLpA"
+}
