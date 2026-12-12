@@ -1,0 +1,162 @@
+{
+    "adult": false,
+    "backdrop_path": "/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
+    "created_by": [
+        {
+            "credit_id": "626187fd5a9915004f38064f",
+            "gender": 2,
+            "id": 1287248,
+            "name": "George Kay",
+            "original_name": "George Kay",
+            "profile_path": null
+        },
+        {
+            "credit_id": "649bdc29af58cb01396996f2",
+            "gender": 2,
+            "id": 111686,
+            "name": "Jim Field Smith",
+            "original_name": "Jim Field Smith",
+            "profile_path": "/4eXQUAOJ9W6ny621hLFncoXeoQQ.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2023-06-28",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://tv.apple.com/show/umc.cmc.1dg08zn0g3zx52hs8npoj5qe3",
+    "id": 198102,
+    "in_production": true,
+    "languages": [
+        "ar",
+        "de",
+        "en",
+        "hu",
+        "ml"
+    ],
+    "last_air_date": "2026-03-04",
+    "last_episode_to_air": {
+        "air_date": "2026-03-04",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 6618121,
+        "name": "Terminal",
+        "overview": "With the handover imminent, Sam is prepared to put his life on the line to save Marsha\u2014and expose the truth.",
+        "production_code": "",
+        "runtime": 50,
+        "season_number": 2,
+        "show_id": 198102,
+        "still_path": "/3ISI61Eqvvmud4S6LRyE0kb5LBV.jpg",
+        "vote_average": 6.4,
+        "vote_count": 23
+    },
+    "name": "Hijack",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 15,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Hijack",
+    "overview": "Expert negotiator Sam Nelson is in for the ride of his life\u2014and so is everyone on board with him\u2014after a group of hijackers take control. Sam will try every move in his playbook to take them down...as the stakes grow higher by the second.",
+    "popularity": 25.927,
+    "poster_path": "/2C51clnxQdiqPDeqQlXcUx70hse.jpg",
+    "production_companies": [
+        {
+            "id": 80604,
+            "logo_path": "/cHQTTOFb6SKUyldi91pzllBQtS4.png",
+            "name": "Green Door Pictures",
+            "origin_country": "GB"
+        },
+        {
+            "id": 173920,
+            "logo_path": "/h5Kdyi3RTeyPbiiK5IsaYzTgaZW.png",
+            "name": "60Forty Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 73412,
+            "logo_path": "/txTZl2pF1tCyhzYDqbt1i4FHOYI.png",
+            "name": "Idiotlamp Productions",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-06-28",
+            "episode_count": 7,
+            "id": 288591,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lLFIaNuiptWMd9QZzJI3Ku8moVM.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        },
+        {
+            "air_date": "2026-01-14",
+            "episode_count": 8,
+            "id": 481001,
+            "name": "Season 2",
+            "overview": "In the second season, a Berlin underground train and its commuters are taken hostage, while authorities scramble to save hundreds of lives. Sam Nelson is at the heart of the crisis on board, where one wrong decision could spell disaster.",
+            "poster_path": "/2C51clnxQdiqPDeqQlXcUx70hse.jpg",
+            "season_number": 2,
+            "vote_average": 6.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Hungarian",
+            "iso_639_1": "hu",
+            "name": "magyar"
+        },
+        {
+            "english_name": "Malayalam",
+            "iso_639_1": "ml",
+            "name": "\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "Who can you trust when it's all on the line?",
+    "type": "Scripted",
+    "vote_average": 7.453,
+    "vote_count": 924,
+    "youtube_theme_added": 1797035494,
+    "youtube_theme_added_by": "363320151",
+    "youtube_theme_edited": 1797035494,
+    "youtube_theme_edited_by": "363320151",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=LVvhC4r38Yg"
+}
