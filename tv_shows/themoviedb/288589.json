@@ -1,0 +1,157 @@
+{
+    "adult": false,
+    "backdrop_path": "/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2026-01-10",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://okiraku-ryousyu-anime.jp",
+    "id": 288589,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-03-28",
+    "last_episode_to_air": {
+        "air_date": "2026-03-28",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 6938676,
+        "name": "Easygoing Territory Defense by the Optimistic Lord",
+        "overview": "Arte defends her homeland from Yelenetta Kingdom's assault.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 288589,
+        "still_path": "/2Z7244TAGEH7i1xaT4QrVI8U5uw.jpg",
+        "vote_average": 8.2,
+        "vote_count": 4
+    },
+    "name": "Easygoing Territory Defense by the Optimistic Lord",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 861,
+            "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+            "name": "BS11",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u304a\u6c17\u697d\u9818\u4e3b\u306e\u697d\u3057\u3044\u9818\u5730\u9632\u885b \uff5e\u751f\u7523\u7cfb\u9b54\u8853\u3067\u540d\u3082\u306a\u304d\u6751\u3092\u6700\u5f37\u306e\u57ce\u585e\u90fd\u5e02\u306b\uff5e",
+    "overview": "Reborn as a marquis\u2019 fourth son, Van was once hailed as a genius prodigy until he\u2019s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his \u201cuseless\u201d power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!",
+    "popularity": 9.0702,
+    "poster_path": "/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+    "production_companies": [
+        {
+            "id": 42563,
+            "logo_path": "/iE1h5iSKEOVbtWh4BX4MbvVNsr5.png",
+            "name": "NAZ",
+            "origin_country": "JP"
+        },
+        {
+            "id": 142186,
+            "logo_path": "/bdXTOuU7PdsDtQngyM7vb47zePs.png",
+            "name": "Hakuhodo DY Music & Pictures",
+            "origin_country": "JP"
+        },
+        {
+            "id": 173072,
+            "logo_path": "/yzjCLHAKJaU4TaqoKMRn7DopNnr.png",
+            "name": "OVERLAP",
+            "origin_country": "JP"
+        },
+        {
+            "id": 21346,
+            "logo_path": "/zFOXiwgrIakUsgWqbsDGgo6JEiw.png",
+            "name": "FlyingDog",
+            "origin_country": "JP"
+        },
+        {
+            "id": 118502,
+            "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+            "name": "BS11",
+            "origin_country": "JP"
+        },
+        {
+            "id": 181285,
+            "logo_path": "/xHaPH1Yp50iEH7HOEwhxKTYRC6w.png",
+            "name": "Bushiroad Move",
+            "origin_country": "JP"
+        },
+        {
+            "id": 285769,
+            "logo_path": null,
+            "name": "CLARE VOICE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6681,
+            "logo_path": "/s4RElEnQyM2VrHZCQ3jYemPdxML.png",
+            "name": "THE KLOCKWORX",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-01-10",
+            "episode_count": 12,
+            "id": 450714,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+            "season_number": 1,
+            "vote_average": 7.3
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.618,
+    "vote_count": 51,
+    "youtube_theme_added": 1797051090,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797051090,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Bq6_qd4cm_g"
+}
