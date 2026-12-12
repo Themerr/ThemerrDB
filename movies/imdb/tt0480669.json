@@ -1,0 +1,87 @@
+{
+    "adult": false,
+    "backdrop_path": "/anA2hEvG5SWrYETwcJ1SUPUfKDz.jpg",
+    "belongs_to_collection": null,
+    "budget": 2600000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 14139,
+    "imdb_id": "tt0480669",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "Los cronocr\u00edmenes",
+    "overview": "A man accidentally gets into a time machine and travels back in time nearly an hour. Finding himself will be the first of a series of disasters of unforeseeable consequences.",
+    "popularity": 4.6379,
+    "poster_path": "/zdxQRP7mzczMJBwKnv8MCPRq7rQ.jpg",
+    "production_companies": [
+        {
+            "id": 10086,
+            "logo_path": null,
+            "name": "Ars\u00e9nico Producciones",
+            "origin_country": ""
+        },
+        {
+            "id": 12955,
+            "logo_path": null,
+            "name": "Zip Films",
+            "origin_country": "ES"
+        },
+        {
+            "id": 23501,
+            "logo_path": null,
+            "name": "Fine Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 23502,
+            "logo_path": null,
+            "name": "Karbo Vantas Entertainment",
+            "origin_country": ""
+        },
+        {
+            "id": 52270,
+            "logo_path": "/cmHyuZRHMn2yD5yoLZo02dfIVCE.png",
+            "name": "Basque Films",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2007-11-01",
+    "revenue": 553198,
+    "runtime": 92,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "A trip back in time from the present to...",
+    "title": "Timecrimes",
+    "video": false,
+    "vote_average": 7.02,
+    "vote_count": 1594,
+    "youtube_theme_added": 1797071194,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071194,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iSJgSuDw4dU"
+}
