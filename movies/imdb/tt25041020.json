@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/cU6bUvTPChu5zI1xSII8eo4tnFE.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/9Htaft3Aax28UH1c1ui62kqakhQ.jpg",
+        "id": 1431054,
+        "name": "Violet Evergarden Collection",
+        "poster_path": "/vdboDPxXs4n7jASXJ5Tb3pdjC8U.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81630362",
+    "id": 1052946,
+    "imdb_id": "tt25041020",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30f4\u30a1\u30a4\u30aa\u30ec\u30c3\u30c8\u30fb\u30a8\u30f4\u30a1\u30fc\u30ac\u30fc\u30c7\u30f3 \u7279\u5225\u7de8\u96c6\u7248",
+    "overview": "An emotionally scarred former child soldier becomes a letter writer in this condensed recap of the moving, gorgeously animated award-winning series.",
+    "popularity": 3.8536,
+    "poster_path": "/yNrfz5Mc7IFszxAbivV1Kq0gZrW.jpg",
+    "production_companies": [
+        {
+            "id": 5438,
+            "logo_path": "/leZ8GPCL0GneHHayPVnXtB3p0We.png",
+            "name": "Kyoto Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2021-10-29",
+    "revenue": 0,
+    "runtime": 96,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Violet Evergarden: Recollections",
+    "video": true,
+    "vote_average": 8.433,
+    "vote_count": 142,
+    "youtube_theme_added": 1797073961,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797073961,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8QrpzphrQ7s"
+}
