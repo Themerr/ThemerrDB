@@ -1,0 +1,133 @@
+{
+    "adult": false,
+    "backdrop_path": "/kK90axZOdaP5Tp9fqmEpKfWU2fR.jpg",
+    "created_by": [],
+    "episode_run_time": [],
+    "first_air_date": "2012-06-13",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 70272,
+    "in_production": true,
+    "languages": [
+        "de"
+    ],
+    "last_air_date": "2015-10-14",
+    "last_episode_to_air": {
+        "air_date": "2015-10-14",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 1270008,
+        "name": "Conni has louses",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 70272,
+        "still_path": "/3A1QwXY3GyF8nlm03A74ndGpx5x.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Conni",
+    "networks": [
+        {
+            "id": 239,
+            "logo_path": "/1dtumlarEVXeYX1BrUFS9qLoG2Z.png",
+            "name": "KiKa",
+            "origin_country": "DE"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 52,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_name": "Meine Freundin Conni",
+    "overview": "Curious Conni explores everyday life with her family and friends. Small adventures help her learn about friendship, courage, and growing up.",
+    "popularity": 3.6282,
+    "poster_path": "/64B5Z5HYzoE8c6P7S8OoJfIFW93.jpg",
+    "production_companies": [
+        {
+            "id": 86574,
+            "logo_path": null,
+            "name": "NFP Animation Film",
+            "origin_country": ""
+        },
+        {
+            "id": 86575,
+            "logo_path": null,
+            "name": "Youngfilms",
+            "origin_country": "DE"
+        },
+        {
+            "id": 4606,
+            "logo_path": "/otZHbf1HmzLRQsZFSqJXkf8EHz7.png",
+            "name": "ZDF",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2012-06-13",
+            "episode_count": 26,
+            "id": 85070,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/zcbwKk4IsHIhkKyVsWdbQDPHZUR.jpg",
+            "season_number": 1,
+            "vote_average": 9.0
+        },
+        {
+            "air_date": "2015-05-05",
+            "episode_count": 26,
+            "id": 85071,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/hdTIv3UeZiPpp7MSCrAmasqhDfy.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.5,
+    "vote_count": 2,
+    "youtube_theme_added": 1797034824,
+    "youtube_theme_added_by": "9823805",
+    "youtube_theme_edited": 1797034824,
+    "youtube_theme_edited_by": "9823805",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_jB-nokZWWI"
+}
