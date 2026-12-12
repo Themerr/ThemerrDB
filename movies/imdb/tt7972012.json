@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/cZTVFoWr8teRlVLHSueMycnAJuQ.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/7FvLMAXZl5RQykrCehYsxAnRmc2.jpg",
+        "id": 1413999,
+        "name": "OSS 117 Collection",
+        "poster_path": "/2SmwfPiHGTksuGrrSkYjaUnV0Jy.jpg"
+    },
+    "budget": 20400000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 604563,
+    "imdb_id": "tt7972012",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "OSS 117 : Alerte rouge en Afrique noire",
+    "overview": "1981. Hubert Bonisseur de la Bath, aka OSS 117, is back. For this new mission \u2013 more delicate, more dangerous and more torrid than ever \u2013 he is forced to team up with a young new colleague, the promising OSS 1001.",
+    "popularity": 2.4857,
+    "poster_path": "/8KZun0DjBSVJtAEb7ytNKIKO0SL.jpg",
+    "production_companies": [
+        {
+            "id": 9,
+            "logo_path": "/h4zSRszvKHr1tjqEp8voJVahuza.png",
+            "name": "Gaumont",
+            "origin_country": "FR"
+        },
+        {
+            "id": 121654,
+            "logo_path": "/3IzRrnakUemajC7fzC07WRNyZ9D.png",
+            "name": "Mandarin Production",
+            "origin_country": "FR"
+        },
+        {
+            "id": 1115,
+            "logo_path": "/ntH7T5gsN6wtyrfHGHJDTuneQ7o.png",
+            "name": "M6 Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 11199,
+            "logo_path": "/tWXanyy8XwpcOPannNJ33QUcXp5.png",
+            "name": "SCOPE Pictures",
+            "origin_country": "BE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2021-08-04",
+    "revenue": 13457801,
+    "runtime": 117,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "OSS 117: From Africa with Love",
+    "video": false,
+    "vote_average": 5.663,
+    "vote_count": 905,
+    "youtube_theme_added": 1797033838,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797033838,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=0USzMFIfjCw"
+}
