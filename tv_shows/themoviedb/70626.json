@@ -1,0 +1,176 @@
+{
+    "adult": false,
+    "backdrop_path": "/xuf7G4srLSFcC7Q8YbX7HHEmXG2.jpg",
+    "created_by": [
+        {
+            "credit_id": "675696249e12fa25e8fbd4c1",
+            "gender": 1,
+            "id": 1949686,
+            "name": "Lee Su-yeon",
+            "original_name": "\uc774\uc218\uc5f0",
+            "profile_path": null
+        },
+        {
+            "credit_id": "69777c477250d9fd6f69504d",
+            "gender": 2,
+            "id": 1948143,
+            "name": "An Gil-ho",
+            "original_name": "\uc548\uae38\ud638",
+            "profile_path": null
+        },
+        {
+            "credit_id": "69777c627250d9fd6f695054",
+            "gender": 2,
+            "id": 2260714,
+            "name": "Yoo Je-won",
+            "original_name": "\uc720\uc81c\uc6d0",
+            "profile_path": "/swttyVOTvYv08CeLbhHyKS6cGGm.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2017-06-10",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://tvn.cjenm.com/ko/stranger/",
+    "id": 70626,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2020-10-04",
+    "last_episode_to_air": {
+        "air_date": "2020-10-04",
+        "episode_number": 16,
+        "episode_type": "finale",
+        "id": 2452459,
+        "name": "Episode 16",
+        "overview": "Details of the cover-up become public, but Si-mok isn't finished asking questions. The police-prosecutor council is called off.",
+        "production_code": "",
+        "runtime": 68,
+        "season_number": 2,
+        "show_id": 70626,
+        "still_path": "/ra1HgJIe9lF8dA10BRYBAnGW4up.jpg",
+        "vote_average": 9.0,
+        "vote_count": 5
+    },
+    "name": "Stranger",
+    "networks": [
+        {
+            "id": 866,
+            "logo_path": "/4iJILrndsUAvriueBVHe8u0nVqo.png",
+            "name": "tvN",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 32,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ube44\ubc00\uc758 \uc232",
+    "overview": "Hwang Shi Mok underwent brain surgery as a child to curb his violent temper, which left him devoid of emotions. Hwang becomes a prosecutor known for his piercing intelligence and logic, but he is ostracized because he lacks empathy and social skills. He is also one of only a handful of upright prosecutors who have refused to take bribes. One day, he encounters a stabbing victim while investigating corruption. He meets Lieutenant Han Yeo Jin at the crime scene. They join forces to root out corruption at the prosecutors\u2019 office and solve a serial murder case.",
+    "popularity": 15.301,
+    "poster_path": "/blbbtx7DyvZ3JTGyc9MCArDL79b.jpg",
+    "production_companies": [
+        {
+            "id": 86418,
+            "logo_path": "/vzzqRwqTin3iAAMw2JlrmVPNnPa.png",
+            "name": "Studio Dragon",
+            "origin_country": "KR"
+        },
+        {
+            "id": 66404,
+            "logo_path": "/aVGd9Vd0XQ4wcaTz7DSsrJK5Ncs.png",
+            "name": "IOK Company",
+            "origin_country": "KR"
+        },
+        {
+            "id": 83915,
+            "logo_path": null,
+            "name": "Signal Entertainment Group",
+            "origin_country": "KR"
+        },
+        {
+            "id": 116362,
+            "logo_path": "/r4UEn43JfLh9Wu326leJh2UVL6J.png",
+            "name": "Ace Factory",
+            "origin_country": "KR"
+        },
+        {
+            "id": 128404,
+            "logo_path": "/dP3usmr6di1jMPH738rvbxdkmSQ.png",
+            "name": "CJ ENM",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2017-06-03",
+            "episode_count": 1,
+            "id": 90215,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2017-06-10",
+            "episode_count": 16,
+            "id": 85995,
+            "name": "Season 1",
+            "overview": "An unlikely partnership is forged, between a passionate cop and an emotionless prosecutor, to bring an evasive serial killer to justice.",
+            "poster_path": "/hTL59sifNwRRFkiNxxO3Qq14qkl.jpg",
+            "season_number": 1,
+            "vote_average": 8.5
+        },
+        {
+            "air_date": "2020-08-15",
+            "episode_count": 16,
+            "id": 131578,
+            "name": "Season 2",
+            "overview": "In the midst of a power clash between prosecutors and police, Si-mok and Yeo-jin uncover murky secrets as they pursue a labyrinth of intertwined cases.",
+            "poster_path": "/4exIU22Pm2QlS2Bin6n8WI1mDpQ.jpg",
+            "season_number": 2,
+            "vote_average": 8.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.237,
+    "vote_count": 224,
+    "youtube_theme_added": 1797038199,
+    "youtube_theme_added_by": "169986222",
+    "youtube_theme_edited": 1797038199,
+    "youtube_theme_edited_by": "169986222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=v1wWIcAg_zI"
+}
