@@ -1,0 +1,59 @@
+{
+    "adult": false,
+    "backdrop_path": "/cTuuVAzOGg7JQwJwytAQIBi3GdD.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 50827,
+    "imdb_id": "tt0119677",
+    "origin_country": [
+        "HU"
+    ],
+    "original_language": "hu",
+    "original_title": "A miniszter f\u00e9lrel\u00e9p",
+    "overview": "A Minister and the Secretary of the Opposition party go to a 5 star hotel to conduct a secret affair. Their plans are ruined when they discover a corpse lodged in the window of their room.",
+    "popularity": 0.5983,
+    "poster_path": "/xjqUeuSYTqNZC8nU2OqC0PoptB6.jpg",
+    "production_companies": [
+        {
+            "id": 3387,
+            "logo_path": null,
+            "name": "InterCom",
+            "origin_country": "HU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "HU",
+            "name": "Hungary"
+        }
+    ],
+    "release_date": "1997-12-11",
+    "revenue": 0,
+    "runtime": 105,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Hungarian",
+            "iso_639_1": "hu",
+            "name": "magyar"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Out of Order",
+    "video": false,
+    "vote_average": 5.75,
+    "vote_count": 26,
+    "youtube_theme_added": 1797044455,
+    "youtube_theme_added_by": "330294252",
+    "youtube_theme_edited": 1797044455,
+    "youtube_theme_edited_by": "330294252",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=g6HoPsd3FsU"
+}
