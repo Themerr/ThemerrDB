@@ -1,0 +1,67 @@
+{
+    "adult": false,
+    "backdrop_path": "/66h0ReXG6DVOKtdVCRwMduAia9P.jpg",
+    "belongs_to_collection": null,
+    "budget": 923000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 962,
+    "imdb_id": "tt0015864",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Gold Rush",
+    "overview": "A gold prospector in Alaska struggles to survive the elements and win the heart of a dance hall girl.",
+    "popularity": 5.476,
+    "poster_path": "/eQRFo1qwRREYwj47Yoe1PisgOle.jpg",
+    "production_companies": [
+        {
+            "id": 1315,
+            "logo_path": null,
+            "name": "Charles Chaplin Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1925-07-13",
+    "revenue": 4000000,
+    "runtime": 95,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "No Language",
+            "iso_639_1": "xx",
+            "name": "No Language"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The World's Greatest Laughing Picture!",
+    "title": "The Gold Rush",
+    "video": false,
+    "vote_average": 8.0,
+    "vote_count": 1952,
+    "youtube_theme_added": 1797034066,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797034066,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=567h3FU0PeQ"
+}
