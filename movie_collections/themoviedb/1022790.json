@@ -1,0 +1,63 @@
+{
+    "backdrop_path": "/7hYG0v6BEErqqwnU7vWJjWgYJJp.jpg",
+    "id": 1022790,
+    "name": "Inside Out Collection",
+    "original_language": "en",
+    "original_name": "Inside Out Collection",
+    "overview": "Inside Out Collection explores the inner world of emotions through vibrant, personified characters like Joy, Sadness, and Anxiety. Set inside the mind of a growing girl, the series blends humor, heart, and imagination to depict emotional change and self-discovery. It\u2019s a thoughtful, visually rich journey into the complexities of growing up and understanding oneself.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                12,
+                18,
+                35
+            ],
+            "id": 150540,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Inside Out",
+            "overview": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home.",
+            "popularity": 26.1854,
+            "poster_path": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+            "release_date": "2015-06-17",
+            "softcore": false,
+            "title": "Inside Out",
+            "video": false,
+            "vote_average": 7.906,
+            "vote_count": 24308
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 1022789,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Inside Out 2",
+            "overview": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who\u2019ve long been running a successful operation by all accounts, aren\u2019t sure how to feel when Anxiety shows up. And it looks like she\u2019s not alone.",
+            "popularity": 30.6987,
+            "poster_path": "/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "title": "Inside Out 2",
+            "video": false,
+            "vote_average": 7.533,
+            "vote_count": 7248
+        }
+    ],
+    "poster_path": "/kvJqs0vm29U0xJa373wlzHb3FRh.jpg",
+    "youtube_theme_added": 1797035661,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_edited": 1797035661,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=r1of5y40gcI"
+}
