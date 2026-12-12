@@ -1,0 +1,145 @@
+{
+    "adult": false,
+    "backdrop_path": "/maJDSN00Av2eMB3xmHiHVi1ZfG8.jpg",
+    "created_by": [
+        {
+            "credit_id": "52598116760ee34661a99387",
+            "gender": 2,
+            "id": 1260075,
+            "name": "Mark Thornton",
+            "original_name": "Mark Thornton",
+            "profile_path": null
+        },
+        {
+            "credit_id": "52598114760ee34661a9937e",
+            "gender": 0,
+            "id": 1260074,
+            "name": "Todd Kauffman",
+            "original_name": "Todd Kauffman",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        11
+    ],
+    "first_air_date": "2013-06-10",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "",
+    "id": 51481,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2014-05-26",
+    "last_episode_to_air": {
+        "air_date": "2014-05-26",
+        "episode_number": 52,
+        "episode_type": "finale",
+        "id": 3591783,
+        "name": "Hear Us, Rock! (2)",
+        "overview": "",
+        "production_code": "",
+        "runtime": 11,
+        "season_number": 1,
+        "show_id": 51481,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Grojband",
+    "networks": [
+        {
+            "id": 56,
+            "logo_path": "/c5OC6oVCg6QP4eqzW6XIq17CQjI.png",
+            "name": "Cartoon Network",
+            "origin_country": "US"
+        },
+        {
+            "id": 83,
+            "logo_path": "/mE2ElX5BSeUhiT3V8qUhLjd3Nbz.png",
+            "name": "Teletoon",
+            "origin_country": "CA"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 52,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "CA",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Grojband",
+    "overview": "The story about a teenage boy that emotionally torments his sister so that she will write the ultimate lyrics for his garage band.",
+    "popularity": 7.3937,
+    "poster_path": "/mBQMIlCCYcZZKZOlbJFIsl5z3Kf.jpg",
+    "production_companies": [
+        {
+            "id": 64827,
+            "logo_path": "/nyxFOtRRUWNDRllU1cwJ5LnuucO.png",
+            "name": "Fresh TV",
+            "origin_country": "CA"
+        },
+        {
+            "id": 171539,
+            "logo_path": "/5uhBhPHqxXcJd7gQz8THzTmtoKU.png",
+            "name": "Neptoon Studios",
+            "origin_country": "CA"
+        },
+        {
+            "id": 19413,
+            "logo_path": "/78EacZlixJJnlTrIlujvqRx7Wws.png",
+            "name": "Teletoon",
+            "origin_country": "CA"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2013-06-10",
+            "episode_count": 52,
+            "id": 91957,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.4,
+    "vote_count": 10,
+    "youtube_theme_added": 1797042536,
+    "youtube_theme_added_by": "91444298",
+    "youtube_theme_edited": 1797042536,
+    "youtube_theme_edited_by": "91444298",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3UCijRY1G6g"
+}
