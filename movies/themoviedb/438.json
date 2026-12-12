@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/yzx3x8g7gHtZDEyCOWWjXMONKcu.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/4SdZhO4M5vJ48dqp7r8PieZ37RJ.jpg",
+        "id": 432,
+        "name": "Cube Collection",
+        "poster_path": "/3vN7ahkTdoU15t9FVNhoml2vvl5.jpg"
+    },
+    "budget": 825000,
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 438,
+    "imdb_id": "tt0377713",
+    "origin_country": [
+        "CA",
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Cube Zero",
+    "overview": "A young programmer whose job is to watch over the reality-warping Cube defies orders to rescue an innocent mother trapped in one of its rooms.",
+    "popularity": 3.2016,
+    "poster_path": "/m5ODgUYh5lMvRumBY63QJ4eVYp5.jpg",
+    "production_companies": [
+        {
+            "id": 44323,
+            "logo_path": null,
+            "name": "Mr. X",
+            "origin_country": ""
+        },
+        {
+            "id": 3547,
+            "logo_path": null,
+            "name": "Mad Circus Films",
+            "origin_country": ""
+        },
+        {
+            "id": 1632,
+            "logo_path": "/cisLn1YAUuptXVBa0xjq7ST9cH0.png",
+            "name": "Lionsgate",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "2004-10-10",
+    "revenue": 0,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "There must be an exit!",
+    "title": "Cube Zero",
+    "video": false,
+    "vote_average": 5.645,
+    "vote_count": 1237,
+    "youtube_theme_added": 1797042048,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797042048,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uHkfZcqp0uQ"
+}
