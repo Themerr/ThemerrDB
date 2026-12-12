@@ -1,0 +1,64 @@
+{
+    "backdrop_path": "/iao9hIahX41T1Lxpa5h62J28rQF.jpg",
+    "id": 141086,
+    "name": "Heavy Metal Collection",
+    "original_language": "en",
+    "original_name": "Heavy Metal Collection",
+    "overview": "A collection of the Heavy Metal movies.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/obApq0Prmf740t0b3QoxoSxjYW1.jpg",
+            "genre_ids": [
+                16,
+                878,
+                12,
+                14,
+                10402
+            ],
+            "id": 11827,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Heavy Metal",
+            "overview": "The embodiment of ultimate evil, a glowing orb terrorizes a young girl with bizarre stories of dark fantasy, eroticism and horror.",
+            "popularity": 4.0106,
+            "poster_path": "/atUtWrDlLzT1yeVK2EoYtvbS963.jpg",
+            "release_date": "1981-08-07",
+            "softcore": false,
+            "title": "Heavy Metal",
+            "video": false,
+            "vote_average": 6.548,
+            "vote_count": 850
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f5C03doOWiauu37bToKXtpgP5bS.jpg",
+            "genre_ids": [
+                28,
+                12,
+                16,
+                14,
+                878
+            ],
+            "id": 16225,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Heavy Metal 2000",
+            "overview": "Upon discovery of a shard of what could be the Loc-Nar, a miner named Tyler becomes possessed with an insatiable hunger for power and a thirst for immortality. On his way to the planet of youth, Tyler wipes out most of a space colony and kidnaps a beautiful young woman. His only mistake is that he doesn't kill her sister, Julie, who then sets out on a mission of rescue and revenge.",
+            "popularity": 2.4404,
+            "poster_path": "/dCggUkmi3Fyc1HrSnyaSxKPrG4n.jpg",
+            "release_date": "2000-04-19",
+            "softcore": false,
+            "title": "Heavy Metal 2000",
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 277
+        }
+    ],
+    "poster_path": "/tgPpYcsjSo1DK0wublqYItYDwSW.jpg",
+    "youtube_theme_added": 1797038477,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797038477,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=02nAH_oAjeg"
+}
