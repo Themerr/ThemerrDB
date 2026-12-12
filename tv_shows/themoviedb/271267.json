@@ -1,0 +1,146 @@
+{
+    "adult": false,
+    "backdrop_path": "/jq9biQdGSL0GIUyDaLLl7x8rgzm.jpg",
+    "created_by": [
+        {
+            "credit_id": "66e32cd09013fe872223afec",
+            "gender": 2,
+            "id": 1500059,
+            "name": "Tim Robinson",
+            "original_name": "Tim Robinson",
+            "profile_path": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+        },
+        {
+            "credit_id": "66e32ce7c81b24b3fe23b613",
+            "gender": 2,
+            "id": 1226298,
+            "name": "Zach Kanin",
+            "original_name": "Zach Kanin",
+            "profile_path": "/3TVCUzbhUZm7aIORhs875wGY946.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-10-12",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.hbo.com/content/the-chair-company",
+    "id": 271267,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-11-30",
+    "last_episode_to_air": {
+        "air_date": "2025-11-30",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 6515886,
+        "name": "Minnie Mouse coming back wasn't on my bingo card.",
+        "overview": "Ron deals with the aftermath of his decision.",
+        "production_code": null,
+        "runtime": 36,
+        "season_number": 1,
+        "show_id": 271267,
+        "still_path": "/bT1E0NAcjaoaD5t8ESWcOOPtX3Q.jpg",
+        "vote_average": 7.6,
+        "vote_count": 14
+    },
+    "name": "The Chair Company",
+    "networks": [
+        {
+            "id": 49,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Chair Company",
+    "overview": "After an embarrassing incident at work, suburban family man William Ronald Trosper finds himself investigating a far-reaching conspiracy.",
+    "popularity": 13.5612,
+    "poster_path": "/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
+    "production_companies": [
+        {
+            "id": 125055,
+            "logo_path": "/8iY66HqRqdQdwOjoS3sNvokcH9r.png",
+            "name": "Hyperobject Industries",
+            "origin_country": "US"
+        },
+        {
+            "id": 156846,
+            "logo_path": null,
+            "name": "Zanin Corp",
+            "origin_country": "US"
+        },
+        {
+            "id": 3268,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-10-12",
+            "episode_count": 8,
+            "id": 418214,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/xZgftEXZXTM47k2rZlXo8kr8HZF.jpg",
+            "season_number": 1,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 523944,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.056,
+    "vote_count": 124,
+    "youtube_theme_added": 1797045995,
+    "youtube_theme_added_by": "183387396",
+    "youtube_theme_edited": 1797045995,
+    "youtube_theme_edited_by": "183387396",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=aPIWGNpTyP4"
+}
