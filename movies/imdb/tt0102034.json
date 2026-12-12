@@ -1,0 +1,113 @@
+{
+    "adult": false,
+    "backdrop_path": "/5GszfyuRYWBptoxI14fKgfHiTZK.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/rC40OiyxY3hwQtSn84ucVCPkO0g.jpg",
+        "id": 8050,
+        "name": "Highlander Collection",
+        "poster_path": "/atExtfKEzHuDtm558RK69FWwTd4.jpg"
+    },
+    "budget": 34000000,
+    "genres": [
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "",
+    "id": 8010,
+    "imdb_id": "tt0102034",
+    "origin_country": [
+        "US",
+        "GB",
+        "AR",
+        "FR"
+    ],
+    "original_language": "en",
+    "original_title": "Highlander II: The Quickening",
+    "overview": "The Prize has been won. Connor MacLeod is mortal... Now an old man on the verge of death, memories of his past on the planet Zeist resurface, where a vengeful enemy, General Katana, plots to destroy him once and for all.",
+    "popularity": 3.9293,
+    "poster_path": "/qxKeykPNGbKAK0DJijMUaZ5cVPo.jpg",
+    "production_companies": [
+        {
+            "id": 2737,
+            "logo_path": "/8wBm9nVbWi5hReKtjuiM8CD6Dca.png",
+            "name": "Davis-Panzer Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 135392,
+            "logo_path": null,
+            "name": "Harat Investments",
+            "origin_country": "GB"
+        },
+        {
+            "id": 2333,
+            "logo_path": null,
+            "name": "Lamb Bear Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 40161,
+            "logo_path": "/fVnGY5pmrMpX1PHh3q9C5rgWQ9m.png",
+            "name": "Interstar",
+            "origin_country": ""
+        },
+        {
+            "id": 107461,
+            "logo_path": null,
+            "name": "Highlander Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 12474,
+            "logo_path": null,
+            "name": "J&M Entertainment",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1991-01-13",
+    "revenue": 15556340,
+    "runtime": 100,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's time for a new kind of magic.",
+    "title": "Highlander II: The Quickening",
+    "video": false,
+    "vote_average": 4.7,
+    "vote_count": 1031,
+    "youtube_theme_added": 1797049759,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797049759,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-fm-6Z-OnwY"
+}
