@@ -1,0 +1,168 @@
+{
+    "adult": false,
+    "backdrop_path": "/mNS58Y1olwQexQd69strqkBlcCT.jpg",
+    "created_by": [
+        {
+            "credit_id": "5f74bafe35039800349689c5",
+            "gender": 2,
+            "id": 176064,
+            "name": "Robby London",
+            "original_name": "Robby London",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5f74bad63ff2df00385088d9",
+            "gender": 0,
+            "id": 2798231,
+            "name": "Jean Cheville",
+            "original_name": "Jean Cheville",
+            "profile_path": null
+        },
+        {
+            "credit_id": "5f74bae240d0fe003434257b",
+            "gender": 2,
+            "id": 111509,
+            "name": "Jean Chalopin",
+            "original_name": "Jean Chalopin",
+            "profile_path": "/eaqFq3NejY1FiYubiMY6dVcoilp.jpg"
+        }
+    ],
+    "episode_run_time": [
+        25,
+        20
+    ],
+    "first_air_date": "1999-08-30",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "",
+    "id": 20992,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "1999-10-22",
+    "last_episode_to_air": {
+        "air_date": "1999-10-22",
+        "episode_number": 40,
+        "episode_type": "finale",
+        "id": 1462274,
+        "name": "Virtual Danger",
+        "overview": "Sonic and Manic play a game of virtual reality to enhance their pilot skills. When the two brothers decide to put their practice to use, they fly in a successful mission that intercepts a supply ship from Robotnik. To put the Hedgehogs game to an end, Robotnik decides to invade the simulated world and provoke a less successful outcome for Sonic and Manic.",
+        "production_code": "",
+        "runtime": 21,
+        "season_number": 1,
+        "show_id": 20992,
+        "still_path": "/HPtzVHO1QN2FKM9nabHL1Lv4d3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Sonic Underground",
+    "networks": [
+        {
+            "id": 290,
+            "logo_path": "/fqsd09CrijoGu6qfoNIdgUQmVGO.png",
+            "name": "TF1",
+            "origin_country": "FR"
+        },
+        {
+            "id": 184,
+            "logo_path": null,
+            "name": "Syndication",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 40,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "FR",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Sonic Underground",
+    "overview": "Sonic, Sonia, and Manic are the children of Queen Aleena Hedgehog, the rightful ruler of Mobius, and are pursued relentlessly by Doctor Robotnik and his bumbling bounty hunters sidekicks, Sleet and Dingo. As infants, the siblings were separated and placed in hiding to fulfill a prophecy made by the Oracle of Delphius that the triplets would grow up to find their estranged mother, overthrow Robotnik, and take their places once more as Mobius' rightful rulers.",
+    "popularity": 14.5259,
+    "poster_path": "/rVjYevHn5RxkIkk4SwNnqIS8LJB.jpg",
+    "production_companies": [
+        {
+            "id": 171306,
+            "logo_path": null,
+            "name": "Les Studios Tex",
+            "origin_country": "FR"
+        },
+        {
+            "id": 20477,
+            "logo_path": "/u0zjebYOFWdLcpR4hxE8o2zwHKQ.png",
+            "name": "DiC",
+            "origin_country": "US"
+        },
+        {
+            "id": 22123,
+            "logo_path": "/zPTy6QDAlCKGeAALZoFEL3QAlut.png",
+            "name": "TF1",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 15,
+            "id": 30947,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1999-08-30",
+            "episode_count": 40,
+            "id": 30946,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/9I7Nivqoy5xqj5Wa1qY3FmJLnw4.jpg",
+            "season_number": 1,
+            "vote_average": 8.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.921,
+    "vote_count": 159,
+    "youtube_theme_added": 1797052737,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797052737,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=s3nss4KPUDg"
+}
