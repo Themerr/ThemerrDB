@@ -1,0 +1,138 @@
+{
+    "adult": false,
+    "backdrop_path": "/2s6eEUCzGhRl0yef4VGcHNKpKvy.jpg",
+    "created_by": [
+        {
+            "credit_id": "5d7fb60d8de0ae00114e634a",
+            "gender": 2,
+            "id": 937016,
+            "name": "BenDavid Grabinski",
+            "original_name": "BenDavid Grabinski",
+            "profile_path": "/s7OjIcusYmaJGO8vWQR9uTh0cNq.jpg"
+        }
+    ],
+    "episode_run_time": [
+        43
+    ],
+    "first_air_date": "2019-10-11",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 93693,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2022-08-13",
+    "last_episode_to_air": {
+        "air_date": "2022-08-13",
+        "episode_number": 4,
+        "episode_type": "finale",
+        "id": 3847813,
+        "name": "The Tale of the Other Side",
+        "overview": "Caught in a battle between the living and the dead, a shattered Midnight Society must harness the power of friendship to piece itself together and restore peace to Ghost Island.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 3,
+        "show_id": 93693,
+        "still_path": null,
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Are You Afraid of the Dark?",
+    "networks": [
+        {
+            "id": 13,
+            "logo_path": "/aYkLXz4dxHgOrFNH7Jv7Cpy56Ms.png",
+            "name": "Nickelodeon",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Are You Afraid of the Dark?",
+    "overview": "Each season of this horror anthology series follows a different group of kids, members of the Midnight Society, as they discover terrifying curses and creatures.",
+    "popularity": 6.9089,
+    "poster_path": "/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg",
+    "production_companies": [
+        {
+            "id": 5371,
+            "logo_path": "/7EFsFPaWY5DFn8s9rz2ORHxAw0y.png",
+            "name": "Nickelodeon Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2019-10-11",
+            "episode_count": 3,
+            "id": 132471,
+            "name": "Carnival of Doom",
+            "overview": "Members of the Midnight Society tell a terrifying tale of the Carnival of Doom and its evil ringmaster, Mr. Tophat, only to witness the shocking story come frightfully to life.",
+            "poster_path": "/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        },
+        {
+            "air_date": "2021-02-12",
+            "episode_count": 6,
+            "id": 177819,
+            "name": "Curse of the Shadows",
+            "overview": "An all-new Midnight Society group of kids learn of the terrifying curse cast over their small seaside town, and are haunted by a mysterious creature known as the Shadowman.",
+            "poster_path": "/seCdnVx50nhHmDqaC6QEYM3jSG3.jpg",
+            "season_number": 2,
+            "vote_average": 9.7
+        },
+        {
+            "air_date": "2022-07-30",
+            "episode_count": 4,
+            "id": 298510,
+            "name": "Ghost Island",
+            "overview": "A group of kids arrives on an island for a summer vacation, only to learn that their resort is haunted by the ghosts of guests who have gone missing over the years. As they uncover the secrets of the island, the mystery puts them all in danger of becoming the next victims of the curse.",
+            "poster_path": "/6R3Vl5qUN76pct7rVZJtWufzC59.jpg",
+            "season_number": 3,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Submitted for the approval of the Midnight Society.",
+    "type": "Scripted",
+    "vote_average": 7.6,
+    "vote_count": 263,
+    "youtube_theme_added": 1797035532,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797035532,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TPUfiRmpO3E"
+}
