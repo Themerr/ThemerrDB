@@ -1,0 +1,132 @@
+{
+    "adult": false,
+    "backdrop_path": "/kq4IbjT5LRWVHEafDzLVZZEAf0O.jpg",
+    "created_by": [
+        {
+            "credit_id": "6a0965d6a168a9424eee41c7",
+            "gender": 2,
+            "id": 1994928,
+            "name": "Trent Correy",
+            "original_name": "Trent Correy",
+            "profile_path": "/kzaOz9jtkFg9YcyvGO5CUOdf1fF.jpg"
+        },
+        {
+            "credit_id": "6a0965e6c7e43c3aaef9e5cb",
+            "gender": 1,
+            "id": 1447307,
+            "name": "Josie Trinidad",
+            "original_name": "Josie Trinidad",
+            "profile_path": "/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg"
+        },
+        {
+            "credit_id": "6a0965f4d9fd332561767abc",
+            "gender": 2,
+            "id": 3778020,
+            "name": "Michael Herrera",
+            "original_name": "Michael Herrera",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-11-09",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/series/zootopia/2CB7CKG729Ou",
+    "id": 114463,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2022-11-09",
+    "last_episode_to_air": {
+        "air_date": "2022-11-09",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 3856086,
+        "name": "Dinner Rush",
+        "overview": "Super server Sam rushes to finish her shift ahead of a big concert when last-minute guests arrive.",
+        "production_code": "",
+        "runtime": 12,
+        "season_number": 1,
+        "show_id": 114463,
+        "still_path": "/dmigXGgbZqBJOIDoAs5AyWmlS9A.jpg",
+        "vote_average": 6.2,
+        "vote_count": 13
+    },
+    "name": "Zootopia+",
+    "networks": [
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Zootopia+",
+    "overview": "Head back to the mammal metropolis to dive deeper into the lives of a slew of intriguing residents.",
+    "popularity": 10.6687,
+    "poster_path": "/f8ioP9ivtwnmGoF95L8xKR4e05N.jpg",
+    "production_companies": [
+        {
+            "id": 6125,
+            "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+            "name": "Walt Disney Animation Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-11-09",
+            "episode_count": 6,
+            "id": 171670,
+            "name": "Zootopia+",
+            "overview": "",
+            "poster_path": "/inzPPPr2BsE92m4rHhQn3sf2yPk.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Coming to your habitat!",
+    "type": "Scripted",
+    "vote_average": 7.1,
+    "vote_count": 318,
+    "youtube_theme_added": 1797070297,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797070297,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=05I5mvsyOlc"
+}
