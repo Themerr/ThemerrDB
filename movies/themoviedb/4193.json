@@ -1,0 +1,108 @@
+{
+    "adult": false,
+    "backdrop_path": "/kv20JYfmzLyYi1vV0ocryyju3zl.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/wkGMFnfRYU6kpPixHUZBxH08PjC.jpg",
+        "id": 752992,
+        "name": "Hercule Poirot (Peter Ustinov) Collection",
+        "poster_path": "/pFYfM9sniKBoFLX81uGToyliLm5.jpg"
+    },
+    "budget": 10000000,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 4193,
+    "imdb_id": "tt0083908",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Evil Under the Sun",
+    "overview": "An opulent beach resort provides a scenic background to this amusing whodunit as Poirot attempts to uncover the nefarious evildoer behind the strangling of a notorious stage star.",
+    "popularity": 3.723,
+    "poster_path": "/rQNMZoVVURf9YyYiBTsrOTEKALH.jpg",
+    "production_companies": [
+        {
+            "id": 538,
+            "logo_path": "/oGpxL5lFf8VpWsAQ6tut0on25LW.png",
+            "name": "EMI Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 1555,
+            "logo_path": null,
+            "name": "G.W. Films",
+            "origin_country": ""
+        },
+        {
+            "id": 1582,
+            "logo_path": null,
+            "name": "Titan Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 84097,
+            "logo_path": "/hA9PkCXHVdQCNuj8Dji10qetlKA.png",
+            "name": "Agatha Christie",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1982-03-05",
+    "revenue": 6110804,
+    "runtime": 117,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Evil is everywhere. Even in paradise.",
+    "title": "Evil Under the Sun",
+    "video": false,
+    "vote_average": 6.875,
+    "vote_count": 554,
+    "youtube_theme_added": 1797074629,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797074629,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7wGTfUehFvQ"
+}
