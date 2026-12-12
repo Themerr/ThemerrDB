@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/7UvErO71zOu5zgYouiaKKAokTjc.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2018-03-31",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.rtl.hu/atanar",
+    "id": 78159,
+    "in_production": false,
+    "languages": [
+        "hu"
+    ],
+    "last_air_date": "2021-12-17",
+    "last_episode_to_air": {
+        "air_date": "2021-12-17",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 3405507,
+        "name": "Episode 10",
+        "overview": "",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 4,
+        "show_id": 78159,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "The Teacher",
+    "networks": [
+        {
+            "id": 833,
+            "logo_path": "/r3GEPOAXaREH765QVreesBK9mE0.png",
+            "name": "RTL",
+            "origin_country": "HU"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 38,
+    "number_of_seasons": 4,
+    "origin_country": [
+        "HU"
+    ],
+    "original_language": "hu",
+    "original_name": "A Tan\u00e1r",
+    "overview": "This series shows a school community's everyday life filled with drama and comedy. The episodes treat public and social issues like teenagers' rivalization or the search of identity.",
+    "popularity": 4.7694,
+    "poster_path": "/cLtaxwhStM7I4qEogUasjcnSjar.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "HU",
+            "name": "Hungary"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2018-03-31",
+            "episode_count": 8,
+            "id": 101052,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/nrugX4eFrJh9ZnIR3X5OP0kuSYo.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2019-01-12",
+            "episode_count": 10,
+            "id": 116028,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/kzhumhsYTA33CBE54Z3NjdQtq8u.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2020-04-11",
+            "episode_count": 10,
+            "id": 147710,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2021-10-22",
+            "episode_count": 10,
+            "id": 216703,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 4,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Hungarian",
+            "iso_639_1": "hu",
+            "name": "magyar"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.8,
+    "vote_count": 6,
+    "youtube_theme_added": 1797044542,
+    "youtube_theme_added_by": "330294252",
+    "youtube_theme_edited": 1797044542,
+    "youtube_theme_edited_by": "330294252",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-SAFfgGXI1g"
+}
