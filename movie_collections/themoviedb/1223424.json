@@ -1,0 +1,61 @@
+{
+    "backdrop_path": "/2uUR92fJlua4fP7fZlxM0sef79P.jpg",
+    "id": 1223424,
+    "name": "Kleks Academy: Collection",
+    "original_language": "en",
+    "original_name": "Pan Kleks (Reboot) Collection",
+    "overview": "A modernised version of the classic fairy tale by Jan Brzechwa, whose form and content are addressed to children but can also engage older viewers, who still remember the cult-classic version from the 1980s.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/w2zsNG7WKBMH35QqcFYILEAdYDU.jpg",
+            "genre_ids": [
+                14,
+                12,
+                10751
+            ],
+            "id": 1026999,
+            "media_type": "movie",
+            "original_language": "pl",
+            "original_title": "Akademia Pana Kleksa",
+            "overview": "A seemingly ordinary girl finds her way into the eponymous Academy to explore the world of fairy tales, imagination and creativity. With the help of a crazy, talented teacher, she develops her unique abilities and also stumbles upon a clue that will help her unravel the biggest secret of the family...",
+            "popularity": 2.2178,
+            "poster_path": "/ymbECZscR8BTkdvXziSinMIckAz.jpg",
+            "release_date": "2024-01-05",
+            "softcore": false,
+            "title": "Kleks Academy",
+            "video": false,
+            "vote_average": 5.876,
+            "vote_count": 205
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4w7PYlODmhCwuH5tKcNdKFLjuHZ.jpg",
+            "genre_ids": [
+                14,
+                10751,
+                878,
+                12
+            ],
+            "id": 1027009,
+            "media_type": "movie",
+            "original_language": "pl",
+            "original_title": "Kleks i wynalazek Filipa Golarza",
+            "overview": "Ada returns to the magical Kleks Academy to solve the mystery of her robot friend's origins, while Professor Kleks seeks answers in the real world.",
+            "popularity": 1.5069,
+            "poster_path": "/k1gPy1ABkhLYjlilSR1mYo2iVoE.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "title": "Kleks Academy 2",
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 9
+        }
+    ],
+    "poster_path": "/jIPnW8JI2gmpMFpdOrbmbdMbjCO.jpg",
+    "youtube_theme_added": 1797043145,
+    "youtube_theme_added_by": "22333709",
+    "youtube_theme_edited": 1797043145,
+    "youtube_theme_edited_by": "22333709",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=7SPnhZs-ICw"
+}
