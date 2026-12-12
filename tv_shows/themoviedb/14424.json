@@ -1,0 +1,390 @@
+{
+    "adult": false,
+    "backdrop_path": "/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
+    "created_by": [
+        {
+            "credit_id": "5a78de5d92514177590185b1",
+            "gender": 1,
+            "id": 1245040,
+            "name": "Andr\u00e9a Maltarolli",
+            "original_name": "Andr\u00e9a Maltarolli",
+            "profile_path": "/wpqluuQvVWaWZxiXmcNEfzKWOs4.jpg"
+        },
+        {
+            "credit_id": "5ef5717b27d9cc0038a97212",
+            "gender": 2,
+            "id": 1245041,
+            "name": "Emanuel Jacobina",
+            "original_name": "Emanuel Jacobina",
+            "profile_path": "/o1J9fnslgbysJbsEyPYzeqyBLyf.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1995-04-24",
+    "genres": [
+        {
+            "id": 10766,
+            "name": "Soap"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://malhacao.globo.com/",
+    "id": 14424,
+    "in_production": false,
+    "languages": [
+        "pt"
+    ],
+    "last_air_date": "2020-04-03",
+    "last_episode_to_air": {
+        "air_date": "2020-04-03",
+        "episode_number": 253,
+        "episode_type": "finale",
+        "id": 2324051,
+        "name": "Episode 253",
+        "overview": "",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 27,
+        "show_id": 14424,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Young Hearts",
+    "networks": [
+        {
+            "id": 60,
+            "logo_path": "/7N475chL4D4klhabYVxT89X28Ej.png",
+            "name": "TV Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6198,
+    "number_of_seasons": 27,
+    "origin_country": [
+        "BR"
+    ],
+    "original_language": "pt",
+    "original_name": "Malha\u00e7\u00e3o",
+    "overview": "Malha\u00e7\u00e3o is a Brazilian television series for the teenage audience. The soap started in 1995, and was set in a fictional Gym Club called Malha\u00e7\u00e3o on Barra da Tijuca, Rio de Janeiro. Through the years the location varied slightly. Although the name of the soap remains the same, it is now set in the M\u00faltipla Escolha High School.",
+    "popularity": 409.2983,
+    "poster_path": "/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
+    "production_companies": [
+        {
+            "id": 139958,
+            "logo_path": "/rKnRMd6HsVoyCnMVGuyFQnXcrzr.png",
+            "name": "Cintra Produ\u00e7\u00f5es",
+            "origin_country": "BR"
+        },
+        {
+            "id": 46430,
+            "logo_path": "/tQZIt59BLw3b0b6rHJRqv4Dvrpd.png",
+            "name": "Est\u00fadios Globo",
+            "origin_country": "BR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BR",
+            "name": "Brazil"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1995-04-24",
+            "episode_count": 179,
+            "id": 112418,
+            "name": "Malha\u00e7\u00e3o 1995",
+            "overview": "Malha\u00e7\u00e3o's academy is the setting for themes such as prejudice, separation of couples, jealousy of children, intrigue and romantic relationships.",
+            "poster_path": "/tmQfmvuvaWdd65QDqnzzs5Q8iZ4.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        },
+        {
+            "air_date": "1996-04-08",
+            "episode_count": 194,
+            "id": 112419,
+            "name": "Malha\u00e7\u00e3o 1996",
+            "overview": "Dado and Luiza finally get along and start dating. Paula sells the gym, which is now managed by the new owner's daughter and his second wife.",
+            "poster_path": "/7YcjBwKQZP3D820P3OeLkRnmxuk.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1997-03-31",
+            "episode_count": 200,
+            "id": 112420,
+            "name": "Malha\u00e7\u00e3o 1997",
+            "overview": "The arrival of the mysterious Fausto, heir to half of the academy, causes drastic changes in hierarchy and command, influencing employees and patrons alike.",
+            "poster_path": "/aWx0pLWzp94oNW2GJHmRV8zOXUs.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1998-03-30",
+            "episode_count": 110,
+            "id": 146187,
+            "name": "Malha\u00e7\u00e3o 1998",
+            "overview": "Bruno and Alice have an immediate attraction and will fight to stay together. Against his parents' wishes, he pursues his dream of becoming a race car driver, the same profession as his late brother.",
+            "poster_path": "/h3uhyY6XUuO3ub5cvWUjGDrtB42.jpg",
+            "season_number": 4,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1998-10-05",
+            "episode_count": 270,
+            "id": 146188,
+            "name": "Malha\u00e7\u00e3o.com",
+            "overview": "Accompanied by his friends, Mocot\u00f3 presents a retrospective of memorable scenes from past editions, along with live audience interaction.",
+            "poster_path": "/wiuhDg8aTJM0NDi7oi09zfYSrtN.jpg",
+            "season_number": 5,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1999-10-18",
+            "episode_count": 125,
+            "id": 115904,
+            "name": "Malha\u00e7\u00e3o 1999",
+            "overview": "In the space where the old \"Malha\u00e7\u00e3o\" academy used to be, the M\u00faltipla Escolha school is built, owned by Professor Pasqualete. There, Tatiana, Rodrigo, and \u00c9rica find themselves involved in a love triangle.",
+            "poster_path": "/h6BZbqVOdwSTSQz9EDkj7nCnxAN.jpg",
+            "season_number": 6,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2000-04-10",
+            "episode_count": 277,
+            "id": 146189,
+            "name": "Malha\u00e7\u00e3o 2000",
+            "overview": "The \"M\u00faltipla Escolha\" High School gets new teachers: Linda and Afonso. They fall in love and move in with their teenage children, Marcelo, Cabe\u00e7\u00e3o, Fernandinho, Bia, and Joana.",
+            "poster_path": "/vWzQBLXXW7zCUjLytdmLkHvfJaR.jpg",
+            "season_number": 7,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2001-05-07",
+            "episode_count": 248,
+            "id": 146190,
+            "name": "Malha\u00e7\u00e3o 2001",
+            "overview": "Gui and Nanda meet at the beginning of the school year at M\u00faltipla Escolha, under the direction of Professor Afonso. The couple ends up dealing with envy and a succession of family crises.",
+            "poster_path": "/zI3SU5OHSbEiNkHlKEayV30KmJ3.jpg",
+            "season_number": 8,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2002-04-22",
+            "episode_count": 263,
+            "id": 146191,
+            "name": "Malha\u00e7\u00e3o 2002",
+            "overview": "Pedro and J\u00falia's romance at M\u00faltipla Escolha turns into turmoil after an accident and a medical problem that shakes families, rivalries, and choices that test young love.",
+            "poster_path": "/rH7nHVjo9IlqMHKyGvToLr363Oq.jpg",
+            "season_number": 9,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2003-04-27",
+            "episode_count": 188,
+            "id": 146192,
+            "name": "Malha\u00e7\u00e3o 2003",
+            "overview": "Despite their completely different personalities, Let\u00edcia and Gustavo are proof that opposites attract. The young man is a member of the rock band Vagabanda, alongside Natasha and Catraca.",
+            "poster_path": "/mkqpFJ6ZWGRpxR64rV02WV0GFpk.jpg",
+            "season_number": 10,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2004-01-19",
+            "episode_count": 250,
+            "id": 146193,
+            "name": "Malha\u00e7\u00e3o 2004",
+            "overview": "",
+            "poster_path": "/mua9Qd7gVXk85PgjAmgaOH0z6rg.jpg",
+            "season_number": 11,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2005-01-16",
+            "episode_count": 258,
+            "id": 146194,
+            "name": "Malha\u00e7\u00e3o 2005",
+            "overview": "",
+            "poster_path": "/kehYX6SWuQvRdmSmObMaqT95ep2.jpg",
+            "season_number": 12,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2006-01-15",
+            "episode_count": 262,
+            "id": 146195,
+            "name": "Malha\u00e7\u00e3o 2006",
+            "overview": "",
+            "poster_path": "/5pR7sdN7BgjnAda3i7F92EymXD5.jpg",
+            "season_number": 13,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-01-14",
+            "episode_count": 193,
+            "id": 146196,
+            "name": "Malha\u00e7\u00e3o 2007",
+            "overview": "",
+            "poster_path": "/xrMVEhX2ahSdcOc8t1G7pWODaLM.jpg",
+            "season_number": 14,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-10-14",
+            "episode_count": 324,
+            "id": 146197,
+            "name": "Malha\u00e7\u00e3o 2008",
+            "overview": "Angelina and Gustavo are teenagers from opposite worlds. Together, they must overcome their differences and prove to everyone that they complement each other.",
+            "poster_path": "/s038nh27llud5rMZ5aFEV1epzh4.jpg",
+            "season_number": 15,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2009-01-11",
+            "episode_count": 215,
+            "id": 117511,
+            "name": "Malha\u00e7\u00e3o 2009",
+            "overview": "Childhood friends Marina and Luciano are in love, but can't bring themselves to confess their feelings. Their seemingly impossible romance takes a turn with the arrival of Veridiana, Norma Jean, and Alex.",
+            "poster_path": "/swsxaxRWnl1TbBVB725f4ERzKsE.jpg",
+            "season_number": 16,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2009-11-09",
+            "episode_count": 199,
+            "id": 115905,
+            "name": "ID",
+            "overview": "Bernardo and Cristiana are seemingly on opposite paths in life, but as they share their daily lives at Primeira Op\u00e7\u00e3o school, they realize that their differences don't prevent love.",
+            "poster_path": "/kixVy5ws1XIEdQkjPNP2xnt9R6Q.jpg",
+            "season_number": 17,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2010-08-23",
+            "episode_count": 265,
+            "id": 146198,
+            "name": "Malha\u00e7\u00e3o 2010",
+            "overview": "Students at the same school, Pedro and Catarina realize that their dreams and expectations are very similar, even though they come from different worlds.",
+            "poster_path": "/qRQKWhPfaPw1Qvppp2IroLioz9K.jpg",
+            "season_number": 18,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2011-08-29",
+            "episode_count": 249,
+            "id": 146199,
+            "name": "Conectados",
+            "overview": "It features characters and storylines connected by the internet. Gabriel is an intuitive young man who has a famous blog where he shares his fascination with the unknown.",
+            "poster_path": "/xhK8tYAxHxASPYCTfCvIBWp0DZN.jpg",
+            "season_number": 19,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2012-08-13",
+            "episode_count": 228,
+            "id": 114731,
+            "name": "Intensa como a Vida",
+            "overview": "Lia and Ju, best friends since childhood, see their friendship shaken when they both fall in love with Dinho. At Quadrante High School, they face the discoveries and choices of adolescence.",
+            "poster_path": "/s0mDpP49wDLK6NSXrJdxHqpCipX.jpg",
+            "season_number": 20,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2013-07-08",
+            "episode_count": 241,
+            "id": 146200,
+            "name": "Casa Cheia",
+            "overview": "A love triangle involving sisters Sofia and Anita is sparked by the arrival of Ben from the United States, who meets them both without knowing about the family tie that binds them.",
+            "poster_path": "/inX2NmjIfFJEfKCPAlmIQuYrTa5.jpg",
+            "season_number": 21,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2014-07-14",
+            "episode_count": 280,
+            "id": 115923,
+            "name": "Dreams",
+            "overview": "In an old factory, the fighting academy and the arts school bring together young people who are pursuing their dreams: Duca and Karina want to win in the ring, Bianca wants to be an actress, and Pedro and Sol live for music.",
+            "poster_path": "/fvVgfQ8geOcOwxeShbkWCrYYj96.jpg",
+            "season_number": 22,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2015-08-17",
+            "episode_count": 250,
+            "id": 115924,
+            "name": "Seu Lugar no Mundo",
+            "overview": "Leal Brazil and Dom Fern\u00e3o schools are public institutions separated by a sea of \u200b\u200bdifferences capable of defining the future of their students.",
+            "poster_path": "/dKGLZIHpaFkxiGOorqQjZJAsz6O.jpg",
+            "season_number": 23,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2016-08-22",
+            "episode_count": 180,
+            "id": 115925,
+            "name": "Pro Dia Nascer Feliz",
+            "overview": "Joana is optimistic, a fighter, and doesn't let life's obstacles get her down. Her encounter with Gabriel will be a turbulent twist of fate.",
+            "poster_path": "/ukT8zVZUMnqeBYk10WqWglFZew2.jpg",
+            "season_number": 24,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2017-05-08",
+            "episode_count": 213,
+            "id": 92878,
+            "name": "Embrace Diversity",
+            "overview": "An unexpected childbirth on the subway brings together five girls from very different worlds. When a shy girl in search of friends, a rich teenager with her own alternative style, a hacker from the other side of the tracks and a rebel artist get together to help a teenager mom-to-be, a strong friendship is born. Together they will start sharing experiences and facing all kinds of adolescence conflicts.",
+            "poster_path": "/uTPZATbELtZPzgoXE3VCRYu1l8X.jpg",
+            "season_number": 25,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2018-03-07",
+            "episode_count": 284,
+            "id": 112423,
+            "name": "Vidas Brasileiras",
+            "overview": "Every two weeks, teacher Gabriela Fortes delves deep into the world of one of her high school students and investigates their personal drama.",
+            "poster_path": "/bIHGIP14glBfKv6AeqaTTmh4NZl.jpg",
+            "season_number": 26,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2019-04-16",
+            "episode_count": 253,
+            "id": 112421,
+            "name": "Toda Forma de Amar",
+            "overview": "It tells stories of intertwined love, whether they are about couples, siblings, parents and children, or a group of friends.",
+            "poster_path": "/2qJAu6ZRqFjyEiTi1v23HXav49e.jpg",
+            "season_number": 27,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.291,
+    "vote_count": 43,
+    "youtube_theme_added": 1797033676,
+    "youtube_theme_added_by": "132591222",
+    "youtube_theme_edited": 1797033676,
+    "youtube_theme_edited_by": "132591222",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NSq-gskI99k"
+}
