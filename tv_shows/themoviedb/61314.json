@@ -1,0 +1,164 @@
+{
+    "adult": false,
+    "backdrop_path": "/d6LbVArF2zsPt5vjLaIti9JMIok.jpg",
+    "created_by": [
+        {
+            "credit_id": "55ec58a9c3a3687d3b008929",
+            "gender": 1,
+            "id": 583980,
+            "name": "Isabelle Clarke",
+            "original_name": "Isabelle Clarke",
+            "profile_path": "/rl5BEBpv6RilKlWnGdYM2MzK0ao.jpg"
+        },
+        {
+            "credit_id": "55ec589c9251413e2f00f95b",
+            "gender": 2,
+            "id": 583982,
+            "name": "Daniel Costelle",
+            "original_name": "Daniel Costelle",
+            "profile_path": "/aTcWpu8uetTBosLZdzYdUz4781g.jpg"
+        }
+    ],
+    "episode_run_time": [
+        52
+    ],
+    "first_air_date": "2014-03-18",
+    "genres": [
+        {
+            "id": 99,
+            "name": "Documentary"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://www.france.tv/france-2/apocalypse/saison-3/",
+    "id": 61314,
+    "in_production": false,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "2014-04-01",
+    "last_episode_to_air": {
+        "air_date": "2014-04-01",
+        "episode_number": 5,
+        "episode_type": "finale",
+        "id": 1007049,
+        "name": "Deliverance",
+        "overview": "The Allies seem lost. The Italians are defeated at Caporetto, and Russia now Bolshevik emerges from the war. But the American reinforcements were decisive, and the victory finally came to the Allies: they were, however, incapable of negotiating an honorable peace, and the Treaty of Versailles carried the seeds of the Second World War.",
+        "production_code": "",
+        "runtime": 52,
+        "season_number": 1,
+        "show_id": 61314,
+        "still_path": "/4dQzAH1137j7ylWnoYscJnwVfeI.jpg",
+        "vote_average": 8.0,
+        "vote_count": 6
+    },
+    "name": "Apocalypse: World War I",
+    "networks": [
+        {
+            "id": 361,
+            "logo_path": "/b1cFa5FcHHnpejKiPybXSPcqKjT.png",
+            "name": "France 2",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 5,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_name": "Apocalypse : La 1\u00e8re Guerre mondiale",
+    "overview": "Colorized historical footage in ascending order of World War 1. Not only the relatively known Flanders and France battles, but also the generally unknown Italian-Austrian, German-Polish-Russian, Japanese-German, Ottoman Empire- Allied and African German Colonies, and other unknown or forgotten fronts and battles.",
+    "popularity": 4.0247,
+    "poster_path": "/ilyercptCSZMHJC1EcDKLyDhKXk.jpg",
+    "production_companies": [
+        {
+            "id": 25067,
+            "logo_path": null,
+            "name": "\u00c9tablissement de Communication et de Production Audiovisuelle de la D\u00e9fense (ECPAD)",
+            "origin_country": ""
+        },
+        {
+            "id": 24677,
+            "logo_path": "/hmyFXJNn4jkPWdojKaum1Zgg2LD.png",
+            "name": "Id\u00e9acom International",
+            "origin_country": "CA"
+        },
+        {
+            "id": 24678,
+            "logo_path": "/2XgHpNJsBm6jh4CVrgqpLQemXmU.png",
+            "name": "CC&C",
+            "origin_country": "FR"
+        },
+        {
+            "id": 7521,
+            "logo_path": "/fRqMjLjyAqThtEg9P9WKCXLmCpJ.png",
+            "name": "National Geographic",
+            "origin_country": "US"
+        },
+        {
+            "id": 7131,
+            "logo_path": "/qpFsGoa96SytbWkhtkkpllu5Cch.png",
+            "name": "France T\u00e9l\u00e9visions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 792,
+            "logo_path": "/cRhBQP1FFNugNxKkO1pUgeD2Rkr.png",
+            "name": "RTBF",
+            "origin_country": "BE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-03-18",
+            "episode_count": 5,
+            "id": 62590,
+            "name": "Miniseries",
+            "overview": "Colorized historical footage in ascending order of World War 1. Not only the relatively known Flanders and France battles, but also the generally unknown Italian-Austrian, German-Polish-Russian, Japanese-German, Ottoman Empire- Allied and African German Colonies, and other unknown or forgotten fronts and battles.",
+            "poster_path": "/zI1K2glJSwJJMmJEgwYEMJ8e17m.jpg",
+            "season_number": 1,
+            "vote_average": 8.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.738,
+    "vote_count": 292,
+    "youtube_theme_added": 1797038642,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797038642,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jo-xKLoaSkg"
+}
