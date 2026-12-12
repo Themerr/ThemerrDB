@@ -1,0 +1,81 @@
+{
+    "adult": false,
+    "backdrop_path": "/7gvgpPaDmqPEIMaZTz04Zwhe8dP.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 24615,
+    "imdb_id": "tt0433771",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Aloha Scooby-Doo!",
+    "overview": "The Mystery Gang goes to Hawaii for the Big Kahuna of Hanahuna Surfing Contest. However, the gang and the locals find the island invaded by the vengeful Wiki Tiki spirit and his demons.",
+    "popularity": 3.1367,
+    "poster_path": "/flfG80PoUl3gPIyJ2Jg6KmQYP0e.jpg",
+    "production_companies": [
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 1353,
+            "logo_path": "/yXhCcOFK5Fy3ZBQwhBYx8Zu9ZIw.png",
+            "name": "Hanna-Barbera Cartoons",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2005-02-08",
+    "revenue": 0,
+    "runtime": 74,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's the big kahuna of Scooby-Doo movies!",
+    "title": "Aloha Scooby-Doo!",
+    "video": false,
+    "vote_average": 7.1,
+    "vote_count": 476,
+    "youtube_theme_added": 1797042354,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797042354,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Z5FAobqFC0g"
+}
