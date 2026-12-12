@@ -1,0 +1,70 @@
+{
+    "adult": false,
+    "backdrop_path": "/tf2mugFR3vWCuuUQt2hYRfr73vj.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/hjk94JWHQcYEWftJAssFsNhSr9L.jpg",
+        "id": 52835,
+        "name": "French Fried Vacation",
+        "poster_path": "/dOijQir4OPP2g9pacFBgxi6RGxq.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 11183,
+    "imdb_id": "tt0077276",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Les Bronz\u00e9s",
+    "overview": "Holidaymakers arriving in a Club Med camp on the Ivory Coast are determined to forget their everyday problems and emotional disappointments. Games, competitions, outings, bathing and sunburn accompany a continual succession of casual affairs.",
+    "popularity": 1.6874,
+    "poster_path": "/cj82wH8irxpCijTQWIASfYkQylw.jpg",
+    "production_companies": [
+        {
+            "id": 6442,
+            "logo_path": null,
+            "name": "CCFC",
+            "origin_country": ""
+        },
+        {
+            "id": 4765,
+            "logo_path": null,
+            "name": "Trinacra Films",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "1978-11-11",
+    "revenue": 0,
+    "runtime": 96,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "French Fried Vacation",
+    "video": false,
+    "vote_average": 6.595,
+    "vote_count": 976,
+    "youtube_theme_added": 1797033611,
+    "youtube_theme_added_by": "224398041",
+    "youtube_theme_edited": 1797033611,
+    "youtube_theme_edited_by": "224398041",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=n_M-Vr9MwDs"
+}
