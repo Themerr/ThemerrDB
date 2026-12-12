@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/fCdc3TZNNHGk1ZQBXENdWLqjUio.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/22p3xTTuXc9FEnzyGlfB9KBtR4Y.jpg",
+        "id": 19387,
+        "name": "The X Files Collection",
+        "poster_path": "/aeIYknSlbIsjPTJQDExXXuKGRLb.jpg"
+    },
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "http://xfiles.com/",
+    "id": 8836,
+    "imdb_id": "tt0443701",
+    "origin_country": [
+        "CA",
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The X-Files: I Want to Believe",
+    "overview": "Mulder and Scully are called back to duty by the FBI when a former priest claims to be receiving psychic visions pertaining to a kidnapped agent.",
+    "popularity": 7.5881,
+    "poster_path": "/3zQMhutUMJP6lK49x7i2YfsOHL9.jpg",
+    "production_companies": [
+        {
+            "id": 545,
+            "logo_path": null,
+            "name": "Ten Thirteen Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 6332,
+            "logo_path": null,
+            "name": "Dune Entertainment III",
+            "origin_country": "US"
+        },
+        {
+            "id": 52145,
+            "logo_path": null,
+            "name": "Crying Box Productions",
+            "origin_country": "CA"
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "2008-07-24",
+    "revenue": 69363381,
+    "runtime": 104,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "To find the truth, you must believe.",
+    "title": "The X-Files: I Want to Believe",
+    "video": false,
+    "vote_average": 5.873,
+    "vote_count": 1766,
+    "youtube_theme_added": 1797071338,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797071338,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=VaCEO9OahII"
+}
