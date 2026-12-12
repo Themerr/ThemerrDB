@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/mOnqgMv8S2laeQqp7cszs6iWpIz.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257849519c29531db281096",
+            "gender": 2,
+            "id": 1232202,
+            "name": "Albert Barill\u00e9",
+            "original_name": "Albert Barill\u00e9",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        26
+    ],
+    "first_air_date": "1978-09-23",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://hellomaestro.fr/en/il-etait-une-fois-lhomme",
+    "id": 6080,
+    "in_production": false,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "1979-04-07",
+    "last_episode_to_air": {
+        "air_date": "1979-04-07",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 370275,
+        "name": "Once Upon a Time... the Earth (and tomorrow?)",
+        "overview": "",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 1,
+        "show_id": 6080,
+        "still_path": "/y6vk2gjMW23FI6O1RWudIIAAovH.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "Once Upon a Time\u2026 Man",
+    "networks": [
+        {
+            "id": 249,
+            "logo_path": "/1ePfTUHHvBlVQxa0Fltx5kWhIs5.png",
+            "name": "France 3",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_name": "Il \u00e9tait une fois\u2026 l'Homme",
+    "overview": "The history of mankind from prehistoric times to the 20th century.",
+    "popularity": 8.0602,
+    "poster_path": "/A3FMwjUQKjZYLsrQK0B2pudVaEd.jpg",
+    "production_companies": [
+        {
+            "id": 82592,
+            "logo_path": "/jR93UNROiVEZnu4Etp69obKCeCQ.png",
+            "name": "Procidis",
+            "origin_country": "FR"
+        },
+        {
+            "id": 13583,
+            "logo_path": "/3AcqA6uF49Auq43niCf9NQPGxsU.png",
+            "name": "Tatsunoko Production",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1978-09-23",
+            "episode_count": 26,
+            "id": 16158,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/cDdfYI9paRG7XOh2scFVcriEnQY.jpg",
+            "season_number": 1,
+            "vote_average": 5.9
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.3,
+    "vote_count": 161,
+    "youtube_theme_added": 1797070676,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797070676,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=n2v2JcRaGHY"
+}
