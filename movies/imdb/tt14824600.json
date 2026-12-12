@@ -1,0 +1,109 @@
+{
+    "adult": false,
+    "backdrop_path": "/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+    "belongs_to_collection": null,
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "https://www.lotrthewaroftherohirrim.com/",
+    "id": 839033,
+    "imdb_id": "tt14824600",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Lord of the Rings: The War of the Rohirrim",
+    "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
+    "popularity": 11.3006,
+    "poster_path": "/23WCoDo6wzBfzbX7BGTNwVUqZfi.jpg",
+    "production_companies": [
+        {
+            "id": 12,
+            "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+            "name": "New Line Cinema",
+            "origin_country": "US"
+        },
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 169947,
+            "logo_path": "/sg9CIYwE3UFszpI4jMR4LmayLwc.png",
+            "name": "Sola Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 194237,
+            "logo_path": "/4b73bKbtAYzTN2s6qWAvKdv0Ewl.png",
+            "name": "Middle-earth Enterprises",
+            "origin_country": "US"
+        },
+        {
+            "id": 11,
+            "logo_path": "/n42uXHNMci0DCVhsBmdOoIx7gEh.png",
+            "name": "WingNut Films",
+            "origin_country": "NZ"
+        },
+        {
+            "id": 216687,
+            "logo_path": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+            "name": "Domain Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "NZ",
+            "name": "New Zealand"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2024-12-05",
+    "revenue": 20658572,
+    "runtime": 134,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Hope has yet to abandon these lands.",
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "video": false,
+    "vote_average": 6.492,
+    "vote_count": 1009,
+    "youtube_theme_added": 1797042902,
+    "youtube_theme_added_by": "3836170",
+    "youtube_theme_edited": 1797042902,
+    "youtube_theme_edited_by": "3836170",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uaZpChwvgho"
+}
