@@ -1,0 +1,105 @@
+{
+    "adult": false,
+    "backdrop_path": "/vvvwefAwrJ9xaVrFOuk8BKQfvIK.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        65
+    ],
+    "first_air_date": "2014-05-05",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "http://program.sbs.co.kr/builder/programMainList.do?pgm_id=22000002970",
+    "id": 60956,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2014-07-08",
+    "last_episode_to_air": {
+        "air_date": "2014-07-08",
+        "episode_number": 20,
+        "episode_type": "finale",
+        "id": 992846,
+        "name": "Episode 20",
+        "overview": "In the thrilling conclusion to Doctor Stranger Park Hoon and Jae Hee make the ultimate sacrifice to be together.",
+        "production_code": "",
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 60956,
+        "still_path": "/dcyI1akz24EK3GDgqiMYQ7Y7VcL.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "Doctor Stranger",
+    "networks": [
+        {
+            "id": 156,
+            "logo_path": "/uHQFPvRTlpgaIFQVN8eKWEnFOll.png",
+            "name": "SBS",
+            "origin_country": "KR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 20,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ub2e5\ud130 \uc774\ubc29\uc778",
+    "overview": "As a child, Park Hoon and his dad were kidnapped and taken to North Korea. He grew up there, learning to be a doctor just like his father. When Park Hoon escapes back to South Korea and begins work at a prestigious hospital, he makes it his goal to earn enough money to go back to North Korea to rescue his true love. He'll do anything to find her, but then he meets and falls for a mysterious woman who looks exactly like her.",
+    "popularity": 8.6717,
+    "poster_path": "/odH9cebqUNHKh1p6BKVSs0gsD34.jpg",
+    "production_companies": [
+        {
+            "id": 117973,
+            "logo_path": null,
+            "name": "Say On Media",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-05-05",
+            "episode_count": 20,
+            "id": 61377,
+            "name": "Season 1",
+            "overview": "As a child, Park Hoon and his dad were kidnapped and taken to North Korea. He grew up there, learning to be a doctor just like his father. When Park Hoon escapes back to South Korea and begins work at a prestigious hospital, he makes it his goal to earn enough money to go back to North Korea to rescue his true love. He'll do anything to find her, but then he meets and falls for a mysterious woman who looks exactly like her.",
+            "poster_path": "/tYHcNTtggOubkIRQycEfY3zLzeW.jpg",
+            "season_number": 1,
+            "vote_average": 9.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.014,
+    "vote_count": 311,
+    "youtube_theme_added": 1797054801,
+    "youtube_theme_added_by": "2750628",
+    "youtube_theme_edited": 1797054801,
+    "youtube_theme_edited_by": "2750628",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qg_Tr9jWoRs"
+}
