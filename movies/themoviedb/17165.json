@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/4RnhZgXAwvPR1P3MYj3rLfW3kts.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/uUzIGnYPja6rnzNw81105KVpr8S.jpg",
+        "id": 23497,
+        "name": "Bleach Collection",
+        "poster_path": "/EV0EVTw3nJ0Zw9rugnlid3Gv2u.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 17165,
+    "imdb_id": "tt1339302",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u5287\u5834\u7248 BLEACH Fade to Black \u541b\u306e\u540d\u3092\u547c\u3076",
+    "overview": "A strange disturbance in the World of the Living sends Ichigo and Kon to the Soul Society, where the Seireitei has been devastated by an explosion of reishi and Rukia is missing. Stranger still, none of the Soul Reapers remember Ichigo, and they think he\u2019s the one responsible for the destruction. Now on the run, Ichigo is forced into a lonely battle in order to find Rukia and stop the real culprits!",
+    "popularity": 3.6262,
+    "poster_path": "/IfR2DrWLb26AAdQFwGkhvPTflX.jpg",
+    "production_companies": [
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3234,
+            "logo_path": "/wTPPnz05ZCQgEQVeSOxTkUCyhr5.png",
+            "name": "Pierrot",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2008-12-13",
+    "revenue": 6032296,
+    "runtime": 94,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Bleach the Movie: Fade to Black",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 211,
+    "youtube_theme_added": 1797044255,
+    "youtube_theme_added_by": "248171970",
+    "youtube_theme_edited": 1797044255,
+    "youtube_theme_edited_by": "248171970",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Zz8ParcH-Sc"
+}
