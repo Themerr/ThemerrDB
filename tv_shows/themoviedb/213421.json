@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/obHk0f79R5gNSaYR0MmX24iqYU5.jpg",
+    "created_by": [
+        {
+            "credit_id": "64c4e58663aad20209a4b4b4",
+            "gender": 1,
+            "id": 4186050,
+            "name": "Luo Hui Zhi Shu",
+            "original_name": "\u843d\u7070\u4e4b\u4e66",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        8
+    ],
+    "first_air_date": "2023-07-04",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.bilibili.com/bangumi/media/md28339945/",
+    "id": 213421,
+    "in_production": false,
+    "languages": [
+        "zh"
+    ],
+    "last_air_date": "2024-04-02",
+    "last_episode_to_air": {
+        "air_date": "2024-04-02",
+        "episode_number": 15,
+        "episode_type": "finale",
+        "id": 5042560,
+        "name": "Episode 15",
+        "overview": "",
+        "production_code": "",
+        "runtime": 8,
+        "season_number": 2,
+        "show_id": 213421,
+        "still_path": "/sKQD3SNAtFuIjpdYEQmrUnRkpSI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Agate",
+    "networks": [
+        {
+            "id": 1605,
+            "logo_path": "/cdRh1NZIUaqDUhwjgqWbp6zhWHK.png",
+            "name": "bilibili",
+            "origin_country": "CN"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 30,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "CN"
+    ],
+    "original_language": "zh",
+    "original_name": "\u65e0\u8111\u9b54\u5973",
+    "overview": "Having lost something important, the immortal witch could not stop her tears, and accidentally provoked the Prince of Hell when she tried various ways to stop her own tears! Hence, a daily life of pandemonium ensues!",
+    "popularity": 2.5199,
+    "poster_path": "/nPNPdg7jq4bReDOs3TTEmZIQfvr.jpg",
+    "production_companies": [
+        {
+            "id": 123270,
+            "logo_path": "/4KxfGr13VXMr44og11hzpdwfQDQ.png",
+            "name": "bilibili",
+            "origin_country": "CN"
+        },
+        {
+            "id": 173714,
+            "logo_path": "/57yQwo2gN1EAtDIDAN5TlZdeQH9.png",
+            "name": "CUKA",
+            "origin_country": "CN"
+        },
+        {
+            "id": 248057,
+            "logo_path": "/gPkFqUnmReQg0ztFca1lK9xw4aL.png",
+            "name": "Ruishou Meng",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-07-03",
+            "episode_count": 15,
+            "id": 314524,
+            "name": "Season 1",
+            "overview": "The Valley of Hell has somehow been filled with water, and the overpressure of the water has squeezed through the rock formations, taking a heavy toll on the demonic clans that live in the underworld. Prince Alois dives to the bottom of the Hell Lake to investigate and discovers that the source of the disaster comes from the tears of half a witch's head. In order to bring the witch who threw the head to justice, Alois set off to the surface.",
+            "poster_path": "/9GkteD15deFl7SxT7deXHiWvTNL.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2024-01-01",
+            "episode_count": 15,
+            "id": 358600,
+            "name": "Season 2",
+            "overview": "The suddenly awakening ghost power leads to a conflict between Alois and the five ghosts that have been lingering in Agate's house. It turns out that these ghosts were all Agate's friends before death. The two sides have a negotiation at Agate's family graveyard. Alois wants all ghosts to go to the Hell Valley for reincarnation, but all ghosts want to find out the cause of Agate's suffering. In order not to hurt Agate any more, all ghosts decide to leave. They share their memories with Alois before leaving, hoping that he could find some clues. After seeing the memories of a woman called A Zhu, another child called Lv collapses, and Alois feels very weak and also the urgency.",
+            "poster_path": "/v13MGyjacvIxKWTMM58ipijuyva.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.1,
+    "vote_count": 8,
+    "youtube_theme_added": 1797039237,
+    "youtube_theme_added_by": "183860647",
+    "youtube_theme_edited": 1797039237,
+    "youtube_theme_edited_by": "183860647",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Ncn6CYPkEbI"
+}
