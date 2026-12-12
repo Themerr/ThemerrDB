@@ -1,0 +1,104 @@
+{
+    "adult": false,
+    "backdrop_path": "/j5rzQYOJLKeZ3IyYA7UBOtI8StE.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        15
+    ],
+    "first_air_date": "2001-04-12",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.nbcuni.co.jp/rondorobe/anime/hanaukyo/",
+    "id": 219959,
+    "in_production": false,
+    "languages": [
+        "en",
+        "ja"
+    ],
+    "last_air_date": "2001-07-19",
+    "last_episode_to_air": {
+        "air_date": "2001-07-19",
+        "episode_number": 15,
+        "episode_type": "standard",
+        "id": 5725091,
+        "name": "I'll give you experience",
+        "overview": "Ikuyo tricking or duping Taro into spending a day disguised as a maid.",
+        "production_code": "",
+        "runtime": 15,
+        "season_number": 1,
+        "show_id": 219959,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Hanaukyou Maid Team",
+    "networks": [],
+    "next_episode_to_air": null,
+    "number_of_episodes": 15,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u82b1\u53f3\u4eac\u30e1\u30a4\u30c9\u968a",
+    "overview": "After his mother dies, 14-year-old Taro moves into his grandfather to the Hanaukyo mansion in Tokyo. Soon after he arrives, his grandfather disappears. He inherits the huge estate and his grandfather harem of beautiful young maids.\n\nAired as part of Anime Complex, but was cut short due to production issues. Rebooted, later, as \"Hanaukyo Maid Team: La Verite.\"",
+    "popularity": 3.9617,
+    "poster_path": "/jT0M9EhYRbV44ZT0KlkVpac28hO.jpg",
+    "production_companies": [
+        {
+            "id": 88185,
+            "logo_path": "/7KGVmlLGv6hoon8UkqE7ls7z4op.png",
+            "name": "Daume",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2001-04-12",
+            "episode_count": 15,
+            "id": 327857,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.0,
+    "vote_count": 10,
+    "youtube_theme_added": 1797036529,
+    "youtube_theme_added_by": "7787007",
+    "youtube_theme_edited": 1797036529,
+    "youtube_theme_edited_by": "7787007",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3e39Jx9P1cE"
+}
