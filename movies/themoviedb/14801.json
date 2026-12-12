@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/3eV9l3HhOGOytCilHJOACDL9DIT.jpg",
+    "belongs_to_collection": null,
+    "budget": 2000000,
+    "genres": [
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 14801,
+    "imdb_id": "tt0064177",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Colossus: The Forbin Project",
+    "overview": "The U.S. has handed over control of its nuclear defense system to the Colossus supercomputer designed by scientist Dr. Charles Forbin. It soon becomes clear, that the now-sentient Colossus is far more intelligent than its creator realized\u2014with the fate of the world hanging in the balance.",
+    "popularity": 2.9854,
+    "poster_path": "/kmVDlTzERxSvBrqtQurjKf1zEy1.jpg",
+    "production_companies": [
+        {
+            "id": 33,
+            "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+            "name": "Universal Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1970-04-08",
+    "revenue": 308828,
+    "runtime": 100,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+        }
+    ],
+    "status": "Released",
+    "tagline": "This is the dawning of the Age of Colossus (where peace is compulsory... freedom is forbidden... and Man's greatest invention could be Man's greatest mistake).",
+    "title": "Colossus: The Forbin Project",
+    "video": false,
+    "vote_average": 6.931,
+    "vote_count": 289,
+    "youtube_theme_added": 1797038378,
+    "youtube_theme_added_by": "112124049",
+    "youtube_theme_edited": 1797038378,
+    "youtube_theme_edited_by": "112124049",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Gx9yw6Y_r2s"
+}
