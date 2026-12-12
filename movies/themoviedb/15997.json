@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/8Db2ogq0e4UepMMxwqdv79YJMNq.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/zDkQ0BPPhsmepLGZJx0aXVAuKG6.jpg",
+        "id": 19163,
+        "name": "The Land Before Time Collection",
+        "poster_path": "/n1bjdBVThBezxR6nEf2dy43sTtV.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 15997,
+    "imdb_id": "tt0110300",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Land Before Time II: The Great Valley Adventure",
+    "overview": "When five dinosaur friends witness two thieves stealing an egg from their hideout, they decide to save the egg. Later, they plan to raise the creature that comes out of it.",
+    "popularity": 4.7425,
+    "poster_path": "/1lIkU6gbqMx4oRDGegawLdQdLJD.jpg",
+    "production_companies": [
+        {
+            "id": 4285,
+            "logo_path": "/2lYBhGMYUUUToRssPb2Oxka5MrP.png",
+            "name": "Universal Cartoon Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 80853,
+            "logo_path": null,
+            "name": "AKOM Production Company",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1994-12-12",
+    "revenue": 0,
+    "runtime": 73,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Littlefoot and his friends are back!",
+    "title": "The Land Before Time II: The Great Valley Adventure",
+    "video": false,
+    "vote_average": 6.3,
+    "vote_count": 620,
+    "youtube_theme_added": 1797042300,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797042300,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Sl577G-7WVs"
+}
