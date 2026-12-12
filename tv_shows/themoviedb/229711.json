@@ -1,0 +1,138 @@
+{
+    "adult": false,
+    "backdrop_path": "/vfEtEzBIn0wwWM7ppzJCGEZUSu2.jpg",
+    "created_by": [
+        {
+            "credit_id": "65b7eecf312345017bdc49be",
+            "gender": 2,
+            "id": 2306421,
+            "name": "Grainger David",
+            "original_name": "Grainger David",
+            "profile_path": "/89mR4ZqMQMEafRdWiHGyzJDF63i.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-04-03",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.amazon.com/gp/video/detail/B0DLSX42VH",
+    "id": 229711,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2025-04-03",
+    "last_episode_to_air": {
+        "air_date": "2025-04-03",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 5996112,
+        "name": "Lilith",
+        "overview": "Losing the thing he loves the most, Hub is finally forced to confront his greatest sin. He sets out for a last shot at redemption by stopping a demonic force that's been unleashed from Hell.",
+        "production_code": "",
+        "runtime": 28,
+        "season_number": 1,
+        "show_id": 229711,
+        "still_path": "/arlcH3SQTtfnOTAhgregR9LLqSz.jpg",
+        "vote_average": 7.6,
+        "vote_count": 12
+    },
+    "name": "The Bondsman",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Bondsman",
+    "overview": "Backwoods bounty hunter Hub Halloran comes back from the dead with an unexpected second chance at life, love, and a nearly-forgotten musical career \u2014 only to find that his old job now has a demonic new twist.",
+    "popularity": 12.5072,
+    "poster_path": "/gwd2HpY2ymvmASUP3zMYF59IIr7.jpg",
+    "production_companies": [
+        {
+            "id": 196205,
+            "logo_path": null,
+            "name": "CrimeThink",
+            "origin_country": "US"
+        },
+        {
+            "id": 68884,
+            "logo_path": "/1BYexT6Vikz4ulCcYKGPmOi6Jm0.png",
+            "name": "Blumhouse Television",
+            "origin_country": "US"
+        },
+        {
+            "id": 254146,
+            "logo_path": null,
+            "name": "Marker 96",
+            "origin_country": ""
+        },
+        {
+            "id": 210099,
+            "logo_path": "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+            "name": "Amazon MGM Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-04-02",
+            "episode_count": 8,
+            "id": 347037,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/b2z6OfWU3bjxjoFzJezG7I1exds.jpg",
+            "season_number": 1,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "He's gonna catch Hell.",
+    "type": "Scripted",
+    "vote_average": 7.169,
+    "vote_count": 325,
+    "youtube_theme_added": 1797037143,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_edited": 1797037143,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5SN6C6aY5PM"
+}
