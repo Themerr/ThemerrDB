@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/g2SvOk7ZEgV1VyOfJB2CwFyqgmF.jpg",
+    "belongs_to_collection": null,
+    "budget": 10000000,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "http://www.rumblefishdvd.com/",
+    "id": 232,
+    "imdb_id": "tt0086216",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Rumble Fish",
+    "overview": "Absent-minded street thug Rusty James struggles to live up to his legendary older brother's reputation, and longs for the days of gang warfare.",
+    "popularity": 4.4733,
+    "poster_path": "/nwIUWs7cexC8Wk9c6ey8nFltAZd.jpg",
+    "production_companies": [
+        {
+            "id": 70,
+            "logo_path": "/ueaENQkPcy8rlr5fGZVBXKOhlBh.png",
+            "name": "American Zoetrope",
+            "origin_country": "US"
+        },
+        {
+            "id": 229511,
+            "logo_path": null,
+            "name": "Hotweather Films",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1983-10-09",
+    "revenue": 2494480,
+    "runtime": 94,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Rusty James can't live up to his brother's reputation. His brother can't live it down.",
+    "title": "Rumble Fish",
+    "video": false,
+    "vote_average": 6.978,
+    "vote_count": 802,
+    "youtube_theme_added": 1797050116,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_edited": 1797050116,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3Nc9jtqXvXI"
+}
