@@ -1,0 +1,96 @@
+{
+    "adult": false,
+    "backdrop_path": "/9AbessEz2YKjmPtYKATDeYRW3Px.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/1f2cS2m1sJz6Dy5kVRc7rZxxR54.jpg",
+        "id": 529,
+        "name": "Wallace & Gromit Collection",
+        "poster_path": "/2FYgPh9UhrJMVR7mxtBvA3g9KrI.jpg"
+    },
+    "budget": 832000,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "http://www.wallaceandgromit.com/films/the-wrong-trousers",
+    "id": 531,
+    "imdb_id": "tt0108598",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "The Wrong Trousers",
+    "overview": "Wallace rents out Gromit's former bedroom to a penguin, who takes up an interest in the techno trousers created by Wallace. However, Gromit later learns that the penguin is a wanted criminal.",
+    "popularity": 4.6555,
+    "poster_path": "/mV8SDTjkxrDxu0a0egvFz1lRPU7.jpg",
+    "production_companies": [
+        {
+            "id": 297,
+            "logo_path": "/8ixoR3cvroUqNDLjaX6AZmJIdRY.png",
+            "name": "Aardman",
+            "origin_country": "GB"
+        },
+        {
+            "id": 31272,
+            "logo_path": "/kJU4FbsNy58061t5313VKpfksh5.png",
+            "name": "BBC Bristol Productions",
+            "origin_country": "GB"
+        },
+        {
+            "id": 107595,
+            "logo_path": "/ymeXCm60KbWNiKZW95LVWcCCWz3.png",
+            "name": "BBC Lionheart Television",
+            "origin_country": "GB"
+        },
+        {
+            "id": 276928,
+            "logo_path": null,
+            "name": "Wallace and Gromit",
+            "origin_country": "GB"
+        },
+        {
+            "id": 313475,
+            "logo_path": null,
+            "name": "BBC Children's International",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1993-12-17",
+    "revenue": 0,
+    "runtime": 30,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Wrong Trousers",
+    "video": false,
+    "vote_average": 7.848,
+    "vote_count": 1243,
+    "youtube_theme_added": 1797053199,
+    "youtube_theme_added_by": "144793400",
+    "youtube_theme_edited": 1797053199,
+    "youtube_theme_edited_by": "144793400",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_wTBGbg1ZZk"
+}
