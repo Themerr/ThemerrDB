@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/jQYBwULramjWJVTumvHRP8B468I.jpg",
+    "created_by": [
+        {
+            "credit_id": "5e8943ef6c74b900159683df",
+            "gender": 2,
+            "id": 1710710,
+            "name": "Nathaniel Halpern",
+            "original_name": "Nathaniel Halpern",
+            "profile_path": "/e1eygTOmsRZdxUnlDPaULC4gK0H.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2020-04-03",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.amazon.com/dp/B084NW4C2K",
+    "id": 93784,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2020-04-03",
+    "last_episode_to_air": {
+        "air_date": "2020-04-03",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 2200694,
+        "name": "Home",
+        "overview": "A boy searches for his lost brother in an attempt to recapture the past.",
+        "production_code": "",
+        "runtime": 51,
+        "season_number": 1,
+        "show_id": 93784,
+        "still_path": "/h9ruc4rXCJEbgFxHAou7PtMG8iX.jpg",
+        "vote_average": 7.24,
+        "vote_count": 25
+    },
+    "name": "Tales from the Loop",
+    "networks": [
+        {
+            "id": 1024,
+            "logo_path": "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+            "name": "Prime Video",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Tales from the Loop",
+    "overview": "The story of the town and people who live above \u201cThe Loop,\u201d a machine built to unlock and explore the mysteries of the universe \u2013 making things possible that were previously relegated only to science fiction.",
+    "popularity": 8.9964,
+    "poster_path": "/no7WuiGWQdmaHlW7PWDsJ5W9B9e.jpg",
+    "production_companies": [
+        {
+            "id": 101405,
+            "logo_path": "/iusVPF9AJD1DiHEWbZEXgn1hpOf.png",
+            "name": "6th & Idaho Motion Picture Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 20580,
+            "logo_path": "/oRR9EXVoKP9szDkVKlze5HVJS7g.png",
+            "name": "Amazon Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 86063,
+            "logo_path": "/9Juyx6JYvie3Kx24PGCDfNRYp9Y.png",
+            "name": "Fox 21 Television Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 129793,
+            "logo_path": "/sKJtudC2GPfvQa887VK10pDeE5v.png",
+            "name": "Indio Film",
+            "origin_country": "SE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "SE",
+            "name": "Sweden"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-03-11",
+            "episode_count": 1,
+            "id": 180625,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2020-04-03",
+            "episode_count": 8,
+            "id": 132915,
+            "name": "Miniseries",
+            "overview": "",
+            "poster_path": "/xFbrZvxK40udESPVtwaVuqP8ix6.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.06,
+    "vote_count": 537,
+    "youtube_theme_added": 1797045401,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_edited": 1797045401,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=4nBlPqexKyI"
+}
