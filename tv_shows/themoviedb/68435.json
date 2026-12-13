@@ -1,0 +1,164 @@
+{
+    "adult": false,
+    "backdrop_path": "/4Lgk1eAW1w1ch76cagXfxABbHA7.jpg",
+    "created_by": [
+        {
+            "credit_id": "5b4e2a1a0e0a26454405b24e",
+            "gender": 2,
+            "id": 1219058,
+            "name": "Eric Rogers",
+            "original_name": "Eric Rogers",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        45,
+        25
+    ],
+    "first_air_date": "2016-10-28",
+    "genres": [
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://netflix.com/title/80113201",
+    "id": 68435,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2018-09-28",
+    "last_episode_to_air": {
+        "air_date": "2018-09-28",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 1580684,
+        "name": "Raiders of the Lost Arkus (2)",
+        "overview": "As the Skylanders race against time to stop Kaos from destroying the Core of Light, Strykore tries to pull Kaossandra back to the evil side.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 3,
+        "show_id": 68435,
+        "still_path": "/xvZxaNOsgfRLavkdZYxgqIuNle9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Skylanders Academy",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 38,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "FR",
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Skylanders Academy",
+    "overview": "Follow the heroic adventures of the Skylanders team, a group of heroes with unique elemental skills and personalities who travel the vast Skylands universe, protecting it from evil-doers and showing the next wave of Academy cadets how to do things the \u201cSkylander way.\u201d",
+    "popularity": 13.3697,
+    "poster_path": "/jh1RVeQaiT9qjWYm6DOyWkotnd9.jpg",
+    "production_companies": [
+        {
+            "id": 33089,
+            "logo_path": "/duXAF2LB2BgSFJ3CqRxQJUyM5js.png",
+            "name": "TeamTO",
+            "origin_country": "FR"
+        },
+        {
+            "id": 95871,
+            "logo_path": "/tEHdXAhGTpcc9HikLMsYJIfSyxV.png",
+            "name": "Activision Blizzard Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2016-12-29",
+            "episode_count": 1,
+            "id": 84401,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2016-10-28",
+            "episode_count": 12,
+            "id": 81474,
+            "name": "Season 1",
+            "overview": "Skylander rookies Spyro, Stealth Elf and Eruptor learn all about protecting the Skylands from inept evil genius Kaos and the dangerous Doom Raiders.",
+            "poster_path": "/f1vqaCtmrGFBJUMCJPzfPjKDh2r.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        },
+        {
+            "air_date": "2017-10-06",
+            "episode_count": 13,
+            "id": 93678,
+            "name": "Season 2",
+            "overview": "In Season 2, Spyro tries to prove he has superpowers, a new cadet arrives at the Academy, Eruptor discovers a new skill and much more.",
+            "poster_path": "/zY2qVdAcE1BXlRUo4Tk8zP4gGgx.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2018-09-28",
+            "episode_count": 13,
+            "id": 109974,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/x9177WG2clAdwQGEkflGJfa0Sjp.jpg",
+            "season_number": 3,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.675,
+    "vote_count": 40,
+    "youtube_theme_added": 1797154107,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797154107,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=hr7-GOWHfRs"
+}
