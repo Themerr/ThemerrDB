@@ -1,0 +1,128 @@
+{
+    "adult": false,
+    "backdrop_path": "/ozmNCLUDwa9vpwhpx5uF3hcvCGX.jpg",
+    "created_by": [
+        {
+            "credit_id": "5c2594a0c3a368730ac24dda",
+            "gender": 2,
+            "id": 1883659,
+            "name": "Du\u0161an Lazarevi\u0107",
+            "original_name": "Du\u0161an Lazarevi\u0107",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2018-12-16",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 85265,
+    "in_production": true,
+    "languages": [
+        "sq",
+        "en",
+        "sr",
+        "hr"
+    ],
+    "last_air_date": "2021-12-26",
+    "last_episode_to_air": {
+        "air_date": "2021-12-26",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 3410265,
+        "name": "Episode 10",
+        "overview": "",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 2,
+        "show_id": 85265,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Besa",
+    "networks": [],
+    "next_episode_to_air": null,
+    "number_of_episodes": 22,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "RS"
+    ],
+    "original_language": "sr",
+    "original_name": "Besa",
+    "overview": "Besa is a strong promise for the Albanians, which must be maintained, even at the cost of living. It is most often used in the form of blood feuds, which is certainly a suitable ground for the action of the series that is in front of us.",
+    "popularity": 3.3614,
+    "poster_path": "/aNn4Nis3e80ZxAQdkUNeVaqSG9E.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "RS",
+            "name": "Serbia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2018-12-16",
+            "episode_count": 12,
+            "id": 114977,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/tj3oPDemnmk5D2NrIx8uWZpU820.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2021-11-27",
+            "episode_count": 10,
+            "id": 221188,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/iUKE0ZhW697TTYb1Bm2eLnOP3Tt.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Albanian",
+            "iso_639_1": "sq",
+            "name": "shqip"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Serbian",
+            "iso_639_1": "sr",
+            "name": "\u0441\u0440\u043f\u0441\u043a\u0438"
+        },
+        {
+            "english_name": "Croatian",
+            "iso_639_1": "hr",
+            "name": "hrvatski"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.182,
+    "vote_count": 11,
+    "youtube_theme_added": 1797198577,
+    "youtube_theme_added_by": "242273919",
+    "youtube_theme_edited": 1797198577,
+    "youtube_theme_edited_by": "242273919",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=i-Gx5XbDBqk"
+}
