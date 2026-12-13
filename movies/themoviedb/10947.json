@@ -1,0 +1,86 @@
+{
+    "adult": false,
+    "backdrop_path": "/2p1nyBVSEBiCTrrZeVSV9nIsqHr.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/qPosLUNgzyb8po6UqvydQLZcJih.jpg",
+        "id": 87253,
+        "name": "High School Musical Collection",
+        "poster_path": "/dXIgM9sEWIkUfRH8GZUKHv1t5n.jpg"
+    },
+    "budget": 4200000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10770,
+            "name": "TV Movie"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "http://tv.disney.go.com/disneychannel/originalmovies/highschoolmusical/index.html",
+    "id": 10947,
+    "imdb_id": "tt0475293",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "High School Musical",
+    "overview": "A popular high school athlete and an academically gifted girl get roles in the school musical and develop a friendship that threatens East High's social order.",
+    "popularity": 5.8427,
+    "poster_path": "/1DGmWZjUJPeKGFRHGCA6VPFUBML.jpg",
+    "production_companies": [
+        {
+            "id": 42053,
+            "logo_path": "/q7VNAacEiPVzsgCrqtaMooxiPz.png",
+            "name": "Salty Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 121938,
+            "logo_path": "/hHbC6ZY9I0Tq2JmOR2fCAx3SyKq.png",
+            "name": "First Street Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2006-01-20",
+    "revenue": 3746,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Experience the laughter. The magic. The music.",
+    "title": "High School Musical",
+    "video": false,
+    "vote_average": 6.542,
+    "vote_count": 4905,
+    "youtube_theme_added": 1797154476,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797154476,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Bz73c8rz4QA"
+}
