@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/aS7M839gMmcokvUwNM3DFqOLqzu.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/qPosLUNgzyb8po6UqvydQLZcJih.jpg",
+        "id": 87253,
+        "name": "High School Musical Collection",
+        "poster_path": "/dXIgM9sEWIkUfRH8GZUKHv1t5n.jpg"
+    },
+    "budget": 7000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 10770,
+            "name": "TV Movie"
+        }
+    ],
+    "homepage": "http://www.disneychannel.com/highschoolmusical2",
+    "id": 13649,
+    "imdb_id": "tt0810900",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "High School Musical 2",
+    "overview": "The East High Wildcats are gearing up for big fun as they land the coolest summer jobs imaginable. Troy, Gabriella, Chad, and Taylor have scored sweet gigs at the Lava Springs Country Club owned by Sharpay and Ryan's family. Sharpay's first rule of business: Get Troy. As Troy experiences a life of privilege he's never known, will he give up the Wildcats and Gabriella to rise to the top?",
+    "popularity": 4.89,
+    "poster_path": "/kqImEYXsDIlzPpu0KxyTXIx7smW.jpg",
+    "production_companies": [
+        {
+            "id": 121938,
+            "logo_path": "/hHbC6ZY9I0Tq2JmOR2fCAx3SyKq.png",
+            "name": "First Street Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 42053,
+            "logo_path": "/q7VNAacEiPVzsgCrqtaMooxiPz.png",
+            "name": "Salty Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 240533,
+            "logo_path": "/9AxUB1RdRnm0r5ki8Thb69Jo9Ma.png",
+            "name": "Disney Channel",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2007-08-17",
+    "revenue": 0,
+    "runtime": 111,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Are you ready for the start of something new?",
+    "title": "High School Musical 2",
+    "video": false,
+    "vote_average": 6.499,
+    "vote_count": 3952,
+    "youtube_theme_added": 1797154442,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797154442,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=GhdkOTb-pW8"
+}
