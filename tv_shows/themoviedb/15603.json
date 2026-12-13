@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/eeoa7N8YYTK2o3Y8XUSEeWlbECl.jpg",
+    "created_by": [
+        {
+            "credit_id": "60cf1cec9c24fc0058b2fdd6",
+            "gender": 0,
+            "id": 2385437,
+            "name": "Goran Bjelogrli\u0107",
+            "original_name": "Goran Bjelogrli\u0107",
+            "profile_path": null
+        },
+        {
+            "credit_id": "60cf1cd07a3c52002a3f5a8a",
+            "gender": 2,
+            "id": 110968,
+            "name": "Dragan Bjelogrli\u0107",
+            "original_name": "Dragan Bjelogrli\u0107",
+            "profile_path": "/jkJMQKQ4XK6tmws0EXWSDue5dXT.jpg"
+        },
+        {
+            "credit_id": "60cf1cfbdfe31d0041b33004",
+            "gender": 2,
+            "id": 110965,
+            "name": "Branimir Brstina",
+            "original_name": "Branimir Brstina",
+            "profile_path": "/t4o9Y8bPoCXfTpXTX8xOsINOSyQ.jpg"
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2007-11-09",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 15603,
+    "in_production": false,
+    "languages": [
+        "sr"
+    ],
+    "last_air_date": "2008-06-06",
+    "last_episode_to_air": {
+        "air_date": "2008-06-06",
+        "episode_number": 25,
+        "episode_type": "finale",
+        "id": 540470,
+        "name": "1 or NOW",
+        "overview": "Ekser and Svaba head to Baranda for final showdown with Dule Pacov. The initial plan fails only to complicate the situation even more. Everybody's stories finally come to a conclusion.",
+        "production_code": "",
+        "runtime": 78,
+        "season_number": 1,
+        "show_id": 15603,
+        "still_path": "/9w27NPx7e2DZG9b75Oh15ZIIHur.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
+    },
+    "name": "The Storks Will Return",
+    "networks": [
+        {
+            "id": 536,
+            "logo_path": "/mNr39AFGMQSko0fPeRaR2gTeLzX.png",
+            "name": "TV B92",
+            "origin_country": "RS"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 25,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "RS"
+    ],
+    "original_language": "sr",
+    "original_name": "\u0412\u0440\u0430\u0442\u0438\u045b\u0435 \u0441\u0435 \u0440\u043e\u0434\u0435",
+    "overview": "It follows the two lead characters, Svaba and Ekser, as they try to make a living on the streets of Belgrade through the life of petty crime. Making matters worse is the fact that Shvaba owes a lot of money to a local big-shot criminal. And just when things seem lost for the two men, Shvaba's mother inherits a house in Baranda - a village near Belgrade no one's ever heard of. As Shvaba and Ekser happily rush to Baranda, hoping to sell the house and solve all their problems, the villagers are equally happy to see them, thinking that two businessmen from Belgrade are finally taking an interest in their village...",
+    "popularity": 6.4669,
+    "poster_path": "/iKitwg1MNGPWTmU1ZsM2HASUQI5.jpg",
+    "production_companies": [
+        {
+            "id": 75151,
+            "logo_path": "/8XFXno7UHrGfUXZp8fLYh7KUFwa.png",
+            "name": "Cobra Film Department",
+            "origin_country": "RS"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "RS",
+            "name": "Serbia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2009-01-01",
+            "episode_count": 2,
+            "id": 27143,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/6TF58S9fY4Fz3v8ALqBnmdiLkqF.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-11-09",
+            "episode_count": 25,
+            "id": 27142,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/ui4CV0I4dowAno9VVcMYu9NzH2b.jpg",
+            "season_number": 1,
+            "vote_average": 8.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Serbian",
+            "iso_639_1": "sr",
+            "name": "\u0441\u0440\u043f\u0441\u043a\u0438"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.068,
+    "vote_count": 22,
+    "youtube_theme_added": 1797132642,
+    "youtube_theme_added_by": "242273919",
+    "youtube_theme_edited": 1797132642,
+    "youtube_theme_edited_by": "242273919",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-F1Rgid1yOs"
+}
