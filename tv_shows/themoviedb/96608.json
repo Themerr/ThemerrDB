@@ -1,0 +1,112 @@
+{
+    "adult": false,
+    "backdrop_path": "/97pA0UjBqqgcZFbREQL3U1BQDgX.jpg",
+    "created_by": [
+        {
+            "credit_id": "5dfaccf4d1a893001481a6e2",
+            "gender": 2,
+            "id": 1519543,
+            "name": "Harlan Coben",
+            "original_name": "Harlan Coben",
+            "profile_path": "/afyCuOyjYCt18FQloW2zMK2aS6B.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2020-01-30",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81001209",
+    "id": 96608,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2020-01-30",
+    "last_episode_to_air": {
+        "air_date": "2020-01-30",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 2060348,
+        "name": "Episode 8",
+        "overview": "A violent confrontation leads to new revelations, and the truth about Corinne's disappearance finally emerges.",
+        "production_code": "",
+        "runtime": 43,
+        "season_number": 1,
+        "show_id": 96608,
+        "still_path": "/osvM2mNfDYcz59vb8UwZZ7fAzHv.jpg",
+        "vote_average": 7.1,
+        "vote_count": 30
+    },
+    "name": "The Stranger",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Stranger",
+    "overview": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
+    "popularity": 8.6939,
+    "poster_path": "/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+    "production_companies": [
+        {
+            "id": 20267,
+            "logo_path": "/pE1jmzu0mQZgF1l4gbBPAJfn3YV.png",
+            "name": "Red Production Company",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-01-30",
+            "episode_count": 8,
+            "id": 138548,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/ghMgYQxZOOcfJ3PmHOfDXXvCxfY.jpg",
+            "season_number": 1,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "We all have secrets.",
+    "type": "Miniseries",
+    "vote_average": 7.167,
+    "vote_count": 619,
+    "youtube_theme_added": 1797198485,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797198485,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Kqg_QqikQjU"
+}
