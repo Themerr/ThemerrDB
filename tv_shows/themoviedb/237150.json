@@ -22,7 +22,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-29",
+    "last_air_date": "2026-12-06",
     "last_episode_to_air": {
         "air_date": "2026-12-06",
         "episode_number": 35,
@@ -162,7 +162,7 @@
         },
         {
             "id": 4748,
-            "logo_path": "/o5Hlt7ZXJPEm4Qrx2Pl2rtc9A5y.png",
+            "logo_path": "/s8wO4EOIGHZ3ewRyZm8ZqFLARph.png",
             "name": "RKB",
             "origin_country": "JP"
         },
@@ -212,7 +212,7 @@
     "next_episode_to_air": {
         "air_date": "2026-12-13",
         "episode_number": 36,
-        "episode_type": "standard",
+        "episode_type": "finale",
         "id": 8019552,
         "name": "Reunion",
         "overview": "",
@@ -220,7 +220,7 @@
         "runtime": 24,
         "season_number": 1,
         "show_id": 237150,
-        "still_path": null,
+        "still_path": "/j5o8AWcthkNfLuyIzth5kKHLelm.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -232,7 +232,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u8cb4\u65cf\u3001\u9451\u5b9a\u30b9\u30ad\u30eb\u3067\u6210\u308a\u4e0a\u304c\u308b",
     "overview": "Ars Louvent is reincarnated in another world as the young son of a minor noble who owns a small domain. Ars is not particularly strong or intelligent, but he was born with the Appraisal Skill that's able to see others' abilities and statuses. He uses his skill to find the best hidden talents in the world to make their small, weak domain into the best.",
-    "popularity": 26.3499,
+    "popularity": 27.2754,
     "poster_path": "/jsugIfxS7mg7G254ZOi6b4jDIgM.jpg",
     "production_companies": [
         {
@@ -325,7 +325,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.321,
+    "vote_average": 7.3,
     "vote_count": 81,
     "youtube_theme_added": 1721360087,
     "youtube_theme_added_by": "175335713",

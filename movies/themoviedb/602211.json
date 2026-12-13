@@ -64,6 +64,12 @@
             "logo_path": "/2PCuIrmhOMX9eGpxs8PQWjxfU3s.png",
             "name": "Carte Blanche",
             "origin_country": "US"
+        },
+        {
+            "id": 76992,
+            "logo_path": "/mw3j3P8SUQJKLSJQrLKuSDO9Xr6.png",
+            "name": "Saban Films",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -95,7 +101,7 @@
     "tagline": "You Better Watch Out.",
     "title": "Fatman",
     "video": false,
-    "vote_average": 5.577,
+    "vote_average": 5.6,
     "vote_count": 1021,
     "youtube_theme_added": 1704429488,
     "youtube_theme_added_by": "42013603",

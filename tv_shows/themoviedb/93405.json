@@ -74,13 +74,13 @@
     "production_companies": [
         {
             "id": 112647,
-            "logo_path": null,
+            "logo_path": "/dfIug2V8YFKNfbi8EDp9FD8Fslq.png",
             "name": "Siren Pictures",
             "origin_country": "KR"
         },
         {
             "id": 203249,
-            "logo_path": null,
+            "logo_path": "/pgy6dHUq5rtwfIkCyrPTR21Ez0z.png",
             "name": "Firstman Studio",
             "origin_country": "KR"
         }
@@ -145,7 +145,7 @@
     "tagline": "Only one can win.",
     "type": "Scripted",
     "vote_average": 7.849,
-    "vote_count": 18026,
+    "vote_count": 18028,
     "youtube_theme_added": 1717945560,
     "youtube_theme_added_by": "120731892",
     "youtube_theme_edited": 1717945560,

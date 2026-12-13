@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Forrest Gump",
     "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events\u2014in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
-    "popularity": 33.2897,
+    "popularity": 34.3952,
     "poster_path": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
     "production_companies": [
         {
@@ -45,6 +45,12 @@
             "id": 412,
             "logo_path": null,
             "name": "Wendy Finerman Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 43910,
+            "logo_path": "/4vBNkWPpdD7v9ouzXi7MzDpO6Sq.png",
+            "name": "South Side Amusement Company",
             "origin_country": "US"
         }
     ],
@@ -69,8 +75,8 @@
     "tagline": "The world will never be the same once you've seen it through the eyes of Forrest Gump.",
     "title": "Forrest Gump",
     "video": false,
-    "vote_average": 8.461,
-    "vote_count": 31116,
+    "vote_average": 8.5,
+    "vote_count": 31118,
     "youtube_theme_added": 1694969854,
     "youtube_theme_added_by": "5408803",
     "youtube_theme_edited": 1694969854,

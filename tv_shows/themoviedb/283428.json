@@ -22,7 +22,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-03",
+    "last_air_date": "2026-12-10",
     "last_episode_to_air": {
         "air_date": "2026-12-10",
         "episode_number": 25,
@@ -162,7 +162,7 @@
         },
         {
             "id": 4748,
-            "logo_path": "/o5Hlt7ZXJPEm4Qrx2Pl2rtc9A5y.png",
+            "logo_path": "/s8wO4EOIGHZ3ewRyZm8ZqFLARph.png",
             "name": "RKB",
             "origin_country": "JP"
         },
@@ -232,7 +232,7 @@
     "original_language": "ja",
     "original_name": "\u6c37\u306e\u57ce\u58c1",
     "overview": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length \u2014 until three schoolmates draw her out of her shell.",
-    "popularity": 37.9792,
+    "popularity": 34.0857,
     "poster_path": "/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
     "production_companies": [
         {
@@ -275,7 +275,7 @@
             "overview": "",
             "poster_path": "/96tnzySFpwLxp27Xc5CCi0fkRsx.jpg",
             "season_number": 1,
-            "vote_average": 8.0
+            "vote_average": 7.9
         }
     ],
     "softcore": false,

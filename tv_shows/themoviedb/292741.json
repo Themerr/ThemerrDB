@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg",
-        "vote_average": 8.35,
-        "vote_count": 10
+        "vote_average": 8.318,
+        "vote_count": 11
     },
     "name": "Nocturne",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 59.6644,
+    "popularity": 58.072,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -98,19 +98,19 @@
         },
         {
             "id": 316390,
-            "logo_path": null,
+            "logo_path": "/cvbC9MN1fHNjMP4Nmi99Mra5qaL.png",
             "name": "Degraw Street Productions",
             "origin_country": "US"
         },
         {
             "id": 316391,
-            "logo_path": null,
+            "logo_path": "/c7fEkUlc34h1wtv4vJzrzrBJH0L.png",
             "name": "Fountain Films",
             "origin_country": "US"
         },
         {
             "id": 316393,
-            "logo_path": null,
+            "logo_path": "/l7yTDQc2OS3lMk97kURsn2CAFHv.png",
             "name": "Strong & Dobbs",
             "origin_country": "US"
         }

@@ -48,8 +48,8 @@
         "season_number": 2,
         "show_id": 134667,
         "still_path": "/lzUTHh513tT4BYpSdFXvW94m7eR.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.5,
+        "vote_count": 1
     },
     "name": "Reincarnated as a Sword",
     "networks": [
@@ -78,8 +78,8 @@
         "season_number": 2,
         "show_id": 134667,
         "still_path": "/zBv3fIFLts4b0aO53rEQWhv9OSE.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.5,
+        "vote_count": 1
     },
     "number_of_episodes": 24,
     "number_of_seasons": 2,
@@ -188,7 +188,7 @@
             "overview": "",
             "poster_path": "/hzcmCi1hmLva2qgufNgYveblqcl.jpg",
             "season_number": 2,
-            "vote_average": 10.0
+            "vote_average": 8.6
         }
     ],
     "softcore": false,

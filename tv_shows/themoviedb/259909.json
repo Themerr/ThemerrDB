@@ -46,8 +46,8 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/m0ld7n6wFaSuy6fEuSgE05oebtg.jpg",
-        "vote_average": 8.2,
-        "vote_count": 24
+        "vote_average": 8.16,
+        "vote_count": 25
     },
     "name": "Dexter: Resurrection",
     "networks": [
@@ -92,13 +92,13 @@
         },
         {
             "id": 247697,
-            "logo_path": null,
+            "logo_path": "/2OZQDfzpmW7jYM3YHbj1OA0zdVY.png",
             "name": "Sal Centric",
             "origin_country": "US"
         },
         {
             "id": 238896,
-            "logo_path": null,
+            "logo_path": "/3vS8ntydUmork3TpbJbe2Y7FT94.png",
             "name": "Counterpart Studios",
             "origin_country": "US"
         },
