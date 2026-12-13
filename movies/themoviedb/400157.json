@@ -1,0 +1,97 @@
+{
+    "adult": false,
+    "backdrop_path": "/h5Vxa8BRTeuY2MEu6lnJjv6p2Zr.jpg",
+    "belongs_to_collection": null,
+    "budget": 100000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "https://www.paramount.com/movies/wonder-park",
+    "id": 400157,
+    "imdb_id": "tt6428676",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Wonder Park",
+    "overview": "A young girl named June with a big imagination makes an incredible discovery -- the amusement park of her dreams has come to life. Filled with the world's wildest rides operated by fun-loving animals, the excitement never ends. But when trouble hits, June and her misfit team of furry friends begin an unforgettable journey to save the park.",
+    "popularity": 5.0835,
+    "poster_path": "/8KomINZhIuJeB4oB7k7tkq8tmE.jpg",
+    "production_companies": [
+        {
+            "id": 2348,
+            "logo_path": "/m31fQvZJuUvAgxoqTiCGYFBfZYe.png",
+            "name": "Nickelodeon Movies",
+            "origin_country": "US"
+        },
+        {
+            "id": 24955,
+            "logo_path": "/bX3cYCRWdddXTgIcDEfNiVa8U4j.png",
+            "name": "Paramount Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 5653,
+            "logo_path": "/lJj4v0DWNy7f0jJKA26Bhz4yjgk.png",
+            "name": "Ilion Animation Studios",
+            "origin_country": "ES"
+        },
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2019-03-13",
+    "revenue": 119559110,
+    "runtime": 86,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Dream Bigger",
+    "title": "Wonder Park",
+    "video": false,
+    "vote_average": 6.591,
+    "vote_count": 803,
+    "youtube_theme_added": 1797197450,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797197450,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=78Orcd2X7XE"
+}
