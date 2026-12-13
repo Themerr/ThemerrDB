@@ -31,13 +31,13 @@
     "production_companies": [
         {
             "id": 444,
-            "logo_path": null,
+            "logo_path": "/vSHqfmf7biSlbPEMiWaxfQ4mvxS.png",
             "name": "Dune Entertainment",
             "origin_country": "US"
         },
         {
             "id": 7384,
-            "logo_path": null,
+            "logo_path": "/8qGf5ihnefLYp689hMYqpU6GGWz.png",
             "name": "Hypnotic",
             "origin_country": "US"
         },
@@ -75,7 +75,7 @@
     "title": "Jumper",
     "video": false,
     "vote_average": 6.181,
-    "vote_count": 6591,
+    "vote_count": 6593,
     "youtube_theme_added": 1676063771,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1676063771,

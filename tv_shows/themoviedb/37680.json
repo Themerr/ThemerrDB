@@ -40,7 +40,7 @@
         "season_number": 9,
         "show_id": 37680,
         "still_path": "/e7BhlfSF2DHkTAbi7OGJes347PS.jpg",
-        "vote_average": 8.333,
+        "vote_average": 8.3,
         "vote_count": 21
     },
     "name": "Suits",
@@ -66,7 +66,7 @@
     "production_companies": [
         {
             "id": 7384,
-            "logo_path": null,
+            "logo_path": "/8qGf5ihnefLYp689hMYqpU6GGWz.png",
             "name": "Hypnotic",
             "origin_country": "US"
         },
@@ -78,7 +78,7 @@
         },
         {
             "id": 249411,
-            "logo_path": null,
+            "logo_path": "/8JXYPEpsBWXLmpG51FSzIzHvy41.png",
             "name": "Untitled Korsh Company",
             "origin_country": "US"
         }

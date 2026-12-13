@@ -37,8 +37,8 @@
         "season_number": 2,
         "show_id": 253811,
         "still_path": "/lZ4bgZ8b9cQ8b6J4HrRusFj6LIq.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 6.0,
+        "vote_count": 1
     },
     "name": "Tougen Anki",
     "networks": [
@@ -141,7 +141,7 @@
             "overview": "Sequel of Tougen Anki.",
             "poster_path": "/wkp5nALg2JP8qlseacdmDL8h2BC.jpg",
             "season_number": 2,
-            "vote_average": 7.4
+            "vote_average": 7.3
         }
     ],
     "softcore": false,

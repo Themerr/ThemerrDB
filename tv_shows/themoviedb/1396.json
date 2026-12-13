@@ -39,12 +39,12 @@
         "id": 62161,
         "name": "Felina",
         "overview": "All bad things must come to an end.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 56,
         "season_number": 5,
         "show_id": 1396,
         "still_path": "/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg",
-        "vote_average": 9.238,
+        "vote_average": 9.2,
         "vote_count": 345
     },
     "name": "Breaking Bad",
@@ -82,7 +82,7 @@
         },
         {
             "id": 2605,
-            "logo_path": null,
+            "logo_path": "/laozEkjKJlxkbAnhUmqbtTT5z60.png",
             "name": "Gran Via Productions",
             "origin_country": "US"
         }
@@ -177,7 +177,7 @@
     "tagline": "Change the equation.",
     "type": "Scripted",
     "vote_average": 8.961,
-    "vote_count": 19308,
+    "vote_count": 19312,
     "youtube_theme_added": 1706845643,
     "youtube_theme_added_by": "112442672",
     "youtube_theme_edited": 1706845643,

@@ -26,7 +26,7 @@
             "title": "The Avengers",
             "video": false,
             "vote_average": 8.087,
-            "vote_count": 40650
+            "vote_count": 40659
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Avengers: Age of Ultron",
             "video": false,
-            "vote_average": 7.3,
-            "vote_count": 25515
+            "vote_average": 7.276,
+            "vote_count": 25520
         },
         {
             "adult": false,
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "Avengers: Infinity War",
             "video": false,
-            "vote_average": 8.2,
-            "vote_count": 33621
+            "vote_average": 8.245,
+            "vote_count": 33626
         },
         {
             "adult": false,
@@ -91,12 +91,12 @@
             "softcore": false,
             "title": "Avengers: Endgame",
             "video": false,
-            "vote_average": 8.2,
-            "vote_count": 29680
+            "vote_average": 8.246,
+            "vote_count": 29687
         },
         {
             "adult": false,
-            "backdrop_path": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+            "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
             "genre_ids": [
                 878,
                 28,
@@ -113,8 +113,8 @@
             "softcore": false,
             "title": "Avengers: Doomsday",
             "video": false,
-            "vote_average": 7.2,
-            "vote_count": 19
+            "vote_average": 7.7,
+            "vote_count": 20
         },
         {
             "adult": false,

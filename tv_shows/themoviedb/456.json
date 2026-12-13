@@ -65,19 +65,19 @@
         "runtime": 21,
         "season_number": 38,
         "show_id": 456,
-        "still_path": null,
+        "still_path": "/t7PRZaLqs4qbZ2lLzLnyxvW9gfp.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
     "number_of_episodes": 816,
-    "number_of_seasons": 38,
+    "number_of_seasons": 46,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "The Simpsons",
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "popularity": 589.2782,
+    "popularity": 532.5973,
     "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "production_companies": [
         {
@@ -501,6 +501,86 @@
             "poster_path": "/tnPBA5xCCR3EWgap15STjiD4MvO.jpg",
             "season_number": 38,
             "vote_average": 6.6
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564192,
+            "name": "Season 39",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 39,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564193,
+            "name": "Season 40",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 40,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564194,
+            "name": "Season 41",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 41,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564195,
+            "name": "Season 42",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 42,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564196,
+            "name": "Season 43",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 43,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564197,
+            "name": "Season 44",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 44,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564198,
+            "name": "Season 45",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 45,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564199,
+            "name": "Season 46",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 46,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -515,7 +595,7 @@
     "tagline": "Just a product of society that's lost its good manners.",
     "type": "Scripted",
     "vote_average": 8.031,
-    "vote_count": 11242,
+    "vote_count": 11244,
     "youtube_theme_added": 1704908494,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_edited": 1704908494,

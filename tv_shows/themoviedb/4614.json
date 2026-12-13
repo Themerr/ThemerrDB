@@ -49,12 +49,12 @@
         "id": 8103227,
         "name": "The Chair",
         "overview": "After a U.S. operative is taken hostage, Director DiNozzo goes back through the case file, questioning whether he made the right call, but the case isn\u2019t quite as closed as it looks.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 43,
         "season_number": 24,
         "show_id": 4614,
         "still_path": "/n7va5BgYWZJTSRNdMiPX1TrRvcu.jpg",
-        "vote_average": 9.667,
+        "vote_average": 9.7,
         "vote_count": 3
     },
     "name": "NCIS",
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "NCIS",
     "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-    "popularity": 639.319,
+    "popularity": 603.4419,
     "poster_path": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
     "production_companies": [
         {
@@ -100,7 +100,7 @@
         },
         {
             "id": 23341,
-            "logo_path": null,
+            "logo_path": "/strPkdabp7h1NQP6Z11nTmyfXPD.png",
             "name": "Belisarius Productions",
             "origin_country": "US"
         },

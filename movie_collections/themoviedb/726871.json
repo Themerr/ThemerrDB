@@ -8,7 +8,7 @@
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+            "backdrop_path": "/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg",
             "genre_ids": [
                 878,
                 12
@@ -25,7 +25,7 @@
             "title": "Dune",
             "video": false,
             "vote_average": 7.788,
-            "vote_count": 16209
+            "vote_count": 16220
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "Dune: Part Two",
             "video": false,
             "vote_average": 8.145,
-            "vote_count": 9228
+            "vote_count": 9237
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "Dune: Part Three",
             "video": false,
-            "vote_average": 5.1,
-            "vote_count": 24
+            "vote_average": 5.2,
+            "vote_count": 26
         }
     ],
     "poster_path": "/lxIGYkpvYjLtYtZH684AQft0FhD.jpg",

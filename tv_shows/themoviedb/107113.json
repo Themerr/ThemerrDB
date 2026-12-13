@@ -54,8 +54,8 @@
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/b9pw99Cr6dTBxz8dFFS07XcXEuI.jpg",
-        "vote_average": 8.971,
-        "vote_count": 17
+        "vote_average": 9.079,
+        "vote_count": 19
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -79,7 +79,7 @@
         "show_id": 107113,
         "still_path": null,
         "vote_average": 10.0,
-        "vote_count": 11
+        "vote_count": 14
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -94,19 +94,19 @@
     "production_companies": [
         {
             "id": 41131,
-            "logo_path": null,
+            "logo_path": "/fQ42IFNhyHtVYvG6jkdPTNVmCzW.png",
             "name": "Rhode Island Ave. Productions",
             "origin_country": "US"
         },
         {
             "id": 56846,
-            "logo_path": null,
+            "logo_path": "/nU6f1RlhbPBBTxxKQjSQ0Ur7kGJ.png",
             "name": "40 Share Productions",
             "origin_country": "US"
         },
         {
             "id": 235615,
-            "logo_path": null,
+            "logo_path": "/ozzOJ8fwdsL4nPfdhFYILujCJxC.png",
             "name": "Another Hoffman Story Productions",
             "origin_country": "US"
         },
@@ -196,8 +196,8 @@
     "status": "Returning Series",
     "tagline": "The building always wins.",
     "type": "Scripted",
-    "vote_average": 8.385,
-    "vote_count": 2374,
+    "vote_average": 8.386,
+    "vote_count": 2378,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1719501899,

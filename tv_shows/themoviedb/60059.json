@@ -52,7 +52,7 @@
         "season_number": 6,
         "show_id": 60059,
         "still_path": "/aZFwz8FaM9MXFqwakFnhhNjYZSv.jpg",
-        "vote_average": 9.245,
+        "vote_average": 9.2,
         "vote_count": 137
     },
     "name": "Better Call Saul",
@@ -84,7 +84,7 @@
         },
         {
             "id": 2605,
-            "logo_path": null,
+            "logo_path": "/laozEkjKJlxkbAnhUmqbtTT5z60.png",
             "name": "Gran Via Productions",
             "origin_country": "US"
         },
@@ -200,8 +200,8 @@
     "status": "Ended",
     "tagline": "Putting the \"criminal\" in \"criminal lawyer.\"",
     "type": "Scripted",
-    "vote_average": 8.7,
-    "vote_count": 7182,
+    "vote_average": 8.716,
+    "vote_count": 7184,
     "youtube_theme_added": 1711225678,
     "youtube_theme_added_by": "95215142",
     "youtube_theme_edited": 1790721881,

@@ -25,7 +25,7 @@
             "title": "The Matrix",
             "video": false,
             "vote_average": 8.267,
-            "vote_count": 29494
+            "vote_count": 29503
         },
         {
             "adult": false,
@@ -46,8 +46,8 @@
             "softcore": false,
             "title": "The Matrix Reloaded",
             "video": false,
-            "vote_average": 7.088,
-            "vote_count": 12657
+            "vote_average": 7.089,
+            "vote_count": 12663
         },
         {
             "adult": false,
@@ -68,8 +68,8 @@
             "softcore": false,
             "title": "The Matrix Revolutions",
             "video": false,
-            "vote_average": 6.765,
-            "vote_count": 11431
+            "vote_average": 6.766,
+            "vote_count": 11437
         },
         {
             "adult": false,
@@ -91,7 +91,7 @@
             "title": "The Matrix Resurrections",
             "video": false,
             "vote_average": 6.296,
-            "vote_count": 6948
+            "vote_count": 6951
         }
     ],
     "poster_path": "/bV9qTVHTVf0gkW0j7p7M0ILD4pG.jpg",
