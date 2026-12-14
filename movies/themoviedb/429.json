@@ -1,12 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
-    "belongs_to_collection": {
-        "backdrop_path": null,
-        "id": 1878473,
-        "name": "Dollars Trilogy Collection",
-        "poster_path": null
-    },
+    "belongs_to_collection": null,
     "budget": 1200000,
     "genres": [
         {
@@ -85,7 +80,7 @@
     "title": "The Good, the Bad and the Ugly",
     "video": false,
     "vote_average": 8.469,
-    "vote_count": 10246,
+    "vote_count": 10249,
     "youtube_theme_added": 1701627915,
     "youtube_theme_added_by": "4533568",
     "youtube_theme_edited": 1701627915,

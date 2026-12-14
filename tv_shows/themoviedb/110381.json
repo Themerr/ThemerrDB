@@ -27,7 +27,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-25",
+    "last_air_date": "2026-12-09",
     "last_episode_to_air": {
         "air_date": "2026-12-09",
         "episode_number": 13,
@@ -40,8 +40,8 @@
         "season_number": 7,
         "show_id": 110381,
         "still_path": "/3cOEIudnm0hG4oLjcLWRCH2RUFx.jpg",
-        "vote_average": 10.0,
-        "vote_count": 2
+        "vote_average": 8.667,
+        "vote_count": 3
     },
     "name": "The Real Housewives of Salt Lake City",
     "networks": [
@@ -63,11 +63,11 @@
         "runtime": null,
         "season_number": 7,
         "show_id": 110381,
-        "still_path": null,
+        "still_path": "/nXG2ZOaFGEmoGMdXFxJvbZhSRTe.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 128,
+    "number_of_episodes": 129,
     "number_of_seasons": 7,
     "origin_country": [
         "US"
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/kHcAT3xORSzptyFh28hs7G3ynY6.jpg",
             "season_number": 7,
-            "vote_average": 9.3
+            "vote_average": 9.2
         }
     ],
     "softcore": false,

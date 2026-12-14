@@ -29,7 +29,7 @@
     ],
     "homepage": "https://www.amc.com/shows/the-walking-dead-dead-city--1060741",
     "id": 194583,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en"
     ],
@@ -46,8 +46,8 @@
         "season_number": 3,
         "show_id": 194583,
         "still_path": "/mDYH9CAZ6UluuFIQpM2rrmgLpO7.jpg",
-        "vote_average": 8.1,
-        "vote_count": 9
+        "vote_average": 8.3,
+        "vote_count": 10
     },
     "name": "The Walking Dead: Dead City",
     "networks": [
@@ -163,10 +163,10 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "Keep your enemies close.",
     "type": "Scripted",
-    "vote_average": 7.882,
+    "vote_average": 7.9,
     "vote_count": 830,
     "youtube_theme_added": 1790013545,
     "youtube_theme_added_by": "146159240",

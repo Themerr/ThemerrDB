@@ -26,7 +26,7 @@
             "title": "Star Wars",
             "video": false,
             "vote_average": 8.207,
-            "vote_count": 23342
+            "vote_count": 23347
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "The Empire Strikes Back",
             "video": false,
-            "vote_average": 8.393,
-            "vote_count": 19294
+            "vote_average": 8.4,
+            "vote_count": 19298
         },
         {
             "adult": false,
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "Return of the Jedi",
             "video": false,
-            "vote_average": 7.912,
-            "vote_count": 17696
+            "vote_average": 7.913,
+            "vote_count": 17700
         },
         {
             "adult": false,
@@ -92,7 +92,7 @@
             "title": "Star Wars: Episode I - The Phantom Menace",
             "video": false,
             "vote_average": 6.582,
-            "vote_count": 16565
+            "vote_count": 16566
         },
         {
             "adult": false,
@@ -113,8 +113,8 @@
             "softcore": false,
             "title": "Star Wars: Episode II - Attack of the Clones",
             "video": false,
-            "vote_average": 6.598,
-            "vote_count": 15018
+            "vote_average": 6.6,
+            "vote_count": 15019
         },
         {
             "adult": false,
@@ -135,8 +135,8 @@
             "softcore": false,
             "title": "Star Wars: Episode III - Revenge of the Sith",
             "video": false,
-            "vote_average": 7.479,
-            "vote_count": 15646
+            "vote_average": 7.5,
+            "vote_count": 15647
         },
         {
             "adult": false,
@@ -157,8 +157,8 @@
             "softcore": false,
             "title": "Star Wars: The Force Awakens",
             "video": false,
-            "vote_average": 7.2,
-            "vote_count": 21270
+            "vote_average": 7.236,
+            "vote_count": 21273
         },
         {
             "adult": false,
@@ -180,7 +180,7 @@
             "title": "Star Wars: The Rise of Skywalker",
             "video": false,
             "vote_average": 6.229,
-            "vote_count": 11448
+            "vote_count": 11449
         },
         {
             "adult": false,
@@ -202,7 +202,7 @@
             "title": "Star Wars: The Last Jedi",
             "video": false,
             "vote_average": 6.724,
-            "vote_count": 17002
+            "vote_count": 17004
         }
     ],
     "poster_path": "/aSrMJYmQX8kpF26LijkCsYhBMvm.jpg",

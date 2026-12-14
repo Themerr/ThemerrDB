@@ -1,12 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-    "belongs_to_collection": {
-        "backdrop_path": "/17vLnu5uWMDUiWZHBBGg4PWLOeQ.jpg",
-        "id": 1876936,
-        "name": "Backrooms Collection",
-        "poster_path": "/nimz8kqsQ0LQHkmZ4zzi9Lwy8s.jpg"
-    },
+    "belongs_to_collection": null,
     "budget": 10000000,
     "genres": [
         {
@@ -101,7 +96,7 @@
     "title": "Backrooms",
     "video": false,
     "vote_average": 6.972,
-    "vote_count": 4326,
+    "vote_count": 4327,
     "youtube_theme_added": 1790209629,
     "youtube_theme_added_by": "273565834",
     "youtube_theme_edited": 1790209629,
