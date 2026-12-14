@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Letterkenny",
     "overview": "Letterkenny follows Wayne, a good-ol\u2019 country boy in Letterkenny, Ontario trying to protect his homegrown way of life on the farm, against a world that is constantly evolving around him. The residents of Letterkenny belong to one of three groups: Hicks, Skids, and Hockey Players. The three groups are constantly feuding with each other over seemingly trivial matters; often ending with someone getting their ass kicked.",
-    "popularity": 27.8856,
+    "popularity": 27.2432,
     "poster_path": "/zrB0Viy72GYKiLrtSs7SQVz5QWl.jpg",
     "production_companies": [
         {
@@ -222,6 +222,27 @@
     "vote_count": 225,
     "youtube_theme_added": 1722445494,
     "youtube_theme_added_by": "65458960",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "CA",
+                "DK",
+                "FI",
+                "GL",
+                "IS",
+                "NO",
+                "SE",
+                "US"
+            ]
+        },
+        "status": "available",
+        "video_id": "0HQ8nL9AZ7A"
+    },
     "youtube_theme_edited": 1722445494,
     "youtube_theme_edited_by": "65458960",
     "youtube_theme_url": "https://www.youtube.com/watch?v=0HQ8nL9AZ7A"

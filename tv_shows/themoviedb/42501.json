@@ -69,7 +69,7 @@
     "original_language": "ja",
     "original_name": "\u30e2\u30fc\u30ec\u30c4\u5b87\u5b99\u6d77\u8cca",
     "overview": "Marika is a high school student living on a planet known as Uminoakeboshi. One day she finds out that her deceased father was the captain of the space pirate ship called the \"Bentenmaru\". More importantly, the one to inherit the captain's title has to be a direct descendant\u2014meaning that Marika is now the captain of the ship.",
-    "popularity": 11.2953,
+    "popularity": 10.148,
     "poster_path": "/rqyWLgaCnhWNm6RMHYFrNviLWHU.jpg",
     "production_companies": [
         {
@@ -112,6 +112,16 @@
     "vote_count": 20,
     "youtube_theme_added": 1797036667,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "6Gpa9V2-H2c"
+    },
     "youtube_theme_edited": 1797036667,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6Gpa9V2-H2c"

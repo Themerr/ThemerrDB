@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/o8Pc05f7zwgZCLrcfqszHWEQF0w.jpg",
+    "backdrop_path": "/wRMUl6PuWh3YmNU4pQMT5eNScwr.jpg",
     "belongs_to_collection": null,
     "budget": 3900000,
     "genres": [
@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "A Man for All Seasons",
     "overview": "A depiction of the conflict between King Henry VIII of England and his Lord Chancellor, Sir Thomas More, who refuses to swear the Oath of Supremacy declaring Henry Supreme Head of the Church in England.",
-    "popularity": 4.0724,
+    "popularity": 4.2411,
     "poster_path": "/kcwcqMitcnRO1SySlX1HKVn7yUV.jpg",
     "production_companies": [
         {
@@ -62,6 +62,16 @@
     "vote_count": 530,
     "youtube_theme_added": 1795034940,
     "youtube_theme_added_by": "177166452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-zuNxMCTTDc"
+    },
     "youtube_theme_edited": 1795034940,
     "youtube_theme_edited_by": "177166452",
     "youtube_theme_url": "https://www.youtube.com/watch?v=-zuNxMCTTDc"

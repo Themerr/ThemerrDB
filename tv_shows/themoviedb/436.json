@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Still Game",
     "overview": "Cult Scottish comedy about the lives of two OAP's (Old Age Pensioners) Jack and Victor and their views on how it used to be in the old days and how bad it is now in the fictional town of Craiglang.",
-    "popularity": 12.7804,
+    "popularity": 12.2685,
     "poster_path": "/b5O5zTFlaiwXb8FrqqTA0sihJPO.jpg",
     "production_companies": [
         {
@@ -214,6 +214,16 @@
     "vote_count": 75,
     "youtube_theme_added": 1788459840,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7o3b2nsBIm8"
+    },
     "youtube_theme_edited": 1788459840,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7o3b2nsBIm8"

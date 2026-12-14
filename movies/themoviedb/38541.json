@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Divide",
     "overview": "Survivors of a nuclear attack are grouped together for days in the basement of their apartment building, where fear and dwindling supplies wear away at their dynamic.",
-    "popularity": 3.0615,
+    "popularity": 2.7794,
     "poster_path": "/hnwX5cUuzBDM0OWJB2UtnjkrHDm.jpg",
     "production_companies": [
         {
@@ -100,6 +100,16 @@
     "vote_count": 798,
     "youtube_theme_added": 1699912490,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7ohY9dI2uks"
+    },
     "youtube_theme_edited": 1699912490,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7ohY9dI2uks"

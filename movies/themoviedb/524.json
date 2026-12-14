@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Casino",
     "overview": "In Las Vegas, two best friends\u2014a casino executive and a Mafia enforcer\u2014compete for a gambling empire and a fast-living, fast-loving socialite.",
-    "popularity": 12.147,
+    "popularity": 11.8585,
     "poster_path": "/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
     "production_companies": [
         {
@@ -76,9 +76,19 @@
     "title": "Casino",
     "video": false,
     "vote_average": 8.002,
-    "vote_count": 6958,
+    "vote_count": 6960,
     "youtube_theme_added": 1697775065,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "6jN_8mp-g78"
+    },
     "youtube_theme_edited": 1697775065,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6jN_8mp-g78"

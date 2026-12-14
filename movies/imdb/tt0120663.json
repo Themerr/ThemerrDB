@@ -80,10 +80,25 @@
     "tagline": "No dream is ever just a dream.",
     "title": "Eyes Wide Shut",
     "video": false,
-    "vote_average": 7.5,
-    "vote_count": 7561,
+    "vote_average": 7.481,
+    "vote_count": 7563,
     "youtube_theme_added": 1707074136,
     "youtube_theme_added_by": "158625006",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "5wjnzGwmbqs"
+    },
     "youtube_theme_edited": 1707074136,
     "youtube_theme_edited_by": "158625006",
     "youtube_theme_url": "https://www.youtube.com/watch?v=5wjnzGwmbqs"

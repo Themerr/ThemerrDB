@@ -56,7 +56,7 @@
     "original_language": "hu",
     "original_name": "A Tan\u00e1r",
     "overview": "This series shows a school community's everyday life filled with drama and comedy. The episodes treat public and social issues like teenagers' rivalization or the search of identity.",
-    "popularity": 4.9331,
+    "popularity": 5.1243,
     "poster_path": "/cLtaxwhStM7I4qEogUasjcnSjar.jpg",
     "production_companies": [],
     "production_countries": [
@@ -122,6 +122,21 @@
     "vote_count": 6,
     "youtube_theme_added": 1797044542,
     "youtube_theme_added_by": "330294252",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "-SAFfgGXI1g"
+    },
     "youtube_theme_edited": 1797044542,
     "youtube_theme_edited_by": "330294252",
     "youtube_theme_url": "https://www.youtube.com/watch?v=-SAFfgGXI1g"

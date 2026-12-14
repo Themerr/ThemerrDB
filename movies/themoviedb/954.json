@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Mission: Impossible",
     "overview": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
-    "popularity": 14.7708,
+    "popularity": 13.6952,
     "poster_path": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 10561,
     "youtube_theme_added": 1675826418,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7pO2vLRrMWc"
+    },
     "youtube_theme_edited": 1675826418,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7pO2vLRrMWc"

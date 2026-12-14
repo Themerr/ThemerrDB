@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Current War",
     "overview": "Electricity titans Thomas Edison and George Westinghouse compete to create a sustainable system and market it to the American people.",
-    "popularity": 4.1727,
+    "popularity": 4.2359,
     "poster_path": "/eqTjO8yTaPRSKWj7i6Qnr7R5cls.jpg",
     "production_companies": [
         {
@@ -85,6 +85,16 @@
     "vote_count": 1195,
     "youtube_theme_added": 1699799904,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "5pWCFUghCAU"
+    },
     "youtube_theme_edited": 1699799904,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=5pWCFUghCAU"

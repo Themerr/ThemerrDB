@@ -69,7 +69,7 @@
     "original_language": "ja",
     "original_name": "TRIGUN",
     "overview": "Trigun takes place in the distant future on a desert planet. Vash the Stampede is a gunfighter with a legend so ruthless he has a $$60,000,000,000 bounty on his head. Entire towns evacuate at the rumor of his arrival. But the real Vash the Stampede, the enigmatic and conflicted lead character, is more heroic, even though he usually acts like a complete idiot.",
-    "popularity": 22.4298,
+    "popularity": 21.3289,
     "poster_path": "/lwLFZFB3S2PeOLtWksaWerF6B4D.jpg",
     "production_companies": [
         {
@@ -112,6 +112,20 @@
     "vote_count": 525,
     "youtube_theme_added": 1788460559,
     "youtube_theme_added_by": "15265925",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "4OxFSy8G5wk"
+    },
     "youtube_theme_edited": 1788460559,
     "youtube_theme_edited_by": "15265925",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4OxFSy8G5wk"

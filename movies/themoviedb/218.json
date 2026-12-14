@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Terminator",
     "overview": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?",
-    "popularity": 25.3989,
+    "popularity": 24.32,
     "poster_path": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
     "production_companies": [
         {
@@ -78,9 +78,19 @@
     "title": "The Terminator",
     "video": false,
     "vote_average": 7.702,
-    "vote_count": 15571,
+    "vote_count": 15572,
     "youtube_theme_added": 1675639431,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "6MFox9h7XuU"
+    },
     "youtube_theme_edited": 1675639431,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6MFox9h7XuU"

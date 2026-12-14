@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Fleabag",
     "overview": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
-    "popularity": 20.6709,
+    "popularity": 19.1014,
     "poster_path": "/vFn0nLPcIggPH5LTWWaJ2hcsGlc.jpg",
     "production_companies": [
         {
@@ -122,6 +122,16 @@
     "vote_count": 2041,
     "youtube_theme_added": 1717127700,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7PrRE_OdkQY"
+    },
     "youtube_theme_edited": 1717127700,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7PrRE_OdkQY"

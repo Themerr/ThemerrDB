@@ -80,7 +80,7 @@
     "original_language": "en",
     "original_name": "The Fairly OddParents",
     "overview": "The zany, fast-paced adventures of a 10-year-old boy and his fairy godparents, who inadvertently create havoc as they grant wishes for their pint-sized charge.",
-    "popularity": 104.9777,
+    "popularity": 98.9022,
     "poster_path": "/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
     "production_companies": [
         {
@@ -245,6 +245,21 @@
     "vote_count": 1171,
     "youtube_theme_added": 1792010367,
     "youtube_theme_added_by": "240800476",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "6944ou10D0U"
+    },
     "youtube_theme_edited": 1792010367,
     "youtube_theme_edited_by": "240800476",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6944ou10D0U"

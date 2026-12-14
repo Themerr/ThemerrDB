@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Liar Liar",
     "overview": "Forced by his son's birthday wish, fast-talking attorney and habitual liar Fletcher Reede must tell the truth for the next 24 hours.",
-    "popularity": 10.438,
+    "popularity": 10.2905,
     "poster_path": "/p1habYSdC7oD3WygQ5lynU5G5rV.jpg",
     "production_companies": [
         {
@@ -63,6 +63,16 @@
     "vote_count": 6575,
     "youtube_theme_added": 1720206082,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "4cD1ljqQgNA"
+    },
     "youtube_theme_edited": 1720206082,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4cD1ljqQgNA"

@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Fantastic Four: World's Greatest Heroes",
     "overview": "Mr. Fantastic, the Invisible Woman, the Human Torch, and the Thing battle some of their greatest foes, including Doctor Doom, Ronan the Accuser, the Multiple Man, and Mole Man.",
-    "popularity": 11.8032,
+    "popularity": 11.3905,
     "poster_path": "/zCtCW0JlbMpzfQDAX1bO1o1KLi.jpg",
     "production_companies": [
         {
@@ -142,6 +142,16 @@
     "vote_count": 104,
     "youtube_theme_added": 1795741912,
     "youtube_theme_added_by": "164014637",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "3Lvs8fVAKfc"
+    },
     "youtube_theme_edited": 1795741912,
     "youtube_theme_edited_by": "164014637",
     "youtube_theme_url": "https://www.youtube.com/watch?v=3Lvs8fVAKfc"

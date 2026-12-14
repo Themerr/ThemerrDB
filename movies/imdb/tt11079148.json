@@ -72,10 +72,20 @@
     "tagline": "The war to end all wars.",
     "title": "Justice League Dark: Apokolips War",
     "video": false,
-    "vote_average": 8.183,
-    "vote_count": 1665,
+    "vote_average": 8.182,
+    "vote_count": 1666,
     "youtube_theme_added": 1797070895,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-J6yJq9b4NQ"
+    },
     "youtube_theme_edited": 1797070895,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=-J6yJq9b4NQ"

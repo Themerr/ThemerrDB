@@ -78,7 +78,7 @@
     "original_language": "ja",
     "original_name": "\u30db\u30ea\u30df\u30e4",
     "overview": "A secret life is the one thing they have in common. At school, Hori is a prim and perfect social butterfly, but the truth is she's a brash homebody. Meanwhile, under a gloomy facade, Miyamura hides a gentle heart, along with piercings and tattoos. In a chance meeting, they both reveal a side they've never shown. Could this blossom into something new?",
-    "popularity": 25.1145,
+    "popularity": 23.1897,
     "poster_path": "/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
     "production_companies": [
         {
@@ -169,6 +169,20 @@
     "vote_count": 1202,
     "youtube_theme_added": 1721340840,
     "youtube_theme_added_by": "39831475",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "7DpONAPM3Zw"
+    },
     "youtube_theme_edited": 1721340840,
     "youtube_theme_edited_by": "39831475",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7DpONAPM3Zw"

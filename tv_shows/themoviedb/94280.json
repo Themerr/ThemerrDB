@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Steven Universe Future",
     "overview": "After saving the universe, Steven is still at it, tying up every loose end. As he runs out of other people's problems to solve, he'll finally have to face his own.",
-    "popularity": 13.8088,
+    "popularity": 13.1564,
     "poster_path": "/WtYiQk6432J0jCi61UQzLFtCCX.jpg",
     "production_companies": [
         {
@@ -134,6 +134,21 @@
     "vote_count": 792,
     "youtube_theme_added": 1719928671,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "1LMGVx31zso"
+    },
     "youtube_theme_edited": 1719928671,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=1LMGVx31zso"

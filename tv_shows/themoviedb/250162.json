@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "The Decameron",
     "overview": "As the bubonic plague spreads through Italy, a group of nobles and servants retreats to a villa, where their lavish getaway quickly spirals into chaos.",
-    "popularity": 9.1992,
+    "popularity": 8.4479,
     "poster_path": "/7jxX4EQLeGMQb8SA4YgiaUowz8n.jpg",
     "production_companies": [
         {
@@ -112,6 +112,16 @@
     "vote_count": 132,
     "youtube_theme_added": 1722279075,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "4AsPkRwNwRk"
+    },
     "youtube_theme_edited": 1722279075,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4AsPkRwNwRk"

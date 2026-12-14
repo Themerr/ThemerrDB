@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Star Wars: The Force Awakens",
     "overview": "Thirty years after defeating the Galactic Empire, Han Solo and his allies face a new threat from the evil Kylo Ren and his army of Stormtroopers.",
-    "popularity": 17.0566,
+    "popularity": 17.6438,
     "poster_path": "/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
     "production_companies": [
         {
@@ -72,6 +72,16 @@
     "vote_count": 21266,
     "youtube_theme_added": 1701624301,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "2ZGMAjett4I"
+    },
     "youtube_theme_edited": 1701624301,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=2ZGMAjett4I"

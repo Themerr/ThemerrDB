@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Project X",
     "overview": "Three high school seniors throw a party to make a name for themselves. As the night progresses, things spiral out of control as word of the party spreads.",
-    "popularity": 6.8459,
+    "popularity": 6.4573,
     "poster_path": "/lUPDGT3lyRrq8SvWuNWG2DP64bR.jpg",
     "production_companies": [
         {
@@ -56,9 +56,19 @@
     "title": "Project X",
     "video": false,
     "vote_average": 6.927,
-    "vote_count": 7184,
+    "vote_count": 7185,
     "youtube_theme_added": 1675716898,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "36zkP6HSLZw"
+    },
     "youtube_theme_edited": 1675716898,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=36zkP6HSLZw"

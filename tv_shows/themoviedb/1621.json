@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Boardwalk Empire",
     "overview": "Atlantic City at the dawn of Prohibition is a place where the rules don't apply. And the man who runs things -- legally and otherwise -- is the town's treasurer, Enoch \"Nucky\" Thompson, who is equal parts politician and gangster.",
-    "popularity": 51.433,
+    "popularity": 48.1893,
     "poster_path": "/zyHLWVmqS8m7bxABJjcDFMYLdF8.jpg",
     "production_companies": [
         {
@@ -176,10 +176,20 @@
     "status": "Ended",
     "tagline": "No one goes quietly.",
     "type": "Scripted",
-    "vote_average": 8.029,
+    "vote_average": 8.0,
     "vote_count": 1386,
     "youtube_theme_added": 1790290756,
     "youtube_theme_added_by": "332809737",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-Z3-iL1xLOA"
+    },
     "youtube_theme_edited": 1790290756,
     "youtube_theme_edited_by": "332809737",
     "youtube_theme_url": "https://www.youtube.com/watch?v=-Z3-iL1xLOA"

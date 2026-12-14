@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Dr. Quinn, Medicine Woman",
     "overview": "Dr. Michaela Quinn journeys to Colorado Springs to be the town's physician after her father's death in 1868.",
-    "popularity": 57.3863,
+    "popularity": 54.2937,
     "poster_path": "/rF32uo83bzezkEUQ8VGarbCJi32.jpg",
     "production_companies": [
         {
@@ -164,6 +164,16 @@
     "vote_count": 499,
     "youtube_theme_added": 1788344778,
     "youtube_theme_added_by": "4711931",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "430MGXWneJI"
+    },
     "youtube_theme_edited": 1788344778,
     "youtube_theme_edited_by": "4711931",
     "youtube_theme_url": "https://www.youtube.com/watch?v=430MGXWneJI"

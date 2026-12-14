@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Krapopolis",
     "overview": "In mythical ancient Greece, a flawed family of humans, gods and monsters tries to run one of the world\u2019s first cities without killing each other.",
-    "popularity": 29.8583,
+    "popularity": 27.6227,
     "poster_path": "/9hv6mEAC6NChxNaUIshUN09Yk38.jpg",
     "production_companies": [
         {
@@ -150,6 +150,16 @@
     "vote_count": 55,
     "youtube_theme_added": 1704917895,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "6Q-rf8A37F8"
+    },
     "youtube_theme_edited": 1704917895,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6Q-rf8A37F8"

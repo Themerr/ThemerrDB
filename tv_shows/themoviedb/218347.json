@@ -42,8 +42,8 @@
         "season_number": 2,
         "show_id": 218347,
         "still_path": "/urF5wLrePedskkwdHzSErH6NCDI.jpg",
-        "vote_average": 10.0,
-        "vote_count": 2
+        "vote_average": 9.333,
+        "vote_count": 3
     },
     "name": "Sweetpea",
     "networks": [
@@ -72,8 +72,8 @@
         "season_number": 2,
         "show_id": 218347,
         "still_path": "/90qGn3rmzCt6X27pJnyNgMg8JMD.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "number_of_episodes": 12,
     "number_of_seasons": 2,
@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Sweetpea",
     "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
-    "popularity": 23.7664,
+    "popularity": 22.1409,
     "poster_path": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
     "production_companies": [
         {
@@ -136,7 +136,7 @@
             "overview": "In Season 2, wallflower-turned-killer Rhiannon Lewis is navigating a new promotion, an irresistible rebound, and a copycat killer threatening to expose her. The kill list is mounting, and she is forced to question whether her perfect ex, AJ, was right: is she a monster?",
             "poster_path": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
             "season_number": 2,
-            "vote_average": 10.0
+            "vote_average": 8.6
         }
     ],
     "softcore": false,

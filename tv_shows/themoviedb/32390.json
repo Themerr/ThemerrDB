@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Beverly Hills",
     "overview": "A reality series that follows some of the most affluent women in the country as they enjoy the lavish lifestyle that only Beverly Hills can provide.",
-    "popularity": 60.2271,
+    "popularity": 58.0366,
     "poster_path": "/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg",
     "production_companies": [
         {
@@ -273,6 +273,16 @@
     "vote_count": 112,
     "youtube_theme_added": 1790721215,
     "youtube_theme_added_by": "96702753",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "6EQtLTVgJ7A"
+    },
     "youtube_theme_edited": 1790721215,
     "youtube_theme_edited_by": "96702753",
     "youtube_theme_url": "https://www.youtube.com/watch?v=6EQtLTVgJ7A"

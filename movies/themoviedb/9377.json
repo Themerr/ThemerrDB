@@ -56,9 +56,19 @@
     "title": "Ferris Bueller's Day Off",
     "video": false,
     "vote_average": 7.557,
-    "vote_count": 5717,
+    "vote_count": 5718,
     "youtube_theme_added": 1694870718,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "2cPmiQwXc4U"
+    },
     "youtube_theme_edited": 1694870718,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=2cPmiQwXc4U"

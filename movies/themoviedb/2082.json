@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Halloween",
     "overview": "The early years of young Michael Myers and the events leading up to his fateful Halloween night murder rampage in the quiet town of Haddonfield, Illinois.",
-    "popularity": 6.5487,
+    "popularity": 6.0048,
     "poster_path": "/cD8JrfSEI4j7WVnKM1GdiYzMoUh.jpg",
     "production_companies": [
         {
@@ -76,6 +76,16 @@
     "vote_count": 2701,
     "youtube_theme_added": 1719363867,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "5ym9p6Tg3Dk"
+    },
     "youtube_theme_edited": 1719363867,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=5ym9p6Tg3Dk"

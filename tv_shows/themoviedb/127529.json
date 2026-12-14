@@ -49,7 +49,7 @@
         "season_number": 2,
         "show_id": 127529,
         "still_path": "/uilzOs1nsNpIQ0DDiptxdH6Vwa2.jpg",
-        "vote_average": 8.286,
+        "vote_average": 8.3,
         "vote_count": 7
     },
     "name": "Bloodhounds",
@@ -70,7 +70,7 @@
     "original_language": "ko",
     "original_name": "\uc0ac\ub0e5\uac1c\ub4e4",
     "overview": "Faced with ruthless foes with a violent thirst, two young boxers band together \u2014 risking life and limb to bring justice and protect their loved ones.",
-    "popularity": 27.8581,
+    "popularity": 26.7161,
     "poster_path": "/uSQzD7TXsL96J5ggDrJFdUs8uXU.jpg",
     "production_companies": [
         {
@@ -142,10 +142,20 @@
     "status": "Ended",
     "tagline": "Their Biggest Fight is Not in The Ring.",
     "type": "Scripted",
-    "vote_average": 8.529,
+    "vote_average": 8.5,
     "vote_count": 848,
     "youtube_theme_added": 1797038156,
     "youtube_theme_added_by": "169986222",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "06AnFEQi6dw"
+    },
     "youtube_theme_edited": 1797038156,
     "youtube_theme_edited_by": "169986222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=06AnFEQi6dw"

@@ -110,6 +110,36 @@
     "vote_count": 4037,
     "youtube_theme_added": 1720405135,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AS",
+                "BE",
+                "CA",
+                "FR",
+                "GF",
+                "GP",
+                "LU",
+                "MQ",
+                "MX",
+                "NC",
+                "NL",
+                "PF",
+                "PR",
+                "RE",
+                "US",
+                "VI",
+                "YT"
+            ]
+        },
+        "status": "available",
+        "video_id": "4Yur_2X7Zss"
+    },
     "youtube_theme_edited": 1720405135,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4Yur_2X7Zss"

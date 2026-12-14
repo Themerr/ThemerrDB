@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Fourth Musketeer",
     "overview": "At the behest of his father, young d'Artagnan travels from rural Gascony to Paris, where he becomes embroiled in a devious plot between the King's Musketeers and the Guardsmen of Cardinal Richelieu.",
-    "popularity": 0.7602,
+    "popularity": 0.8827,
     "poster_path": "/zDgvlxVCq5doyAaQHOPuMScokoe.jpg",
     "production_companies": [
         {
@@ -63,6 +63,16 @@
     "vote_count": 14,
     "youtube_theme_added": 1719332397,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "0A3K1ZJq-8U"
+    },
     "youtube_theme_edited": 1719332397,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=0A3K1ZJq-8U"

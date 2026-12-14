@@ -26,12 +26,12 @@
     "original_language": "en",
     "original_title": "Law Abiding Citizen",
     "overview": "A frustrated man decides to take justice into his own hands after a plea bargain sets one of his family's killers free. He targets not only the killer but also the district attorney and others involved in the deal.",
-    "popularity": 9.7802,
+    "popularity": 9.1264,
     "poster_path": "/fcEXcip7v0O1ndV4VUdFqJSqbOg.jpg",
     "production_companies": [
         {
             "id": 5257,
-            "logo_path": null,
+            "logo_path": "/okVgZGCNH9ctIOqBLcrL2UA8QwW.png",
             "name": "The Film Department",
             "origin_country": "US"
         },
@@ -89,6 +89,16 @@
     "vote_count": 6002,
     "youtube_theme_added": 1720405018,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "76xz3zD63Qg"
+    },
     "youtube_theme_edited": 1720405018,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=76xz3zD63Qg"

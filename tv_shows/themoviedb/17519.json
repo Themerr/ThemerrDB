@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Zeke and Luther",
     "overview": "Zeke and Luther want nothing more in the world than to become world-famous skateboarders. Together with their friends, skating rivals, and family, Zeke & Luther find themselves always busy getting into mischief.",
-    "popularity": 13.6875,
+    "popularity": 12.8426,
     "poster_path": "/a6rJyS8AI3KQemW2oOCGHl4Bw5q.jpg",
     "production_companies": [
         {
@@ -138,6 +138,16 @@
     "vote_count": 105,
     "youtube_theme_added": 1792858749,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "0znEWzBRiT0"
+    },
     "youtube_theme_edited": 1792858749,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=0znEWzBRiT0"

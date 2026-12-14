@@ -61,7 +61,7 @@
     "production_companies": [
         {
             "id": 72652,
-            "logo_path": null,
+            "logo_path": "/58RtAb3FruPlS2hs3vKTFhx08bJ.png",
             "name": "Hal Film Maker",
             "origin_country": "JP"
         }
@@ -129,6 +129,16 @@
     "vote_count": 42,
     "youtube_theme_added": 1791734509,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "3EIULHTeTrk"
+    },
     "youtube_theme_edited": 1791734509,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=3EIULHTeTrk"

@@ -156,10 +156,20 @@
     "status": "Returning Series",
     "tagline": "New legends. Same Night City.",
     "type": "Scripted",
-    "vote_average": 8.5,
-    "vote_count": 2196,
+    "vote_average": 8.498,
+    "vote_count": 2198,
     "youtube_theme_added": 1707074284,
     "youtube_theme_added_by": "158787686",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-__6jnfQ444"
+    },
     "youtube_theme_edited": 1707074284,
     "youtube_theme_edited_by": "158787686",
     "youtube_theme_url": "https://www.youtube.com/watch?v=-__6jnfQ444"

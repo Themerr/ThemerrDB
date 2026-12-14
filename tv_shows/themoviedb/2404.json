@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "Sonic the Hedgehog",
     "overview": "Sonic, Tails, Princess Sally, and a band of freedom fighters battle to overthrow Dr. Robotnik, a despotic dictator who conquered their home planet Mobius years ago, and rules it as a polluted industrial dystopia.",
-    "popularity": 11.9744,
+    "popularity": 11.1696,
     "poster_path": "/zQFFrIbgO3yw9Y9gf2vznEvrJ9E.jpg",
     "production_companies": [
         {
@@ -142,6 +142,16 @@
     "vote_count": 181,
     "youtube_theme_added": 1797074746,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7R2vFDIBToI"
+    },
     "youtube_theme_edited": 1797074746,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7R2vFDIBToI"

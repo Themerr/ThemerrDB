@@ -64,7 +64,7 @@
     "original_language": "fr",
     "original_name": "Has Fallen",
     "overview": "A protection officer and an MI6 operative team up after a terrorist attack. They suspect a mole as they race to thwart a larger conspiracy threatening Paris.",
-    "popularity": 14.8031,
+    "popularity": 14.8436,
     "poster_path": "/eyK6fy2NWfjmyBjUvRAR14FynPK.jpg",
     "production_companies": [
         {
@@ -158,6 +158,16 @@
     "vote_count": 149,
     "youtube_theme_added": 1776475227,
     "youtube_theme_added_by": "121971714",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "72blp_kMN6k"
+    },
     "youtube_theme_edited": 1776475227,
     "youtube_theme_edited_by": "121971714",
     "youtube_theme_url": "https://www.youtube.com/watch?v=72blp_kMN6k"

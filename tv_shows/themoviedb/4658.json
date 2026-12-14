@@ -77,12 +77,12 @@
     "original_language": "en",
     "original_name": "ALF",
     "overview": "A furry alien wiseguy comes to live with a terran family after crashing into their garage.",
-    "popularity": 42.4926,
+    "popularity": 40.8777,
     "poster_path": "/shRed7ZrCRjdIMEYNx2YBVFkkNu.jpg",
     "production_companies": [
         {
             "id": 62631,
-            "logo_path": null,
+            "logo_path": "/3VQJ1l9wUDTZMDXnOPyPLNnPh4A.png",
             "name": "Alien Productions",
             "origin_country": ""
         }
@@ -160,6 +160,16 @@
     "vote_count": 1297,
     "youtube_theme_added": 1719322143,
     "youtube_theme_added_by": "154247555",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "2hBSMInlDGg"
+    },
     "youtube_theme_edited": 1719322143,
     "youtube_theme_edited_by": "154247555",
     "youtube_theme_url": "https://www.youtube.com/watch?v=2hBSMInlDGg"

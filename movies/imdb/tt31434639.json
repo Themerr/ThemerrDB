@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Warfare",
     "overview": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
-    "popularity": 10.0944,
+    "popularity": 10.5828,
     "poster_path": "/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
     "production_companies": [
         {
@@ -68,10 +68,20 @@
     "tagline": "Everything is based on memory.",
     "title": "Warfare",
     "video": false,
-    "vote_average": 7.044,
-    "vote_count": 1756,
+    "vote_average": 7.041,
+    "vote_count": 1758,
     "youtube_theme_added": 1788428889,
     "youtube_theme_added_by": "111676156",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "7zcDTIaoJcs"
+    },
     "youtube_theme_edited": 1788428889,
     "youtube_theme_edited_by": "111676156",
     "youtube_theme_url": "https://www.youtube.com/watch?v=7zcDTIaoJcs"

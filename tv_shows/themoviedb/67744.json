@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "MINDHUNTER",
     "overview": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists.",
-    "popularity": 31.5071,
+    "popularity": 29.8982,
     "poster_path": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
     "production_companies": [
         {
@@ -112,10 +112,20 @@
     "status": "Canceled",
     "tagline": "History. Pattern. Profile.",
     "type": "Scripted",
-    "vote_average": 8.149,
-    "vote_count": 3260,
+    "vote_average": 8.151,
+    "vote_count": 3261,
     "youtube_theme_added": 1795551916,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "4htQOlEwayM"
+    },
     "youtube_theme_edited": 1795551916,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4htQOlEwayM"

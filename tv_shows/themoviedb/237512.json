@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "Jurassic World: Chaos Theory",
     "overview": "The Camp Cretaceous gang comes together to unravel a mystery when they discover a global conspiracy that brings danger to dinosaurs \u2014 and to themselves.",
-    "popularity": 25.3464,
+    "popularity": 23.75,
     "poster_path": "/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
     "production_companies": [
         {
@@ -170,6 +170,16 @@
     "vote_count": 209,
     "youtube_theme_added": 1797029624,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "4qOPj07TIYo"
+    },
     "youtube_theme_edited": 1797029624,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=4qOPj07TIYo"

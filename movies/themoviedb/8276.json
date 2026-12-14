@@ -18,7 +18,7 @@
     "original_language": "fr",
     "original_title": "Il y a longtemps que je t'aime",
     "overview": "A woman struggles to interact with her family and find her place in society after spending fifteen years in prison.",
-    "popularity": 2.4862,
+    "popularity": 1.8759,
     "poster_path": "/14i0SnmWzgejS4ZRcBbzkvXD6dp.jpg",
     "production_companies": [
         {
@@ -62,6 +62,16 @@
     "vote_count": 252,
     "youtube_theme_added": 1711468289,
     "youtube_theme_added_by": "66362185",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "2y_aQ5ZLcR4"
+    },
     "youtube_theme_edited": 1711468289,
     "youtube_theme_edited_by": "66362185",
     "youtube_theme_url": "https://www.youtube.com/watch?v=2y_aQ5ZLcR4"

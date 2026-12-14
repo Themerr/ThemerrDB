@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "8 Mile",
     "overview": "For Jimmy Smith, Jr., life is a daily fight just to keep hope alive. Feeding his dreams in Detroit's vibrant music scene, Jimmy wages an extraordinary personal struggle to find his own voice - and earn a place in a world where rhymes rule, legends are born and every moment\u2026 is another chance.",
-    "popularity": 10.7353,
+    "popularity": 9.6822,
     "poster_path": "/7BmQj8qE1FLuLTf7Xjf9sdIHzoa.jpg",
     "production_companies": [
         {
@@ -64,9 +64,19 @@
     "title": "8 Mile",
     "video": false,
     "vote_average": 7.149,
-    "vote_count": 8140,
+    "vote_count": 8141,
     "youtube_theme_added": 1665617199,
     "youtube_theme_added_by": 42013603,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "1UbigwBZlKo"
+    },
     "youtube_theme_edited": 1665617199,
     "youtube_theme_edited_by": 42013603,
     "youtube_theme_url": "https://www.youtube.com/watch?v=1UbigwBZlKo"

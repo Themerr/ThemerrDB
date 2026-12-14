@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Get Smart",
     "overview": "Maxwell Smart, a hilariously inept and maladroit secret agent for CONTROL, battles the nefarious\u2014though equally incompetent\u2014KAOS.",
-    "popularity": 66.7143,
+    "popularity": 62.507,
     "poster_path": "/AqhPucVAvnocglq5WYXbh6t9wuE.jpg",
     "production_companies": [
         {
@@ -178,6 +178,16 @@
     "vote_count": 459,
     "youtube_theme_added": 1797054652,
     "youtube_theme_added_by": "335733346",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "1emwrBdXtH0"
+    },
     "youtube_theme_edited": 1797054652,
     "youtube_theme_edited_by": "335733346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=1emwrBdXtH0"

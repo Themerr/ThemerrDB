@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Boy Meets World",
     "overview": "The coming of age events and everyday life-lessons of Cory Matthews, a Philadelphian who grows up from a young boy to a married man.",
-    "popularity": 41.2252,
+    "popularity": 38.3081,
     "poster_path": "/bS2ZDv7vVIuyWMOiMn9R6CF35jY.jpg",
     "production_companies": [
         {
@@ -186,6 +186,16 @@
     "vote_count": 604,
     "youtube_theme_added": 1788896952,
     "youtube_theme_added_by": "46364347",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "5A3eZktOA_g"
+    },
     "youtube_theme_edited": 1788896952,
     "youtube_theme_edited_by": "46364347",
     "youtube_theme_url": "https://www.youtube.com/watch?v=5A3eZktOA_g"
