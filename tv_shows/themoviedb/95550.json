@@ -1,0 +1,127 @@
+{
+    "adult": false,
+    "backdrop_path": "/ugDyx5d0PSQiJ7zYeFdcg9dWikv.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2020-04-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://singyesterday.com/",
+    "id": 95550,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2020-06-21",
+    "last_episode_to_air": {
+        "air_date": "2020-06-21",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 2058426,
+        "name": "The Long Way",
+        "overview": "Rikuo notices that something isn\u2019t quite right between him and Shinako. Meanwhile, Haru suffers.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 95550,
+        "still_path": "/92lYUiHziQiSbaPOJ5eI98CwEN6.jpg",
+        "vote_average": 10.0,
+        "vote_count": 1
+    },
+    "name": "SING \"YESTERDAY\" FOR ME",
+    "networks": [
+        {
+            "id": 103,
+            "logo_path": "/j3xAzk1SYQQwrQOD7acdSz675Wa.png",
+            "name": "tv asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1521,
+            "logo_path": "/tEYzkOmnBQ7jmxqdzJ6nAk429aO.png",
+            "name": "ABEMA",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30a4\u30a8\u30b9\u30bf\u30c7\u30a4\u3092\u3046\u305f\u3063\u3066",
+    "overview": "After college, Rikuo Uozumi, a boy without much ambition in life, takes on a job at a convenience store. The days pass by uneventfully for Rikuo until he meets his former girlfriend and classmate, but especially thanks to the unusual Haru Nonaka, and her pet raven...",
+    "popularity": 18.6962,
+    "poster_path": "/w8PSu4Mdqihe9gYjfqKDya0krhh.jpg",
+    "production_companies": [
+        {
+            "id": 41996,
+            "logo_path": "/4Rw2mRqA8JOf8qec6pVF57U65me.png",
+            "name": "Doga Kobo",
+            "origin_country": "JP"
+        },
+        {
+            "id": 123172,
+            "logo_path": "/52z6trsASwSR0hVhwgNJ4KkmOd2.png",
+            "name": "DMM.futureworks",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2020-04-05",
+            "episode_count": 6,
+            "id": 148271,
+            "name": "Specials",
+            "overview": "Extras: Special short episodes released on Abema TV.",
+            "poster_path": "/rIc1jLnY7FhbYtVAtnE6U1sHrJU.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2020-04-05",
+            "episode_count": 12,
+            "id": 136011,
+            "name": "Season 1",
+            "overview": "A listless college grad passes the days in mediocrity. But his boring existence transforms after he meets a mysterious girl and her pet crow.",
+            "poster_path": "/h12BcuwtVqglDConIDsOT6215Mi.jpg",
+            "season_number": 1,
+            "vote_average": 10.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 104,
+    "youtube_theme_added": 1797262232,
+    "youtube_theme_added_by": "139919207",
+    "youtube_theme_edited": 1797262232,
+    "youtube_theme_edited_by": "139919207",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=5CklZVlT7Hs"
+}
