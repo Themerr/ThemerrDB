@@ -1,7 +1,12 @@
 {
     "adult": false,
     "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
-    "belongs_to_collection": null,
+    "belongs_to_collection": {
+        "backdrop_path": null,
+        "id": 1878473,
+        "name": "Dollars Trilogy Collection",
+        "poster_path": null
+    },
     "budget": 600000,
     "genres": [
         {
@@ -18,7 +23,7 @@
     "original_language": "it",
     "original_title": "Per qualche dollaro in pi\u00f9",
     "overview": "Two bounty hunters both pursue the brutal and sadistic bandit, El Indio, who has a large bounty on his head.",
-    "popularity": 10.0589,
+    "popularity": 10.211,
     "poster_path": "/ooqASvA7qxlTVKL3KwOzBwy57Dh.jpg",
     "production_companies": [
         {
@@ -76,7 +81,7 @@
     "title": "For a Few Dollars More",
     "video": false,
     "vote_average": 8.026,
-    "vote_count": 4747,
+    "vote_count": 4749,
     "youtube_theme_added": 1702143413,
     "youtube_theme_added_by": "37486202",
     "youtube_theme_edited": 1702143413,

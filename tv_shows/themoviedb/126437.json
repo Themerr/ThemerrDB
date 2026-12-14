@@ -20,30 +20,6 @@
     ],
     "last_air_date": "2026-12-06",
     "last_episode_to_air": {
-        "air_date": "2026-12-06",
-        "episode_number": 10,
-        "episode_type": "standard",
-        "id": 7424793,
-        "name": "Collapse",
-        "overview": "With Kiriki's precise ball control, Esperion seems to be dominating the game. But a rift is quietly growing.",
-        "production_code": null,
-        "runtime": 25,
-        "season_number": 2,
-        "show_id": 126437,
-        "still_path": "/8oCFP2UV7gDhU5T0KxIn6nM6Hwb.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Aoashi",
-    "networks": [
-        {
-            "id": 622,
-            "logo_path": "/uWDPIxVAZltqyPG4NQZL6D38d1F.png",
-            "name": "NHK Educational TV",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-13",
         "episode_number": 11,
         "episode_type": "standard",
@@ -58,6 +34,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Aoashi",
+    "networks": [
+        {
+            "id": 622,
+            "logo_path": "/uWDPIxVAZltqyPG4NQZL6D38d1F.png",
+            "name": "NHK Educational TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-20",
+        "episode_number": 12,
+        "episode_type": "mid_season",
+        "id": 7424795,
+        "name": "Premonition of Complete",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 126437,
+        "still_path": "/wU6QWnHWrkirr5JoimVBOlR7xo4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 48,
     "number_of_seasons": 2,
     "origin_country": [
@@ -66,7 +66,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30aa\u30a2\u30b7",
     "overview": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-    "popularity": 54.0953,
+    "popularity": 51.8568,
     "poster_path": "/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
     "production_companies": [
         {

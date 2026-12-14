@@ -30,32 +30,8 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-06",
+    "last_air_date": "2026-12-13",
     "last_episode_to_air": {
-        "air_date": "2026-12-06",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 7936520,
-        "name": "Makoto Takatsuki Uncovers a Secret",
-        "overview": "The Grandsage reveals information about Noah's last apostle and Makoto learns of Noah's goal.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 1,
-        "show_id": 288588,
-        "still_path": "/Bguexx3MGGdkq1jXaPSyQcdI6d.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Full Clearing Another World Under a Goddess with Zero Believers",
-    "networks": [
-        {
-            "id": 1765,
-            "logo_path": "/e15zGUrj4axKXfbOPoxUUl3FQJI.png",
-            "name": "BS Asahi",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-13",
         "episode_number": 10,
         "episode_type": "standard",
@@ -70,6 +46,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Full Clearing Another World Under a Goddess with Zero Believers",
+    "networks": [
+        {
+            "id": 1765,
+            "logo_path": "/e15zGUrj4axKXfbOPoxUUl3FQJI.png",
+            "name": "BS Asahi",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-20",
+        "episode_number": 11,
+        "episode_type": "standard",
+        "id": 7936522,
+        "name": "Makoto Takatsuki Attends a Party",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 1,
+        "show_id": 288588,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -78,8 +78,8 @@
     "original_language": "ja",
     "original_name": "\u4fe1\u8005\u30bc\u30ed\u306e\u5973\u795e\u30b5\u30de\u3068\u59cb\u3081\u308b\u7570\u4e16\u754c\u653b\u7565",
     "overview": "An isekai fantasy where an ordinary gamer reincarnates without special powers, teams up with a minor goddess, and rises from the weakest to the strongest in a new world.",
-    "popularity": 6.8685,
-    "poster_path": "/bD0PjbDtwSyt4CpIxvAQLHmNIKu.jpg",
+    "popularity": 8.4531,
+    "poster_path": "/9sxf8ELacFS9Hs746xpfRZ2cDjs.jpg",
     "production_companies": [
         {
             "id": 127236,
@@ -149,7 +149,7 @@
             "id": 450713,
             "name": "Season 1",
             "overview": "",
-            "poster_path": "/6UqQXt63uqEd4CaE3wCaTaVCghZ.jpg",
+            "poster_path": "/uha8sWzbhmdukh3UJ5vGFExubNQ.jpg",
             "season_number": 1,
             "vote_average": 6.0
         }

@@ -26,7 +26,7 @@
             "title": "Batman",
             "video": false,
             "vote_average": 7.237,
-            "vote_count": 9025
+            "vote_count": 9026
         },
         {
             "adult": false,
@@ -46,8 +46,8 @@
             "softcore": false,
             "title": "Batman Returns",
             "video": false,
-            "vote_average": 7.0,
-            "vote_count": 7475
+            "vote_average": 6.957,
+            "vote_count": 7477
         },
         {
             "adult": false,
@@ -68,8 +68,8 @@
             "softcore": false,
             "title": "Batman Forever",
             "video": false,
-            "vote_average": 5.5,
-            "vote_count": 5898
+            "vote_average": 5.463,
+            "vote_count": 5899
         },
         {
             "adult": false,
@@ -91,7 +91,7 @@
             "title": "Batman & Robin",
             "video": false,
             "vote_average": 4.396,
-            "vote_count": 5696
+            "vote_count": 5698
         }
     ],
     "poster_path": "/31SwN5tZuJNsWTLx6DNNyQSAXdx.jpg",
