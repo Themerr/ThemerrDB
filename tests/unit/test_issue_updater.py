@@ -699,7 +699,10 @@ def test_process_replacement_compares_youtube_availability(
         'id': 710,
         'youtube_theme_added_by': 'existing-user',
         'youtube_theme_url': previous_url,
-        'youtube_theme_availability': {'video_id': previous_id, 'status': 'unavailable'},
+        'youtube_theme_availability': {
+            'video_id': previous_id, 'status': 'unavailable', 'reason': 'not_returned',
+            'checked_on': '2026-01-01', 'changed_on': '2026-01-01',
+        },
     }), encoding='utf-8')
     (tmp_path / 'submission.json').write_text(json.dumps({
         'database_url': 'https://www.themoviedb.org/movie/710',
@@ -708,10 +711,14 @@ def test_process_replacement_compares_youtube_availability(
     }), encoding='utf-8')
     submitted_video = {
         'contentDetails': {'duration': 'PT30S', 'regionRestriction': {'allowed': ['US', 'GB']}},
-        'status': {'privacyStatus': 'public'},
+        'status': {'privacyStatus': 'public', 'embeddable': False},
     }
 
-    with patch.object(updater, '_lookup_youtube_video', side_effect=[submitted_video, existing_video]) as lookup:
+    with (
+        patch.object(updater, '_lookup_youtube_video', side_effect=[submitted_video, existing_video]) as lookup,
+        patch.object(updater, 'datetime') as clock,
+    ):
+        clock.now.return_value = RealDateTime(2026, 12, 14, tzinfo=updater.timezone.utc)
         assert updater.process_issue_update() == 'movie'
 
     assert [call.args[0] for call in lookup.call_args_list] == [youtube_url.split('=')[1], previous_id]
@@ -727,7 +734,13 @@ def test_process_replacement_compares_youtube_availability(
     assert not (tmp_path / 'exceptions.md').exists()
     updated = json.loads(item_file.read_text(encoding='utf-8'))
     assert updated['youtube_theme_url'] == youtube_url
-    assert 'youtube_theme_availability' not in updated
+    assert updated['youtube_theme_availability'] == {
+        'video_id': youtube_url.split('=')[1], 'status': 'available', 'privacy_status': 'public',
+        'embeddable': False, 'age_restricted': False, 'region_restriction': {'allowed': ['GB', 'US']},
+        'checked_on': '2026-12-14', 'changed_on': '2026-12-14',
+    }
+    imdb_file = tmp_path / updater.imdb_path / 'tt0113189.json'
+    assert json.loads(imdb_file.read_text(encoding='utf-8')) == updated
 
 
 @pytest.mark.parametrize('database_url,item_type,item_id,title,type_label', [
@@ -743,7 +756,13 @@ def test_process_replacement_with_unavailable_submission_keeps_existing_theme(
     item_dir = tmp_path / updater.databases[item_type]['path']
     item_dir.mkdir(parents=True)
     item_file = item_dir / f'{item_id}.json'
-    existing_item = {'id': item_id, 'youtube_theme_url': previous_url}
+    existing_item = {
+        'id': item_id,
+        'youtube_theme_url': previous_url,
+        'youtube_theme_availability': {
+            'video_id': 'oldvideoid0', 'status': 'available', 'checked_on': '2026-12-13', 'changed_on': '2026-12-13',
+        },
+    }
     item_file.write_text(json.dumps(existing_item), encoding='utf-8')
     existing_video = {
         'contentDetails': {'duration': 'PT30S'},
@@ -1030,6 +1049,10 @@ def test_check_youtube(youtube_url, url_suffix, mock_youtube_api):
         updater.YouTubeAvailability('Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
         found=True,
         duration=':green_circle: 0:30 (A)',
+        availability_details={
+            'video_id': youtube_url.split('=')[1], 'status': 'available', 'privacy_status': 'public',
+            'embeddable': None, 'age_restricted': False, 'region_restriction': {},
+        },
     )
 
 
@@ -1106,7 +1129,9 @@ def test_main_daily_update_keeps_listed_movie_and_prunes_unlisted_collection(dai
 
 
 def test_main_issue_update_movie(issue_update_args, submission_movie, mock_tmdb_api, mock_youtube_api):
-    updater.main()
+    with patch.object(updater, 'datetime') as clock:
+        clock.now.return_value = RealDateTime(2026, 12, 14, tzinfo=updater.timezone.utc)
+        updater.main()
     file_path = os.path.join(os.getcwd(), 'database', 'movies', 'themoviedb', '10378.json')
 
     assert os.path.isfile(file_path)
@@ -1116,6 +1141,11 @@ def test_main_issue_update_movie(issue_update_args, submission_movie, mock_tmdb_
         data = json.load(f)
 
     assert data['youtube_theme_url'] == submission_movie['youtube_theme_url']
+    assert data['youtube_theme_availability'] == {
+        'video_id': submission_movie['youtube_theme_url'].split('=')[1],
+        'status': 'available', 'privacy_status': 'public', 'embeddable': None,
+        'age_restricted': False, 'region_restriction': {}, 'checked_on': '2026-12-14', 'changed_on': '2026-12-14',
+    }
 
 
 def test_main_issue_update_movie_collection(
@@ -2089,4 +2119,8 @@ def test_check_youtube_accepts_accessible_video(monkeypatch, youtube_url, privac
         updater.YouTubeAvailability('Worldwide', updater.YouTubeAvailabilityLevel.WORLDWIDE),
         found=True,
         duration=':green_circle: 0:15 (A)',
+        availability_details={
+            'video_id': youtube_url.split('=')[1], 'status': 'available', 'privacy_status': privacy,
+            'embeddable': None, 'age_restricted': False, 'region_restriction': {},
+        },
     )

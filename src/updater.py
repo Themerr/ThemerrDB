@@ -1788,6 +1788,7 @@ class YouTubeReview:
     found: bool
     errors: tuple[str, ...] = ()
     duration: str = ':grey_question: Unknown'
+    availability_details: dict | None = None
 
     @property
     def video_link(self) -> str:
@@ -1800,6 +1801,20 @@ def _has_better_youtube_availability(submitted: YouTubeReview | None, existing: 
     return bool(
         submitted and not submitted.errors and existing and submitted.availability.is_better_than(existing.availability)
     )
+
+
+def _store_youtube_theme(data: dict, url: str, review: YouTubeReview | None) -> None:
+    """Save the theme URL and any availability confirmed by its issue review."""
+    old_url = data.get('youtube_theme_url')
+    data['youtube_theme_url'] = url
+    if review is not None and review.availability_details is not None:
+        data[YOUTUBE_AVAILABILITY_FIELD] = _youtube_availability_snapshot(
+            details=review.availability_details,
+            previous=data.get(YOUTUBE_AVAILABILITY_FIELD) or {},
+            checked_on=datetime.now(timezone.utc).date().isoformat(),
+        )
+    elif url != old_url:
+        data.pop(YOUTUBE_AVAILABILITY_FIELD, None)
 
 
 def process_item_id(item_type: str,
@@ -1856,9 +1871,8 @@ def process_item_id(item_type: str,
         )
 
     og_data.update(json_data)
-    if youtube_url and youtube_url != og_data.get('youtube_theme_url'):
-        og_data['youtube_theme_url'] = youtube_url
-        og_data.pop(YOUTUBE_AVAILABILITY_FIELD, None)
+    if youtube_url:
+        _store_youtube_theme(data=og_data, url=youtube_url, review=youtube_review)
 
     clean_old_data(data=og_data, item_type=item_type)
     _write_item_files(database_path=database_path, item_type=item_type, og_data=og_data)
@@ -2176,6 +2190,7 @@ def check_youtube(data: dict) -> YouTubeReview:
             found=True,
             errors=errors,
             duration=_describe_youtube_duration(item.get('contentDetails') or {}),
+            availability_details=_youtube_availability_details(video_id, item) if not errors else None,
         )
     except HttpError as error:
         lookup_error = f'YouTube API error: {error.reason}'
@@ -2192,10 +2207,10 @@ def check_youtube(data: dict) -> YouTubeReview:
     )
 
 
-def _youtube_availability_details(item: dict | None) -> dict:
+def _youtube_availability_details(video_id: str, item: dict | None) -> dict:
     """Normalize public YouTube availability for storage and change detection."""
     if item is None:
-        return {'status': 'unavailable', 'reason': 'not_returned'}
+        return {'video_id': video_id, 'status': 'unavailable', 'reason': 'not_returned'}
 
     status = item['status']
     content_details = item.get('contentDetails') or {}
@@ -2203,6 +2218,7 @@ def _youtube_availability_details(item: dict | None) -> dict:
     # An empty allowlist blocks every region. An empty blocklist permits every region.
     regions = {kind: sorted(set(codes)) for kind, codes in restrictions.items() if kind == 'allowed' or codes}
     details = {
+        'video_id': video_id,
         'status': 'available',
         'privacy_status': status['privacyStatus'],
         'embeddable': status.get('embeddable'),
@@ -2216,17 +2232,15 @@ def _youtube_availability_details(item: dict | None) -> dict:
     return details
 
 
-def _youtube_availability_snapshot(video_id: str, item: dict | None, previous: dict, checked_on: str) -> dict:
+def _youtube_availability_snapshot(details: dict, previous: dict, checked_on: str) -> dict:
     """Advance the change date only when the observed availability changes."""
-    details = _youtube_availability_details(item)
     previous_details = {
-        key: value for key, value in previous.items() if key not in ('video_id', 'checked_on', 'changed_on')
+        key: value for key, value in previous.items() if key not in ('checked_on', 'changed_on')
     }
     return {
-        'video_id': video_id,
+        **details,
         'checked_on': checked_on,
         'changed_on': previous['changed_on'] if details == previous_details else checked_on,
-        **details,
     }
 
 
@@ -2257,7 +2271,9 @@ def _refresh_youtube_availability(snapshots: dict[str, dict], video_ids: list[st
                 raise ValueError('Unexpected videos.list response')
             snapshots.update({
                 video_id: _youtube_availability_snapshot(
-                    video_id, found.get(video_id), snapshots.get(video_id, {}), checked_on,
+                    details=_youtube_availability_details(video_id, found.get(video_id)),
+                    previous=snapshots.get(video_id, {}),
+                    checked_on=checked_on,
                 )
                 for video_id in batch
             })

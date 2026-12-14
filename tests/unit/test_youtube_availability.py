@@ -156,10 +156,21 @@ def test_availability_refresh_caps_batches_and_keeps_previous_results_on_failure
     ('public', {'blocked': ['US']}, 'available', None),
 ])
 def test_availability_snapshot_distinguishes_global_unavailability(privacy, regions, expected_status, reason):
-    details = updater._youtube_availability_details({
+    details = updater._youtube_availability_details('videoid0000', {
         'status': {'privacyStatus': privacy},
         'contentDetails': {'regionRestriction': regions},
     })
     assert details['status'] == expected_status
     assert details.get('reason') == reason
     assert details['region_restriction'] == ({} if regions == {'blocked': []} else regions)
+
+
+def test_availability_snapshot_resets_change_date_for_a_different_video():
+    previous = {
+        'video_id': 'oldvideoid0', 'status': 'available', 'checked_on': '2026-12-13', 'changed_on': '2026-12-01',
+    }
+    current = {'video_id': 'newvideoid0', 'status': 'available'}
+
+    assert updater._youtube_availability_snapshot(current, previous, '2026-12-14') == {
+        **current, 'checked_on': '2026-12-14', 'changed_on': '2026-12-14',
+    }
