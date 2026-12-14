@@ -2266,8 +2266,8 @@ def _refresh_youtube_availability(snapshots: dict[str, dict], video_ids: list[st
         print_github_warning(f'YouTube availability refresh stopped ({type(error).__name__})')
 
 
-def _update_youtube_availability() -> None:
-    """Update per-item YouTube metadata and the public list of globally unavailable themes."""
+def _load_youtube_availability() -> tuple[dict[str, list[tuple[str, str, dict]]], dict[str, dict]]:
+    """Group stored themes by video ID and retain the newest observation for each video."""
     themes = defaultdict(list)
     snapshots = {}
     for item_type, database in databases.items():
@@ -2284,31 +2284,42 @@ def _update_youtube_availability() -> None:
             saved = snapshots.get(video_id, {})
             if previous.get('video_id') == video_id and previous.get('checked_on', '') > saved.get('checked_on', ''):
                 snapshots[video_id] = previous
+    return themes, snapshots
 
+
+def _apply_youtube_availability(records: list[tuple[str, str, dict]], snapshot: dict | None) -> list[dict]:
+    """Update records sharing one video and return their entries for the unavailable report."""
+    unavailable = []
+    for item_type, database_path, data in records:
+        if data.get(YOUTUBE_AVAILABILITY_FIELD) != snapshot:
+            if snapshot is None:
+                del data[YOUTUBE_AVAILABILITY_FIELD]
+            else:
+                data[YOUTUBE_AVAILABILITY_FIELD] = snapshot
+            _write_item_files(database_path=database_path, item_type=item_type, og_data=data)
+        if snapshot and snapshot['status'] == 'unavailable':
+            unavailable.append({
+                'item_type': item_type,
+                'id': data['id'],
+                'title': data.get('title') or data.get('name'),
+                'youtube_theme_url': data['youtube_theme_url'],
+                'reason': snapshot['reason'],
+                'checked_on': snapshot['checked_on'],
+                'changed_on': snapshot['changed_on'],
+            })
+    return unavailable
+
+
+def _update_youtube_availability() -> None:
+    """Update per-item YouTube metadata and the public list of globally unavailable themes."""
+    themes, snapshots = _load_youtube_availability()
     api_key = os.environ.get('YOUTUBE_API_KEY')
     if api_key:
         _refresh_youtube_availability(snapshots, list(themes), api_key)
 
     unavailable = []
     for video_id, records in themes.items():
-        snapshot = snapshots.get(video_id)
-        for item_type, database_path, data in records:
-            if data.get(YOUTUBE_AVAILABILITY_FIELD) != snapshot:
-                if snapshot is None:
-                    del data[YOUTUBE_AVAILABILITY_FIELD]
-                else:
-                    data[YOUTUBE_AVAILABILITY_FIELD] = snapshot
-                _write_item_files(database_path=database_path, item_type=item_type, og_data=data)
-            if snapshot and snapshot['status'] == 'unavailable':
-                unavailable.append({
-                    'item_type': item_type,
-                    'id': data['id'],
-                    'title': data.get('title') or data.get('name'),
-                    'youtube_theme_url': data['youtube_theme_url'],
-                    'reason': snapshot['reason'],
-                    'checked_on': snapshot['checked_on'],
-                    'changed_on': snapshot['changed_on'],
-                })
+        unavailable.extend(_apply_youtube_availability(records, snapshots.get(video_id)))
 
     report = {
         'videos_checked': len(snapshots),
