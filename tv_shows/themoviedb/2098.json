@@ -3,20 +3,20 @@
     "backdrop_path": "/4QnFxk03yAn7U2ZTL5oMCCqxlPc.jpg",
     "created_by": [
         {
-            "credit_id": "54f387dc92514179920002f6",
-            "gender": 2,
-            "id": 34934,
-            "name": "Bruce Timm",
-            "original_name": "Bruce Timm",
-            "profile_path": "/4G64qCUGFQ1Sfwa6MK7CzwAaHyL.jpg"
-        },
-        {
             "credit_id": "54f387c0925141799f0002a3",
             "gender": 2,
             "id": 35270,
             "name": "Eric Radomski",
             "original_name": "Eric Radomski",
             "profile_path": "/z1vRonppwah0DVC4bvb711ukP4a.jpg"
+        },
+        {
+            "credit_id": "54f387dc92514179920002f6",
+            "gender": 2,
+            "id": 34934,
+            "name": "Bruce Timm",
+            "original_name": "Bruce Timm",
+            "profile_path": "/4G64qCUGFQ1Sfwa6MK7CzwAaHyL.jpg"
         }
     ],
     "episode_run_time": [],

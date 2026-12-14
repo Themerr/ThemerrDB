@@ -31,6 +31,30 @@
     "last_air_date": "2026-11-28",
     "last_episode_to_air": {
         "air_date": "2026-12-12",
+        "episode_number": 23,
+        "episode_type": "standard",
+        "id": 7908015,
+        "name": "Lufas Maphaahl Appeared!",
+        "overview": "Lufas finally engages in her centuries awaited, epic battle with Benetnasch.",
+        "production_code": null,
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 280042,
+        "still_path": "/y7X5XSBRmpdjDywEJRQmlqiEFjE.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
+    },
+    "name": "A Wild Last Boss Appeared!",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-19",
         "episode_number": 24,
         "episode_type": "standard",
         "id": 7908017,
@@ -44,16 +68,6 @@
         "vote_average": 7.0,
         "vote_count": 1
     },
-    "name": "A Wild Last Boss Appeared!",
-    "networks": [
-        {
-            "id": 614,
-            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
-            "name": "TOKYO MX",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": null,
     "number_of_episodes": 24,
     "number_of_seasons": 1,
     "origin_country": [

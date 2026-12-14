@@ -2,10 +2,10 @@
     "adult": false,
     "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
     "belongs_to_collection": {
-        "backdrop_path": null,
+        "backdrop_path": "/y6TH3NmdJFzWtVMpDIcepV9MiZV.jpg",
         "id": 1878473,
-        "name": "Dollars Trilogy Collection",
-        "poster_path": null
+        "name": "The man with no name collection",
+        "poster_path": "/vaj9rtnY0KDun3XeKP870qhtcJ7.jpg"
     },
     "budget": 600000,
     "genres": [
@@ -81,7 +81,7 @@
     "title": "For a Few Dollars More",
     "video": false,
     "vote_average": 8.026,
-    "vote_count": 4749,
+    "vote_count": 4750,
     "youtube_theme_added": 1702143413,
     "youtube_theme_added_by": "37486202",
     "youtube_theme_edited": 1702143413,

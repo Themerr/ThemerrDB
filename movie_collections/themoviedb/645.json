@@ -178,8 +178,8 @@
             "softcore": false,
             "title": "Diamonds Are Forever",
             "video": false,
-            "vote_average": 6.391,
-            "vote_count": 2535
+            "vote_average": 6.393,
+            "vote_count": 2536
         },
         {
             "adult": false,
@@ -356,7 +356,7 @@
             "title": "GoldenEye",
             "video": false,
             "vote_average": 6.906,
-            "vote_count": 4625
+            "vote_count": 4626
         },
         {
             "adult": false,
@@ -377,8 +377,8 @@
             "softcore": false,
             "title": "Tomorrow Never Dies",
             "video": false,
-            "vote_average": 6.4,
-            "vote_count": 3676
+            "vote_average": 6.394,
+            "vote_count": 3677
         },
         {
             "adult": false,
@@ -399,8 +399,8 @@
             "softcore": false,
             "title": "Quantum of Solace",
             "video": false,
-            "vote_average": 6.347,
-            "vote_count": 8994
+            "vote_average": 6.348,
+            "vote_count": 8995
         },
         {
             "adult": false,
@@ -422,7 +422,7 @@
             "title": "Casino Royale",
             "video": false,
             "vote_average": 7.582,
-            "vote_count": 12366
+            "vote_count": 12368
         },
         {
             "adult": false,
@@ -443,8 +443,8 @@
             "softcore": false,
             "title": "The World Is Not Enough",
             "video": false,
-            "vote_average": 6.3,
-            "vote_count": 3491
+            "vote_average": 6.292,
+            "vote_count": 3492
         },
         {
             "adult": false,
@@ -488,7 +488,7 @@
             "title": "Skyfall",
             "video": false,
             "vote_average": 7.27,
-            "vote_count": 16715
+            "vote_count": 16717
         },
         {
             "adult": false,
@@ -510,7 +510,7 @@
             "title": "Spectre",
             "video": false,
             "vote_average": 6.578,
-            "vote_count": 11736
+            "vote_count": 11737
         },
         {
             "adult": false,
@@ -532,7 +532,7 @@
             "title": "The Living Daylights",
             "video": false,
             "vote_average": 6.556,
-            "vote_count": 2182
+            "vote_count": 2183
         },
         {
             "adult": false,
@@ -554,7 +554,7 @@
             "title": "No Time to Die",
             "video": false,
             "vote_average": 7.3,
-            "vote_count": 7669
+            "vote_count": 7670
         },
         {
             "adult": false,
