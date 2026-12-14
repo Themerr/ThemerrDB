@@ -24,7 +24,7 @@
             "name": "Sci-Fi & Fantasy"
         }
     ],
-    "homepage": "",
+    "homepage": "https://www.gonzo.co.jp/works/bakuretu-tenshi/",
     "id": 31701,
     "in_production": false,
     "languages": [
@@ -32,17 +32,17 @@
     ],
     "last_air_date": "2004-10-02",
     "last_episode_to_air": {
-        "air_date": "2004-10-02",
-        "episode_number": 22,
-        "episode_type": "standard",
-        "id": 758555,
-        "name": "The Devil You Love",
-        "overview": "The truth behind Jo's existence is revealed and nothing seems the same. Meg is concerned by a strange woman from Jo's past and finds herself in the clutches of evil. Glenford tightens his grip on Tokyo as dark clouds move in overhead! Will Sei find a way to make things better again? Or will Jo be left floating in oblivion?",
-        "production_code": "",
+        "air_date": "2004-09-14",
+        "episode_number": 24,
+        "episode_type": "finale",
+        "id": 758559,
+        "name": "Angels, Explode!",
+        "overview": "While Meg and Jo wash up on one of the Red Ocean's beaches, Sei is told by her Grandfather to follow her own path to happiness. Taking this opportunity for what it's worth, she devises a plan to destroy not only RAPT, but the dominance it has commanded over Tokyo. All she has to do is reassembling the team to do it.",
+        "production_code": null,
         "runtime": 25,
         "season_number": 1,
         "show_id": 31701,
-        "still_path": "/y4ieGDodvNVl6PHNxE1ImckMReH.jpg",
+        "still_path": "/mrQDN5gqwhSyg9b37F510wY1CyK.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },

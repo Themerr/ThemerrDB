@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "X-Men",
             "video": false,
-            "vote_average": 7.0,
-            "vote_count": 12858
+            "vote_average": 7.027,
+            "vote_count": 12862
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "X2",
             "video": false,
-            "vote_average": 7.0,
-            "vote_count": 11473
+            "vote_average": 7.05,
+            "vote_count": 11476
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "X-Men: The Last Stand",
             "video": false,
             "vote_average": 6.429,
-            "vote_count": 10924
+            "vote_count": 10925
         },
         {
             "adult": false,
@@ -92,7 +92,7 @@
             "title": "X-Men: First Class",
             "video": false,
             "vote_average": 7.309,
-            "vote_count": 14157
+            "vote_count": 14158
         },
         {
             "adult": false,
@@ -113,8 +113,8 @@
             "softcore": false,
             "title": "X-Men: Days of Future Past",
             "video": false,
-            "vote_average": 7.542,
-            "vote_count": 17021
+            "vote_average": 7.541,
+            "vote_count": 17025
         },
         {
             "adult": false,
@@ -136,7 +136,7 @@
             "title": "X-Men: Apocalypse",
             "video": false,
             "vote_average": 6.532,
-            "vote_count": 14394
+            "vote_count": 14398
         },
         {
             "adult": false,
@@ -158,7 +158,7 @@
             "title": "Dark Phoenix",
             "video": false,
             "vote_average": 5.955,
-            "vote_count": 7495
+            "vote_count": 7498
         }
     ],
     "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",

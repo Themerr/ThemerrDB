@@ -35,7 +35,7 @@
     "production_companies": [
         {
             "id": 52263,
-            "logo_path": null,
+            "logo_path": "/7s2EgnU5EvphTqZoY9VYcZINftv.png",
             "name": "United Feature Syndicate",
             "origin_country": "US"
         },
@@ -47,7 +47,7 @@
         },
         {
             "id": 16341,
-            "logo_path": null,
+            "logo_path": "/lOay9FfuPsznGQMdjXsqIMrOt6p.png",
             "name": "Bill Melendez Productions",
             "origin_country": "US"
         },
@@ -79,8 +79,8 @@
     "tagline": "That's what Christmas is all about, Charlie Brown!",
     "title": "A Charlie Brown Christmas",
     "video": false,
-    "vote_average": 7.691,
-    "vote_count": 840,
+    "vote_average": 7.69,
+    "vote_count": 841,
     "youtube_theme_added": 1698802168,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_edited": 1698802168,

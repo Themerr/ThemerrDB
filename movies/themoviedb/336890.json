@@ -44,6 +44,12 @@
             "logo_path": "/hD8yEGUBlHOcfHYbujp71vD8gZp.png",
             "name": "Taurus Film",
             "origin_country": "DE"
+        },
+        {
+            "id": 8806,
+            "logo_path": null,
+            "name": "CS2 Films",
+            "origin_country": ""
         }
     ],
     "production_countries": [
@@ -71,8 +77,8 @@
     "tagline": "Glatt's Back!",
     "title": "Goon: Last of the Enforcers",
     "video": false,
-    "vote_average": 5.688,
-    "vote_count": 378,
+    "vote_average": 5.686,
+    "vote_count": 379,
     "youtube_theme_added": 1719365756,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_edited": 1719365756,

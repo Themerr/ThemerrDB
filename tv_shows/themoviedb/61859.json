@@ -29,7 +29,7 @@
     ],
     "homepage": "https://www.bbc.co.uk/programmes/p0fty7vj",
     "id": 61859,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en",
         "es"
@@ -169,10 +169,10 @@
             "name": "Espa\u00f1ol"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "The past is a deadly weapon.",
     "type": "Scripted",
-    "vote_average": 7.73,
+    "vote_average": 7.7,
     "vote_count": 1457,
     "youtube_theme_added": 1789118660,
     "youtube_theme_added_by": "146159240",
