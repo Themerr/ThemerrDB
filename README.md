@@ -123,6 +123,16 @@ The latest deployment timestamp is published at
 [`deployment.json`](https://themerr.lizardbyte.dev/ThemerrDB/deployment.json). Its `deployed_at` field is an ISO 8601 UTC
 timestamp, such as `2026-10-06T18:16:06Z`, generated after the database build and included in the deployed site.
 
+The daily update also checks existing YouTube themes in batches of up to 50 distinct video IDs using the existing
+`YOUTUBE_API_KEY`. It refreshes the catalog over seven daily runs, starting with unchecked videos and then the
+oldest checks. API failures leave the last successful observations in place.
+
+[`unavailable_themes.json`](https://themerr.lizardbyte.dev/ThemerrDB/unavailable_themes.json) lists themes whose
+videos were omitted from a successful YouTube lookup or reported as private or blocked worldwide. An omitted video
+may be private or removed. Its theme entry stays in the database, and the report drops it after a successful check
+finds it available again. `videos_checked` and `videos_total` count distinct videos so consumers can see the scan's
+coverage, including while the initial checks are in progress.
+
 The organization site in `Themerr/Themerr.github.io` owns the `themerr.lizardbyte.dev` custom domain and serves the
 product page. ThemerrDB inherits that domain at `/ThemerrDB/`; keep this repository's Pages source set to the
 `gh-pages` branch and leave its custom domain unset. Publish the organization site before switching clients to
@@ -154,6 +164,12 @@ the database's new URL.
 3. Access the item on ThemerrDB at the following url:
 
    `https://themerr.lizardbyte.dev/ThemerrDB/<media_type>/<database>/<item_id>.json`
+
+   Checked items include `youtube_theme_availability`. It contains the video ID, availability status, and the
+   UTC dates `checked_on` and `changed_on`. `changed_on` marks the first observation or the most recent change
+   in status or restrictions. Returned videos also include YouTube's privacy status, age restriction, embeddability,
+   and regional allowlist or blocklist, when present. Regional, age, and embed restrictions can apply to
+   videos reported as available.
 
 > [!NOTE]
 > Not all movies will be available in the `imdb` database directory. This is due to the fact that the
