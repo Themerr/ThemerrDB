@@ -1,0 +1,68 @@
+{
+    "adult": false,
+    "backdrop_path": "/ahXtNFVHtFxvjphZN8QlHRVsu9W.jpg",
+    "belongs_to_collection": null,
+    "budget": 20000,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 27090,
+    "imdb_id": "tt0365960",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Zero Day",
+    "overview": "Two troubled adolescents chronicle the events that ultimately lead up to a terrifying assault on their school.",
+    "popularity": 1.9312,
+    "poster_path": "/dRTrZLIDiVNj83mUApGsK1jnl2k.jpg",
+    "production_companies": [
+        {
+            "id": 58592,
+            "logo_path": null,
+            "name": "Professor Bright Films",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2003-09-03",
+    "revenue": 8466,
+    "runtime": 92,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "In high school, you're told you can do anything you put your mind to.",
+    "title": "Zero Day",
+    "video": false,
+    "vote_average": 7.5,
+    "vote_count": 114,
+    "youtube_theme_added": 1797241699,
+    "youtube_theme_added_by": "318873042",
+    "youtube_theme_edited": 1797241699,
+    "youtube_theme_edited_by": "318873042",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=99uXWblZ1gE"
+}
