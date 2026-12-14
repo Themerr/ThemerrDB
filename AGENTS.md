@@ -55,6 +55,48 @@ Waveforms, transcripts, metadata, and silence detection can help locate problems
 heard. If audio is unavailable, omitted by the tool, or only partly reviewed, identify the gap and mark the
 listening review incomplete. Never recommend approval on that basis.
 
+## File replacements for unavailable themes
+
+When the maintainer requests a replacement run, start from
+[`unavailable_themes.json`](https://github.com/Themerr/ThemerrDB/blob/gh-pages/unavailable_themes.json).
+Match each entry to the live `database` branch by item type and provider ID. Confirm that its theme URL still
+matches the report and that a successful YouTube lookup still shows it as unavailable. Check for open requests
+for the same item, including queued requests and any unlabeled issue left by a previous run. Recheck the
+database and open requests immediately before filing.
+
+Find and verify the replacement before creating an issue or applying `request-theme`, since issues from
+trusted submitters can enter the approval queue automatically. Use a read-only YouTube lookup to validate
+the candidate and get its canonical watch URL before there is a bot comment. Verify the recording against
+reliable soundtrack sources and complete the full listening review above. Leave the item for another run if
+the existing theme's status or the candidate's identity, availability, or audio review is uncertain.
+
+When API submission is authorized, match the current [`theme.yml`](.github/ISSUE_TEMPLATE/theme.yml) exactly.
+Use these headings and blank lines with the provider URL, the canonical YouTube URL, and a concise reason that
+identifies the old upload and explains why the reviewed recording fits the item:
+
+```markdown
+### Database URL
+
+<provider URL>
+
+### YouTube Theme Song Video URL
+
+<canonical YouTube watch URL>
+
+### Additional Information
+
+- [x] This is a replacement request. If checked, please provide a reason below.
+
+### Replacement Reason
+
+<replacement reason>
+```
+
+Read the issue back before applying `request-theme` so the labeling event runs the normal validation workflow.
+Use GitHub's issue and label state to resume after an interrupted submission. Verify the applied label and
+check the bot's canonical URL and queue status when available. If the bot closes the issue or reports an
+exception, review that result before retrying.
+
 ## Act on GitHub
 
 Before each action, refresh the issue, comments, labels, and bot table. Review any changed submission again.
