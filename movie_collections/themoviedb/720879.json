@@ -1,0 +1,108 @@
+{
+    "backdrop_path": "/gn1rdDig7jFPpR8tu3vIXm82E9z.jpg",
+    "id": 720879,
+    "name": "Sonic the Hedgehog Collection",
+    "original_language": "en",
+    "original_name": "Sonic the Hedgehog Collection",
+    "overview": "Follows the adventures of Sonic the Hedgehog an anthropomorphic hedgehog born with the ability to run faster than the speed of sound, hence his name, and possesses lightning-fast reflexes to match his speed.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+            "genre_ids": [
+                28,
+                12,
+                10751,
+                35
+            ],
+            "id": 675353,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Sonic the Hedgehog 2",
+            "overview": "After settling in Green Hills, Sonic is eager to prove he has what it takes to be a true hero. His test comes when Dr. Robotnik returns, this time with a new partner, Knuckles, in search for an emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands.",
+            "popularity": 16.7724,
+            "poster_path": "/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
+            "release_date": "2022-03-30",
+            "softcore": false,
+            "title": "Sonic the Hedgehog 2",
+            "video": false,
+            "vote_average": 7.401,
+            "vote_count": 6131
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+            "genre_ids": [
+                28,
+                878,
+                35,
+                10751
+            ],
+            "id": 454626,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Sonic the Hedgehog",
+            "overview": "Powered with incredible speed, Sonic The Hedgehog embraces his new home on Earth. That is, until Sonic sparks the attention of super-uncool evil genius Dr. Robotnik. Now it\u2019s super-villain vs. super-sonic in an all-out race across the globe to stop Robotnik from using Sonic\u2019s unique power for world domination.",
+            "popularity": 20.1536,
+            "poster_path": "/aQvJ5WPzZgYVDrxLX4R6cLJCEaQ.jpg",
+            "release_date": "2020-02-12",
+            "softcore": false,
+            "title": "Sonic the Hedgehog",
+            "video": false,
+            "vote_average": 7.258,
+            "vote_count": 10736
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+            "genre_ids": [
+                28,
+                878,
+                35,
+                10751
+            ],
+            "id": 939243,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Sonic the Hedgehog 3",
+            "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
+            "popularity": 24.2201,
+            "poster_path": "/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "title": "Sonic the Hedgehog 3",
+            "video": false,
+            "vote_average": 7.585,
+            "vote_count": 3590
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+            "genre_ids": [
+                35,
+                28,
+                10751,
+                878
+            ],
+            "id": 1401586,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Sonic the Hedgehog 4",
+            "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+            "popularity": 46.746,
+            "poster_path": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+            "release_date": "2027-03-11",
+            "softcore": false,
+            "title": "Sonic the Hedgehog 4",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        }
+    ],
+    "poster_path": "/1qtAVIWnx4vxmFEnZ3fDDbtMt8o.jpg",
+    "youtube_theme_added": 1797241006,
+    "youtube_theme_added_by": "257997264",
+    "youtube_theme_edited": 1797241006,
+    "youtube_theme_edited_by": "257997264",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TYkF8xhPAtI"
+}
