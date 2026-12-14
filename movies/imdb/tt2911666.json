@@ -96,18 +96,11 @@
         "checked_on": "2026-12-14",
         "embeddable": true,
         "privacy_status": "public",
-        "region_restriction": {
-            "blocked": [
-                "AT",
-                "CH",
-                "DE",
-                "LU"
-            ]
-        },
+        "region_restriction": {},
         "status": "available",
-        "video_id": "1RoUV9Ho8qI"
+        "video_id": "MQquH1Y4U7Q"
     },
-    "youtube_theme_edited": 1675910398,
-    "youtube_theme_edited_by": "87816856",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=1RoUV9Ho8qI"
+    "youtube_theme_edited": 1797284080,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MQquH1Y4U7Q"
 }
