@@ -3,14 +3,14 @@ import argparse
 import base64
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from enum import IntEnum
 import gzip
 from html import escape
 from io import BytesIO
 from itertools import accumulate
 import json
-from math import floor
+from math import ceil, floor
 from operator import itemgetter
 import os
 from pathlib import Path
@@ -134,6 +134,9 @@ APPROVE_THEME_LABEL = 'approve-theme'
 MIN_THEME_DURATION_SECONDS = 15
 MAX_THEME_DURATION_SECONDS = 600
 MAX_INLINE_YOUTUBE_REGION_CODES = 8
+YOUTUBE_AVAILABILITY_FIELD = 'youtube_theme_availability'
+YOUTUBE_AVAILABILITY_BATCH_SIZE = 50
+YOUTUBE_AVAILABILITY_REFRESH_DAYS = 7
 ISO_REGION_CODES = frozenset(countries_by_alpha2)
 ANIME_GENRE_ID = 16
 ANIME_LANGUAGE_CODES = {'ja', 'zh'}
@@ -1853,8 +1856,9 @@ def process_item_id(item_type: str,
         )
 
     og_data.update(json_data)
-    if youtube_url:
+    if youtube_url and youtube_url != og_data.get('youtube_theme_url'):
         og_data['youtube_theme_url'] = youtube_url
+        og_data.pop(YOUTUBE_AVAILABILITY_FIELD, None)
 
     clean_old_data(data=og_data, item_type=item_type)
     _write_item_files(database_path=database_path, item_type=item_type, og_data=og_data)
@@ -2134,17 +2138,22 @@ def _lookup_youtube_video(video_id: str) -> dict | None:
     return next(iter(items), None)
 
 
-def check_youtube(data: dict) -> YouTubeReview:
-    """Look up a theme video and collect its availability, duration, and validation results."""
-    raw_url = (data['youtube_theme_url'] or '').strip()
-
-    # Strip playlist parameters before extracting the video ID.
-    url = re.split(r'[?&]list=', raw_url, maxsplit=1)[0]
+def _youtube_video_id(url: str) -> str | None:
+    """Extract the ID from a YouTube theme URL."""
     video_id_match = re.search(
         r'(?:youtube\.com/(?:watch\?v=|embed/|v/)|youtu\.be/)([a-zA-Z0-9_-]{11})',
         url,
     )
-    if not video_id_match:
+    return video_id_match.group(1) if video_id_match else None
+
+
+def check_youtube(data: dict) -> YouTubeReview:
+    """Look up a theme video and collect its availability, duration, and validation results."""
+    # Strip playlist parameters before extracting the video ID.
+    raw_url = (data['youtube_theme_url'] or '').strip()
+    url = re.split(r'[?&]list=', raw_url, maxsplit=1)[0]
+    video_id = _youtube_video_id(url)
+    if not video_id:
         error = f'Error processing YouTube url: Could not extract video ID from URL: {url}'
         return YouTubeReview(
             None,
@@ -2153,7 +2162,6 @@ def check_youtube(data: dict) -> YouTubeReview:
             errors=(error,),
         )
 
-    video_id = video_id_match.group(1)
     canonical_url = f'https://www.youtube.com/watch?v={video_id}'
     unavailable = YouTubeAvailability('None (video unavailable)', YouTubeAvailabilityLevel.UNAVAILABLE)
     try:
@@ -2182,6 +2190,145 @@ def check_youtube(data: dict) -> YouTubeReview:
         found=False,
         errors=(lookup_error,),
     )
+
+
+def _youtube_availability_details(item: dict | None) -> dict:
+    """Normalize public YouTube availability for storage and change detection."""
+    if item is None:
+        return {'status': 'unavailable', 'reason': 'not_returned'}
+
+    status = item['status']
+    content_details = item.get('contentDetails') or {}
+    restrictions = content_details.get('regionRestriction') or {}
+    # An empty allowlist blocks every region. An empty blocklist permits every region.
+    regions = {kind: sorted(set(codes)) for kind, codes in restrictions.items() if kind == 'allowed' or codes}
+    details = {
+        'status': 'available',
+        'privacy_status': status['privacyStatus'],
+        'embeddable': status.get('embeddable'),
+        'age_restricted': is_age_restricted(content_details),
+        'region_restriction': regions,
+    }
+    if details['privacy_status'] == 'private':
+        details.update(status='unavailable', reason='private')
+    elif regions.get('allowed') == []:
+        details.update(status='unavailable', reason='blocked_worldwide')
+    return details
+
+
+def _youtube_availability_snapshot(video_id: str, item: dict | None, previous: dict, checked_on: str) -> dict:
+    """Advance the change date only when the observed availability changes."""
+    details = _youtube_availability_details(item)
+    previous_details = {
+        key: value for key, value in previous.items() if key not in ('video_id', 'checked_on', 'changed_on')
+    }
+    return {
+        'video_id': video_id,
+        'checked_on': checked_on,
+        'changed_on': previous['changed_on'] if details == previous_details else checked_on,
+        **details,
+    }
+
+
+def _refresh_youtube_availability(snapshots: dict[str, dict], video_ids: list[str], api_key: str) -> None:
+    """Refresh one week's daily share of unique videos, oldest checks first."""
+    today = datetime.now(timezone.utc).date()
+    checked_on = today.isoformat()
+    cutoff = (today - timedelta(days=YOUTUBE_AVAILABILITY_REFRESH_DAYS)).isoformat()
+    batch_size = YOUTUBE_AVAILABILITY_BATCH_SIZE
+    limit = ceil(len(video_ids) / (batch_size * YOUTUBE_AVAILABILITY_REFRESH_DAYS)) * batch_size
+    ordered = sorted((snapshots.get(video_id, {}).get('checked_on', ''), video_id) for video_id in video_ids)
+    due = [video_id for last_checked, video_id in ordered[:limit] if last_checked <= cutoff]
+    if not due:
+        return
+
+    try:
+        videos = build('youtube', 'v3', developerKey=api_key).videos()
+        for offset in range(0, len(due), batch_size):
+            batch = due[offset:offset + batch_size]
+            response = videos.list(
+                id=','.join(batch),
+                part='contentDetails,status',
+                fields='pageInfo(totalResults),items(id,status(privacyStatus,embeddable),'
+                       'contentDetails(regionRestriction,contentRating(ytRating)))',
+            ).execute()
+            found = {item['id']: item for item in response.get('items', [])}
+            if len(found) != response['pageInfo']['totalResults'] or found.keys() - set(batch):
+                raise ValueError('Unexpected videos.list response')
+            snapshots.update({
+                video_id: _youtube_availability_snapshot(
+                    video_id, found.get(video_id), snapshots.get(video_id, {}), checked_on,
+                )
+                for video_id in batch
+            })
+    except Exception as error:
+        # API exceptions can include the request URL and its key. Stop spending quota on this run.
+        print_github_warning(f'YouTube availability refresh stopped ({type(error).__name__})')
+
+
+def _load_youtube_availability() -> tuple[dict[str, list[tuple[str, str, dict]]], dict[str, dict]]:
+    """Group stored themes by video ID and retain the newest observation for each video."""
+    themes = defaultdict(list)
+    snapshots = {}
+    for item_type, database in databases.items():
+        for path in sorted(Path(database['path']).glob('*.json')):
+            if not DATABASE_ITEM_ID_PATTERN.fullmatch(path.stem):
+                continue
+            data = _load_existing_item_data(item_file=str(path))
+            youtube_url = data.get('youtube_theme_url')
+            video_id = _youtube_video_id(youtube_url or '')
+            if not video_id:
+                continue
+            themes[video_id].append((item_type, database['path'], data))
+            previous = data.get(YOUTUBE_AVAILABILITY_FIELD) or {}
+            saved = snapshots.get(video_id, {})
+            if previous.get('video_id') == video_id and previous.get('checked_on', '') > saved.get('checked_on', ''):
+                snapshots[video_id] = previous
+    return themes, snapshots
+
+
+def _apply_youtube_availability(records: list[tuple[str, str, dict]], snapshot: dict | None) -> list[dict]:
+    """Update records sharing one video and return their entries for the unavailable report."""
+    unavailable = []
+    for item_type, database_path, data in records:
+        if data.get(YOUTUBE_AVAILABILITY_FIELD) != snapshot:
+            if snapshot is None:
+                del data[YOUTUBE_AVAILABILITY_FIELD]
+            else:
+                data[YOUTUBE_AVAILABILITY_FIELD] = snapshot
+            _write_item_files(database_path=database_path, item_type=item_type, og_data=data)
+        if snapshot and snapshot['status'] == 'unavailable':
+            unavailable.append({
+                'item_type': item_type,
+                'id': data['id'],
+                'title': data.get('title') or data.get('name'),
+                'youtube_theme_url': data['youtube_theme_url'],
+                'reason': snapshot['reason'],
+                'checked_on': snapshot['checked_on'],
+                'changed_on': snapshot['changed_on'],
+            })
+    return unavailable
+
+
+def _update_youtube_availability() -> None:
+    """Update per-item YouTube metadata and the public list of globally unavailable themes."""
+    themes, snapshots = _load_youtube_availability()
+    api_key = os.environ.get('YOUTUBE_API_KEY')
+    if api_key:
+        _refresh_youtube_availability(snapshots, list(themes), api_key)
+
+    unavailable = []
+    for video_id, records in themes.items():
+        unavailable.extend(_apply_youtube_availability(records, snapshots.get(video_id)))
+
+    report = {
+        'videos_checked': len(snapshots),
+        'videos_total': len(themes),
+        'items': sorted(unavailable, key=lambda item: (item['item_type'], int(item['id']))),
+    }
+    report_path = Path('database/unavailable_themes.json')
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
 
 
 def _format_youtube_region_overview(
@@ -2672,6 +2819,8 @@ def _run_daily_update() -> None:
 
     # finish queue before writing `all` files
     queue.join()
+
+    _update_youtube_availability()
 
     growth = {}
     for db in databases:

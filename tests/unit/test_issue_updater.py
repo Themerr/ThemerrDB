@@ -699,6 +699,7 @@ def test_process_replacement_compares_youtube_availability(
         'id': 710,
         'youtube_theme_added_by': 'existing-user',
         'youtube_theme_url': previous_url,
+        'youtube_theme_availability': {'video_id': previous_id, 'status': 'unavailable'},
     }), encoding='utf-8')
     (tmp_path / 'submission.json').write_text(json.dumps({
         'database_url': 'https://www.themoviedb.org/movie/710',
@@ -724,7 +725,9 @@ def test_process_replacement_compares_youtube_availability(
     assert (tmp_path / 'duplicate.md').exists()
     assert not (tmp_path / 'auto_close.md').exists()
     assert not (tmp_path / 'exceptions.md').exists()
-    assert json.loads(item_file.read_text(encoding='utf-8'))['youtube_theme_url'] == youtube_url
+    updated = json.loads(item_file.read_text(encoding='utf-8'))
+    assert updated['youtube_theme_url'] == youtube_url
+    assert 'youtube_theme_availability' not in updated
 
 
 @pytest.mark.parametrize('database_url,item_type,item_id,title,type_label', [
@@ -1065,6 +1068,8 @@ def test_main_daily_update(daily_update_args, tmp_path, monkeypatch):
     updater.main()
 
     assert (tmp_path / 'database' / 'database_growth_stacked.svg').is_file()
+    report = json.loads((tmp_path / 'database' / 'unavailable_themes.json').read_text(encoding='utf-8'))
+    assert report == {'videos_checked': 0, 'videos_total': 0, 'items': []}
 
 
 def test_main_daily_update_keeps_listed_movie_and_prunes_unlisted_collection(daily_update_args, tmp_path, monkeypatch):
