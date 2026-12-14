@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+    "created_by": [
+        {
+            "credit_id": "6b0310864a26498d59146ac3",
+            "gender": 1,
+            "id": 429728,
+            "name": "Quinn Shephard",
+            "original_name": "Quinn Shephard",
+            "profile_path": "/jkpRJC7IDQnY0WVhjhMaSTBWunj.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-11-11",
+    "genres": [
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81983578",
+    "id": 291507,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-11-11",
+    "last_episode_to_air": {
+        "air_date": "2026-11-11",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7970311,
+        "name": "Coming Out",
+        "overview": "Sinful secrets threaten to tear Anya's world apart as Father Franklin chases answers, Elise demands the truth and Lisbeth makes a cunning Hail Mary move.",
+        "production_code": null,
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 291507,
+        "still_path": "/m3hYU5O0rHuH0vHkxluPPenmeLz.jpg",
+        "vote_average": 6.814,
+        "vote_count": 35
+    },
+    "name": "The Body",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "The Body",
+    "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+    "popularity": 66.1579,
+    "poster_path": "/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+    "production_companies": [
+        {
+            "id": 104327,
+            "logo_path": "/cmTiQHCHnLlFhifE0oG9ERFHFxL.png",
+            "name": "Felix Culpa",
+            "origin_country": "US"
+        },
+        {
+            "id": 317803,
+            "logo_path": null,
+            "name": "Ing\u00e9nue",
+            "origin_country": ""
+        },
+        {
+            "id": 318839,
+            "logo_path": null,
+            "name": "North Road Television Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 178464,
+            "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+            "name": "Netflix",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-11-11",
+            "episode_count": 8,
+            "id": 456459,
+            "name": "Season 1",
+            "overview": "After a dance-team initiation goes awry, a group of badly behaved Catholic school girls begin having prophetic visions that set off mass hysteria in their town.",
+            "poster_path": "/dlpA3iKKT0AfhQf91kgsJbD04AC.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "They pray hard and sin harder.",
+    "type": "Scripted",
+    "vote_average": 8.0,
+    "vote_count": 229,
+    "youtube_theme_added": 1797262361,
+    "youtube_theme_added_by": "363320151",
+    "youtube_theme_edited": 1797262361,
+    "youtube_theme_edited_by": "363320151",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=YdseFcRAato"
+}
