@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/jRZ3joUcg8YDCQYl4Tog5xhY6wk.jpg",
+    "belongs_to_collection": null,
+    "budget": 115000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 36955,
+    "imdb_id": "tt0111503",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "True Lies",
+    "overview": "A fearless, globe-trotting, terrorist-battling secret agent has his life turned upside down when he discovers his wife might be having an affair with a used car salesman while terrorists smuggle nuclear war heads into the United States.",
+    "popularity": 10.0088,
+    "poster_path": "/pqdvCBDThAOjlA0XBzbNm7GvwpU.jpg",
+    "production_companies": [
+        {
+            "id": 574,
+            "logo_path": "/8wdmrfGcDx3TJxYiiDksLzAW4pB.png",
+            "name": "Lightstorm Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1994-07-15",
+    "revenue": 378900000,
+    "runtime": 141,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "When he said I do, he never said what he did.",
+    "title": "True Lies",
+    "video": false,
+    "vote_average": 7.104,
+    "vote_count": 4871,
+    "youtube_theme_added": 1797283866,
+    "youtube_theme_added_by": "10282165",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-14",
+        "checked_on": "2026-12-14",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uO5ZabXychY"
+    },
+    "youtube_theme_edited": 1797283866,
+    "youtube_theme_edited_by": "10282165",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uO5ZabXychY"
+}
