@@ -79,10 +79,20 @@
     "title": "First Blood",
     "video": false,
     "vote_average": 7.524,
-    "vote_count": 7313,
+    "vote_count": 7314,
     "youtube_theme_added": 1696189586,
     "youtube_theme_added_by": "133672088",
-    "youtube_theme_edited": 1696189586,
-    "youtube_theme_edited_by": "133672088",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=jKEtyt0_TZE"
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wNLPrFXA_EM"
+    },
+    "youtube_theme_edited": 1797372632,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wNLPrFXA_EM"
 }
