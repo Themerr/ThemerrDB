@@ -63,18 +63,21 @@
     "tagline": "Set sail for Muppet mayhem!",
     "title": "Muppet Treasure Island",
     "video": false,
-    "vote_average": 6.7,
+    "vote_average": 6.738,
     "vote_count": 502,
     "youtube_theme_added": 1704393484,
     "youtube_theme_added_by": "154548452",
     "youtube_theme_availability": {
+        "age_restricted": false,
         "changed_on": "2026-12-15",
         "checked_on": "2026-12-15",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "GRgzQvIKynM"
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "LdgIF0wiv40"
     },
-    "youtube_theme_edited": 1704393484,
-    "youtube_theme_edited_by": "154548452",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=GRgzQvIKynM"
+    "youtube_theme_edited": 1797350632,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=LdgIF0wiv40"
 }
