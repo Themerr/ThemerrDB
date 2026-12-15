@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Bad Education",
     "overview": "Welcome to Abbey Grove Secondary School, where the students are struggling to grow up and the teachers are struggling to convince everyone they already have. After all, it\u2019s difficult to teach teenagers about becoming responsible adults when you\u2019re still trying to become one yourself.",
-    "popularity": 12.8634,
+    "popularity": 11.7995,
     "poster_path": "/xakwzUwWvGSViFdBqznQ6JwAq9T.jpg",
     "production_companies": [
         {
@@ -158,6 +158,16 @@
     "vote_count": 121,
     "youtube_theme_added": 1795495687,
     "youtube_theme_added_by": "38323818",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CCZpA0WFWhI"
+    },
     "youtube_theme_edited": 1795495687,
     "youtube_theme_edited_by": "38323818",
     "youtube_theme_url": "https://www.youtube.com/watch?v=CCZpA0WFWhI"

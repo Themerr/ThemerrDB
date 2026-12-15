@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Freddy vs. Jason",
     "overview": "Freddy Krueger and Jason Voorhees return to terrorize the teenagers of Elm Street. Only this time, they're out to get each other, too.",
-    "popularity": 7.1326,
+    "popularity": 7.2915,
     "poster_path": "/ffoBCQ7y63Tvo48HsJqr1XOiqiV.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "Even a killer has something to fear.",
     "title": "Freddy vs. Jason",
     "video": false,
-    "vote_average": 6.123,
+    "vote_average": 6.1,
     "vote_count": 3039,
     "youtube_theme_added": 1700186394,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HmE3AiLxSEA"
+    },
     "youtube_theme_edited": 1700186394,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HmE3AiLxSEA"

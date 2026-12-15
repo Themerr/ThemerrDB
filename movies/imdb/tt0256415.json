@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Sweet Home Alabama",
     "overview": "New York fashion designer Melanie Carmichael suddenly finds herself engaged to the city's most eligible bachelor. But her past holds many secrets\u2014including Jake, the redneck husband she married in high school, who refuses to divorce her. Bound and determined to end their contentious relationship once and for all, Melanie sneaks back home to Alabama to confront her past.",
-    "popularity": 6.0817,
+    "popularity": 5.6962,
     "poster_path": "/698cbxq0SRwCdOPG5Bwi7JDk12d.jpg",
     "production_companies": [
         {
@@ -75,6 +75,21 @@
     "vote_count": 1836,
     "youtube_theme_added": 1763183199,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "8iCKDyg1pdk"
+    },
     "youtube_theme_edited": 1763183199,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8iCKDyg1pdk"

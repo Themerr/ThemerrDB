@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Veronica Mars",
     "overview": "In the fictional town of Neptune, California, student Veronica Mars progresses from high school to college while moonlighting as a private investigator under the tutelage of her detective father.",
-    "popularity": 50.9346,
+    "popularity": 46.6383,
     "poster_path": "/vOdJETEueGgUqJR4UvwTdUoJhvO.jpg",
     "production_companies": [
         {
@@ -182,6 +182,16 @@
     "vote_count": 756,
     "youtube_theme_added": 1791243267,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DxOkyFzCowU"
+    },
     "youtube_theme_edited": 1791243267,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DxOkyFzCowU"

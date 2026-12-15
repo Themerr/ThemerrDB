@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Fantasy Island",
     "overview": "Mr. Roarke and his three assistants run a tropical paradise where guests come in to have their wildest dreams and fantasies come true.",
-    "popularity": 8.9656,
+    "popularity": 8.4418,
     "poster_path": "/6KqXJr6J2bDBCwvMkRpsZxKYQiB.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -96,6 +96,16 @@
     "vote_count": 17,
     "youtube_theme_added": 1796782858,
     "youtube_theme_added_by": "45623083",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "G5Ee5To1Ofs"
+    },
     "youtube_theme_edited": 1796782858,
     "youtube_theme_edited_by": "45623083",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G5Ee5To1Ofs"

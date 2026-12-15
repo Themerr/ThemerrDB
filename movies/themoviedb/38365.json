@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Grown Ups",
     "overview": "After their high school basketball coach passes away, five good friends and former teammates reunite for a Fourth of July holiday weekend.",
-    "popularity": 12.9337,
+    "popularity": 11.694,
     "poster_path": "/cQGM5k1NtU85n4TUlrOrwijSCcm.jpg",
     "production_companies": [
         {
@@ -70,6 +70,16 @@
     "vote_count": 7026,
     "youtube_theme_added": 1719364630,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HQ5mRuvpYKk"
+    },
     "youtube_theme_edited": 1795748232,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HQ5mRuvpYKk"

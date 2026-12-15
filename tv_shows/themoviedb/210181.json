@@ -90,7 +90,7 @@
     "original_language": "ja",
     "original_name": "SYNDUALITY Noir",
     "overview": "The year is 2242. Kanata wants to be a Drifter and meets Noir, who is a dud Magus with no memories. However, because Noir excels in battle against the Enders, Kanata partners with her and discovers exactly what it takes to be a Drifter.",
-    "popularity": 16.0746,
+    "popularity": 14.8254,
     "poster_path": "/x97QNSsHpHaq3HsbYD5Nhbsmr11.jpg",
     "production_companies": [
         {
@@ -167,6 +167,16 @@
     "vote_count": 26,
     "youtube_theme_added": 1715456663,
     "youtube_theme_added_by": "138393558",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "AjfxBiqROso"
+    },
     "youtube_theme_edited": 1715456663,
     "youtube_theme_edited_by": "138393558",
     "youtube_theme_url": "https://www.youtube.com/watch?v=AjfxBiqROso"

@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "Nip/Tuck",
     "overview": "Hotshot plastic surgeons Dr. Sean McNamara and Dr. Christian Troy experience full-blown midlife crises as they confront career, family and romance problems.",
-    "popularity": 58.8594,
+    "popularity": 54.46,
     "poster_path": "/v5uEYpNbjGmJC59xqvmPW58aSTl.jpg",
     "production_companies": [
         {
@@ -186,6 +186,16 @@
     "vote_count": 555,
     "youtube_theme_added": 1795452472,
     "youtube_theme_added_by": "228987724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DIyBfbxWQGY"
+    },
     "youtube_theme_edited": 1795452472,
     "youtube_theme_edited_by": "228987724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DIyBfbxWQGY"

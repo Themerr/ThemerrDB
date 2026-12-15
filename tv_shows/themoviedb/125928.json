@@ -60,7 +60,7 @@
     "original_language": "en",
     "original_name": "My Adventures with Superman",
     "overview": "Twenty-somethings Clark Kent, the bright and driven Lois Lane, and their best friend Jimmy Olsen begin to discover who they are and everything they can accomplish together as an investigative reporting team at the Daily Planet.",
-    "popularity": 23.8089,
+    "popularity": 22.1653,
     "poster_path": "/eqCGgjQJRImIZp8dUOx1YUpx1dj.jpg",
     "production_companies": [
         {
@@ -135,6 +135,16 @@
     "vote_count": 289,
     "youtube_theme_added": 1720403664,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "H8zqDd4bdmE"
+    },
     "youtube_theme_edited": 1720403664,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=H8zqDd4bdmE"

@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "The Girl from Plainville",
     "overview": "The controversial case of Michelle Carter, who was convicted in 2017 of involuntary manslaughter for encouraging the suicide of her then-boyfriend via texts and phone calls.",
-    "popularity": 4.8223,
+    "popularity": 4.5503,
     "poster_path": "/ywYvAZlJYh5yKoYafFPeur0C3KH.jpg",
     "production_companies": [
         {
@@ -138,6 +138,16 @@
     "vote_count": 99,
     "youtube_theme_added": 1797037337,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BYXdz3XLmz4"
+    },
     "youtube_theme_edited": 1797037337,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BYXdz3XLmz4"

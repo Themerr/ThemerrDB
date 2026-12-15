@@ -54,7 +54,7 @@
     "original_language": "en",
     "original_name": "Anne of Green Gables",
     "overview": "Anne Shirley, an orphan, is fostered by farmer Matthew Cuthbert and his sister Marilla, who were expecting a boy to be sent them to help with their farm work. They accept Anne, who quickly endears herself to them and to the local villagers.",
-    "popularity": 5.4427,
+    "popularity": 4.9803,
     "poster_path": "/lqTuyQ78sienMLG44jEX7JeLYuk.jpg",
     "production_companies": [
         {
@@ -97,6 +97,16 @@
     "vote_count": 39,
     "youtube_theme_added": 1797034115,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "C4Ta5az-B6g"
+    },
     "youtube_theme_edited": 1797034115,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=C4Ta5az-B6g"

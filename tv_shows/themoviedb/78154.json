@@ -61,7 +61,7 @@
     "original_language": "it",
     "original_name": "L'amica geniale",
     "overview": "When the most important friend in her life seems to have disappeared without a trace, Elena Greco, a now-elderly woman immersed in a house full of books, turns on her computer and starts writing the story of their friendship.",
-    "popularity": 21.516,
+    "popularity": 20.6981,
     "poster_path": "/73JsZG2jXe5yYZ5k49HP8oPh7rq.jpg",
     "production_companies": [
         {
@@ -190,6 +190,16 @@
     "vote_count": 249,
     "youtube_theme_added": 1780954797,
     "youtube_theme_added_by": "16062455",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "G9dNg9oxruc"
+    },
     "youtube_theme_edited": 1780954797,
     "youtube_theme_edited_by": "16062455",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G9dNg9oxruc"

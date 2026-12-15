@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Police Squad!",
     "overview": "In this cult parody of cop dramas, replete with farce and sight gags, Lieutenant Frank Drebin and his fellow officers from Police Squad bungle their way though crime investigations.",
-    "popularity": 8.0145,
+    "popularity": 6.7083,
     "poster_path": "/nTysaMSwBxy7FLK7M6ivfm6BVRc.jpg",
     "production_companies": [
         {
@@ -124,6 +124,16 @@
     "vote_count": 474,
     "youtube_theme_added": 1789719703,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "H6Lzpz-Emhs"
+    },
     "youtube_theme_edited": 1789719703,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=H6Lzpz-Emhs"

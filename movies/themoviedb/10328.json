@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Cocoon",
     "overview": "When a group of trespassing seniors swim in a pool containing alien cocoons, they find themselves energized with youthful vigor.",
-    "popularity": 4.3562,
+    "popularity": 4.0459,
     "poster_path": "/1rMrT8GW90as9kd4oVGhYQgGCLM.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 1498,
     "youtube_theme_added": 1711227685,
     "youtube_theme_added_by": "41122769",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Bze-37ZP4qk"
+    },
     "youtube_theme_edited": 1711227685,
     "youtube_theme_edited_by": "41122769",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Bze-37ZP4qk"

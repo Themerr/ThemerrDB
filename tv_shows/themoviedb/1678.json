@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "The Golden Girls",
     "overview": "Four Southern Florida seniors share a house, their dreams, and a whole lot of cheesecake. Bright, promiscuous, clueless and hilarious, these lovely, mismatched ladies form the perfect circle of friends.",
-    "popularity": 48.8454,
+    "popularity": 48.0025,
     "poster_path": "/1qoHn5J0Qclte98j1olNbOQOXVz.jpg",
     "production_companies": [
         {
@@ -180,6 +180,16 @@
     "vote_count": 433,
     "youtube_theme_added": 1719927833,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "GWbz_mIAShM"
+    },
     "youtube_theme_edited": 1719927833,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=GWbz_mIAShM"

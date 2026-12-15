@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Seberg",
     "overview": "An ambitious young FBI agent is assigned to investigate iconic actress Jean Seberg when she becomes embroiled in the tumultuous civil rights movement in late 1960s Los Angeles.",
-    "popularity": 2.2004,
+    "popularity": 1.9384,
     "poster_path": "/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
     "production_companies": [
         {
@@ -78,6 +78,16 @@
     "vote_count": 300,
     "youtube_theme_added": 1722886912,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8jtNYPxZs2o"
+    },
     "youtube_theme_edited": 1722886912,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8jtNYPxZs2o"

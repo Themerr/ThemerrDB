@@ -22,7 +22,7 @@
     "original_language": "fr",
     "original_title": "Bonne Conduite",
     "overview": "Pauline has her own way of doing road safety: as a trainer in a point recovery center during the day, she becomes a serial killer of drivers at night.",
-    "popularity": 0.8396,
+    "popularity": 0.7604,
     "poster_path": "/cUG0fuNLXnFBEweGs8of38KtXlw.jpg",
     "production_companies": [
         {
@@ -74,6 +74,16 @@
     "vote_count": 170,
     "youtube_theme_added": 1710174659,
     "youtube_theme_added_by": "6182107",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9ogTqDU3chk"
+    },
     "youtube_theme_edited": 1710174659,
     "youtube_theme_edited_by": "6182107",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9ogTqDU3chk"

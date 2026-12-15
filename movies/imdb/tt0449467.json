@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Babel",
     "overview": "Tragedy strikes a married couple vacationing in the Moroccan desert, which jumpstarts an interlocking story involving four different families.",
-    "popularity": 6.2335,
+    "popularity": 6.6147,
     "poster_path": "/fCHqcBl1LFDIGurUDEdFCpkYTnH.jpg",
     "production_companies": [
         {
@@ -98,6 +98,16 @@
     "vote_count": 4302,
     "youtube_theme_added": 1684686092,
     "youtube_theme_added_by": "28462047",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DHUMsNRvEIs"
+    },
     "youtube_theme_edited": 1684686092,
     "youtube_theme_edited_by": "28462047",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DHUMsNRvEIs"

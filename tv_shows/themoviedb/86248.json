@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Upload",
     "overview": "In 2033, people who are near death can be \u201cuploaded\u201d into virtual reality hotels run by 6 tech firms. Cash-strapped Nora lives in Brooklyn and works customer service for the luxurious \u201cLakeview\u201d digital afterlife. When L.A. party-boy/coder Nathan\u2019s self-driving car crashes, his high-maintenance girlfriend uploads him permanently into Nora\u2019s VR world.",
-    "popularity": 26.1442,
+    "popularity": 23.7283,
     "poster_path": "/6TPGDrU9MyWbn2TpggJphVAVXiq.jpg",
     "production_companies": [
         {
@@ -174,6 +174,16 @@
     "vote_count": 1541,
     "youtube_theme_added": 1704916290,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "EJxpxIUnsrU"
+    },
     "youtube_theme_edited": 1704916290,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=EJxpxIUnsrU"

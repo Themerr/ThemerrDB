@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Jaws 2",
     "overview": "Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters.",
-    "popularity": 6.2186,
+    "popularity": 5.9898,
     "poster_path": "/cN3ijEwsn4kBaRuHfcJpAQJbeWe.jpg",
     "production_companies": [
         {
@@ -68,6 +68,16 @@
     "vote_count": 2238,
     "youtube_theme_added": 1712152583,
     "youtube_theme_added_by": "36286959",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ALT2YrzQqpo"
+    },
     "youtube_theme_edited": 1712152583,
     "youtube_theme_edited_by": "36286959",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ALT2YrzQqpo"

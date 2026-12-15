@@ -31,7 +31,7 @@
     "original_language": "ja",
     "original_title": "\u30b4\u30b8\u30e9-1.0",
     "overview": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-    "popularity": 22.608,
+    "popularity": 21.1959,
     "poster_path": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
     "production_companies": [
         {
@@ -80,9 +80,23 @@
     "title": "Godzilla Minus One",
     "video": false,
     "vote_average": 7.634,
-    "vote_count": 3825,
+    "vote_count": 3827,
     "youtube_theme_added": 1701818716,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Am1Ev_sJ454"
+    },
     "youtube_theme_edited": 1701818716,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Am1Ev_sJ454"

@@ -44,6 +44,16 @@
     "url": "https://www.igdb.com/games/call-of-duty-warzone",
     "youtube_theme_added": 1676301334,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "D2nvD6Eduj0"
+    },
     "youtube_theme_edited": 1676301334,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=D2nvD6Eduj0"

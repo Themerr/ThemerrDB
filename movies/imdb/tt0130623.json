@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Dinosaur",
     "overview": "An orphaned dinosaur raised by lemurs joins an arduous trek to a sanctuary after a meteorite shower destroys his family home.",
-    "popularity": 8.2166,
+    "popularity": 7.0751,
     "poster_path": "/rSje3FS7ycJSglowlngjsvDt7vO.jpg",
     "production_companies": [
         {
@@ -77,6 +77,16 @@
     "vote_count": 2875,
     "youtube_theme_added": 1797041966,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "B9ubdk1tuI0"
+    },
     "youtube_theme_edited": 1797041966,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=B9ubdk1tuI0"

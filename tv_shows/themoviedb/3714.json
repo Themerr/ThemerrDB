@@ -81,7 +81,7 @@
     "original_language": "sv",
     "original_name": "Pippi L\u00e5ngstrump",
     "overview": "The adventures of Pippi Longstocking, an eccentric, super-strong, redheaded moppet and her best friends Tommy and Annika.",
-    "popularity": 11.3709,
+    "popularity": 10.5507,
     "poster_path": "/bCMX9FK7fD6BncwsTFBhGAVvgTA.jpg",
     "production_companies": [
         {
@@ -142,6 +142,22 @@
     "vote_count": 193,
     "youtube_theme_added": 1797034957,
     "youtube_theme_added_by": "9823805",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "MT",
+                "ST",
+                "VA"
+            ]
+        },
+        "status": "available",
+        "video_id": "Dw88frvlOCA"
+    },
     "youtube_theme_edited": 1797034957,
     "youtube_theme_edited_by": "9823805",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Dw88frvlOCA"

@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Sonic the Hedgehog 3",
     "overview": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet.",
-    "popularity": 24.2201,
+    "popularity": 23.0679,
     "poster_path": "/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
     "production_companies": [
         {
@@ -116,9 +116,24 @@
     "title": "Sonic the Hedgehog 3",
     "video": false,
     "vote_average": 7.6,
-    "vote_count": 3591,
+    "vote_count": 3592,
     "youtube_theme_added": 1797029702,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Czon_bUZAGk"
+    },
     "youtube_theme_edited": 1797029702,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Czon_bUZAGk"

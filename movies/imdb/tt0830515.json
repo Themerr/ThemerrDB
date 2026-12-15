@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Quantum of Solace",
     "overview": "Betrayed by Vesper, the woman he loved, 007 fights the urge to make his latest mission personal. Pursuing his determination to uncover the truth, Bond and M interrogate Mr. White, who reveals that the organization that blackmailed Vesper is far more complex and dangerous than anyone had imagined.",
-    "popularity": 13.1078,
+    "popularity": 12.8758,
     "poster_path": "/e3DXXLJHGqMx9yYpXsql1XNljmM.jpg",
     "production_companies": [
         {
@@ -105,9 +105,19 @@
     "title": "Quantum of Solace",
     "video": false,
     "vote_average": 6.348,
-    "vote_count": 8995,
+    "vote_count": 8998,
     "youtube_theme_added": 1675715976,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BFwmQZWdOSY"
+    },
     "youtube_theme_edited": 1675715976,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BFwmQZWdOSY"

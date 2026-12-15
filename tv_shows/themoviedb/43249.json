@@ -53,7 +53,7 @@
     "original_language": "ja",
     "original_name": "AIKa",
     "overview": "Aika Sumeragi works as a salvager for hire, but gets caught up in a plot for world domination.",
-    "popularity": 10.8089,
+    "popularity": 11.407,
     "poster_path": "/t0ooRM2kpIlzRpGpJ7oxBFGB0lW.jpg",
     "production_companies": [
         {
@@ -106,6 +106,16 @@
     "vote_count": 202,
     "youtube_theme_added": 1797052137,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ChBeT0-kzdg"
+    },
     "youtube_theme_edited": 1797052137,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ChBeT0-kzdg"

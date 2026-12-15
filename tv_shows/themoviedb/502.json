@@ -47,17 +47,17 @@
     ],
     "last_air_date": "2026-12-07",
     "last_episode_to_air": {
-        "air_date": "2026-12-07",
-        "episode_number": 16,
+        "air_date": "2026-12-14",
+        "episode_number": 17,
         "episode_type": "standard",
-        "id": 8154430,
-        "name": "Abby's Beastie Bestie",
+        "id": 8154433,
+        "name": "Elmo's Game Night",
         "overview": "",
         "production_code": null,
         "runtime": 30,
         "season_number": 56,
         "show_id": 502,
-        "still_path": "/aQlkyDSLCjtKlwVtGDUh3ieYF1c.jpg",
+        "still_path": "/k8bKdpOprfCZppfgUX88NwyBMkU.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -112,21 +112,7 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-14",
-        "episode_number": 17,
-        "episode_type": "standard",
-        "id": 8154433,
-        "name": "Elmo's Game Night",
-        "overview": "",
-        "production_code": null,
-        "runtime": 30,
-        "season_number": 56,
-        "show_id": 502,
-        "still_path": "/k8bKdpOprfCZppfgUX88NwyBMkU.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 3673,
     "number_of_seasons": 56,
     "origin_country": [
@@ -135,7 +121,7 @@
     "original_language": "en",
     "original_name": "Sesame Street",
     "overview": "On a special inner city street, the inhabitants\u2014human and muppet\u2014teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
-    "popularity": 227.2226,
+    "popularity": 217.7365,
     "poster_path": "/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
     "production_companies": [
         {
@@ -740,8 +726,8 @@
     "status": "Returning Series",
     "tagline": "Kindness is in the air.",
     "type": "Scripted",
-    "vote_average": 7.149,
-    "vote_count": 306,
+    "vote_average": 7.151,
+    "vote_count": 307,
     "youtube_theme_added": 1795464446,
     "youtube_theme_added_by": "178345140",
     "youtube_theme_edited": 1795464446,

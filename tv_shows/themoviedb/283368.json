@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Miss Governor",
     "overview": "As she tries to shine in politics, Mississippi's first Black lieutenant governor must manage her zany family and overcome a boss who's stuck in the past.",
-    "popularity": 7.9176,
+    "popularity": 7.454,
     "poster_path": "/xI5URJDLJMfTsdn5PHoJUjeeHOz.jpg",
     "production_companies": [
         {
@@ -114,6 +114,16 @@
     "vote_count": 22,
     "youtube_theme_added": 1797029132,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DVDCNmdi7QI"
+    },
     "youtube_theme_edited": 1797029132,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DVDCNmdi7QI"

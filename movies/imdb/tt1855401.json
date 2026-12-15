@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Tim and Eric's Billion Dollar Movie",
     "overview": "Two guys get a billion dollars to make a movie, only to watch their dream run off course.",
-    "popularity": 1.9014,
+    "popularity": 1.5381,
     "poster_path": "/bcipzEhr7xh9bfvqLq3iqJjnFdk.jpg",
     "production_companies": [
         {
@@ -71,6 +71,16 @@
     "vote_count": 147,
     "youtube_theme_added": 1675621221,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9WpV676fKlc"
+    },
     "youtube_theme_edited": 1675621221,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9WpV676fKlc"

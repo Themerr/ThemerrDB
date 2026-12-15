@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "The Christmas Chronicles",
     "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
-    "popularity": 14.1421,
+    "popularity": 13.412,
     "poster_path": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 2502,
     "youtube_theme_added": 1701576500,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Blbcc5mS0DI"
+    },
     "youtube_theme_edited": 1701576500,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Blbcc5mS0DI"

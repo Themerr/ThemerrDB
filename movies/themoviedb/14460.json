@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Battle Beyond the Stars",
     "overview": "A young farmer assembles a band of diverse mercenaries to defend his peaceful planet from an evil tyrant.",
-    "popularity": 2.9673,
+    "popularity": 3.0241,
     "poster_path": "/2PKjoWF8Y46lYjPDS2ARgNAnzC0.jpg",
     "production_companies": [
         {
@@ -61,6 +61,16 @@
     "vote_count": 242,
     "youtube_theme_added": 1697056973,
     "youtube_theme_added_by": "46382192",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9mSgqMOKJho"
+    },
     "youtube_theme_edited": 1697056973,
     "youtube_theme_edited_by": "46382192",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9mSgqMOKJho"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Blues Brothers",
     "overview": "Just released from prison, Jake Blues puts his old band back together with his brother Elwood to save the Catholic home where they were raised.",
-    "popularity": 9.6951,
+    "popularity": 8.6245,
     "poster_path": "/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg",
     "production_companies": [
         {
@@ -66,6 +66,16 @@
     "vote_count": 4806,
     "youtube_theme_added": 1675902435,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9DgFOsEs-kE"
+    },
     "youtube_theme_edited": 1675902435,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9DgFOsEs-kE"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Back to the Future",
     "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to history by rekindling his parents' romance and - with the help of his eccentric inventor friend Doc Brown - return to 1985.",
-    "popularity": 28.8268,
+    "popularity": 29.4564,
     "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
     "production_companies": [
         {
@@ -69,9 +69,19 @@
     "title": "Back to the Future",
     "video": false,
     "vote_average": 8.332,
-    "vote_count": 22964,
+    "vote_count": 22966,
     "youtube_theme_added": 1675735767,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "GNDxaOFkbBY"
+    },
     "youtube_theme_edited": 1675735767,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=GNDxaOFkbBY"

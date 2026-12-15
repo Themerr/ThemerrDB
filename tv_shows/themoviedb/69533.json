@@ -60,7 +60,7 @@
     "original_language": "en",
     "original_name": "Maigret",
     "overview": "Adaptation of the novels written by Georges Simenon featuring his fictional French police commissioner Jules Maigret.",
-    "popularity": 10.1548,
+    "popularity": 9.4806,
     "poster_path": "/9tOxJjyVwMkkQzgCbPq1Szy9ttN.jpg",
     "production_companies": [
         {
@@ -125,6 +125,16 @@
     "vote_count": 95,
     "youtube_theme_added": 1790324779,
     "youtube_theme_added_by": "16062455",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Dxvezp862Ig"
+    },
     "youtube_theme_edited": 1790324779,
     "youtube_theme_edited_by": "16062455",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Dxvezp862Ig"

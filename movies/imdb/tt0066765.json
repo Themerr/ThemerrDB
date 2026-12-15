@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "And Now for Something Completely Different",
     "overview": "A collection of Monty Python's Flying Circus skits from the first two seasons of their British TV series.",
-    "popularity": 2.8447,
+    "popularity": 2.9789,
     "poster_path": "/ajbdFQLvJTlNu4LnVWGnNMb4mZ8.jpg",
     "production_companies": [
         {
@@ -69,6 +69,16 @@
     "vote_count": 623,
     "youtube_theme_added": 1711242725,
     "youtube_theme_added_by": "41122769",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Fb6zQ9wj0Xo"
+    },
     "youtube_theme_edited": 1711242725,
     "youtube_theme_edited_by": "41122769",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Fb6zQ9wj0Xo"

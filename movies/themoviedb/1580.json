@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Rope",
     "overview": "Two young men attempt to prove they committed the perfect murder by hosting a dinner party for the family of a classmate they just strangled to death.",
-    "popularity": 6.1813,
+    "popularity": 7.0016,
     "poster_path": "/9ar6rxLDB8kagAnXZKn6h9smscr.jpg",
     "production_companies": [
         {
@@ -61,6 +61,20 @@
     "vote_count": 3187,
     "youtube_theme_added": 1717816544,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "unlisted",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "EobIxLshWZ8"
+    },
     "youtube_theme_edited": 1717816544,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=EobIxLshWZ8"

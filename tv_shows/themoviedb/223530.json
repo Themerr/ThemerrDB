@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Starfleet Academy",
     "overview": "A young group of cadets come together to pursue a common dream of hope and optimism. Under the watchful and demanding eyes of their instructors, they will discover what it takes to become Starfleet officers as they navigate blossoming friendships, explosive rivalries, first loves and a new enemy that threatens both the Academy and the Federation itself.",
-    "popularity": 13.2009,
+    "popularity": 11.5846,
     "poster_path": "/m4JnADIJkF5ck6jq7GUEcPBKxd0.jpg",
     "production_companies": [
         {
@@ -128,6 +128,16 @@
     "vote_count": 269,
     "youtube_theme_added": 1795311459,
     "youtube_theme_added_by": "54457966",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BIUkaUUBsbE"
+    },
     "youtube_theme_edited": 1795311459,
     "youtube_theme_edited_by": "54457966",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BIUkaUUBsbE"

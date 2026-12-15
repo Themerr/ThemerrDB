@@ -20,7 +20,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-01",
+    "last_air_date": "2026-12-08",
     "last_episode_to_air": {
         "air_date": "2026-12-08",
         "episode_number": 10,
@@ -50,10 +50,10 @@
         "episode_number": 11,
         "episode_type": "standard",
         "id": 7904464,
-        "name": "The Obscured Truth",
-        "overview": "",
+        "name": "The Unclear Truth",
+        "overview": "In the past, Melville became captivated by Cranberry\u2019s overwhelming strength and the beauty of fresh blood on a snowy mountain, falling into a battle-crazed obsession. Now her deadly blade ambushes Clantail and the others at an underground lake, sending waves of despair through the group! Burning with rage and grief, Lazuline uses her unique teleportation ability to corner the crazed target, but the battle descends into chaos!",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 337277,
         "still_path": "/cM6zABJBWAjO8ktATncQPQiSWu8.jpg",
@@ -68,7 +68,7 @@
     "original_language": "ja",
     "original_name": "\u9b54\u6cd5\u5c11\u5973\u80b2\u6210\u8a08\u753brestart",
     "overview": "Once again, sixteen Magical Girls have been assembled for a high-stakes challenge. Every three days, their Magical Phone pulls them into an RPG-like simulation where they have to work together to fight enemies, solve puzzles, and earn Magical Candy to advance. A staggering ten billion yen reward awaits them at the end\u2014but only for the players who land the finishing blow. With such a tantalizing prize on the line, it's only a matter of time before the girls turn on each other\u2014and if their hit points drop to zero, a game over will be the least of their worries...",
-    "popularity": 4.871,
+    "popularity": 5.3361,
     "poster_path": "/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
     "production_companies": [
         {
@@ -143,8 +143,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.5,
+    "vote_count": 1,
     "youtube_theme_added": 1792885488,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_edited": 1792885488,

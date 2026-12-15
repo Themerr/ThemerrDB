@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Catwoman",
     "overview": "Liquidated after discovering a corporate conspiracy, mild-mannered graphic artist Patience Phillips washes up on an island, where she's resurrected and endowed with the prowess of a cat \u2014 and she's eager to use her new skills... as a vigilante. Before you can say \"cat and mouse\", handsome gumshoe Tom Lone is on her tail, fascinated by both of her personas.",
-    "popularity": 6.6157,
+    "popularity": 6.575,
     "poster_path": "/pvnPgukFyEKgCzyOxyLiwyZ8T1C.jpg",
     "production_companies": [
         {
@@ -100,6 +100,16 @@
     "vote_count": 3787,
     "youtube_theme_added": 1702165676,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FAfLAmsYiAo"
+    },
     "youtube_theme_edited": 1702165676,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FAfLAmsYiAo"

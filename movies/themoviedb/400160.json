@@ -39,7 +39,7 @@
     "original_language": "en",
     "original_title": "The SpongeBob Movie: Sponge on the Run",
     "overview": "When his best friend Gary is suddenly snatched away, SpongeBob takes Patrick on a madcap mission far beyond Bikini Bottom to save their pink-shelled pal.",
-    "popularity": 6.522,
+    "popularity": 6.2839,
     "poster_path": "/jlJ8nDhMhCYJuzOw3f52CP1W8MW.jpg",
     "production_companies": [
         {
@@ -118,6 +118,16 @@
     "vote_count": 3069,
     "youtube_theme_added": 1675699792,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FyB7nbbgATA"
+    },
     "youtube_theme_edited": 1795747882,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FyB7nbbgATA"

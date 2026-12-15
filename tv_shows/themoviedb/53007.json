@@ -79,7 +79,7 @@
     "original_language": "fr",
     "original_name": "Burger Quiz",
     "overview": "A French humorous game show taking place in a burger restaurant which is managed by the TV host.",
-    "popularity": 23.2239,
+    "popularity": 21.634,
     "poster_path": "/oiT0r9RW98aDvELLkpG2QG0uU4e.jpg",
     "production_companies": [
         {
@@ -168,6 +168,16 @@
     "vote_count": 28,
     "youtube_theme_added": 1722607460,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8p3f6S1njhU"
+    },
     "youtube_theme_edited": 1722607460,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8p3f6S1njhU"

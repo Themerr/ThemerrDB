@@ -39,7 +39,7 @@
     "original_language": "en",
     "original_title": "Despicable Me 4",
     "overview": "Gru and Lucy and their girls\u2014Margo, Edith and Agnes\u2014welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
-    "popularity": 19.4795,
+    "popularity": 17.7163,
     "poster_path": "/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
     "production_companies": [
         {
@@ -77,9 +77,19 @@
     "title": "Despicable Me 4",
     "video": false,
     "vote_average": 6.944,
-    "vote_count": 3501,
+    "vote_count": 3502,
     "youtube_theme_added": 1791726176,
     "youtube_theme_added_by": "135406459",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9YXWQS6lwuE"
+    },
     "youtube_theme_edited": 1791726176,
     "youtube_theme_edited_by": "135406459",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9YXWQS6lwuE"

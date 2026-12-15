@@ -22,7 +22,7 @@
     "original_language": "de",
     "original_title": "Das Leben der Anderen",
     "overview": "In 1984 East Berlin, dedicated Stasi officer Gerd Wiesler begins spying on a famous playwright and his actress-lover Christa-Maria. Wiesler becomes unexpectedly sympathetic to the couple, and faces conflicting loyalties when his superior takes a liking to Christa-Maria.",
-    "popularity": 11.85,
+    "popularity": 11.5717,
     "poster_path": "/cVUDMnskSc01rdbyH0tLATTJUdP.jpg",
     "production_companies": [
         {
@@ -76,9 +76,19 @@
     "title": "The Lives of Others",
     "video": false,
     "vote_average": 8.039,
-    "vote_count": 4419,
+    "vote_count": 4422,
     "youtube_theme_added": 1715455905,
     "youtube_theme_added_by": "13771489",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Dz48W9UMRL0"
+    },
     "youtube_theme_edited": 1715455905,
     "youtube_theme_edited_by": "13771489",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Dz48W9UMRL0"

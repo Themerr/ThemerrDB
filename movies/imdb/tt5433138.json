@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "F9",
     "overview": "Dominic Toretto and his crew battle the most skilled assassin and high-performance driver they've ever encountered: his forsaken brother.",
-    "popularity": 8.4856,
+    "popularity": 7.9292,
     "poster_path": "/deEmLILTPejEb6OGsXRJ5MCvyDW.jpg",
     "production_companies": [
         {
@@ -102,9 +102,19 @@
     "title": "F9",
     "video": false,
     "vote_average": 6.955,
-    "vote_count": 8022,
+    "vote_count": 8024,
     "youtube_theme_added": 1715443769,
     "youtube_theme_added_by": "59452141",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CYRSazil8Bs"
+    },
     "youtube_theme_edited": 1715443769,
     "youtube_theme_edited_by": "59452141",
     "youtube_theme_url": "https://www.youtube.com/watch?v=CYRSazil8Bs"

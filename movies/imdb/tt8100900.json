@@ -35,7 +35,7 @@
     "original_language": "ja",
     "original_title": "\u30b3\u30fc\u30c9\u30ae\u30a2\u30b9 \u53cd\u9006\u306e\u30eb\u30eb\u30fc\u30b7\u30e5\u2160 \u8208\u9053",
     "overview": "The world is at war. Lelouch Lamperouge, an exiled prince, encounters a strange girl known as C.C., who gifts him with a great power. With this ability, Lelouch can get anyone to do as he wills. But the power of Geass: is it a blessing\u2026or a curse?",
-    "popularity": 2.2563,
+    "popularity": 1.9652,
     "poster_path": "/lRfTNdwfcXnECZXeZswMOSV3q36.jpg",
     "production_companies": [
         {
@@ -70,6 +70,20 @@
     "vote_count": 45,
     "youtube_theme_added": 1797042087,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "G8CFuZ9MseQ"
+    },
     "youtube_theme_edited": 1797042087,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G8CFuZ9MseQ"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Batman",
     "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
-    "popularity": 36.8485,
+    "popularity": 35.1101,
     "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
     "production_companies": [
         {
@@ -81,9 +81,19 @@
     "title": "The Batman",
     "video": false,
     "vote_average": 7.676,
-    "vote_count": 13082,
+    "vote_count": 13086,
     "youtube_theme_added": 1674853073,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Cwcinb2OxUo"
+    },
     "youtube_theme_edited": 1674853073,
     "youtube_theme_edited_by": "19782651",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Cwcinb2OxUo"

@@ -26,7 +26,7 @@
     "original_language": "it",
     "original_title": "Tenebre",
     "overview": "A razor-wielding serial killer is on the loose, murdering those around Peter Neal, an American mystery author in Italy to promote his newest novel.",
-    "popularity": 2.9294,
+    "popularity": 2.5502,
     "poster_path": "/uWNCyUX9sjtnhleqyw2W5ECijlP.jpg",
     "production_companies": [
         {
@@ -61,6 +61,16 @@
     "vote_count": 746,
     "youtube_theme_added": 1675639661,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "AO5DnxR3nb8"
+    },
     "youtube_theme_edited": 1675639661,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=AO5DnxR3nb8"

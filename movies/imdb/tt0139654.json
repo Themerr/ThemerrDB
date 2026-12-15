@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Training Day",
     "overview": "On his first day on the job as a narcotics officer, a rookie cop works with a rogue detective who isn't what he appears.",
-    "popularity": 11.9736,
+    "popularity": 11.9188,
     "poster_path": "/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
     "production_companies": [
         {
@@ -105,6 +105,16 @@
     "vote_count": 7106,
     "youtube_theme_added": 1675535654,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "GIB9WV5-Z9A"
+    },
     "youtube_theme_edited": 1675535654,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=GIB9WV5-Z9A"

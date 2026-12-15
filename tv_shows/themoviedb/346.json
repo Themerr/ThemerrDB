@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "American Dragon: Jake Long",
     "overview": "American Dragon is a coming of age comedy-action series about Jake Long, a 13-year-old Asian-American boy who strives to find balance in his life as a skateboard-grinding, New York 'tween while learning to master his mystical powers (in his secret identity) as the American Dragon, the protector and guardian of all magical creatures secretly living amidst the human world.",
-    "popularity": 21.8807,
+    "popularity": 20.7914,
     "poster_path": "/sAgoJOdvuMa3DD0JDpos9bdaF9S.jpg",
     "production_companies": [
         {
@@ -134,6 +134,16 @@
     "vote_count": 537,
     "youtube_theme_added": 1783293153,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8o3JrdPMNdQ"
+    },
     "youtube_theme_edited": 1783293153,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8o3JrdPMNdQ"

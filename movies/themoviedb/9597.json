@@ -38,7 +38,7 @@
     "original_language": "fr",
     "original_title": "Vidocq",
     "overview": "Paris, 1830. In the heart of the town, Vidocq, a famous detective, disappears as he fights the Alchemist, an assassin that he has been pursuing for a few months. His young biographer, Etienne Boisset, decides to avenge Vidocq's death and takes the investigation on...",
-    "popularity": 1.7797,
+    "popularity": 1.4353,
     "poster_path": "/3wkhE9fgX1rZbk4oQuzSd5Hoizz.jpg",
     "production_companies": [
         {
@@ -85,6 +85,16 @@
     "vote_count": 616,
     "youtube_theme_added": 1797046821,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "EQotYzyKvsk"
+    },
     "youtube_theme_edited": 1797046821,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=EQotYzyKvsk"

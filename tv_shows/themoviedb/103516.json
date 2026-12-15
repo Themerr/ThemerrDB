@@ -58,7 +58,7 @@
         "season_number": 4,
         "show_id": 103516,
         "still_path": "/vpqU4iWHOoPj98Y7BUlv46UNtjQ.jpg",
-        "vote_average": 7.458,
+        "vote_average": 7.5,
         "vote_count": 24
     },
     "name": "Star Trek: Strange New Worlds",
@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Strange New Worlds",
     "overview": "Follow Captain Christopher Pike, Science Officer Spock and Number One in the years before Captain Kirk boarded the U.S.S. Enterprise, as they explore new worlds around the galaxy.",
-    "popularity": 46.7193,
+    "popularity": 46.0424,
     "poster_path": "/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
     "production_companies": [
         {
@@ -196,6 +196,16 @@
     "vote_count": 900,
     "youtube_theme_added": 1714079822,
     "youtube_theme_added_by": "12914999",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Et3u3zK4niU"
+    },
     "youtube_theme_edited": 1714079822,
     "youtube_theme_edited_by": "12914999",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Et3u3zK4niU"

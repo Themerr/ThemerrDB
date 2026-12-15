@@ -68,7 +68,7 @@
     "original_language": "en",
     "original_name": "Nightmares & Dreamscapes: From the Stories of Stephen King",
     "overview": "An anthology based on eight short stories by Stephen King in his 1993 collection of the same name.",
-    "popularity": 9.6582,
+    "popularity": 8.612,
     "poster_path": "/30bZ3M79A3Lz2iwNmQnRpisylz1.jpg",
     "production_companies": [
         {
@@ -127,6 +127,16 @@
     "vote_count": 138,
     "youtube_theme_added": 1791018999,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "EHDd3qRHcvk"
+    },
     "youtube_theme_edited": 1791018999,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=EHDd3qRHcvk"

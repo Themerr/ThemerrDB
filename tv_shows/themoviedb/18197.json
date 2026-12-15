@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "The Langoliers",
     "overview": "A jet leaves on a red-eye flight from Los Angeles to Boston. But early in the flight, ten passengers awaken to a startling realization: All of the other passengers have vanished.",
-    "popularity": 7.4481,
+    "popularity": 6.8939,
     "poster_path": "/xcySnh6hHc98G94dF8sXNJuD0Rp.jpg",
     "production_companies": [
         {
@@ -114,10 +114,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Miniseries",
-    "vote_average": 6.391,
-    "vote_count": 635,
+    "vote_average": 6.392,
+    "vote_count": 636,
     "youtube_theme_added": 1791243860,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "H-iYwofh6H4"
+    },
     "youtube_theme_edited": 1791243860,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=H-iYwofh6H4"

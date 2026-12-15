@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Sucker Punch",
     "overview": "A young woman, institutionalized by her abusive stepfather, retreats into a vivid fantasy world where she envisions a plan to escape. Gathering a group of fellow inmates, she embarks on a quest to collect five mystical items, blurring the lines between reality and imagination.",
-    "popularity": 6.8131,
+    "popularity": 6.236,
     "poster_path": "/jtaUDnvIiHUd2ranDcjB5AbPx6o.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "You will be unprepared.",
     "title": "Sucker Punch",
     "video": false,
-    "vote_average": 6.2,
+    "vote_average": 6.214,
     "vote_count": 5356,
     "youtube_theme_added": 1676040930,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "AEgoIX6ffaU"
+    },
     "youtube_theme_edited": 1676040930,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=AEgoIX6ffaU"

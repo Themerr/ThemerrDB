@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "13 Reasons Why",
     "overview": "High school student Clay Jensen lands in the center of a series of heartbreaking mysteries set in motion by a friend's tragic suicide.",
-    "popularity": 46.0865,
+    "popularity": 40.4842,
     "poster_path": "/nel144y4dIOdFFid6twN5mAX9Yd.jpg",
     "production_companies": [
         {
@@ -168,6 +168,16 @@
     "vote_count": 4740,
     "youtube_theme_added": 1795828429,
     "youtube_theme_added_by": "328381874",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DQ4r7HegRQw"
+    },
     "youtube_theme_edited": 1795828429,
     "youtube_theme_edited_by": "328381874",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DQ4r7HegRQw"

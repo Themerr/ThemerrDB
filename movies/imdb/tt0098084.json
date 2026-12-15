@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Pet Sematary",
     "overview": "After the Creed family's cat is accidentally killed, a friendly neighbor advises its burial in a mysterious nearby cemetery.",
-    "popularity": 7.4784,
+    "popularity": 6.7019,
     "poster_path": "/8ZtH1V4rhrtP53ezlEWrCaMALXF.jpg",
     "production_companies": [
         {
@@ -58,6 +58,16 @@
     "vote_count": 2546,
     "youtube_theme_added": 1719577034,
     "youtube_theme_added_by": "22531419",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HJWFsZ_YUc4"
+    },
     "youtube_theme_edited": 1719577034,
     "youtube_theme_edited_by": "22531419",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HJWFsZ_YUc4"

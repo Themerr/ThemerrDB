@@ -56,14 +56,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 8,
-    "number_of_seasons": 1,
+    "number_of_seasons": 2,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "Crystal Lake",
     "overview": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?",
-    "popularity": 17.7362,
+    "popularity": 17.4443,
     "poster_path": "/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
     "production_companies": [
         {
@@ -107,6 +107,16 @@
             "poster_path": "/hsESHRHtwIQ1OU5ck8fDmuGJkXM.jpg",
             "season_number": 1,
             "vote_average": 7.9
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564671,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -120,7 +130,7 @@
     "status": "Returning Series",
     "tagline": "Rage is a mother.",
     "type": "Scripted",
-    "vote_average": 8.452,
+    "vote_average": 8.5,
     "vote_count": 425,
     "youtube_theme_added": 1795745803,
     "youtube_theme_added_by": "220218854",

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Dogville",
     "overview": "A woman on the run from the mob is reluctantly accepted in a small Colorado community in exchange for labor, but when a search visits the town, she learns that their support has a price.",
-    "popularity": 7.8903,
+    "popularity": 7.3421,
     "poster_path": "/lraVawavIXh5geMlVjpzCw9TGwR.jpg",
     "production_companies": [
         {
@@ -248,6 +248,16 @@
     "vote_count": 2860,
     "youtube_theme_added": 1704056037,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "DJMZ6TSYMTo"
+    },
     "youtube_theme_edited": 1704056037,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=DJMZ6TSYMTo"

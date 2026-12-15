@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Batman: The Brave and the Bold",
     "overview": "The Caped Crusader is teamed up with Blue Beetle, Green Arrow, Aquaman and countless others in his quest to uphold justice.",
-    "popularity": 53.8867,
+    "popularity": 47.429,
     "poster_path": "/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
     "production_companies": [
         {
@@ -164,6 +164,16 @@
     "vote_count": 297,
     "youtube_theme_added": 1790290526,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9g9r4TFTFyk"
+    },
     "youtube_theme_edited": 1795315834,
     "youtube_theme_edited_by": "335733346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9g9r4TFTFyk"

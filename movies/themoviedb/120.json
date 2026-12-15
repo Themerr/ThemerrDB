@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+    "backdrop_path": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/bccR2CGTWVVSZAG0yqmy3DIvhTX.jpg",
         "id": 119,
@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Lord of the Rings: The Fellowship of the Ring",
     "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-    "popularity": 46.6551,
+    "popularity": 46.9676,
     "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 29123,
     "youtube_theme_added": 1675912816,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HeOOgQVmi8o"
+    },
     "youtube_theme_edited": 1675912816,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HeOOgQVmi8o"

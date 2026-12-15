@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Alien Resurrection",
     "overview": "Two hundred years after Lt. Ripley died, a group of scientists clone her, hoping to breed the ultimate weapon. But the new Ripley is full of surprises \u2026 as are the new aliens. Ripley must team with a band of smugglers to keep the creatures from reaching Earth.",
-    "popularity": 10.1012,
+    "popularity": 9.772,
     "poster_path": "/ivgE8yreRjesjApjbe1svgwpHHD.jpg",
     "production_companies": [
         {
@@ -72,6 +72,16 @@
     "vote_count": 5931,
     "youtube_theme_added": 1710012551,
     "youtube_theme_added_by": "41122769",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CS_TmUHNTmI"
+    },
     "youtube_theme_edited": 1710012551,
     "youtube_theme_edited_by": "41122769",
     "youtube_theme_url": "https://www.youtube.com/watch?v=CS_TmUHNTmI"

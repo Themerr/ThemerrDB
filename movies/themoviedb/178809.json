@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Colony",
     "overview": "Forced underground by the next ice age, a struggling outpost of survivors must fight to preserve humanity against a threat even more savage than nature.",
-    "popularity": 3.3944,
+    "popularity": 3.28,
     "poster_path": "/cTyxtQTHh78O4sgBytmC99oLV6J.jpg",
     "production_companies": [
         {
@@ -86,6 +86,16 @@
     "vote_count": 1321,
     "youtube_theme_added": 1719515262,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Gh65LBQdha8"
+    },
     "youtube_theme_edited": 1719515262,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Gh65LBQdha8"

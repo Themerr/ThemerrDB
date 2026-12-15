@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Midsommar",
     "overview": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities.",
-    "popularity": 18.598,
+    "popularity": 18.0484,
     "poster_path": "/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg",
     "production_companies": [
         {
@@ -73,9 +73,19 @@
     "title": "Midsommar",
     "video": false,
     "vote_average": 7.141,
-    "vote_count": 8739,
+    "vote_count": 8740,
     "youtube_theme_added": 1676036546,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HF09FA58nOk"
+    },
     "youtube_theme_edited": 1676036546,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HF09FA58nOk"

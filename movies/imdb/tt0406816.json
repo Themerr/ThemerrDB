@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Guardian",
     "overview": "A high school swim champion with a troubled past enrolls in the U.S. Coast Guard's 'A' School, where legendary rescue swimmer Ben Randall teaches him some hard lessons about loss, love, and self-sacrifice.",
-    "popularity": 5.398,
+    "popularity": 5.1653,
     "poster_path": "/iFOw9bXeLM6a2WbI7T1ytF8o0Wn.jpg",
     "production_companies": [
         {
@@ -91,6 +91,16 @@
     "vote_count": 1786,
     "youtube_theme_added": 1719364092,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Gu-XvnRuyKc"
+    },
     "youtube_theme_edited": 1719364092,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Gu-XvnRuyKc"

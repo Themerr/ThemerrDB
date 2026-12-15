@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Now You See Me 2",
     "overview": "One year after outwitting the FBI and winning the public\u2019s adulation with their mind-bending spectacles, the Four Horsemen resurface only to find themselves face to face with a new enemy who enlists them to pull off their most dangerous heist yet.",
-    "popularity": 11.6561,
+    "popularity": 11.8274,
     "poster_path": "/A81kDB6a1K86YLlcOtZB27jriJh.jpg",
     "production_companies": [
         {
@@ -85,9 +85,19 @@
     "title": "Now You See Me 2",
     "video": false,
     "vote_average": 6.817,
-    "vote_count": 12041,
+    "vote_count": 12044,
     "youtube_theme_added": 1701573457,
     "youtube_theme_added_by": "10240016",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CbR4iBTR12w"
+    },
     "youtube_theme_edited": 1701573457,
     "youtube_theme_edited_by": "10240016",
     "youtube_theme_url": "https://www.youtube.com/watch?v=CbR4iBTR12w"

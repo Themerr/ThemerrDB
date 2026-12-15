@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Captive",
     "overview": "Eight years after their daughter Cassandra's abduction tore them apart, an estranged couple discover disturbing clues that indicate that she is still alive.",
-    "popularity": 3.69,
+    "popularity": 3.6934,
     "poster_path": "/wLoFxTZFEfAzFLk2qSoPbcz58Jb.jpg",
     "production_companies": [
         {
@@ -63,10 +63,20 @@
     "tagline": "When hope is all you have.",
     "title": "The Captive",
     "video": false,
-    "vote_average": 5.848,
-    "vote_count": 1212,
+    "vote_average": 5.849,
+    "vote_count": 1213,
     "youtube_theme_added": 1717510227,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ByYYfnArlUg"
+    },
     "youtube_theme_edited": 1717510227,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ByYYfnArlUg"

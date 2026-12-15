@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "7th Heaven",
     "overview": "Reverend Eric Camden and his wife Annie have always had their hands full caring for seven children, not to mention the friends, sweethearts and spouses that continually come and go in the Camden household.",
-    "popularity": 33.2529,
+    "popularity": 31.7535,
     "poster_path": "/dGmY2VP6mzAM6s8HkRVc1qzpK83.jpg",
     "production_companies": [
         {
@@ -224,6 +224,16 @@
     "vote_count": 257,
     "youtube_theme_added": 1721179028,
     "youtube_theme_added_by": "49635692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FmznoPzzWfM"
+    },
     "youtube_theme_edited": 1722017034,
     "youtube_theme_edited_by": "49635692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FmznoPzzWfM"

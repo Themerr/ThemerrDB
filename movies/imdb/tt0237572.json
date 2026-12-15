@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "The Pledge",
     "overview": "A police chief, about to retire, pledges to help a woman find her daughter's killer.",
-    "popularity": 3.735,
+    "popularity": 3.0354,
     "poster_path": "/9QOzFL3FPMAUNNPrNiKC3mEDxco.jpg",
     "production_companies": [
         {
@@ -71,6 +71,16 @@
     "vote_count": 1289,
     "youtube_theme_added": 1721997659,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Dooxs7qsGn8"
+    },
     "youtube_theme_edited": 1721997659,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Dooxs7qsGn8"

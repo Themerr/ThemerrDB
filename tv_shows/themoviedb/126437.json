@@ -18,7 +18,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-06",
+    "last_air_date": "2026-12-13",
     "last_episode_to_air": {
         "air_date": "2026-12-13",
         "episode_number": 11,
@@ -66,7 +66,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30aa\u30a2\u30b7",
     "overview": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-    "popularity": 51.8568,
+    "popularity": 46.727,
     "poster_path": "/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
     "production_companies": [
         {
@@ -155,6 +155,16 @@
     "vote_count": 80,
     "youtube_theme_added": 1792884333,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "B0U1BQUUy68"
+    },
     "youtube_theme_edited": 1792884333,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=B0U1BQUUy68"

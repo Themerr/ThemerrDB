@@ -97,7 +97,7 @@
     "original_language": "ko",
     "original_name": "\uac00\uc2b4\uc774 \ub6f4\ub2e4",
     "overview": "A thrilling romance between a vampire who desires to experience heart-throbbing love, and a cold-blooded woman.",
-    "popularity": 6.2138,
+    "popularity": 6.2064,
     "poster_path": "/wRrvEw3OCK9aiwe6YbcpsqkEwIW.jpg",
     "production_companies": [
         {
@@ -146,6 +146,16 @@
     "vote_count": 49,
     "youtube_theme_added": 1795462300,
     "youtube_theme_added_by": "2750628",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "E3MBDBebRbk"
+    },
     "youtube_theme_edited": 1795462300,
     "youtube_theme_edited_by": "2750628",
     "youtube_theme_url": "https://www.youtube.com/watch?v=E3MBDBebRbk"

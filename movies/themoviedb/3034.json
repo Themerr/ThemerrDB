@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Young Frankenstein",
     "overview": "A young neurosurgeon inherits the castle of his grandfather, the famous Dr. Victor von Frankenstein. In the castle he finds a funny hunchback, a pretty lab assistant and the elderly housekeeper. Young Frankenstein believes that the work of his grandfather was delusional, but when he discovers the book where the mad doctor described his reanimation experiment, he suddenly changes his mind.",
-    "popularity": 7.8956,
+    "popularity": 7.0104,
     "poster_path": "/3BvvVKPg9yucChlSvQtJxAbLmj9.jpg",
     "production_companies": [
         {
@@ -70,6 +70,16 @@
     "vote_count": 3564,
     "youtube_theme_added": 1674858867,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FbHX3fQ2jmg"
+    },
     "youtube_theme_edited": 1674858867,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FbHX3fQ2jmg"

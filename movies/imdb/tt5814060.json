@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "The Nun",
     "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
-    "popularity": 12.0872,
+    "popularity": 11.5288,
     "poster_path": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
     "production_companies": [
         {
@@ -86,10 +86,20 @@
     "tagline": "Pray for forgiveness.",
     "title": "The Nun",
     "video": false,
-    "vote_average": 5.909,
-    "vote_count": 7445,
+    "vote_average": 5.91,
+    "vote_count": 7446,
     "youtube_theme_added": 1704262189,
     "youtube_theme_added_by": "22507692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8ZCGPAss8Gw"
+    },
     "youtube_theme_edited": 1704262189,
     "youtube_theme_edited_by": "22507692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8ZCGPAss8Gw"

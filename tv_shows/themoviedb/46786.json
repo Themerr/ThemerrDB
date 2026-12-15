@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "Bates Motel",
     "overview": "A \"contemporary prequel\" to the 1960 film Psycho, depicting the life of Norman Bates and his mother Norma prior to the events portrayed in Hitchcock's film, albeit in a different fictional town and in a modern setting. The series begins after the death of Norma's husband, when she purchases a motel located in a coastal Oregon town so she and Norman can start a new life.",
-    "popularity": 40.1801,
+    "popularity": 36.5324,
     "poster_path": "/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
     "production_companies": [
         {
@@ -196,6 +196,16 @@
     "vote_count": 1868,
     "youtube_theme_added": 1710131979,
     "youtube_theme_added_by": "12233951",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8hdGPf8ceuE"
+    },
     "youtube_theme_edited": 1710131979,
     "youtube_theme_edited_by": "12233951",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8hdGPf8ceuE"

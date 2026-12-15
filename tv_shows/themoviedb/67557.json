@@ -91,7 +91,7 @@
     "original_language": "en",
     "original_name": "The Grand Tour",
     "overview": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure.",
-    "popularity": 23.5665,
+    "popularity": 23.9345,
     "poster_path": "/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
     "production_companies": [
         {
@@ -202,6 +202,16 @@
     "vote_count": 930,
     "youtube_theme_added": 1777855762,
     "youtube_theme_added_by": "284798",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "C0rXa2KUkt4"
+    },
     "youtube_theme_edited": 1777855762,
     "youtube_theme_edited_by": "284798",
     "youtube_theme_url": "https://www.youtube.com/watch?v=C0rXa2KUkt4"

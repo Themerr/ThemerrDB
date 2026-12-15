@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "All in the Family",
     "overview": "Archie Bunker, a working class bigot, constantly squabbles with his family over the important issues of the day.",
-    "popularity": 40.4812,
+    "popularity": 41.0281,
     "poster_path": "/s2Y9QWyuyjRP78DZsatknEjn0iN.jpg",
     "production_companies": [
         {
@@ -209,6 +209,16 @@
     "vote_count": 193,
     "youtube_theme_added": 1780456479,
     "youtube_theme_added_by": "78103521",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "GI46_zBGv1A"
+    },
     "youtube_theme_edited": 1780456479,
     "youtube_theme_edited_by": "78103521",
     "youtube_theme_url": "https://www.youtube.com/watch?v=GI46_zBGv1A"

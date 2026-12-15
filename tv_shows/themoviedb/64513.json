@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "American Crime Story",
     "overview": "An anthology series centered around some of history's most famous criminal investigations.",
-    "popularity": 40.1016,
+    "popularity": 35.0472,
     "poster_path": "/dtIS3Qk8ny1FWQLiuJ77MTDX5bZ.jpg",
     "production_companies": [
         {
@@ -190,6 +190,16 @@
     "vote_count": 1109,
     "youtube_theme_added": 1721676454,
     "youtube_theme_added_by": "49635692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "E7aZPGqW1sE"
+    },
     "youtube_theme_edited": 1721676454,
     "youtube_theme_edited_by": "49635692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=E7aZPGqW1sE"

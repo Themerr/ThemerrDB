@@ -69,7 +69,7 @@
     "original_language": "es",
     "original_name": "El Chavo del Ocho",
     "overview": "The mishaps of Chavo, an 8-year-old Mestizo-Latino American orphan boy who lives in a village. Together with Quico, Chilindrina, \u00d1o\u00f1o and La Popis, Chavo experiences a series of humorous entanglements.",
-    "popularity": 46.7768,
+    "popularity": 46.5927,
     "poster_path": "/1TdBpVOASafzfWlnecwW17UL6a5.jpg",
     "production_companies": [
         {
@@ -182,6 +182,16 @@
     "vote_count": 2102,
     "youtube_theme_added": 1797036891,
     "youtube_theme_added_by": "132591222",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "A5sQpwrqUo4"
+    },
     "youtube_theme_edited": 1797036891,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=A5sQpwrqUo4"

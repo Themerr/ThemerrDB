@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Ghost in the Shell",
     "overview": "In the near future, Major is the first of her kind: a human saved from a terrible crash, then cyber-enhanced to be a perfect soldier devoted to stopping the world's most dangerous criminals.",
-    "popularity": 12.2332,
+    "popularity": 11.2785,
     "poster_path": "/zCtL3UBgCoZzd7XTVGhvl6XY75E.jpg",
     "production_companies": [
         {
@@ -132,6 +132,16 @@
     "vote_count": 8918,
     "youtube_theme_added": 1675724761,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "E_1-oylPHjs"
+    },
     "youtube_theme_edited": 1675724761,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=E_1-oylPHjs"

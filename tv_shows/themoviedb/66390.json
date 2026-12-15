@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "GANGSTA.",
     "overview": "In the crime-ridden, mafia-governed city of Ergastulum, Worick and Nicolas are two \u201chandymen\u201d known as \u201cBenriya\u201d who would take any dirty job from either police or mafia, for a good price. After an assignment from police the two met and later joined by Alex, a former prostitute who got interested in the mysterious background of the team, in particular of Nicolas\u2019 abilities.",
-    "popularity": 14.5637,
+    "popularity": 15.4481,
     "poster_path": "/ly43ajQpjpYYnx3w5BgFtcflUTD.jpg",
     "production_companies": [
         {
@@ -165,6 +165,20 @@
     "vote_count": 141,
     "youtube_theme_added": 1792879048,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "COBpRXm_CUQ"
+    },
     "youtube_theme_edited": 1792879048,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=COBpRXm_CUQ"

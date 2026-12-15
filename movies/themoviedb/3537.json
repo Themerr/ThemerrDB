@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Fame",
     "overview": "A chronicle of the lives of several teenagers who attend a New York high school for students gifted in the performing arts.",
-    "popularity": 4.131,
+    "popularity": 3.7587,
     "poster_path": "/ewuGn4kxsqbYfgSO8Y5kzYlBcKE.jpg",
     "production_companies": [
         {
@@ -72,6 +72,16 @@
     "vote_count": 546,
     "youtube_theme_added": 1716944967,
     "youtube_theme_added_by": "46326052",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "H1gMQ_q3FSM"
+    },
     "youtube_theme_edited": 1716944967,
     "youtube_theme_edited_by": "46326052",
     "youtube_theme_url": "https://www.youtube.com/watch?v=H1gMQ_q3FSM"

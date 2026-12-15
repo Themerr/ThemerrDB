@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Bee Movie",
     "overview": "When a college graduate bee finds life as a hive worker unfulfilling, he finds his calling in bringing humans to justice for their theft of honey.",
-    "popularity": 10.9308,
+    "popularity": 9.7587,
     "poster_path": "/tX2mgKFUkzFMZingSVD4vioZNz2.jpg",
     "production_companies": [
         {
@@ -71,6 +71,20 @@
     "vote_count": 5551,
     "youtube_theme_added": 1701628300,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Dos_6xr0cxk"
+    },
     "youtube_theme_edited": 1701628300,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Dos_6xr0cxk"

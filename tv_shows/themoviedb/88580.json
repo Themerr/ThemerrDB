@@ -61,7 +61,7 @@
     "original_language": "zh",
     "original_name": "\u738b\u724c\u5bf9\u738b\u724c",
     "overview": "",
-    "popularity": 56.429,
+    "popularity": 50.586,
     "poster_path": "/dJLq9SHSJ04sVghgStXR1ypGHDA.jpg",
     "production_companies": [],
     "production_countries": [
@@ -187,6 +187,16 @@
     "vote_count": 7,
     "youtube_theme_added": 1711125954,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9-1BQpwC-dI"
+    },
     "youtube_theme_edited": 1711125954,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9-1BQpwC-dI"

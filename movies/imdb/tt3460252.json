@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Hateful Eight",
     "overview": "Bounty hunters seek shelter from a raging blizzard and get caught up in a plot of betrayal and deception.",
-    "popularity": 16.7413,
+    "popularity": 16.2791,
     "poster_path": "/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "The Hateful Eight",
     "video": false,
     "vote_average": 7.757,
-    "vote_count": 15968,
+    "vote_count": 15970,
     "youtube_theme_added": 1682017823,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "G_PzOl4r_Dc"
+    },
     "youtube_theme_edited": 1706938355,
     "youtube_theme_edited_by": "158625006",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G_PzOl4r_Dc"

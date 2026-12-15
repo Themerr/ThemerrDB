@@ -86,7 +86,7 @@
     "original_language": "ja",
     "original_name": "\u30b8\u30e7\u30b8\u30e7\u306e\u5947\u5999\u306a\u5192\u967a",
     "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-    "popularity": 108.8642,
+    "popularity": 101.4618,
     "poster_path": "/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
     "production_companies": [
         {
@@ -183,7 +183,7 @@
             "overview": "America, 1890. Johnny Joestar, a genius jockey now paralyzed from the waist down, chases after outlaw Gyro Zeppeli in a tough cross-continent horse race.",
             "poster_path": "/yB2cUOuT3OMGtU3CTLQjuFUL8Ox.jpg",
             "season_number": 6,
-            "vote_average": 8.4
+            "vote_average": 8.3
         }
     ],
     "softcore": false,
@@ -201,6 +201,16 @@
     "vote_count": 1732,
     "youtube_theme_added": 1717511106,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BW4H15rK6iI"
+    },
     "youtube_theme_edited": 1717511106,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BW4H15rK6iI"

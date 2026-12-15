@@ -37,8 +37,8 @@
         "season_number": 1,
         "show_id": 220801,
         "still_path": "/2nCmxkM2ytC2lS3rYAvxflQQEid.jpg",
-        "vote_average": 5.909,
-        "vote_count": 22
+        "vote_average": 5.957,
+        "vote_count": 23
     },
     "name": "Fool Me Once",
     "networks": [
@@ -58,7 +58,7 @@
     "original_language": "en",
     "original_name": "Fool Me Once",
     "overview": "When ex-soldier Maya sees her murdered husband on a secret nanny cam, she uncovers a deadly conspiracy that stretches deep into the past.",
-    "popularity": 11.9367,
+    "popularity": 11.6644,
     "poster_path": "/Ertv4WLEyHgi8zN4ldOKgPcGAZ.jpg",
     "production_companies": [
         {
@@ -93,7 +93,7 @@
             "overview": "When ex-soldier Maya sees her murdered husband on a secret nanny cam, she uncovers a deadly conspiracy that stretches deep into the past.",
             "poster_path": "/mmciEbI6HGrCGbSYVEen8wVpkYf.jpg",
             "season_number": 1,
-            "vote_average": 6.1
+            "vote_average": 6.2
         }
     ],
     "softcore": false,
@@ -111,6 +111,16 @@
     "vote_count": 563,
     "youtube_theme_added": 1715467616,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "GQTZqTYXKQc"
+    },
     "youtube_theme_edited": 1715467616,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=GQTZqTYXKQc"

@@ -49,7 +49,7 @@
         "id": 4633269,
         "name": "Admirals Fund",
         "overview": "Trust is built and broken as fate hangs in the balance for all when Chuck, Axe and Prince have the ultimate showdown.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 58,
         "season_number": 7,
         "show_id": 62852,
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Billions",
     "overview": "Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
-    "popularity": 70.2547,
+    "popularity": 65.8319,
     "poster_path": "/edwYPQdZE998d748AdwWLsfy0rl.jpg",
     "production_companies": [
         {
@@ -190,8 +190,8 @@
     "status": "Ended",
     "tagline": "Go for broke.",
     "type": "Scripted",
-    "vote_average": 7.765,
-    "vote_count": 1117,
+    "vote_average": 7.8,
+    "vote_count": 1118,
     "youtube_theme_added": 1790722166,
     "youtube_theme_added_by": "1378057",
     "youtube_theme_edited": 1790722166,

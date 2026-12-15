@@ -90,7 +90,7 @@
     "original_language": "en",
     "original_name": "Titans",
     "overview": "A team of young superheroes led by Nightwing (formerly Batman's first Robin) form to combat evil and other perils.",
-    "popularity": 42.1632,
+    "popularity": 38.4412,
     "poster_path": "/8e6QiSexmYKaiHGPvbhaFMmQEhc.jpg",
     "production_companies": [
         {
@@ -202,6 +202,16 @@
     "vote_count": 2946,
     "youtube_theme_added": 1719578340,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BP_x16VWnZc"
+    },
     "youtube_theme_edited": 1719578340,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BP_x16VWnZc"

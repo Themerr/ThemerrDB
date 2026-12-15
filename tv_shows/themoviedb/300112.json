@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u30d0\u30f3\u30c9\u30ea\uff01 \u3086\u3081\u221e\u307f\u305f",
     "overview": "Suddenly thrown together, a group of girls are now debuting as the virtual band, Mugendai Mewtype. They\u2019ve got talent and personality, but no clue how to perform as one. Can they survive, let alone make it to the top in this unforgiving music world?",
-    "popularity": 3.6973,
+    "popularity": 3.7124,
     "poster_path": "/cjBrbolU9S3VqfzGBEpHmXzlESz.jpg",
     "production_companies": [
         {
@@ -133,6 +133,16 @@
     "vote_count": 8,
     "youtube_theme_added": 1797026341,
     "youtube_theme_added_by": "181850865",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9TTfyS5r3Ps"
+    },
     "youtube_theme_edited": 1797026341,
     "youtube_theme_edited_by": "181850865",
     "youtube_theme_url": "https://www.youtube.com/watch?v=9TTfyS5r3Ps"

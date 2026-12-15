@@ -22,7 +22,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-10-23",
+    "last_air_date": "2026-12-11",
     "last_episode_to_air": {
         "air_date": "2026-12-11",
         "episode_number": 10,
@@ -54,7 +54,7 @@
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 652,
+    "number_of_episodes": 656,
     "number_of_seasons": 72,
     "origin_country": [
         "GB"
@@ -62,7 +62,7 @@
     "original_language": "en",
     "original_name": "Have I Got News for You",
     "overview": "Hilarious, totally-irreverent, near-slanderous political quiz show, based mainly on news stories from the last week or so, that leaves no party, personality or action unscathed in pursuit of laughs.",
-    "popularity": 115.6569,
+    "popularity": 111.1341,
     "poster_path": "/gYrG6F8OXBa8C0Lfx10XaZsHKaw.jpg",
     "production_companies": [
         {
@@ -827,7 +827,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Talk Show",
-    "vote_average": 7.087,
+    "vote_average": 7.1,
     "vote_count": 86,
     "youtube_theme_added": 1791716811,
     "youtube_theme_added_by": "28492134",

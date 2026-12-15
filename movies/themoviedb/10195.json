@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Thor",
     "overview": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
-    "popularity": 22.9172,
+    "popularity": 22.4296,
     "poster_path": "/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
     "production_companies": [
         {
@@ -69,9 +69,19 @@
     "title": "Thor",
     "video": false,
     "vote_average": 6.772,
-    "vote_count": 23214,
+    "vote_count": 23218,
     "youtube_theme_added": 1674855382,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FjlSBZb9oMk"
+    },
     "youtube_theme_edited": 1675629957,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FjlSBZb9oMk"

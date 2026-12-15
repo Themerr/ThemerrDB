@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "In the Name of the Father",
     "overview": "A small-time Belfast thief, Gerry Conlon, is wrongly convicted of an IRA bombing in London, along with his father and friends, and spends 15 years in prison fighting to prove his innocence.",
-    "popularity": 5.4075,
+    "popularity": 5.3153,
     "poster_path": "/5HaQacOMOjA2wX1XnwnDd2VaXCf.jpg",
     "production_companies": [
         {
@@ -49,10 +49,20 @@
     "tagline": "In the name of truth... In the name of justice... In the name of love.",
     "title": "In the Name of the Father",
     "video": false,
-    "vote_average": 7.881,
-    "vote_count": 2117,
+    "vote_average": 7.882,
+    "vote_count": 2119,
     "youtube_theme_added": 1797027118,
     "youtube_theme_added_by": "170754089",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Gvx-Z3lD4eA"
+    },
     "youtube_theme_edited": 1797027118,
     "youtube_theme_edited_by": "170754089",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Gvx-Z3lD4eA"

@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Emoji Movie",
     "overview": "Gene, a multi-expressional emoji, sets out on a journey to become a normal emoji.",
-    "popularity": 9.1986,
+    "popularity": 8.6237,
     "poster_path": "/60bTx5z9zL1AqCjZ0gmWoRMJ6Bb.jpg",
     "production_companies": [
         {
@@ -73,6 +73,16 @@
     "vote_count": 3439,
     "youtube_theme_added": 1711425256,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "G-pMy0oUu7o"
+    },
     "youtube_theme_edited": 1711425256,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G-pMy0oUu7o"

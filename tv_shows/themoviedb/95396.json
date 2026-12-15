@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Severance",
     "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
-    "popularity": 53.8923,
+    "popularity": 51.8651,
     "poster_path": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
     "production_companies": [
         {
@@ -160,10 +160,20 @@
     "status": "Returning Series",
     "tagline": "There's more to work than life.",
     "type": "Scripted",
-    "vote_average": 8.386,
-    "vote_count": 3212,
+    "vote_average": 8.387,
+    "vote_count": 3213,
     "youtube_theme_added": 1705544206,
     "youtube_theme_added_by": "45236571",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BNQS5u7SHiI"
+    },
     "youtube_theme_edited": 1705544206,
     "youtube_theme_edited_by": "45236571",
     "youtube_theme_url": "https://www.youtube.com/watch?v=BNQS5u7SHiI"

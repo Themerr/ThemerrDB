@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Last of Us",
     "overview": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival.",
-    "popularity": 67.7879,
+    "popularity": 50.0597,
     "poster_path": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
     "production_companies": [
         {
@@ -150,6 +150,16 @@
     "vote_count": 7592,
     "youtube_theme_added": 1706845822,
     "youtube_theme_added_by": "112442672",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8SWhBsbxmpk"
+    },
     "youtube_theme_edited": 1706845822,
     "youtube_theme_edited_by": "112442672",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8SWhBsbxmpk"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Knight Before Christmas",
     "overview": "A medieval English knight is magically transported to present day where he ends up falling for a high school science teacher.",
-    "popularity": 4.5529,
+    "popularity": 4.5734,
     "poster_path": "/ivymBQYzYqZoLhvgYg77gSzXKsA.jpg",
     "production_companies": [
         {
@@ -63,6 +63,16 @@
     "vote_count": 1202,
     "youtube_theme_added": 1707572488,
     "youtube_theme_added_by": "159017430",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CSEh3Jw7d18"
+    },
     "youtube_theme_edited": 1707572488,
     "youtube_theme_edited_by": "159017430",
     "youtube_theme_url": "https://www.youtube.com/watch?v=CSEh3Jw7d18"

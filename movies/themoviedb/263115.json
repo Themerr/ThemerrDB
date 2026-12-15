@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Logan",
     "overview": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
-    "popularity": 23.5202,
+    "popularity": 21.6436,
     "poster_path": "/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
     "production_companies": [
         {
@@ -98,9 +98,19 @@
     "title": "Logan",
     "video": false,
     "vote_average": 7.823,
-    "vote_count": 21233,
+    "vote_count": 21235,
     "youtube_theme_added": 1675912010,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "EPfLdTQayZs"
+    },
     "youtube_theme_edited": 1675912010,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=EPfLdTQayZs"

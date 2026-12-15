@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Internship",
     "overview": "Two recently laid-off men in their 40s try to make it as interns at a successful Internet company where their managers are in their 20s.",
-    "popularity": 0.2966,
+    "popularity": 0.2784,
     "poster_path": "/hIh3ZgsZ31nbUAGn5SKIZGKiKCX.jpg",
     "production_companies": [
         {
@@ -77,6 +77,16 @@
     "vote_count": 4674,
     "youtube_theme_added": 1719936594,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Fpxwj8QSUd0"
+    },
     "youtube_theme_edited": 1719936594,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Fpxwj8QSUd0"

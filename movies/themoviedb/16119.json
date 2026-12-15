@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Cinderella III: A Twist in Time",
     "overview": "When Lady Tremaine steals the Fairy Godmother's wand and changes history, it's up to Cinderella to restore the timeline and reclaim her prince.",
-    "popularity": 6.0012,
+    "popularity": 5.5114,
     "poster_path": "/9QzKXbQfPp59iZ3rwnkKEAkPaXx.jpg",
     "production_companies": [
         {
@@ -70,6 +70,16 @@
     "vote_count": 1374,
     "youtube_theme_added": 1791745948,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ApAyT9iNVX8"
+    },
     "youtube_theme_edited": 1791745948,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ApAyT9iNVX8"

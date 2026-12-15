@@ -32,6 +32,16 @@
     "url": "https://www.igdb.com/games/perfect-dark",
     "youtube_theme_added": 1676168868,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8u7MRJi2UGg"
+    },
     "youtube_theme_edited": 1676168868,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8u7MRJi2UGg"

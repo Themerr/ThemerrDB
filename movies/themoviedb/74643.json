@@ -26,7 +26,7 @@
     "original_language": "fr",
     "original_title": "The Artist",
     "overview": "Hollywood, 1927: As silent movie star George Valentin wonders if the arrival of talking pictures will cause him to fade into oblivion, he sparks with Peppy Miller, a young dancer set for a big break.",
-    "popularity": 5.7574,
+    "popularity": 5.4142,
     "poster_path": "/xYMYV8lMIeQMymuNPBvq3hOnqXw.jpg",
     "production_companies": [
         {
@@ -101,6 +101,20 @@
     "vote_count": 3703,
     "youtube_theme_added": 1797032695,
     "youtube_theme_added_by": "163308422",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "CA"
+            ]
+        },
+        "status": "available",
+        "video_id": "A2CUVBAS0Nk"
+    },
     "youtube_theme_edited": 1797032695,
     "youtube_theme_edited_by": "163308422",
     "youtube_theme_url": "https://www.youtube.com/watch?v=A2CUVBAS0Nk"

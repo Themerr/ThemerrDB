@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Murder Mystery",
     "overview": "On a long-awaited trip to Europe, a New York City cop and his hairdresser wife scramble to solve a baffling murder aboard a billionaire's yacht.",
-    "popularity": 7.002,
+    "popularity": 7.0305,
     "poster_path": "/bSMSO9xupd4R4vwTPqigHn2quLN.jpg",
     "production_companies": [
         {
@@ -94,6 +94,16 @@
     "vote_count": 5046,
     "youtube_theme_added": 1721760480,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HJ8Hj6IzFiA"
+    },
     "youtube_theme_edited": 1721760480,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HJ8Hj6IzFiA"

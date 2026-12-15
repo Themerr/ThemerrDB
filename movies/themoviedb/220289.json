@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Coherence",
     "overview": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead.",
-    "popularity": 8.9767,
+    "popularity": 9.4082,
     "poster_path": "/ezUtb9m5DeLwL2gxi4gktzNCvQv.jpg",
     "production_companies": [
         {
@@ -64,10 +64,20 @@
     "tagline": "Rearrange your brain.",
     "title": "Coherence",
     "video": false,
-    "vote_average": 7.21,
-    "vote_count": 3780,
+    "vote_average": 7.209,
+    "vote_count": 3781,
     "youtube_theme_added": 1695930372,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "FaJ6oNgYHgk"
+    },
     "youtube_theme_edited": 1695930372,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=FaJ6oNgYHgk"

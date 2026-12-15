@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Mad Max",
     "overview": "In the ravaged near-future, a savage motorcycle gang rules the road. Terrorizing innocent civilians while tearing up the streets, the ruthless gang laughs in the face of a police force hell-bent on stopping them.",
-    "popularity": 10.1555,
+    "popularity": 10.0308,
     "poster_path": "/5LrI4GiCSrChgkdskVZiwv643Kg.jpg",
     "production_companies": [
         {
@@ -66,6 +66,16 @@
     "vote_count": 5264,
     "youtube_theme_added": 1715363401,
     "youtube_theme_added_by": "9715435",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8BadQJhUq4A"
+    },
     "youtube_theme_edited": 1715363401,
     "youtube_theme_edited_by": "9715435",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8BadQJhUq4A"

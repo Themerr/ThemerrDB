@@ -224,7 +224,7 @@
     "original_language": "ja",
     "original_name": "\u3088\u3075\u304b\u3057\u306e\u3046\u305f",
     "overview": "Ko's new companion, Nazuna, could offer him dark gifts and a vampire's immortality. But there are conditions that Ko must meet before he can sink his teeth into vampirism, and he'll discover just how far he's willing to go to satisfy his desires.",
-    "popularity": 32.4035,
+    "popularity": 30.0557,
     "poster_path": "/rDhwDG2ii8c3nCcfUNp6mogGQ93.jpg",
     "production_companies": [
         {
@@ -351,6 +351,20 @@
     "vote_count": 193,
     "youtube_theme_added": 1711933229,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "AwXRPWmgLbU"
+    },
     "youtube_theme_edited": 1711933229,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=AwXRPWmgLbU"

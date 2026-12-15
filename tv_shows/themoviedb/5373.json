@@ -102,7 +102,7 @@
     "original_language": "en",
     "original_name": "Angela Anaconda",
     "overview": "A unique style of cutout animation tells the story of eight-year-old Angela, her weird and wonderful friends, and her sworn enemy--snobby Nanette Manoir.",
-    "popularity": 19.988,
+    "popularity": 20.0782,
     "poster_path": "/dFp7Qupi4MGVsVvSozo4J9Ton9d.jpg",
     "production_companies": [
         {
@@ -181,6 +181,16 @@
     "vote_count": 51,
     "youtube_theme_added": 1780455943,
     "youtube_theme_added_by": "28731732",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8HgjQ_wXW2Y"
+    },
     "youtube_theme_edited": 1780455943,
     "youtube_theme_edited_by": "28731732",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8HgjQ_wXW2Y"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Big Lebowski",
     "overview": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
-    "popularity": 14.6491,
+    "popularity": 14.0166,
     "poster_path": "/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 12958,
     "youtube_theme_added": 1697385416,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "G9bVdcBKXqw"
+    },
     "youtube_theme_edited": 1697385416,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=G9bVdcBKXqw"

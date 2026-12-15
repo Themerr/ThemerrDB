@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u304b\u304f\u308a\u3088\u306e\u5bbf\u98ef",
     "overview": "After losing her grandfather, Aoi\u2014a girl who can see spirits known as ayakashi\u2014is suddenly approached by an ogre. Demanding she pay her grandfather\u2019s debt, he makes a huge request: her hand in marriage! Refusing this absurd offer, Aoi decides to work at the Tenjin-ya bed and breakfast for the ayakashi to pay back what her family owes.",
-    "popularity": 12.9869,
+    "popularity": 11.8352,
     "poster_path": "/thvGSdohRwOcNnMvHDVaN97UCV9.jpg",
     "production_companies": [
         {
@@ -139,6 +139,20 @@
     "vote_count": 167,
     "youtube_theme_added": 1797045325,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "8xs716iw6ck"
+    },
     "youtube_theme_edited": 1797045325,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=8xs716iw6ck"
