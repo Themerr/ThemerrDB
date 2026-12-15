@@ -104,17 +104,11 @@
         "checked_on": "2026-12-15",
         "embeddable": true,
         "privacy_status": "public",
-        "region_restriction": {
-            "allowed": [
-                "CA",
-                "MX",
-                "US"
-            ]
-        },
+        "region_restriction": {},
         "status": "available",
-        "video_id": "9VOzc9a-gyE"
+        "video_id": "mcTh7927ZWY"
     },
-    "youtube_theme_edited": 1723058221,
-    "youtube_theme_edited_by": "118304977",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=9VOzc9a-gyE"
+    "youtube_theme_edited": 1797372722,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mcTh7927ZWY"
 }
