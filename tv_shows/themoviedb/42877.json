@@ -1,0 +1,127 @@
+{
+    "adult": false,
+    "backdrop_path": "/wiW4LOKvKCyUagOBbNc6vOh51Iz.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2005-10-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.ntv.co.jp/akagi/",
+    "id": 42877,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2006-03-29",
+    "last_episode_to_air": {
+        "air_date": "2006-03-29",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 883057,
+        "name": "Madness and Darkness and...",
+        "overview": "Akagi's game of Washizu Mahong continues and having read the very thought process of Iwao Washizu, Akagi is able to capitalize on that by winning the next two sessions. Having lost a total of 1,400cc but gained a total of 313.5 million of Iwao's fortune, Akagi makes a compromise to continue this legendary match where the two wager their death and ruin.",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 42877,
+        "still_path": "/eBf2L4y7CXjWtBt1nMhIwYaGnGg.jpg",
+        "vote_average": 4.0,
+        "vote_count": 2
+    },
+    "name": "Akagi",
+    "networks": [
+        {
+            "id": 57,
+            "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
+            "name": "Nippon TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u95d8\u724c\u4f1d\u8aac\u30a2\u30ab\u30ae\uff5e\u95c7\u306b\u821e\u3044\u964d\u308a\u305f\u5929\u624d\uff5e",
+    "overview": "Nangou is a compulsive gambler who has accumulated debt over three million yen. In a last ditch attempt to clear his record, he decides to wager his life on a game of mahjong with the mafia. Unfortunately, as the game progresses, Nangou only moves further from the prize and closer to death.\n\nWhen all hope seems lost, the game parlor is suddenly intruded upon by Shigeru Akagi, a young boy on the run from the police. Desperate to turn the game around, Nangou hands the game over to Akagi after teaching him a few of the rules. The mafia can only smirk as Akagi sits down to play. However, they soon come to learn that Akagi is a natural born gambler. An imposing figure who does not fear death. One who is destined to become a legend.",
+    "popularity": 14.7653,
+    "poster_path": "/hsXnmIZfp8B8TobylmIbe8wHyDi.jpg",
+    "production_companies": [
+        {
+            "id": 11725,
+            "logo_path": "/3OZxd70DZ1LbVelmZK8mR5FIXxO.png",
+            "name": "VAP",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6755,
+            "logo_path": "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+            "name": "Nippon Television Network Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3464,
+            "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
+            "name": "Madhouse",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2005-10-05",
+            "episode_count": 26,
+            "id": 52390,
+            "name": "Season 1",
+            "overview": "Shigeru Akagi faces ruthless underworld competitors in a series of intense, high-stakes mahjong matches, in a clash of psychological warfare.",
+            "poster_path": "/hsXnmIZfp8B8TobylmIbe8wHyDi.jpg",
+            "season_number": 1,
+            "vote_average": 5.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.4,
+    "vote_count": 28,
+    "youtube_theme_added": 1797372507,
+    "youtube_theme_added_by": "140347",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-15",
+        "checked_on": "2026-12-15",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NvJGKyiGPyQ"
+    },
+    "youtube_theme_edited": 1797372507,
+    "youtube_theme_edited_by": "140347",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NvJGKyiGPyQ"
+}
