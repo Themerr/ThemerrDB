@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Batman: Soul of the Dragon",
     "overview": "Bruce Wayne faces a deadly menace from his past, with the help of three former classmates: world-renowned martial artists Richard Dragon, Ben Turner and Lady Shiva.",
-    "popularity": 2.275,
+    "popularity": 2.5433,
     "poster_path": "/uDhnTtSxU5a8DtZdbbin3aZmkmU.jpg",
     "production_companies": [
         {
@@ -72,13 +72,16 @@
     "youtube_theme_added": 1721342320,
     "youtube_theme_added_by": "99855636",
     "youtube_theme_availability": {
+        "age_restricted": false,
         "changed_on": "2026-12-16",
         "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "O5bBPkadUGc"
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "BPDCU7hcL98"
     },
-    "youtube_theme_edited": 1721342320,
-    "youtube_theme_edited_by": "99855636",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=O5bBPkadUGc"
+    "youtube_theme_edited": 1797438185,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=BPDCU7hcL98"
 }
