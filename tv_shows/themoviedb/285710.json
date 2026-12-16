@@ -28,17 +28,17 @@
     ],
     "last_air_date": "2026-12-01",
     "last_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 10,
+        "air_date": "2026-12-15",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7903492,
-        "name": "Operation Greenhill: Undercover Mission",
-        "overview": "Flik, who has infiltrated the academy as a teacher, tells them about a man named Shin, who once served as Teresa's attendant and seems suspicious. Riliu and the others decide to investigate.",
+        "id": 7903493,
+        "name": "Reunion",
+        "overview": "Refusing Riliu and company's pleas to flee, Teresa insists on staying behind in Greenhill, as she feels responsible for failing to stop the conflict.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 285710,
-        "still_path": "/jz85qzCuuScbLxkZTaZjifoVeMW.jpg",
+        "still_path": "/lPcUES2M3TxaCVbrvM29xfEDC2d.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -64,17 +64,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 11,
+        "air_date": "2026-12-22",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 7903493,
-        "name": "Reunion",
-        "overview": "Refusing Riliu and company's pleas to flee, Teresa insists on staying behind in Greenhill, as she feels responsible for failing to stop the conflict.",
+        "id": 7903495,
+        "name": "The Ultimate Recipe! A Fierce Cook-Off!",
+        "overview": "",
         "production_code": null,
-        "runtime": 24,
+        "runtime": null,
         "season_number": 1,
         "show_id": 285710,
-        "still_path": "/lPcUES2M3TxaCVbrvM29xfEDC2d.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -86,7 +86,7 @@
     "original_language": "ja",
     "original_name": "\u5e7b\u60f3\u6c34\u6ef8\u4f1d",
     "overview": "Two young boys\u2026 the hero, Riliu, and his best friend Jowy, were members of a youth brigade of their home nation, the Highland Kingdom \u2013 a powerful military nation located in the north-east of the Dunan region. The two of them looked up at the same starry skies, slept in the same tent, and believed in the same future. Once the fighting was over, and the night ended, their daily lives were sure to return. Contrary to their hopes, the two boys become swept up in the whirlpool of fate, guided by the flames of war. The powerless boys reached for, and grasped immense power. As the 108 stars shine brightly in the murky horizon, the boys step forward, each with their own beliefs for an answer-less question.",
-    "popularity": 7.1274,
+    "popularity": 7.4663,
     "poster_path": "/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg",
     "production_companies": [
         {
@@ -184,13 +184,20 @@
     "youtube_theme_added": 1792881728,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {
+        "age_restricted": false,
         "changed_on": "2026-12-16",
         "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "KkFIpci7NuQ"
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "UgJ6bYkIKYY"
     },
-    "youtube_theme_edited": 1792881728,
-    "youtube_theme_edited_by": "30657709",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=KkFIpci7NuQ"
+    "youtube_theme_edited": 1797438653,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UgJ6bYkIKYY"
 }
