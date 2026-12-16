@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Austin Powers: International Man of Mystery",
     "overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
-    "popularity": 7.7025,
+    "popularity": 6.2725,
     "poster_path": "/5uD4dxNX8JKFjWKYMHyOsqhi5pN.jpg",
     "production_companies": [
         {
@@ -92,10 +92,20 @@
     "tagline": "Debonair. Defiant. Defrosted.",
     "title": "Austin Powers: International Man of Mystery",
     "video": false,
-    "vote_average": 6.613,
-    "vote_count": 4056,
+    "vote_average": 6.614,
+    "vote_count": 4059,
     "youtube_theme_added": 1675827702,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "T5ALPzS0QfQ"
+    },
     "youtube_theme_edited": 1675827702,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=T5ALPzS0QfQ"

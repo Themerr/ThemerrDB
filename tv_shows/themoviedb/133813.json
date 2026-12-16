@@ -54,8 +54,8 @@
         "season_number": 1,
         "show_id": 133813,
         "still_path": "/mWUG2c6Z4N85RcQ4ulkkUpDWlwt.jpg",
-        "vote_average": 5.2,
-        "vote_count": 12
+        "vote_average": 4.923,
+        "vote_count": 13
     },
     "name": "Death and Other Details",
     "networks": [
@@ -106,7 +106,7 @@
             "overview": "",
             "poster_path": "/2DEa0Bz3j9ZhPRdBmNyco38OR6p.jpg",
             "season_number": 1,
-            "vote_average": 5.5
+            "vote_average": 5.2
         }
     ],
     "softcore": false,
@@ -120,10 +120,20 @@
     "status": "Canceled",
     "tagline": "All suspects aboard.",
     "type": "Scripted",
-    "vote_average": 6.6,
-    "vote_count": 193,
+    "vote_average": 6.577,
+    "vote_count": 194,
     "youtube_theme_added": 1795450378,
     "youtube_theme_added_by": "228987724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XPdgE2hGHcw"
+    },
     "youtube_theme_edited": 1795450378,
     "youtube_theme_edited_by": "228987724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XPdgE2hGHcw"

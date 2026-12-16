@@ -96,10 +96,20 @@
     "tagline": "Revenge is beautiful.",
     "title": "Colombiana",
     "video": false,
-    "vote_average": 6.7,
-    "vote_count": 3015,
+    "vote_average": 6.653,
+    "vote_count": 3017,
     "youtube_theme_added": 1719325424,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZvEb1mppMDY"
+    },
     "youtube_theme_edited": 1719325424,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZvEb1mppMDY"

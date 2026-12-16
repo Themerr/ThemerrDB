@@ -31,30 +31,6 @@
     ],
     "last_air_date": "2026-12-08",
     "last_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 2,
-        "episode_type": "standard",
-        "id": 7701289,
-        "name": "Andrew Yancy, Animal Vigilante",
-        "overview": "Determined to unmask the killer, Yancy comes face to face with a criminal kingpin.",
-        "production_code": "T82.10402",
-        "runtime": 48,
-        "season_number": 2,
-        "show_id": 130853,
-        "still_path": "/thuXq1G1HjV9WFg09xuBVdXGmgn.jpg",
-        "vote_average": 8.833,
-        "vote_count": 9
-    },
-    "name": "Bad Monkey",
-    "networks": [
-        {
-            "id": 2552,
-            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
-            "name": "Apple TV",
-            "origin_country": ""
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-15",
         "episode_number": 3,
         "episode_type": "standard",
@@ -66,6 +42,30 @@
         "season_number": 2,
         "show_id": 130853,
         "still_path": "/6ZiDP2Gv6f7nGVJ5aH1bCdzr7ro.jpg",
+        "vote_average": 7.167,
+        "vote_count": 3
+    },
+    "name": "Bad Monkey",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-22",
+        "episode_number": 4,
+        "episode_type": "standard",
+        "id": 7701293,
+        "name": "Wolves Are Pack Animals",
+        "overview": "As Yancy continues his quest to find the killer, Caitlin is on the run\u2014and Spencer puts a target on Yancy.",
+        "production_code": "T82.10404",
+        "runtime": 48,
+        "season_number": 2,
+        "show_id": 130853,
+        "still_path": "/gKUPkMMiD2gtJQ9LQNuCMA2kcXr.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Bad Monkey",
     "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "popularity": 80.5651,
+    "popularity": 76.8694,
     "poster_path": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
     "production_companies": [
         {
@@ -118,7 +118,7 @@
             "overview": "After Andrew Yancy witnesses the murder of Florida's finest fixer, an ambitious state attorney pairs him up with a strait-laced forensic accountant to solve the crime. Eager to regain his detective's badge, Yancy finds himself embroiled in a turf war between rival criminal organizations as he navigates a variety of Florida oddballs, including an erudite mob boss, his unhinged son and a hard-edged young woman who needs Yancy's protection. Meanwhile, Yancy contends with his aging father; unresolved romantic tension with Dr. Rosa Campensino, who launches her own investigation into a mysterious rash; and a bombastic animal relocation specialist whose business threatens the local environment.",
             "poster_path": "/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
             "season_number": 2,
-            "vote_average": 8.7
+            "vote_average": 8.2
         }
     ],
     "softcore": false,

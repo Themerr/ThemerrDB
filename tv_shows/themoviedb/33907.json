@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Downton Abbey",
     "overview": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era\u2014with great events in history having an effect on their lives and on the British social hierarchy.",
-    "popularity": 52.9973,
+    "popularity": 47.9169,
     "poster_path": "/cf9vkwFmwvdzBlcpAYEVQfsKoTp.jpg",
     "production_companies": [
         {
@@ -173,9 +173,19 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.111,
-    "vote_count": 1314,
+    "vote_count": 1315,
     "youtube_theme_added": 1797045565,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "U3xnUdt5Zm0"
+    },
     "youtube_theme_edited": 1797045565,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=U3xnUdt5Zm0"

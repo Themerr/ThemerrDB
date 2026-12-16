@@ -26,11 +26,11 @@
             "title": "Thor",
             "video": false,
             "vote_average": 6.772,
-            "vote_count": 23221
+            "vote_count": 23224
         },
         {
             "adult": false,
-            "backdrop_path": "/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+            "backdrop_path": "/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
             "genre_ids": [
                 28,
                 12,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Thor: The Dark World",
             "video": false,
-            "vote_average": 6.503,
-            "vote_count": 19119
+            "vote_average": 6.5,
+            "vote_count": 19121
         },
         {
             "adult": false,
@@ -71,7 +71,7 @@
             "title": "Thor: Ragnarok",
             "video": false,
             "vote_average": 7.576,
-            "vote_count": 22942
+            "vote_count": 22943
         },
         {
             "adult": false,

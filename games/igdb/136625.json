@@ -52,6 +52,16 @@
     "url": "https://www.igdb.com/games/hogwarts-legacy",
     "youtube_theme_added": 1676298828,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VVyDPRoVqPQ"
+    },
     "youtube_theme_edited": 1795317357,
     "youtube_theme_edited_by": "126190615",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VVyDPRoVqPQ"

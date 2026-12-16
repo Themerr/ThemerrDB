@@ -53,13 +53,23 @@
             "softcore": false,
             "title": "The Bad Guys 2",
             "video": false,
-            "vote_average": 7.577,
-            "vote_count": 990
+            "vote_average": 7.574,
+            "vote_count": 991
         }
     ],
     "poster_path": "/MvnERW28KnZ5fmxS73a27m3qhN.jpg",
     "youtube_theme_added": 1797241281,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "SivyTQpL9Lg"
+    },
     "youtube_theme_edited": 1797241281,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SivyTQpL9Lg"

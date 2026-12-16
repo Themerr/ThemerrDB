@@ -89,10 +89,24 @@
     "tagline": "The ballad of a true original.",
     "title": "A Complete Unknown",
     "video": false,
-    "vote_average": 7.059,
-    "vote_count": 1659,
+    "vote_average": 7.058,
+    "vote_count": 1660,
     "youtube_theme_added": 1797053044,
     "youtube_theme_added_by": "72080798",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "UVTO52-N5HY"
+    },
     "youtube_theme_edited": 1797053044,
     "youtube_theme_edited_by": "72080798",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UVTO52-N5HY"

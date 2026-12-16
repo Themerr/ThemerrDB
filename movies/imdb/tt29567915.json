@@ -86,10 +86,24 @@
     "tagline": "Judgment is coming.",
     "title": "Nuremberg",
     "video": false,
-    "vote_average": 7.565,
-    "vote_count": 1634,
+    "vote_average": 7.563,
+    "vote_count": 1635,
     "youtube_theme_added": 1797040317,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "SW7FsQqsB2I"
+    },
     "youtube_theme_edited": 1797040317,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SW7FsQqsB2I"

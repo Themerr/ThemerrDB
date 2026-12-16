@@ -75,7 +75,7 @@
     "original_language": "es",
     "original_name": "\u00c9lite",
     "overview": "When three working class kids enroll in the most exclusive school in Spain, the clash between the wealthy and the poor students leads to tragedy.",
-    "popularity": 47.5446,
+    "popularity": 44.0646,
     "poster_path": "/3NTAbAiao4JLzFQw6YxP1YZppM8.jpg",
     "production_companies": [
         {
@@ -188,6 +188,16 @@
     "vote_count": 9457,
     "youtube_theme_added": 1722446401,
     "youtube_theme_added_by": "22320669",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XHo6_lXsQkM"
+    },
     "youtube_theme_edited": 1722446401,
     "youtube_theme_edited_by": "22320669",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XHo6_lXsQkM"

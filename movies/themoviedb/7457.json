@@ -89,10 +89,20 @@
     "tagline": "One crime. 38 witnesses. No way back.",
     "title": "Alpha Dog",
     "video": false,
-    "vote_average": 6.659,
-    "vote_count": 1604,
+    "vote_average": 6.658,
+    "vote_count": 1605,
     "youtube_theme_added": 1665622618,
     "youtube_theme_added_by": 42013603,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "SItqmGdWpp8"
+    },
     "youtube_theme_edited": 1665622618,
     "youtube_theme_edited_by": 42013603,
     "youtube_theme_url": "https://www.youtube.com/watch?v=SItqmGdWpp8"

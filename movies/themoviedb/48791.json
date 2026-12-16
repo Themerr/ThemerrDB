@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Prince of Jutland",
     "overview": "A Danish prince seeks revenge upon the villain who killed the king and his son to usurp the throne.",
-    "popularity": 1.2357,
+    "popularity": 1.392,
     "poster_path": "/qG90bxBkwfiqqSdmsWZWEjAvS2F.jpg",
     "production_companies": [
         {
@@ -92,6 +92,16 @@
     "vote_count": 48,
     "youtube_theme_added": 1797049996,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "V9m1zQg7iL8"
+    },
     "youtube_theme_edited": 1797049996,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=V9m1zQg7iL8"

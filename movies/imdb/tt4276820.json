@@ -82,9 +82,19 @@
     "title": "The Founder",
     "video": false,
     "vote_average": 7.155,
-    "vote_count": 5687,
+    "vote_count": 5689,
     "youtube_theme_added": 1700184037,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RWBy2ekxdfc"
+    },
     "youtube_theme_edited": 1700184037,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=RWBy2ekxdfc"

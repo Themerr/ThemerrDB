@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Savior",
     "overview": "A hardened mercenary in the Foreign Legion begins to find his own humanity when confronted with atrocities during the fighting in Bosnia.",
-    "popularity": 1.9343,
+    "popularity": 1.8026,
     "poster_path": "/7qMfDjUTEvLg5640CUAddk2BNpG.jpg",
     "production_companies": [
         {
@@ -77,6 +77,16 @@
     "vote_count": 197,
     "youtube_theme_added": 1722889292,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YIjsWKcoWQ4"
+    },
     "youtube_theme_edited": 1722889292,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YIjsWKcoWQ4"

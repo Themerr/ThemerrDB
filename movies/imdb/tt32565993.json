@@ -74,10 +74,20 @@
     "tagline": "A new breed of mystery.",
     "title": "The Sheep Detectives",
     "video": false,
-    "vote_average": 7.839,
-    "vote_count": 2027,
+    "vote_average": 7.84,
+    "vote_count": 2028,
     "youtube_theme_added": 1793023226,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VPneCcsU7oI"
+    },
     "youtube_theme_edited": 1793023226,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VPneCcsU7oI"

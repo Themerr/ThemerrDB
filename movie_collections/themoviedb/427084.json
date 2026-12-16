@@ -49,8 +49,8 @@
             "softcore": false,
             "title": "The Secret Life of Pets 2",
             "video": false,
-            "vote_average": 6.943,
-            "vote_count": 3494
+            "vote_average": 6.942,
+            "vote_count": 3495
         },
         {
             "adult": false,
@@ -79,6 +79,16 @@
     "poster_path": "/d83LVydlQonKdshwQyLYx48D3LH.jpg",
     "youtube_theme_added": 1711329404,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZyvMUp7Vt5Q"
+    },
     "youtube_theme_edited": 1711329404,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZyvMUp7Vt5Q"

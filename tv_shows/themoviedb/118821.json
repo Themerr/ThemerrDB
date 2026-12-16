@@ -51,7 +51,21 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-13",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8273518,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 118821,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 12,
     "number_of_seasons": 2,
     "origin_country": [
@@ -142,8 +156,8 @@
             "vote_average": 7.6
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-01-13",
+            "episode_count": 1,
             "id": 358309,
             "name": "Season 2",
             "overview": "",
@@ -163,8 +177,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.0,
-    "vote_count": 312,
+    "vote_average": 8.043,
+    "vote_count": 313,
     "youtube_theme_added": 1711424857,
     "youtube_theme_added_by": "28374251",
     "youtube_theme_availability": {

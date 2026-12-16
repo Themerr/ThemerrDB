@@ -61,8 +61,8 @@
         "episode_number": 7,
         "episode_type": "finale",
         "id": 8180262,
-        "name": "Whilst Shepherds Watched Their Flocks",
-        "overview": "The residents of Skeldale House are celebrating Christmas 1946, but Siegfried and Audrey are feeling unsettled after Siegfried's cancelled wedding. Meanwhile, James prepares for the arrival of his father.",
+        "name": "Whilst Shepherds Watched their Flocks",
+        "overview": "At Christmas 1946, James looks forward to a visit from his dad, while Siegfried and Mrs Hall's friendship still feels the weight of Dorothy's departure. A strange phone call sends Siegfried to an isolated farmer whose livelihood is at risk, and James is called to Pumphrey manor.",
         "production_code": null,
         "runtime": null,
         "season_number": 7,
@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "All Creatures Great & Small",
     "overview": "The heartwarming and humorous adventures of a young country vet in the Yorkshire Dales in the 1930s. A remake of the 1978 series.",
-    "popularity": 35.7685,
+    "popularity": 34.5616,
     "poster_path": "/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg",
     "production_companies": [
         {
@@ -192,6 +192,16 @@
     "vote_count": 174,
     "youtube_theme_added": 1788460216,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VySjmxppg0k"
+    },
     "youtube_theme_edited": 1788460216,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VySjmxppg0k"

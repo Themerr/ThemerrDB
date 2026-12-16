@@ -165,10 +165,20 @@
     "status": "Ended",
     "tagline": "You are about to enter another dimension.",
     "type": "Scripted",
-    "vote_average": 8.5,
-    "vote_count": 1116,
+    "vote_average": 8.519,
+    "vote_count": 1117,
     "youtube_theme_added": 1790289738,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XVSRm80WzZk"
+    },
     "youtube_theme_edited": 1790289738,
     "youtube_theme_edited_by": "176828345",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XVSRm80WzZk"

@@ -67,7 +67,7 @@
     "original_language": "ko",
     "original_name": "\uc5b8\uc820\uac00\ub294 \uc2ac\uae30\ub85c\uc6b8 \uc804\uacf5\uc758\uc0dd\ud65c",
     "overview": "First-year OBGYN residents at Yulje Medical Center navigate the chaos of their work and personal lives, all in their quest to become exceptional doctors.",
-    "popularity": 11.655,
+    "popularity": 11.5659,
     "poster_path": "/bB5Tu1Rzq6guKsMhV59aszN9c0a.jpg",
     "production_companies": [
         {
@@ -120,6 +120,16 @@
     "vote_count": 71,
     "youtube_theme_added": 1797028080,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZGcgCSmofZk"
+    },
     "youtube_theme_edited": 1797028080,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZGcgCSmofZk"

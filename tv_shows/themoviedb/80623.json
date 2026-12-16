@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u30d0\u30ad",
     "overview": "While martial arts champion Baki Hanma trains hard to surpass his legendary father, five violent death row inmates descend upon Tokyo to take him on.",
-    "popularity": 24.4917,
+    "popularity": 22.946,
     "poster_path": "/zILdYTEETOdaigYkoTvifxzdufN.jpg",
     "production_companies": [
         {
@@ -117,6 +117,22 @@
     "vote_count": 1409,
     "youtube_theme_added": 1792871242,
     "youtube_theme_added_by": "6615410",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "JP",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "XxO8zkZPhlo"
+    },
     "youtube_theme_edited": 1792871242,
     "youtube_theme_edited_by": "6615410",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XxO8zkZPhlo"

@@ -19,7 +19,7 @@
     "original_language": "en",
     "original_title": "Triangle",
     "overview": "When Jess sets sail on a yacht with a group of friends, she cannot shake the feeling that there is something wrong.",
-    "popularity": 8.0915,
+    "popularity": 7.2719,
     "poster_path": "/cRlMrbc4Iof7vN0ZqHwJnMBYBLi.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "Fear Comes in Waves",
     "title": "Triangle",
     "video": false,
-    "vote_average": 6.919,
-    "vote_count": 3254,
+    "vote_average": 6.918,
+    "vote_count": 3256,
     "youtube_theme_added": 1797029855,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Y5Gj4ve7Vig"
+    },
     "youtube_theme_edited": 1797029855,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Y5Gj4ve7Vig"

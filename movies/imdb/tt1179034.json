@@ -118,10 +118,20 @@
     "tagline": "Two agents. One city. No merci.",
     "title": "From Paris with Love",
     "video": false,
-    "vote_average": 6.5,
+    "vote_average": 6.49,
     "vote_count": 2534,
     "youtube_theme_added": 1700186212,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "W3krlZoYU4Y"
+    },
     "youtube_theme_edited": 1795748062,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=W3krlZoYU4Y"

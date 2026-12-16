@@ -137,9 +137,19 @@
     "tagline": "Ambition can't be tamed.",
     "type": "Scripted",
     "vote_average": 7.88,
-    "vote_count": 1121,
+    "vote_count": 1122,
     "youtube_theme_added": 1715467560,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TU8g3L2e-n4"
+    },
     "youtube_theme_edited": 1715467560,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TU8g3L2e-n4"

@@ -87,9 +87,19 @@
     "title": "The Super Mario Bros. Movie",
     "video": false,
     "vote_average": 7.577,
-    "vote_count": 11429,
+    "vote_count": 11430,
     "youtube_theme_added": 1687789491,
     "youtube_theme_added_by": "123373653",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "T5JhBz9zSn8"
+    },
     "youtube_theme_edited": 1687789491,
     "youtube_theme_edited_by": "123373653",
     "youtube_theme_url": "https://www.youtube.com/watch?v=T5JhBz9zSn8"

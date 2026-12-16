@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Discovery",
     "overview": "Follow the voyages of Starfleet on their missions to discover new worlds and new life forms, and one Starfleet officer who must learn that to truly understand all things alien, you must first understand yourself.",
-    "popularity": 64.2584,
+    "popularity": 62.1812,
     "poster_path": "/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
     "production_companies": [
         {
@@ -186,6 +186,24 @@
     "vote_count": 2162,
     "youtube_theme_added": 1717385621,
     "youtube_theme_added_by": "67849115",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AS",
+                "GU",
+                "UM",
+                "US",
+                "VI"
+            ]
+        },
+        "status": "available",
+        "video_id": "ZcTvrxwP6Is"
+    },
     "youtube_theme_edited": 1717385621,
     "youtube_theme_edited_by": "67849115",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZcTvrxwP6Is"

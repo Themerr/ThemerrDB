@@ -177,9 +177,19 @@
     "tagline": "Let the end times roll.",
     "type": "Scripted",
     "vote_average": 8.097,
-    "vote_count": 3335,
+    "vote_count": 3336,
     "youtube_theme_added": 1715364777,
     "youtube_theme_added_by": "66290692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RA1oOnapCbQ"
+    },
     "youtube_theme_edited": 1715364777,
     "youtube_theme_edited_by": "66290692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=RA1oOnapCbQ"

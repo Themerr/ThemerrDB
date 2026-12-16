@@ -23,16 +23,16 @@
             "name": "Action & Adventure"
         },
         {
-            "id": 35,
-            "name": "Comedy"
-        },
-        {
             "id": 9648,
             "name": "Mystery"
         },
         {
             "id": 10751,
             "name": "Family"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
         }
     ],
     "homepage": "http://disneyxd.disney.com/gravity-falls",
@@ -152,10 +152,20 @@
     "status": "Ended",
     "tagline": "Just west of weird.",
     "type": "Scripted",
-    "vote_average": 8.625,
+    "vote_average": 8.6,
     "vote_count": 3694,
     "youtube_theme_added": 1719324986,
     "youtube_theme_added_by": "69170686",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "X2DUpDxFJyg"
+    },
     "youtube_theme_edited": 1719324986,
     "youtube_theme_edited_by": "69170686",
     "youtube_theme_url": "https://www.youtube.com/watch?v=X2DUpDxFJyg"

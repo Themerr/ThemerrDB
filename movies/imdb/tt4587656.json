@@ -34,7 +34,7 @@
     "original_language": "en",
     "original_title": "The Star",
     "overview": "A small but brave donkey and his animal friends become the unsung heroes of the greatest story ever told: the first Christmas.",
-    "popularity": 6.1334,
+    "popularity": 5.928,
     "poster_path": "/tEbDvivUfsCupngKIfMJJ725eAD.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "The story of the first Christmas.",
     "title": "The Star",
     "video": false,
-    "vote_average": 6.477,
-    "vote_count": 632,
+    "vote_average": 6.479,
+    "vote_count": 633,
     "youtube_theme_added": 1797198056,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YUOi9KIQfWY"
+    },
     "youtube_theme_edited": 1797198056,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YUOi9KIQfWY"

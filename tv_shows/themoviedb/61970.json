@@ -113,6 +113,16 @@
     "vote_count": 150,
     "youtube_theme_added": 1780953821,
     "youtube_theme_added_by": "275524737",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YNRPT_2pw5A"
+    },
     "youtube_theme_edited": 1780953821,
     "youtube_theme_edited_by": "275524737",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YNRPT_2pw5A"

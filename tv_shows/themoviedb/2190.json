@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "South Park",
     "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "popularity": 143.0616,
+    "popularity": 139.8886,
     "poster_path": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
     "production_companies": [
         {
@@ -425,9 +425,19 @@
     "tagline": "Four boys. One f**ked-up town.",
     "type": "Scripted",
     "vote_average": 8.331,
-    "vote_count": 5332,
+    "vote_count": 5333,
     "youtube_theme_added": 1704916549,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_-CT5kC-W6g"
+    },
     "youtube_theme_edited": 1797036292,
     "youtube_theme_edited_by": "367127266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_-CT5kC-W6g"

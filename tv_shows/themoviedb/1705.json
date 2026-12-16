@@ -62,8 +62,8 @@
         "season_number": 5,
         "show_id": 1705,
         "still_path": "/uVMhRDMUB5iKW1z5wX5AkVnonR9.jpg",
-        "vote_average": 8.594,
-        "vote_count": 32
+        "vote_average": 8.636,
+        "vote_count": 33
     },
     "name": "Fringe",
     "networks": [
@@ -178,10 +178,20 @@
     "status": "Ended",
     "tagline": "Question the answers.",
     "type": "Scripted",
-    "vote_average": 8.13,
-    "vote_count": 3019,
+    "vote_average": 8.1,
+    "vote_count": 3020,
     "youtube_theme_added": 1719445435,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Rpnlxanrj98"
+    },
     "youtube_theme_edited": 1719445435,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Rpnlxanrj98"

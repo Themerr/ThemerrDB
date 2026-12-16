@@ -42,7 +42,7 @@
         "vote_average": 7.8,
         "vote_count": 4
     },
-    "name": "Marriage Toxin",
+    "name": "MARRIAGETOXIN",
     "networks": [
         {
             "id": 1,
@@ -216,7 +216,7 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 13,
+    "number_of_episodes": 14,
     "number_of_seasons": 2,
     "origin_country": [
         "JP"
@@ -303,10 +303,25 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.446,
+    "vote_average": 7.4,
     "vote_count": 56,
     "youtube_theme_added": 1780764145,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "ZtMYY-7O3-g"
+    },
     "youtube_theme_edited": 1780764145,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZtMYY-7O3-g"

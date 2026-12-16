@@ -137,10 +137,17 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.837,
+    "vote_average": 6.8,
     "vote_count": 52,
     "youtube_theme_added": 1721359154,
     "youtube_theme_added_by": "175335713",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "UUQne8gYFUk"
+    },
     "youtube_theme_edited": 1721359154,
     "youtube_theme_edited_by": "175335713",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UUQne8gYFUk"

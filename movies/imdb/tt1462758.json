@@ -79,9 +79,19 @@
     "title": "Buried",
     "video": false,
     "vote_average": 6.638,
-    "vote_count": 3231,
+    "vote_count": 3232,
     "youtube_theme_added": 1797036083,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TvZCtsmgVIQ"
+    },
     "youtube_theme_edited": 1797036083,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TvZCtsmgVIQ"

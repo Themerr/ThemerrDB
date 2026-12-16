@@ -293,7 +293,7 @@
             "vote_average": 6.2
         },
         {
-            "air_date": "2019-04-14",
+            "air_date": "2019-04-15",
             "episode_count": 20,
             "id": 123719,
             "name": "Season 16",
@@ -303,7 +303,7 @@
             "vote_average": 5.8
         },
         {
-            "air_date": "2020-04-12",
+            "air_date": "2020-04-13",
             "episode_count": 24,
             "id": 147876,
             "name": "Season 17",
@@ -313,7 +313,7 @@
             "vote_average": 7.2
         },
         {
-            "air_date": "2021-04-18",
+            "air_date": "2021-04-19",
             "episode_count": 22,
             "id": 179060,
             "name": "Season 18",
@@ -323,7 +323,7 @@
             "vote_average": 6.0
         },
         {
-            "air_date": "2022-01-23",
+            "air_date": "2022-01-24",
             "episode_count": 22,
             "id": 236622,
             "name": "Season 19",
@@ -333,7 +333,7 @@
             "vote_average": 6.4
         },
         {
-            "air_date": "2023-03-26",
+            "air_date": "2023-03-27",
             "episode_count": 22,
             "id": 331759,
             "name": "Season 20",
@@ -374,8 +374,8 @@
     "status": "Returning Series",
     "tagline": "From the creator of \"Family Guy\" comes a man who will stop at nothing to protect his country.",
     "type": "Scripted",
-    "vote_average": 7.029,
-    "vote_count": 2521,
+    "vote_average": 7.027,
+    "vote_count": 2522,
     "youtube_theme_added": 1788426088,
     "youtube_theme_added_by": "45797323",
     "youtube_theme_availability": {

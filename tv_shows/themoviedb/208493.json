@@ -58,13 +58,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2027-01-11",
+        "air_date": "2027-01-13",
         "episode_number": 1,
         "episode_type": "standard",
         "id": 8252586,
         "name": "Episode 1",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 2,
         "show_id": 208493,
@@ -166,7 +166,7 @@
             "vote_average": 6.3
         },
         {
-            "air_date": "2027-01-11",
+            "air_date": "2027-01-13",
             "episode_count": 1,
             "id": 507667,
             "name": "Season 2",

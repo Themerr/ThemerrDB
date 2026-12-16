@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "IT Chapter Two",
     "overview": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
-    "popularity": 13.0211,
+    "popularity": 11.8872,
     "poster_path": "/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
     "production_companies": [
         {
@@ -81,9 +81,19 @@
     "title": "IT Chapter Two",
     "video": false,
     "vote_average": 6.825,
-    "vote_count": 10077,
+    "vote_count": 10078,
     "youtube_theme_added": 1701576598,
     "youtube_theme_added_by": "50837748",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Y-pnRKeGVx0"
+    },
     "youtube_theme_edited": 1701576598,
     "youtube_theme_edited_by": "50837748",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Y-pnRKeGVx0"

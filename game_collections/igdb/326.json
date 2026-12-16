@@ -5,6 +5,20 @@
     "url": "https://www.igdb.com/collections/james-bond",
     "youtube_theme_added": 1691370489,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "U9FzgsF2T-s"
+    },
     "youtube_theme_edited": 1691370489,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=U9FzgsF2T-s"

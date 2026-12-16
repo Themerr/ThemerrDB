@@ -74,9 +74,24 @@
     "title": "Home Alone 2: Lost in New York",
     "video": false,
     "vote_average": 6.807,
-    "vote_count": 11201,
+    "vote_count": 11203,
     "youtube_theme_added": 1701755025,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "S_wb3iyJQnk"
+    },
     "youtube_theme_edited": 1701755025,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=S_wb3iyJQnk"

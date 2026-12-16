@@ -225,9 +225,19 @@
     "tagline": "A lot can happen in a day.",
     "type": "Scripted",
     "vote_average": 7.792,
-    "vote_count": 1954,
+    "vote_count": 1955,
     "youtube_theme_added": 1719444517,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TzpOx7Yt7DA"
+    },
     "youtube_theme_edited": 1719444517,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TzpOx7Yt7DA"

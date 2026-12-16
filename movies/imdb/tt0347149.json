@@ -94,9 +94,19 @@
     "title": "Howl's Moving Castle",
     "video": false,
     "vote_average": 8.4,
-    "vote_count": 11796,
+    "vote_count": 11798,
     "youtube_theme_added": 1675725322,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UwxatzcYf9Q"
+    },
     "youtube_theme_edited": 1675725322,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UwxatzcYf9Q"

@@ -84,10 +84,24 @@
     "tagline": "Hunt him down.",
     "title": "The Running Man",
     "video": false,
-    "vote_average": 6.679,
-    "vote_count": 2192,
+    "vote_average": 6.678,
+    "vote_count": 2194,
     "youtube_theme_added": 1790208149,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "R9ght1zJKrY"
+    },
     "youtube_theme_edited": 1790208149,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=R9ght1zJKrY"

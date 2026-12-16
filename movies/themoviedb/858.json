@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Sleepless in Seattle",
     "overview": "After the death of his mother, a young boy calls a radio station in an attempt to set his father up on a date. Across the country, an engaged woman becomes convinced that they belong together, despite their never having met. Will their paths collide despite the odds?",
-    "popularity": 8.2308,
+    "popularity": 8.1321,
     "poster_path": "/jAXfku1u1uaLGh4cUmK0ESf1pPu.jpg",
     "production_companies": [
         {
@@ -57,10 +57,20 @@
     "tagline": "What if someone you never met, someone you never saw, someone you never knew was the only someone for you?",
     "title": "Sleepless in Seattle",
     "video": false,
-    "vote_average": 6.742,
-    "vote_count": 2791,
+    "vote_average": 6.74,
+    "vote_count": 2792,
     "youtube_theme_added": 1704055573,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "WMe1YXGIyDM"
+    },
     "youtube_theme_edited": 1704055573,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=WMe1YXGIyDM"

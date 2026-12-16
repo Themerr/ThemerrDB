@@ -29,8 +29,8 @@
     "id": 228026,
     "in_production": true,
     "languages": [
-        "en",
-        "fr"
+        "fr",
+        "en"
     ],
     "last_air_date": "2026-12-03",
     "last_episode_to_air": {
@@ -159,20 +159,20 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "English",
-            "iso_639_1": "en",
-            "name": "English"
-        },
-        {
             "english_name": "French",
             "iso_639_1": "fr",
             "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
         }
     ],
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.602,
+    "vote_average": 7.6,
     "vote_count": 49,
     "youtube_theme_added": 1717957890,
     "youtube_theme_added_by": "76574016",

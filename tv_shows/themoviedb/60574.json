@@ -181,9 +181,19 @@
     "tagline": "London's for the taking.",
     "type": "Scripted",
     "vote_average": 8.521,
-    "vote_count": 11634,
+    "vote_count": 11636,
     "youtube_theme_added": 1719579084,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RrxePKps87k"
+    },
     "youtube_theme_edited": 1719579084,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=RrxePKps87k"

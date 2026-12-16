@@ -70,7 +70,7 @@
     "original_language": "en",
     "original_name": "Doc Martin",
     "overview": "Doc Martin is a British television comedy drama series starring Martin Clunes in the title role. It was created by Dominic Minghella after the character of Dr. Martin Bamford in the 2000 comedy film Saving Grace. The show is set in the fictional seaside village of Portwenn and filmed on location in the village of Port Isaac, Cornwall, England, with most interior scenes shot in a converted local barn. Five series aired between 2004 and 2011, together with a feature-length special that aired on Christmas Day 2006. Series 6 began airing on ITV on 2 September 2013.",
-    "popularity": 31.6155,
+    "popularity": 29.9162,
     "poster_path": "/zmd4ZpdXWnjKVrenqvYyYstOkwK.jpg",
     "production_companies": [
         {
@@ -238,6 +238,16 @@
     "vote_count": 147,
     "youtube_theme_added": 1797054686,
     "youtube_theme_added_by": "335733346",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "S6Q8WNSHvds"
+    },
     "youtube_theme_edited": 1797054686,
     "youtube_theme_edited_by": "335733346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=S6Q8WNSHvds"

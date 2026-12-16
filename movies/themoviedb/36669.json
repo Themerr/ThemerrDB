@@ -93,9 +93,24 @@
     "title": "Die Another Day",
     "video": false,
     "vote_average": 6.0,
-    "vote_count": 4124,
+    "vote_count": 4126,
     "youtube_theme_added": 1665007166,
     "youtube_theme_added_by": 42013603,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "VlbaJA7aO9M"
+    },
     "youtube_theme_edited": 1665007166,
     "youtube_theme_edited_by": 42013603,
     "youtube_theme_url": "https://www.youtube.com/watch?v=VlbaJA7aO9M"

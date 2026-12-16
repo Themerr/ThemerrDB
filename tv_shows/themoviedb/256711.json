@@ -52,8 +52,8 @@
         "season_number": 2,
         "show_id": 256711,
         "still_path": "/45sCAgWzJIi33AJ1GceKzTL1HuS.jpg",
-        "vote_average": 8.0,
-        "vote_count": 3
+        "vote_average": 8.375,
+        "vote_count": 4
     },
     "name": "The Rainmaker",
     "networks": [
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "The Rainmaker",
     "overview": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
-    "popularity": 40.2986,
+    "popularity": 38.4188,
     "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
     "production_companies": [
         {
@@ -158,6 +158,16 @@
     "vote_count": 71,
     "youtube_theme_added": 1797037748,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "T4BHNrWL_mU"
+    },
     "youtube_theme_edited": 1797037748,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=T4BHNrWL_mU"

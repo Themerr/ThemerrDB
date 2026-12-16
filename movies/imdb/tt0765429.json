@@ -78,9 +78,19 @@
     "title": "American Gangster",
     "video": false,
     "vote_average": 7.598,
-    "vote_count": 6458,
+    "vote_count": 6459,
     "youtube_theme_added": 1665622738,
     "youtube_theme_added_by": 42013603,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "U7H1cHweMCA"
+    },
     "youtube_theme_edited": 1665622738,
     "youtube_theme_edited_by": 42013603,
     "youtube_theme_url": "https://www.youtube.com/watch?v=U7H1cHweMCA"

@@ -76,9 +76,19 @@
     "title": "Road House",
     "video": false,
     "vote_average": 6.758,
-    "vote_count": 1658,
+    "vote_count": 1659,
     "youtube_theme_added": 1675710766,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Rkd2f8lK_XU"
+    },
     "youtube_theme_edited": 1675710766,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Rkd2f8lK_XU"

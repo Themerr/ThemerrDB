@@ -206,10 +206,20 @@
     "status": "Ended",
     "tagline": "Where there's a Will there's a Grace.",
     "type": "Scripted",
-    "vote_average": 6.887,
-    "vote_count": 618,
+    "vote_average": 6.889,
+    "vote_count": 620,
     "youtube_theme_added": 1723119954,
     "youtube_theme_added_by": "49285292",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZKACb5IkIqY"
+    },
     "youtube_theme_edited": 1723119954,
     "youtube_theme_edited_by": "49285292",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZKACb5IkIqY"

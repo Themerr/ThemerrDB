@@ -69,10 +69,20 @@
     "tagline": "Buy the ticket, take the ride.",
     "title": "Fear and Loathing in Las Vegas",
     "video": false,
-    "vote_average": 7.195,
-    "vote_count": 5315,
+    "vote_average": 7.197,
+    "vote_count": 5318,
     "youtube_theme_added": 1707573310,
     "youtube_theme_added_by": "159017430",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Z2LSSgQMc2E"
+    },
     "youtube_theme_edited": 1707573310,
     "youtube_theme_edited_by": "159017430",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Z2LSSgQMc2E"

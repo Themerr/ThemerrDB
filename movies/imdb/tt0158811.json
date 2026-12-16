@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Muppets from Space",
     "overview": "When Gonzo's breakfast cereal tells him that he's the descendant of aliens from another planet, his attempts at extraterrestrial communication get him kidnapped by a secret government agency, prompting the Muppets to spring into action to rescue their friend.",
-    "popularity": 3.1219,
+    "popularity": 3.0534,
     "poster_path": "/Aww9cF4uMsbald9ddhCYFoP4gBi.jpg",
     "production_companies": [
         {
@@ -71,6 +71,16 @@
     "vote_count": 391,
     "youtube_theme_added": 1797049639,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZrUA26QsWVo"
+    },
     "youtube_theme_edited": 1797049639,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZrUA26QsWVo"

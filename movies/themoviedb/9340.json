@@ -79,9 +79,23 @@
     "title": "The Goonies",
     "video": false,
     "vote_average": 7.511,
-    "vote_count": 6561,
+    "vote_count": 6563,
     "youtube_theme_added": 1675906906,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "XpgsLPxvGkY"
+    },
     "youtube_theme_edited": 1675906906,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XpgsLPxvGkY"

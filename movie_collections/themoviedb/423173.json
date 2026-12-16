@@ -26,7 +26,7 @@
             "title": "Bad Santa",
             "video": false,
             "vote_average": 6.569,
-            "vote_count": 2529
+            "vote_count": 2530
         },
         {
             "adult": false,
@@ -47,13 +47,23 @@
             "softcore": false,
             "title": "Bad Santa 2",
             "video": false,
-            "vote_average": 5.461,
-            "vote_count": 921
+            "vote_average": 5.459,
+            "vote_count": 922
         }
     ],
     "poster_path": "/2OkB4GagVy1n7M8Q94FRzsOErPE.jpg",
     "youtube_theme_added": 1790913718,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Y4ja4PStnTQ"
+    },
     "youtube_theme_edited": 1790913718,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Y4ja4PStnTQ"

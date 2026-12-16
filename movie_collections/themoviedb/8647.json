@@ -73,6 +73,16 @@
     "poster_path": "/t2O0jkYLVRBfZpT7btzJv3lzPh1.jpg",
     "youtube_theme_added": 1795530242,
     "youtube_theme_added_by": "112124049",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XPlHe8uRpF0"
+    },
     "youtube_theme_edited": 1795530242,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XPlHe8uRpF0"

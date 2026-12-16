@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Logan Lucky",
     "overview": "Trying to reverse a family curse, brothers Jimmy and Clyde Logan set out to execute an elaborate robbery during the legendary Coca-Cola 600 race at the Charlotte Motor Speedway.",
-    "popularity": 5.5873,
+    "popularity": 5.4266,
     "poster_path": "/mQrhrBaaHvRfBQq0Px3HtVbH9iE.jpg",
     "production_companies": [
         {
@@ -54,9 +54,19 @@
     "title": "Logan Lucky",
     "video": false,
     "vote_average": 6.743,
-    "vote_count": 4073,
+    "vote_count": 4075,
     "youtube_theme_added": 1792837019,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UarD3ccQew0"
+    },
     "youtube_theme_edited": 1792837019,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UarD3ccQew0"

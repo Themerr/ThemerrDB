@@ -79,9 +79,19 @@
     "title": "Cool Runnings",
     "video": false,
     "vote_average": 7.031,
-    "vote_count": 2408,
+    "vote_count": 2409,
     "youtube_theme_added": 1696189640,
     "youtube_theme_added_by": "133672088",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UBrBaYW9N2U"
+    },
     "youtube_theme_edited": 1696189640,
     "youtube_theme_edited_by": "133672088",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UBrBaYW9N2U"

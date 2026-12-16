@@ -91,9 +91,24 @@
     "title": "The Accountant\u00b2",
     "video": false,
     "vote_average": 7.057,
-    "vote_count": 2097,
+    "vote_count": 2098,
     "youtube_theme_added": 1797043024,
     "youtube_theme_added_by": "3836170",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Se5JbVBzFro"
+    },
     "youtube_theme_edited": 1797043024,
     "youtube_theme_edited_by": "3836170",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Se5JbVBzFro"

@@ -82,10 +82,20 @@
     "tagline": "Giving the holidays another shot.",
     "title": "Bad Santa 2",
     "video": false,
-    "vote_average": 5.461,
-    "vote_count": 921,
+    "vote_average": 5.459,
+    "vote_count": 922,
     "youtube_theme_added": 1701576068,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Y4ja4PStnTQ"
+    },
     "youtube_theme_edited": 1701576068,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Y4ja4PStnTQ"

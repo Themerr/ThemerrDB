@@ -177,10 +177,24 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.593,
+    "vote_average": 7.6,
     "vote_count": 27,
     "youtube_theme_added": 1797026446,
     "youtube_theme_added_by": "181850865",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "UR9vPF-yIXk"
+    },
     "youtube_theme_edited": 1797026446,
     "youtube_theme_edited_by": "181850865",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UR9vPF-yIXk"

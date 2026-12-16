@@ -75,9 +75,19 @@
     "title": "Jingle All the Way",
     "video": false,
     "vote_average": 6.088,
-    "vote_count": 3156,
+    "vote_count": 3158,
     "youtube_theme_added": 1720040275,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Rq_3RVcxnoQ"
+    },
     "youtube_theme_edited": 1720040275,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Rq_3RVcxnoQ"

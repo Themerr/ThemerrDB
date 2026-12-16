@@ -130,10 +130,20 @@
     "status": "Ended",
     "tagline": "Her throne is calling.",
     "type": "Scripted",
-    "vote_average": 7.393,
-    "vote_count": 1402,
+    "vote_average": 7.391,
+    "vote_count": 1403,
     "youtube_theme_added": 1707571680,
     "youtube_theme_added_by": "2215838",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YhUYKmYEbVQ"
+    },
     "youtube_theme_edited": 1707571680,
     "youtube_theme_edited_by": "2215838",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YhUYKmYEbVQ"

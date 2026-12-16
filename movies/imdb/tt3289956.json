@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Autopsy of Jane Doe",
     "overview": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
-    "popularity": 10.4677,
+    "popularity": 9.9397,
     "poster_path": "/6K0wjP8kPCiPYy9PtXBGuypyt5I.jpg",
     "production_companies": [
         {
@@ -70,9 +70,16 @@
     "title": "The Autopsy of Jane Doe",
     "video": false,
     "vote_average": 6.854,
-    "vote_count": 5055,
+    "vote_count": 5059,
     "youtube_theme_added": 1696208499,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "Vc94ON-289E"
+    },
     "youtube_theme_edited": 1696208499,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Vc94ON-289E"

@@ -26,7 +26,7 @@
     "id": 1010581,
     "imdb_id": "tt21909764",
     "origin_country": [
-        "ES"
+        "US"
     ],
     "original_language": "es",
     "original_title": "Culpa m\u00eda",
@@ -41,9 +41,9 @@
             "origin_country": "ES"
         },
         {
-            "id": 20580,
-            "logo_path": "/oRR9EXVoKP9szDkVKlze5HVJS7g.png",
-            "name": "Amazon Studios",
+            "id": 141036,
+            "logo_path": null,
+            "name": "Anamon Studios",
             "origin_country": "US"
         }
     ],
@@ -72,10 +72,25 @@
     "tagline": "Love can only survive in the shadow of secrets.",
     "title": "My Fault",
     "video": false,
-    "vote_average": 7.707,
+    "vote_average": 7.7,
     "vote_count": 4258,
     "youtube_theme_added": 1792833194,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "VGh6ZO0QpKw"
+    },
     "youtube_theme_edited": 1792833194,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VGh6ZO0QpKw"

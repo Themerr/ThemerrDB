@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg",
-        "vote_average": 8.441,
-        "vote_count": 17
+        "vote_average": 8.132,
+        "vote_count": 19
     },
     "name": "Nocturne",
     "networks": [
@@ -70,8 +70,8 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 1.0,
+        "vote_count": 1
     },
     "number_of_episodes": 10,
     "number_of_seasons": 1,
@@ -130,7 +130,7 @@
             "overview": "",
             "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "season_number": 1,
-            "vote_average": 6.7
+            "vote_average": 6.0
         }
     ],
     "softcore": false,

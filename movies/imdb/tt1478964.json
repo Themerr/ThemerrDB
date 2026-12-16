@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Attack the Block",
     "overview": "A South London teen gang must team up with the other residents of their housing estate to protect the neighbourhood from a terrifying alien invasion.",
-    "popularity": 3.2364,
+    "popularity": 3.0486,
     "poster_path": "/wzCMnA6NDruLzgWeqMcLPDrGAdF.jpg",
     "production_companies": [
         {
@@ -102,10 +102,20 @@
     "tagline": "Inner City vs. Outer Space",
     "title": "Attack the Block",
     "video": false,
-    "vote_average": 6.462,
-    "vote_count": 2404,
+    "vote_average": 6.461,
+    "vote_count": 2407,
     "youtube_theme_added": 1701629169,
     "youtube_theme_added_by": "100123062",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UpYJoSDUJ0w"
+    },
     "youtube_theme_edited": 1701629169,
     "youtube_theme_edited_by": "100123062",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UpYJoSDUJ0w"

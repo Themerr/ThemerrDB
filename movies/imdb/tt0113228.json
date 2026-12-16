@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Grumpier Old Men",
     "overview": "A family wedding reignites the ancient feud between next-door neighbors and fishing buddies John and Max. Meanwhile, a sultry Italian divorc\u00e9e opens a restaurant at the local bait shop, alarming the locals who worry she'll scare the fish away. But she's less interested in seafood than she is in cooking up a hot time with Max.",
-    "popularity": 2.9438,
+    "popularity": 2.4273,
     "poster_path": "/1FSXpj5e8l4KH6nVFO5SPUeraOt.jpg",
     "production_companies": [
         {
@@ -68,6 +68,21 @@
     "vote_count": 459,
     "youtube_theme_added": 1719364212,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "SYW0k9oOilA"
+    },
     "youtube_theme_edited": 1719364212,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SYW0k9oOilA"

@@ -86,9 +86,19 @@
     "title": "Mad Max: Fury Road",
     "video": false,
     "vote_average": 7.644,
-    "vote_count": 25128,
+    "vote_count": 25129,
     "youtube_theme_added": 1692977752,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "U3Mg8GJpVfo"
+    },
     "youtube_theme_edited": 1692977752,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=U3Mg8GJpVfo"

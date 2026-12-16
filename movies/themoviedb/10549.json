@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Hamlet",
     "overview": "Hamlet, Prince of Denmark, returns home to find his father murdered and his mother now marrying the murderer... his uncle. Meanwhile, war is brewing.",
-    "popularity": 3.4472,
+    "popularity": 3.0391,
     "poster_path": "/ilurgUOp6SCl4cuhfjctj1qxlfZ.jpg",
     "production_companies": [
         {
@@ -49,10 +49,24 @@
     "tagline": "Something is rotten in the state of Denmark.",
     "title": "Hamlet",
     "video": false,
-    "vote_average": 7.319,
-    "vote_count": 545,
+    "vote_average": 7.305,
+    "vote_count": 547,
     "youtube_theme_added": 1719620283,
     "youtube_theme_added_by": "39831475",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "XfJVbKZZwWs"
+    },
     "youtube_theme_edited": 1719620283,
     "youtube_theme_edited_by": "39831475",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XfJVbKZZwWs"

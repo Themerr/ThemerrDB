@@ -59,10 +59,20 @@
     "tagline": "Ever since I was born, I was dope.",
     "title": "Popstar: Never Stop Never Stopping",
     "video": false,
-    "vote_average": 6.585,
-    "vote_count": 1461,
+    "vote_average": 6.583,
+    "vote_count": 1462,
     "youtube_theme_added": 1675718023,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "U3ZMwu8YWQQ"
+    },
     "youtube_theme_edited": 1675718023,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=U3ZMwu8YWQQ"

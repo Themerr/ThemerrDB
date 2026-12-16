@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "The Rescuers",
     "overview": "Two agents of the mouse-run International Rescue Aid Society search for a little orphan girl kidnapped by sinister treasure hunters.",
-    "popularity": 5.8679,
+    "popularity": 5.605,
     "poster_path": "/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg",
     "production_companies": [
         {
@@ -70,6 +70,16 @@
     "vote_count": 2795,
     "youtube_theme_added": 1795310005,
     "youtube_theme_added_by": "62379385",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UaO1j6d9ulM"
+    },
     "youtube_theme_edited": 1795310005,
     "youtube_theme_edited_by": "62379385",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UaO1j6d9ulM"

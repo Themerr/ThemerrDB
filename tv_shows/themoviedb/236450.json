@@ -1,32 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/4UVd9nuO79sbTdil6ZmAqlC9Rjr.jpg",
-    "created_by": [
-        {
-            "credit_id": "6a7323eada3dfd2f4f537f6f",
-            "gender": 0,
-            "id": 2789243,
-            "name": "Maciej Buchwald",
-            "original_name": "Maciej Buchwald",
-            "profile_path": null
-        },
-        {
-            "credit_id": "6a7323ffb69ad803c79cc094",
-            "gender": 0,
-            "id": 2312156,
-            "name": "Kordian K\u0105dziela",
-            "original_name": "Kordian K\u0105dziela",
-            "profile_path": null
-        },
-        {
-            "credit_id": "6a7324d0743c38bdd61550b0",
-            "gender": 0,
-            "id": 3156828,
-            "name": "Jakub Ru\u017cy\u0142\u0142o",
-            "original_name": "Jakub Ru\u017cy\u0142\u0142o",
-            "profile_path": "/gRBXf4IJK700XxmJyErHfx4K8De.jpg"
-        }
-    ],
+    "created_by": [],
     "episode_run_time": [],
     "first_air_date": "2023-12-13",
     "genres": [

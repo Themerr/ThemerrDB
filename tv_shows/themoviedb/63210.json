@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Shadowhunters",
     "overview": "When Clary Fray's mother has disappeared, Clary joins a band of Shadowhunters; demon killing hunters, and gets caught up in a plan to save the world.",
-    "popularity": 31.0526,
+    "popularity": 30.0135,
     "poster_path": "/66YHvvVduC21xcMXPpBBF0ywyVZ.jpg",
     "production_companies": [
         {
@@ -168,6 +168,16 @@
     "vote_count": 1273,
     "youtube_theme_added": 1791019820,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZASM-V2wE3M"
+    },
     "youtube_theme_edited": 1791019820,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZASM-V2wE3M"

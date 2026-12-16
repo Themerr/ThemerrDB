@@ -116,10 +116,20 @@
     "status": "Canceled",
     "tagline": "600,000 square miles. Nowhere to hide.",
     "type": "Scripted",
-    "vote_average": 7.151,
-    "vote_count": 248,
+    "vote_average": 7.155,
+    "vote_count": 249,
     "youtube_theme_added": 1797037486,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Zs4eNfMlXkI"
+    },
     "youtube_theme_edited": 1797037486,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Zs4eNfMlXkI"

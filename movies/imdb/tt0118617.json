@@ -83,9 +83,19 @@
     "title": "Anastasia",
     "video": false,
     "vote_average": 7.598,
-    "vote_count": 5778,
+    "vote_count": 5779,
     "youtube_theme_added": 1715615233,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RpEoMe4a0IE"
+    },
     "youtube_theme_edited": 1715615233,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=RpEoMe4a0IE"

@@ -38,7 +38,7 @@
     "original_language": "en",
     "original_title": "The Magnetic Telescope",
     "overview": "When police interfere with a reckless scientist's experiment, it creates a deadly meteor shower only Superman can stop.",
-    "popularity": 0.8824,
+    "popularity": 0.8112,
     "poster_path": "/3eyDin3a7AZjZBPfGLZN7CfZmqr.jpg",
     "production_companies": [
         {
@@ -73,6 +73,16 @@
     "vote_count": 51,
     "youtube_theme_added": 1790289365,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "S1LAdRODHvY"
+    },
     "youtube_theme_edited": 1790289365,
     "youtube_theme_edited_by": "176828345",
     "youtube_theme_url": "https://www.youtube.com/watch?v=S1LAdRODHvY"

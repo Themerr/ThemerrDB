@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Renfield",
     "overview": "Having grown sick and tired of his centuries as Dracula's lackey, Renfield finds a new lease on life \u2014 and maybe even redemption \u2014 when he falls for feisty, perennially angry traffic cop Rebecca Quincy.",
-    "popularity": 5.9982,
+    "popularity": 5.5054,
     "poster_path": "/p6yUjhvNGQpFZilKwOKbxQ1eHlo.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "Sucks to be him.",
     "title": "Renfield",
     "video": false,
-    "vote_average": 6.421,
+    "vote_average": 6.422,
     "vote_count": 2345,
     "youtube_theme_added": 1690825482,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "S5TNxSMuA1A"
+    },
     "youtube_theme_edited": 1690825482,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=S5TNxSMuA1A"

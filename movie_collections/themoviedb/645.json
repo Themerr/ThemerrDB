@@ -8,7 +8,7 @@
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/hzmmXx6UeYQeylioNbliFKjSbV7.jpg",
+            "backdrop_path": "/v28YYcN5p9hD8PKGAeWLz0ugsfX.jpg",
             "genre_ids": [
                 12,
                 28,
@@ -48,7 +48,7 @@
             "title": "Dr. No",
             "video": false,
             "vote_average": 6.986,
-            "vote_count": 4322
+            "vote_count": 4324
         },
         {
             "adult": false,
@@ -64,7 +64,7 @@
             "original_title": "From Russia with Love",
             "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
             "popularity": 9.6853,
-            "poster_path": "/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+            "poster_path": "/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
             "release_date": "1963-10-10",
             "softcore": false,
             "title": "From Russia with Love",
@@ -157,7 +157,7 @@
             "softcore": false,
             "title": "On Her Majesty's Secret Service",
             "video": false,
-            "vote_average": 6.554,
+            "vote_average": 6.553,
             "vote_count": 2307
         },
         {
@@ -200,8 +200,8 @@
             "softcore": false,
             "title": "The Man with the Golden Gun",
             "video": false,
-            "vote_average": 6.463,
-            "vote_count": 2450
+            "vote_average": 6.465,
+            "vote_count": 2451
         },
         {
             "adult": false,
@@ -356,7 +356,7 @@
             "title": "GoldenEye",
             "video": false,
             "vote_average": 6.907,
-            "vote_count": 4630
+            "vote_count": 4633
         },
         {
             "adult": false,
@@ -400,7 +400,7 @@
             "title": "Quantum of Solace",
             "video": false,
             "vote_average": 6.347,
-            "vote_count": 9002
+            "vote_count": 9003
         },
         {
             "adult": false,
@@ -422,7 +422,7 @@
             "title": "Casino Royale",
             "video": false,
             "vote_average": 7.582,
-            "vote_count": 12372
+            "vote_count": 12374
         },
         {
             "adult": false,
@@ -444,7 +444,7 @@
             "title": "The World Is Not Enough",
             "video": false,
             "vote_average": 6.293,
-            "vote_count": 3496
+            "vote_count": 3497
         },
         {
             "adult": false,
@@ -465,8 +465,8 @@
             "softcore": false,
             "title": "Die Another Day",
             "video": false,
-            "vote_average": 6.001,
-            "vote_count": 4125
+            "vote_average": 6.0,
+            "vote_count": 4126
         },
         {
             "adult": false,
@@ -488,7 +488,7 @@
             "title": "Skyfall",
             "video": false,
             "vote_average": 7.271,
-            "vote_count": 16722
+            "vote_count": 16724
         },
         {
             "adult": false,
@@ -510,7 +510,7 @@
             "title": "Spectre",
             "video": false,
             "vote_average": 6.578,
-            "vote_count": 11741
+            "vote_count": 11744
         },
         {
             "adult": false,
@@ -554,7 +554,7 @@
             "title": "No Time to Die",
             "video": false,
             "vote_average": 7.332,
-            "vote_count": 7674
+            "vote_count": 7675
         },
         {
             "adult": false,
@@ -570,12 +570,12 @@
             "original_title": "Never Say Never Again",
             "overview": "James Bond returns as the secret agent 007 to battle the evil organization SPECTRE. Bond must defeat Largo, who has stolen two atomic warheads for nuclear blackmail. But Bond has an ally in Largo's girlfriend, the willowy Domino, who falls for Bond and seeks revenge.",
             "popularity": 7.735,
-            "poster_path": "/zhoAL4o1STGgLbLxJ9r1ijfyHC9.jpg",
+            "poster_path": "/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg",
             "release_date": "1983-10-07",
             "softcore": false,
             "title": "Never Say Never Again",
             "video": false,
-            "vote_average": 6.085,
+            "vote_average": 6.1,
             "vote_count": 1751
         },
         {
@@ -603,6 +603,20 @@
     "poster_path": "/ofwSiqOFShhunAIYYdSMHMJQSx2.jpg",
     "youtube_theme_added": 1691370249,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "U9FzgsF2T-s"
+    },
     "youtube_theme_edited": 1691370249,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=U9FzgsF2T-s"

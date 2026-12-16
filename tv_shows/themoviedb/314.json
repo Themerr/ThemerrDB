@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Enterprise",
     "overview": "During the mid-22nd century, a century before Captain Kirk's five-year mission, Jonathan Archer captains the United Earth ship Enterprise during the early years of Starfleet, leading up to the Earth-Romulan War and the formation of the Federation.",
-    "popularity": 72.4003,
+    "popularity": 67.2453,
     "poster_path": "/tsbBTABtNgu0ycsFpnIhiQ5woOM.jpg",
     "production_companies": [
         {
@@ -170,6 +170,16 @@
     "vote_count": 1022,
     "youtube_theme_added": 1714079709,
     "youtube_theme_added_by": "12914999",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TBcXXfzrqco"
+    },
     "youtube_theme_edited": 1714079709,
     "youtube_theme_edited_by": "12914999",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TBcXXfzrqco"

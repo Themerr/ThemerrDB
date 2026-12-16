@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Star Trek: First Contact",
     "overview": "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in time to prevent the invaders from changing Federation history and assimilating the galaxy.",
-    "popularity": 7.3141,
+    "popularity": 6.5772,
     "poster_path": "/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg",
     "production_companies": [
         {
@@ -66,10 +66,20 @@
     "tagline": "Resistance is futile.",
     "title": "Star Trek: First Contact",
     "video": false,
-    "vote_average": 7.317,
-    "vote_count": 2102,
+    "vote_average": 7.316,
+    "vote_count": 2103,
     "youtube_theme_added": 1669996761,
     "youtube_theme_added_by": 71157246,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VkZCzAMaoj4"
+    },
     "youtube_theme_edited": 1669996761,
     "youtube_theme_edited_by": 71157246,
     "youtube_theme_url": "https://www.youtube.com/watch?v=VkZCzAMaoj4"

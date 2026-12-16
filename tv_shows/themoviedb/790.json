@@ -275,10 +275,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.191,
-    "vote_count": 611,
+    "vote_average": 8.194,
+    "vote_count": 612,
     "youtube_theme_added": 1788551207,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VaSEr5P-NS8"
+    },
     "youtube_theme_edited": 1788551207,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VaSEr5P-NS8"

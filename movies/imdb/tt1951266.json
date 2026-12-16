@@ -85,9 +85,19 @@
     "title": "The Hunger Games: Mockingjay - Part 2",
     "video": false,
     "vote_average": 6.9,
-    "vote_count": 13975,
+    "vote_count": 13977,
     "youtube_theme_added": 1675725752,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Xwf-6hTM71Y"
+    },
     "youtube_theme_edited": 1675725752,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Xwf-6hTM71Y"

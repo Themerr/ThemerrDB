@@ -24,7 +24,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-04",
+    "last_air_date": "2026-12-09",
     "last_episode_to_air": {
         "air_date": "2026-12-09",
         "episode_number": 10,
@@ -54,10 +54,10 @@
         "episode_number": 11,
         "episode_type": "standard",
         "id": 7895633,
-        "name": "Keys to Slaying the Dragon",
-        "overview": "",
+        "name": "keys To slaying the dragon",
+        "overview": "Sasaki comes up with a plan to destroy the kraken using the death game's participants.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 2,
         "show_id": 206630,
         "still_path": "/j9YrFcv8ZP9L53MwRX6Ioghq7dB.jpg",
@@ -157,7 +157,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.933,
+    "vote_average": 6.9,
     "vote_count": 45,
     "youtube_theme_added": 1792883097,
     "youtube_theme_added_by": "30657709",

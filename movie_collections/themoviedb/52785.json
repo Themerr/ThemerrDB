@@ -28,7 +28,7 @@
             "title": "xXx",
             "video": false,
             "vote_average": 5.989,
-            "vote_count": 5136
+            "vote_count": 5137
         },
         {
             "adult": false,
@@ -50,7 +50,7 @@
             "softcore": false,
             "title": "xXx: State of the Union",
             "video": false,
-            "vote_average": 5.1,
+            "vote_average": 5.095,
             "vote_count": 2147
         },
         {
@@ -79,6 +79,16 @@
     "poster_path": "/2iPd6ujsEYygwRGenTFOdcdKpEX.jpg",
     "youtube_theme_added": 1795530474,
     "youtube_theme_added_by": "112124049",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZkW-K5RQdzo"
+    },
     "youtube_theme_edited": 1795530474,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZkW-K5RQdzo"

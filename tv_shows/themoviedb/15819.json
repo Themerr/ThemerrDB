@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Warehouse 13",
     "overview": "After saving the life of the President, two secret service agents - Myka Bering and Pete Lattimer - find themselves assigned to the top secret Warehouse 13. The Warehouse is a massive, top secret facility that houses dangerous and fantastical objects. Together, Pete and Myka along with fellow agents Claudia, Steve Jinks and Warehouse caretaker Artie, must recover artifacts from around the globe before they can cause catastrophic damage.",
-    "popularity": 50.5202,
+    "popularity": 48.8412,
     "poster_path": "/2AIi7giGzw4Jt709FaL8gOe9GQu.jpg",
     "production_companies": [
         {
@@ -176,10 +176,20 @@
     "status": "Ended",
     "tagline": "Mystery loves company",
     "type": "Scripted",
-    "vote_average": 7.66,
-    "vote_count": 812,
+    "vote_average": 7.658,
+    "vote_count": 813,
     "youtube_theme_added": 1722607188,
     "youtube_theme_added_by": "6755265",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZboZV8yi9gE"
+    },
     "youtube_theme_edited": 1722607188,
     "youtube_theme_edited_by": "6755265",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ZboZV8yi9gE"

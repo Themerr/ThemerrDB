@@ -61,10 +61,20 @@
     "tagline": "You scream. You die.",
     "title": "Dead Silence",
     "video": false,
-    "vote_average": 6.455,
-    "vote_count": 2583,
+    "vote_average": 6.454,
+    "vote_count": 2584,
     "youtube_theme_added": 1694723454,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UI2WuKFX7u0"
+    },
     "youtube_theme_edited": 1694723454,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UI2WuKFX7u0"

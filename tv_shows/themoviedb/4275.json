@@ -66,7 +66,7 @@
     "original_language": "en",
     "original_name": "Prisoner",
     "overview": "Prisoner is an Australian soap opera that is set in the Wentworth Detention Centre, a fictional women's prison.",
-    "popularity": 65.9072,
+    "popularity": 62.5826,
     "poster_path": "/dQsM0p8znOZ4hEueVhpQxTI1QuT.jpg",
     "production_companies": [
         {
@@ -191,6 +191,16 @@
     "vote_count": 35,
     "youtube_theme_added": 1790597224,
     "youtube_theme_added_by": "168275562",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RK1iAwlhsnQ"
+    },
     "youtube_theme_edited": 1790597224,
     "youtube_theme_edited_by": "168275562",
     "youtube_theme_url": "https://www.youtube.com/watch?v=RK1iAwlhsnQ"

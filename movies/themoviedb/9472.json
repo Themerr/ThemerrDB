@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "DodgeBall: A True Underdog Story",
     "overview": "When megalomaniacal White Goodman, the owner of a trendy, high-end fitness center, makes a move to take over the struggling local gym run by happy-go-lucky Pete La Fleur, there's only one way for La Fleur to fight back: dodgeball. Aided by a dodgeball guru and Goodman's attorney, La Fleur and his rag-tag team of underdogs launch a knock-down, drag-out battle in which the winner takes all.",
-    "popularity": 7.9867,
+    "popularity": 7.2036,
     "poster_path": "/r8KbNHkkwFXLjV1suGwm0Qjure5.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "Grab life by the ball.",
     "title": "DodgeBall: A True Underdog Story",
     "video": false,
-    "vote_average": 6.364,
-    "vote_count": 4063,
+    "vote_average": 6.363,
+    "vote_count": 4064,
     "youtube_theme_added": 1699802084,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Z25ojkAtIkQ"
+    },
     "youtube_theme_edited": 1790908146,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Z25ojkAtIkQ"

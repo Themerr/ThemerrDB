@@ -106,10 +106,20 @@
     "tagline": "When days turn to weeks...",
     "title": "28 Weeks Later",
     "video": false,
-    "vote_average": 6.589,
-    "vote_count": 6079,
+    "vote_average": 6.588,
+    "vote_count": 6080,
     "youtube_theme_added": 1696362317,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YlApxZ5rF00"
+    },
     "youtube_theme_edited": 1696362317,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YlApxZ5rF00"

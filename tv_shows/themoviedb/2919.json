@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Burn Notice",
     "overview": "A formerly blacklisted spy uses his unique skills and training to help people in desperate situations.",
-    "popularity": 52.0911,
+    "popularity": 47.4169,
     "poster_path": "/o2fnD3SNiQjGVgA2C3ezaeh2HK.jpg",
     "production_companies": [
         {
@@ -188,6 +188,16 @@
     "vote_count": 640,
     "youtube_theme_added": 1788550518,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Twp-y96O6Zs"
+    },
     "youtube_theme_edited": 1788550518,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Twp-y96O6Zs"

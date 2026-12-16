@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 115.7504,
+    "popularity": 105.7045,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {
@@ -209,6 +209,16 @@
     "vote_count": 93,
     "youtube_theme_added": 1795463152,
     "youtube_theme_added_by": "246855873",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UdMcaJyxez0"
+    },
     "youtube_theme_edited": 1795463152,
     "youtube_theme_edited_by": "246855873",
     "youtube_theme_url": "https://www.youtube.com/watch?v=UdMcaJyxez0"

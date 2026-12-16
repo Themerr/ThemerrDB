@@ -39,8 +39,8 @@
         "season_number": 1,
         "show_id": 249031,
         "still_path": "/8du1GBIaqfsJyvPo0HC6ifP7wSz.jpg",
-        "vote_average": 6.5,
-        "vote_count": 2
+        "vote_average": 6.0,
+        "vote_count": 3
     },
     "name": "Welcome to Japan, Ms. Elf!",
     "networks": [
@@ -149,7 +149,7 @@
             "overview": "",
             "poster_path": "/1BifdNaVpUZUkbHYVPVDBYBlqJj.jpg",
             "season_number": 1,
-            "vote_average": 6.7
+            "vote_average": 6.2
         }
     ],
     "softcore": false,
@@ -163,7 +163,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.054,
+    "vote_average": 7.1,
     "vote_count": 37,
     "youtube_theme_added": 1792879987,
     "youtube_theme_added_by": "30657709",

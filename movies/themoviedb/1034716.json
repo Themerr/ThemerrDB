@@ -65,10 +65,20 @@
     "tagline": "On vacation, you're free to follow your heart.",
     "title": "People We Meet on Vacation",
     "video": false,
-    "vote_average": 6.9,
-    "vote_count": 794,
+    "vote_average": 6.931,
+    "vote_count": 795,
     "youtube_theme_added": 1790727539,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "WmgIT8L2v5w"
+    },
     "youtube_theme_edited": 1790727539,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=WmgIT8L2v5w"

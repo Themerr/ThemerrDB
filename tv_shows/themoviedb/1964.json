@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Jeffersons",
     "overview": "Sitcom following a successful African-American couple, George and Louise \u201cWeezy\u00f6 Jefferson as they \u201cmove on up\u201d from working-class Queens to a ritzy Manhattan apartment. A spin-off of All in the Family.",
-    "popularity": 40.8263,
+    "popularity": 37.8392,
     "poster_path": "/iFjIaWr9qDKMLnnh8tHwO6Tzp6D.jpg",
     "production_companies": [
         {
@@ -126,7 +126,7 @@
             "overview": "",
             "poster_path": "/acZHHHO05rU7gfBthKdWIToli0Z.jpg",
             "season_number": 1,
-            "vote_average": 8.0
+            "vote_average": 8.7
         },
         {
             "air_date": "1975-09-13",
@@ -244,6 +244,16 @@
     "vote_count": 136,
     "youtube_theme_added": 1795996847,
     "youtube_theme_added_by": "30933609",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "SM_usJrhyvY"
+    },
     "youtube_theme_edited": 1795996847,
     "youtube_theme_edited_by": "30933609",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SM_usJrhyvY"

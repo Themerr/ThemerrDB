@@ -74,9 +74,19 @@
     "title": "Jurassic World: Fallen Kingdom",
     "video": false,
     "vote_average": 6.516,
-    "vote_count": 13248,
+    "vote_count": 13249,
     "youtube_theme_added": 1712153102,
     "youtube_theme_added_by": "36286959",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Sn0HCinpr6k"
+    },
     "youtube_theme_edited": 1712153102,
     "youtube_theme_edited_by": "36286959",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Sn0HCinpr6k"

@@ -75,10 +75,20 @@
     "tagline": "Their greatest challenge lies in rescuing one of their own.",
     "title": "Ladder 49",
     "video": false,
-    "vote_average": 6.48,
-    "vote_count": 934,
+    "vote_average": 6.479,
+    "vote_count": 935,
     "youtube_theme_added": 1694835634,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YVkjal8fQug"
+    },
     "youtube_theme_edited": 1694835634,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YVkjal8fQug"

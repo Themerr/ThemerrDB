@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Lawrence of Arabia",
     "overview": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
-    "popularity": 10.8432,
+    "popularity": 9.7449,
     "poster_path": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg",
     "production_companies": [
         {
@@ -73,9 +73,19 @@
     "title": "Lawrence of Arabia",
     "video": false,
     "vote_average": 8.004,
-    "vote_count": 3724,
+    "vote_count": 3725,
     "youtube_theme_added": 1701991066,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TkZGu-xG368"
+    },
     "youtube_theme_edited": 1701991066,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TkZGu-xG368"

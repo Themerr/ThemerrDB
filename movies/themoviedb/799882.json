@@ -79,10 +79,20 @@
     "tagline": "Betrayal cuts deep.",
     "title": "The Bluff",
     "video": false,
-    "vote_average": 6.648,
-    "vote_count": 264,
+    "vote_average": 6.642,
+    "vote_count": 265,
     "youtube_theme_added": 1795374376,
     "youtube_theme_added_by": "81909801",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VTJYN4r_Lec"
+    },
     "youtube_theme_edited": 1795374376,
     "youtube_theme_edited_by": "81909801",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VTJYN4r_Lec"

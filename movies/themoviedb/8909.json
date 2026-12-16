@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Wanted",
     "overview": "Doormat Wesley Gibson is an office worker whose life is going nowhere. He meets an attractive woman named Fox and discovers that his recently murdered father - whom Wesley never knew - belonged to the Fraternity, a secret society of assassins which takes its orders from Fate itself. Fox and Sloan, the Fraternity's leader, teach Wesley, through intense training, to tap into dormant powers and hone his innate killing skills. Though he enjoys his newfound abilities, he begins to suspect that there is more to the Fraternity than meets the eye.",
-    "popularity": 9.7207,
+    "popularity": 9.4696,
     "poster_path": "/njy7Pz7ZHZceO7lNfGIHKphY8Hd.jpg",
     "production_companies": [
         {
@@ -82,9 +82,19 @@
     "title": "Wanted",
     "video": false,
     "vote_average": 6.533,
-    "vote_count": 7964,
+    "vote_count": 7965,
     "youtube_theme_added": 1797046706,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "SwZm8FldwMg"
+    },
     "youtube_theme_edited": 1797046706,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SwZm8FldwMg"

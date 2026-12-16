@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "American Sports Story: Aaron Hernandez",
     "overview": "Charts the rise and fall of NFL superstar Aaron Hernandez and explores the disparate strands of his identity, his family, his career, his suicide and their legacy in sports and American culture.",
-    "popularity": 11.2713,
+    "popularity": 10.6645,
     "poster_path": "/5gn5D2RX4aOSE4iAwjdSSudlNR0.jpg",
     "production_companies": [
         {
@@ -138,6 +138,16 @@
     "vote_count": 21,
     "youtube_theme_added": 1797031699,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XJQixByMSX8"
+    },
     "youtube_theme_edited": 1797031699,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XJQixByMSX8"

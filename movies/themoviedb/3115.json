@@ -68,10 +68,20 @@
     "tagline": "The atrocious new monster Ebirah! Three giant monsters of the land, sea, and sky take part in the confrontation of the century!",
     "title": "Ebirah, Horror of the Deep",
     "video": false,
-    "vote_average": 6.305,
+    "vote_average": 6.301,
     "vote_count": 249,
     "youtube_theme_added": 1722021225,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ttd17rPuIUQ"
+    },
     "youtube_theme_edited": 1722021225,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Ttd17rPuIUQ"

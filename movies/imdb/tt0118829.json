@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Cats Don't Dance",
     "overview": "An ambitious singing and dancing cat in 1939 Hollywood overcomes several obstacles to fulfill his dream of becoming a movie star.",
-    "popularity": 3.2335,
+    "popularity": 3.0889,
     "poster_path": "/6CrgfB0dNUsanaMWHTv0Y6AFeNd.jpg",
     "production_companies": [
         {
@@ -71,6 +71,16 @@
     "vote_count": 214,
     "youtube_theme_added": 1797049806,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VgSGu0qHJco"
+    },
     "youtube_theme_edited": 1797049806,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VgSGu0qHJco"

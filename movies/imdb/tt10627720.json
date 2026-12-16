@@ -31,7 +31,7 @@
     "original_language": "zh",
     "original_title": "\u54ea\u5412\u4e4b\u9b54\u7ae5\u964d\u4e16",
     "overview": "A young boy is born as the reincarnation of a demonic power, into a society that hates and fears him. Destined by prophecy to bring destruction to the world, Nezha must choose between good and evil to see if he can change his fate.",
-    "popularity": 7.964,
+    "popularity": 7.3908,
     "poster_path": "/phM9bb6s9c60LA8qwsdk7U1N2cS.jpg",
     "production_companies": [
         {
@@ -80,10 +80,20 @@
     "tagline": "Fight your fate",
     "title": "Ne Zha",
     "video": false,
-    "vote_average": 7.9,
+    "vote_average": 7.903,
     "vote_count": 1013,
     "youtube_theme_added": 1797039010,
     "youtube_theme_added_by": "70479098",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Sb7g0_glbwM"
+    },
     "youtube_theme_edited": 1797039010,
     "youtube_theme_edited_by": "70479098",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Sb7g0_glbwM"

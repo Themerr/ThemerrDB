@@ -77,9 +77,19 @@
     "title": "Selma",
     "video": false,
     "vote_average": 7.364,
-    "vote_count": 2407,
+    "vote_count": 2409,
     "youtube_theme_added": 1722885073,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YPk5khl7uWo"
+    },
     "youtube_theme_edited": 1722885073,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=YPk5khl7uWo"

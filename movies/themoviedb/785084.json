@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Whale",
     "overview": "A reclusive English teacher suffering from severe obesity attempts to reconnect with his estranged teenage daughter for one last chance at redemption.",
-    "popularity": 10.2666,
+    "popularity": 9.7328,
     "poster_path": "/jQ0gylJMxWSL490sy0RrPj1Lj7e.jpg",
     "production_companies": [
         {
@@ -56,9 +56,19 @@
     "title": "The Whale",
     "video": false,
     "vote_average": 7.748,
-    "vote_count": 5096,
+    "vote_count": 5098,
     "youtube_theme_added": 1703893373,
     "youtube_theme_added_by": "22507692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TyLlg5BHR64"
+    },
     "youtube_theme_edited": 1795312291,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TyLlg5BHR64"

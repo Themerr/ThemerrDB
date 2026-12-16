@@ -110,10 +110,20 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 4.0,
-    "vote_count": 1,
+    "vote_average": 5.5,
+    "vote_count": 2,
     "youtube_theme_added": 1795372583,
     "youtube_theme_added_by": "161004962",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XyV5qBunwds"
+    },
     "youtube_theme_edited": 1795372583,
     "youtube_theme_edited_by": "161004962",
     "youtube_theme_url": "https://www.youtube.com/watch?v=XyV5qBunwds"

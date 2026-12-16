@@ -2949,6 +2949,16 @@
     "vote_count": 35,
     "youtube_theme_added": 1797132454,
     "youtube_theme_added_by": "367127266",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TOHO43hliUI"
+    },
     "youtube_theme_edited": 1797132454,
     "youtube_theme_edited_by": "367127266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TOHO43hliUI"

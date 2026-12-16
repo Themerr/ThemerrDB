@@ -79,10 +79,20 @@
     "tagline": "No names. No badges. No mercy.",
     "title": "Gangster Squad",
     "video": false,
-    "vote_average": 6.385,
-    "vote_count": 4412,
+    "vote_average": 6.386,
+    "vote_count": 4414,
     "youtube_theme_added": 1796243595,
     "youtube_theme_added_by": "37671266",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "SvbpJn6ts4g"
+    },
     "youtube_theme_edited": 1796243595,
     "youtube_theme_edited_by": "37671266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=SvbpJn6ts4g"

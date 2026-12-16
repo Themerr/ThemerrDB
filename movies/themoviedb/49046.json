@@ -69,10 +69,20 @@
     "tagline": "",
     "title": "All Quiet on the Western Front",
     "video": false,
-    "vote_average": 7.7,
+    "vote_average": 7.741,
     "vote_count": 5163,
     "youtube_theme_added": 1674433006,
     "youtube_theme_added_by": 19782651,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RQzjP7IrTlw"
+    },
     "youtube_theme_edited": 1674433006,
     "youtube_theme_edited_by": 19782651,
     "youtube_theme_url": "https://www.youtube.com/watch?v=RQzjP7IrTlw"

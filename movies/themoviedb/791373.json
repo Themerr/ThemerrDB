@@ -88,9 +88,19 @@
     "title": "Zack Snyder's Justice League",
     "video": false,
     "vote_average": 8.063,
-    "vote_count": 11396,
+    "vote_count": 11398,
     "youtube_theme_added": 1674858494,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VUY0_TZ0jdU"
+    },
     "youtube_theme_edited": 1674858494,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=VUY0_TZ0jdU"

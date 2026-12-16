@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/xq1HIwZq9VbuvMQELAua1nqEkH.jpg",
+    "backdrop_path": "/krDjqWqLAewVYiU8fDQLHO7gPmf.jpg",
     "belongs_to_collection": null,
     "budget": 32000000,
     "genres": [
@@ -53,10 +53,20 @@
     "tagline": "Nothing stands still.",
     "title": "The Tree of Life",
     "video": false,
-    "vote_average": 6.712,
+    "vote_average": 6.7,
     "vote_count": 3493,
     "youtube_theme_added": 1675533131,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TKWvP0-DhIs"
+    },
     "youtube_theme_edited": 1675533131,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=TKWvP0-DhIs"
