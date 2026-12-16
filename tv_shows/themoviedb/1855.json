@@ -94,7 +94,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Voyager",
     "overview": "Pulled to the far side of the galaxy, where the Federation is 75 years away at maximum warp speed, a Starfleet ship must cooperate with Maquis rebels to find a way home.",
-    "popularity": 114.4966,
+    "popularity": 105.2614,
     "poster_path": "/gNS5tRSG3UlXodCxznKKOKweqxh.jpg",
     "production_companies": [
         {
@@ -207,6 +207,16 @@
     "vote_count": 1204,
     "youtube_theme_added": 1790208305,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KtVXAugaSm0"
+    },
     "youtube_theme_edited": 1790208305,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KtVXAugaSm0"

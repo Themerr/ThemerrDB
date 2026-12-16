@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Dark City",
     "overview": "A man struggles with memories of his past, including a wife he cannot remember, in a nightmarish world with no sun and run by beings with telekinetic powers who seek the souls of humans.",
-    "popularity": 8.8272,
+    "popularity": 8.2372,
     "poster_path": "/tNPEGju4DpTdbhBphNmZoEi9Bd3.jpg",
     "production_companies": [
         {
@@ -64,9 +64,19 @@
     "title": "Dark City",
     "video": false,
     "vote_average": 7.338,
-    "vote_count": 3484,
+    "vote_count": 3485,
     "youtube_theme_added": 1694872059,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MIvWZ8iF6CI"
+    },
     "youtube_theme_edited": 1694872059,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MIvWZ8iF6CI"

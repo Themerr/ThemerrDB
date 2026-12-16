@@ -27,7 +27,7 @@
     "original_language": "fr",
     "original_title": "R\u00e9mi sans famille",
     "overview": "At the age of 10 years, young R\u00e9mi is snatched from his adoptive mother and entrusted to the signor Vitalis, a mysterious itinerant musician. Has its hard sides - he will learn the harsh life of acrobat and sing to win his bread. Accompanied by the faithful dog capi and of the small monkey Joli-Coeur, his long trip through France, made for meetings, friendships and mutual assistance, leads him to the secret of its origins.",
-    "popularity": 2.5446,
+    "popularity": 2.4571,
     "poster_path": "/mQYXlxlUTmOP4FWt52qkZZb8JNM.jpg",
     "production_companies": [
         {
@@ -137,6 +137,20 @@
     "vote_count": 492,
     "youtube_theme_added": 1797039898,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "NpGiBvlD0n0"
+    },
     "youtube_theme_edited": 1797039898,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NpGiBvlD0n0"

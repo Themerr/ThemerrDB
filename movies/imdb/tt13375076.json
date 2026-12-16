@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Pope's Exorcist",
     "overview": "Father Gabriele Amorth, Chief Exorcist of the Vatican, investigates a young boy's terrifying possession and ends up uncovering a centuries-old conspiracy the Vatican has desperately tried to keep hidden.",
-    "popularity": 8.575,
+    "popularity": 7.7704,
     "poster_path": "/aW3qqqlxcmvANJGQ9AvqAyXS2Gh.jpg",
     "production_companies": [
         {
@@ -101,9 +101,19 @@
     "title": "The Pope's Exorcist",
     "video": false,
     "vote_average": 6.883,
-    "vote_count": 3379,
+    "vote_count": 3380,
     "youtube_theme_added": 1689337977,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "R-HonrkP4sI"
+    },
     "youtube_theme_edited": 1689337977,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=R-HonrkP4sI"

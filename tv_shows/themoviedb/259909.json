@@ -40,14 +40,14 @@
         "episode_type": "standard",
         "id": 7784667,
         "name": "Game On",
-        "overview": "Dexter sparks a dangerous game of cat & mouse with the Five Borough Killer.",
+        "overview": "Dexter sparks a dangerous game of cat & mouse with The Five Borough Killer.",
         "production_code": "",
         "runtime": 55,
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/gBcO1HESQJ1QU0E5sgwDzl7e4S1.jpg",
-        "vote_average": 8.824,
-        "vote_count": 17
+        "vote_average": 9.024,
+        "vote_count": 21
     },
     "name": "Dexter: Resurrection",
     "networks": [
@@ -64,14 +64,14 @@
         "episode_type": "standard",
         "id": 7784669,
         "name": "Rule Number One",
-        "overview": "Dexter and the Five Borough Killer push each other into dangerous territory.",
+        "overview": "Dexter and The Five Borough Killer push each other into dangerous territory.",
         "production_code": "",
         "runtime": 53,
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/y82ku0Q8tL92e4HpghpNMdTTS8A.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 10.0,
+        "vote_count": 1
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -140,7 +140,7 @@
             "overview": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
             "poster_path": "/hRD9kvYLbySRvtt9Nh7QK6XECZX.jpg",
             "season_number": 1,
-            "vote_average": 7.4
+            "vote_average": 7.5
         },
         {
             "air_date": "2026-11-01",
@@ -150,7 +150,7 @@
             "overview": "Season 2 finds Dexter caught between two killers, one notorious and the other terrorizing New York in ways no one ever anticipated, all while battling his greatest enemy yet, a mid-life crisis. Harrison continues his own pursuit of justice as father and son face their darkest chapter.",
             "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
             "season_number": 2,
-            "vote_average": 8.5
+            "vote_average": 8.8
         }
     ],
     "softcore": false,

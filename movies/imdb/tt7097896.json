@@ -86,9 +86,19 @@
     "title": "Venom: Let There Be Carnage",
     "video": false,
     "vote_average": 6.712,
-    "vote_count": 11662,
+    "vote_count": 11663,
     "youtube_theme_added": 1676041000,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MC1odbb3fas"
+    },
     "youtube_theme_edited": 1676041000,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MC1odbb3fas"

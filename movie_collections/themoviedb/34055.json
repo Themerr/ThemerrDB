@@ -100,7 +100,7 @@
             "title": "Pok\u00e9mon: The First Movie",
             "video": false,
             "vote_average": 6.981,
-            "vote_count": 1659
+            "vote_count": 1660
         },
         {
             "adult": false,
@@ -130,6 +130,16 @@
     "poster_path": "/9h52kFaxgNobfotNhM72odDpUEk.jpg",
     "youtube_theme_added": 1796089620,
     "youtube_theme_added_by": "359998950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JuYeHPFR3f0"
+    },
     "youtube_theme_edited": 1796089620,
     "youtube_theme_edited_by": "359998950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JuYeHPFR3f0"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Becky",
     "overview": "A teenager's weekend at a lake house with her father takes a turn for the worse when a group of convicts wreaks havoc on their lives.",
-    "popularity": 3.5282,
+    "popularity": 3.0746,
     "poster_path": "/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
     "production_companies": [
         {
@@ -93,9 +93,19 @@
     "title": "Becky",
     "video": false,
     "vote_average": 6.282,
-    "vote_count": 800,
+    "vote_count": 801,
     "youtube_theme_added": 1722965565,
     "youtube_theme_added_by": "151985262",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NvaVrW_kOOs"
+    },
     "youtube_theme_edited": 1722965565,
     "youtube_theme_edited_by": "151985262",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NvaVrW_kOOs"

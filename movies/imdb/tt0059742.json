@@ -79,9 +79,19 @@
     "title": "The Sound of Music",
     "video": false,
     "vote_average": 7.732,
-    "vote_count": 3842,
+    "vote_count": 3843,
     "youtube_theme_added": 1675701596,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ir8JEcxCAew"
+    },
     "youtube_theme_edited": 1675701596,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Ir8JEcxCAew"

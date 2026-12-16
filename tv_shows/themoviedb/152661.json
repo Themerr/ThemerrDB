@@ -56,7 +56,7 @@
     "original_language": "en",
     "original_name": "Scott the Woz",
     "overview": "Reviews, editorials, and retrospectives of video games.",
-    "popularity": 2.0762,
+    "popularity": 1.6813,
     "poster_path": "/oRrI0z6mZuBuMkJzcIlGx5BEvgy.jpg",
     "production_companies": [
         {
@@ -109,6 +109,16 @@
     "vote_count": 8,
     "youtube_theme_added": 1792009282,
     "youtube_theme_added_by": "240800476",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ku9Gc8_CeUQ"
+    },
     "youtube_theme_edited": 1792009282,
     "youtube_theme_edited_by": "240800476",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Ku9Gc8_CeUQ"

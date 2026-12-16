@@ -26,7 +26,7 @@
             "title": "The Equalizer",
             "video": false,
             "vote_average": 7.295,
-            "vote_count": 10457
+            "vote_count": 10459
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "The Equalizer 2",
             "video": false,
             "vote_average": 6.798,
-            "vote_count": 6337
+            "vote_count": 6338
         },
         {
             "adult": false,
@@ -76,6 +76,16 @@
     "poster_path": "/nDhqyPfOcVJKlBo4QxPpWmrWcOJ.jpg",
     "youtube_theme_added": 1691412921,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Inn0-at2BSc"
+    },
     "youtube_theme_edited": 1790911274,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Inn0-at2BSc"

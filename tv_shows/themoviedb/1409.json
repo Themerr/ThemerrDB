@@ -194,6 +194,20 @@
     "vote_count": 3489,
     "youtube_theme_added": 1790019216,
     "youtube_theme_added_by": "327499950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Qd9ULJf2jqU"
+    },
     "youtube_theme_edited": 1790019216,
     "youtube_theme_edited_by": "327499950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Qd9ULJf2jqU"

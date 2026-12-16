@@ -170,6 +170,13 @@
     "vote_count": 78,
     "youtube_theme_added": 1717383816,
     "youtube_theme_added_by": "67849115",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "HnaTN8363Hw"
+    },
     "youtube_theme_edited": 1717383816,
     "youtube_theme_edited_by": "67849115",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HnaTN8363Hw"

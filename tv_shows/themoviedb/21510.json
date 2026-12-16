@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "White Collar",
     "overview": "In exchange for his freedom, charming con artist Neal Caffrey provides his expertise to help straight-man FBI agent Peter Burke catch elusive white-collar criminals.",
-    "popularity": 51.4255,
+    "popularity": 47.8557,
     "poster_path": "/417XNiGvdzCsG9kDnnQJYaBsIrx.jpg",
     "production_companies": [
         {
@@ -166,6 +166,16 @@
     "vote_count": 1664,
     "youtube_theme_added": 1790377140,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JAtu6OzubuE"
+    },
     "youtube_theme_edited": 1790377140,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JAtu6OzubuE"

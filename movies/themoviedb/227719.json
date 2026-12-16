@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Project Almanac",
     "overview": "A group of teens discover secret plans of a time machine, and construct one. However, things start to get out of control.",
-    "popularity": 4.5617,
+    "popularity": 3.9691,
     "poster_path": "/9u5Rb0e7mx8qOO7zj39KnIRWClr.jpg",
     "production_companies": [
         {
@@ -75,6 +75,16 @@
     "vote_count": 3051,
     "youtube_theme_added": 1722547824,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OhqdtnAtRaw"
+    },
     "youtube_theme_edited": 1722547824,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OhqdtnAtRaw"

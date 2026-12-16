@@ -68,10 +68,10 @@
         "episode_number": 11,
         "episode_type": "standard",
         "id": 7903493,
-        "name": "Meeting Again",
-        "overview": "",
+        "name": "Reunion",
+        "overview": "Refusing Riliu and company's pleas to flee, Teresa insists on staying behind in Greenhill, as she feels responsible for failing to stop the conflict.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 285710,
         "still_path": "/lPcUES2M3TxaCVbrvM29xfEDC2d.jpg",
@@ -183,6 +183,13 @@
     "vote_count": 3,
     "youtube_theme_added": 1792881728,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "KkFIpci7NuQ"
+    },
     "youtube_theme_edited": 1792881728,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KkFIpci7NuQ"

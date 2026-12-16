@@ -58,9 +58,19 @@
     "title": "Snow White and the Seven Dwarfs",
     "video": false,
     "vote_average": 7.13,
-    "vote_count": 8261,
+    "vote_count": 8262,
     "youtube_theme_added": 1675702545,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "HvcTephZlnY"
+    },
     "youtube_theme_edited": 1675702545,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=HvcTephZlnY"

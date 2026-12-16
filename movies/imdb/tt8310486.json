@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Miller's Girl",
     "overview": "A talented young writer embarks on a creative odyssey when her teacher assigns a project that entangles them both.",
-    "popularity": 4.6576,
+    "popularity": 4.3756,
     "poster_path": "/ieU0zUj7WhE0GrgpgofRH0sNjbI.jpg",
     "production_companies": [
         {
@@ -73,6 +73,16 @@
     "vote_count": 1014,
     "youtube_theme_added": 1720811259,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KNcIzTmYQ3w"
+    },
     "youtube_theme_edited": 1720811259,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KNcIzTmYQ3w"

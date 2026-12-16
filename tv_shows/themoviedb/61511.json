@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Father Brown",
     "overview": "Father Brown is based on G. K. Chesterton's detective stories about a Catholic priest who doubles as an amateur detective in order to try and solve mysteries.",
-    "popularity": 54.5657,
+    "popularity": 51.4752,
     "poster_path": "/u8LUC3O1hiEDKP2SFZK68iYqMzl.jpg",
     "production_companies": [
         {
@@ -258,6 +258,16 @@
     "vote_count": 150,
     "youtube_theme_added": 1788459895,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OSZmeUcm-I0"
+    },
     "youtube_theme_edited": 1788459895,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OSZmeUcm-I0"

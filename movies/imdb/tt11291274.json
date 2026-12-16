@@ -68,10 +68,20 @@
     "tagline": "Nicolas Cage is Nick Cage.",
     "title": "The Unbearable Weight of Massive Talent",
     "video": false,
-    "vote_average": 6.767,
-    "vote_count": 2738,
+    "vote_average": 6.77,
+    "vote_count": 2740,
     "youtube_theme_added": 1674354108,
     "youtube_theme_added_by": 19782651,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JWj6KTfyYCI"
+    },
     "youtube_theme_edited": 1675221275,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JWj6KTfyYCI"

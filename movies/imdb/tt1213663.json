@@ -79,10 +79,20 @@
     "tagline": "Good food. Fine ales. Total annihilation.",
     "title": "The World's End",
     "video": false,
-    "vote_average": 6.812,
-    "vote_count": 6224,
+    "vote_average": 6.813,
+    "vote_count": 6227,
     "youtube_theme_added": 1674864428,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Of3mvq8juZA"
+    },
     "youtube_theme_edited": 1674864428,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Of3mvq8juZA"

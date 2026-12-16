@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Bad Boys",
     "overview": "Marcus Burnett is a henpecked family man. Mike Lowrey is a footloose and fancy free ladies' man. Both Miami policemen, they have 72 hours to reclaim a consignment of drugs stolen from under their station's nose. To complicate matters, in order to get the assistance of the sole witness to a murder, they have to pretend to be each other.",
-    "popularity": 10.2806,
+    "popularity": 9.7508,
     "poster_path": "/x1ygBecKHfXX4M2kRhmFKWfWbJc.jpg",
     "production_companies": [
         {
@@ -69,9 +69,19 @@
     "title": "Bad Boys",
     "video": false,
     "vote_average": 6.83,
-    "vote_count": 7335,
+    "vote_count": 7337,
     "youtube_theme_added": 1675828113,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MNPxMMC7LVc"
+    },
     "youtube_theme_edited": 1675828113,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MNPxMMC7LVc"

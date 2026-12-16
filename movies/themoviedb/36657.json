@@ -80,10 +80,20 @@
     "tagline": "Trust a few. Fear the rest.",
     "title": "X-Men",
     "video": false,
-    "vote_average": 7.027,
-    "vote_count": 12869,
+    "vote_average": 7.028,
+    "vote_count": 12872,
     "youtube_theme_added": 1674861107,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PVbOuI3wL-E"
+    },
     "youtube_theme_edited": 1674861107,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PVbOuI3wL-E"

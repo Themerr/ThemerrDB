@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Snatch",
     "overview": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
-    "popularity": 14.17,
+    "popularity": 12.8767,
     "poster_path": "/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
     "production_companies": [
         {
@@ -59,9 +59,19 @@
     "title": "Snatch",
     "video": false,
     "vote_average": 7.831,
-    "vote_count": 10590,
+    "vote_count": 10594,
     "youtube_theme_added": 1676040824,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NxB4mcaLlfo"
+    },
     "youtube_theme_edited": 1676040824,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NxB4mcaLlfo"

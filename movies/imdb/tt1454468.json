@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Gravity",
     "overview": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive in space after they are hit by debris while spacewalking.",
-    "popularity": 12.0222,
+    "popularity": 11.1552,
     "poster_path": "/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "Gravity",
     "video": false,
     "vote_average": 7.172,
-    "vote_count": 17013,
+    "vote_count": 17016,
     "youtube_theme_added": 1710526026,
     "youtube_theme_added_by": "44757454",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QRH-uuI7xYk"
+    },
     "youtube_theme_edited": 1710526026,
     "youtube_theme_edited_by": "44757454",
     "youtube_theme_url": "https://www.youtube.com/watch?v=QRH-uuI7xYk"

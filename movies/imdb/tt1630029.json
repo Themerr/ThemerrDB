@@ -75,9 +75,24 @@
     "title": "Avatar: The Way of Water",
     "video": false,
     "vote_average": 7.574,
-    "vote_count": 15037,
+    "vote_count": 15042,
     "youtube_theme_added": 1674250793,
     "youtube_theme_added_by": 19782651,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "JDappXZPJC4"
+    },
     "youtube_theme_edited": 1779719982,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JDappXZPJC4"

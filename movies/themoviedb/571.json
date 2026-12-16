@@ -58,10 +58,20 @@
     "tagline": "...and remember, the next scream you hear may be your own!",
     "title": "The Birds",
     "video": false,
-    "vote_average": 7.505,
-    "vote_count": 4691,
+    "vote_average": 7.504,
+    "vote_count": 4692,
     "youtube_theme_added": 1717964783,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Lw0FP9putKM"
+    },
     "youtube_theme_edited": 1717964783,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Lw0FP9putKM"

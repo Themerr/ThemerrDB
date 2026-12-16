@@ -311,10 +311,20 @@
     "status": "Returning Series",
     "tagline": "Living means being known and remembered by someone.",
     "type": "Scripted",
-    "vote_average": 8.8,
-    "vote_count": 1055,
+    "vote_average": 8.829,
+    "vote_count": 1056,
     "youtube_theme_added": 1706583599,
     "youtube_theme_added_by": "12708526",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QoGM9hCxr4k"
+    },
     "youtube_theme_edited": 1706583599,
     "youtube_theme_edited_by": "12708526",
     "youtube_theme_url": "https://www.youtube.com/watch?v=QoGM9hCxr4k"

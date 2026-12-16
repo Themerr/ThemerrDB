@@ -40,7 +40,7 @@
     "original_language": "en",
     "original_title": "The Lego Movie 2: The Second Part",
     "overview": "It's been five years since everything was awesome and the citizens are facing a huge new threat: LEGO DUPLO\u00ae invaders from outer space, wrecking everything faster than they can rebuild.",
-    "popularity": 8.545,
+    "popularity": 7.2433,
     "poster_path": "/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
     "production_companies": [
         {
@@ -113,6 +113,16 @@
     "vote_count": 2595,
     "youtube_theme_added": 1722535461,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Q_HFm54lb04"
+    },
     "youtube_theme_edited": 1722535461,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Q_HFm54lb04"

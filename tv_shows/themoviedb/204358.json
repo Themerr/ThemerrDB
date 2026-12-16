@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Strange Planet",
     "overview": "Welcome to a distant planet not unlike our own, with hilarious yet poignant observations on life, love, and friendship\u2014told in the most peculiar way.",
-    "popularity": 8.2652,
+    "popularity": 7.2926,
     "poster_path": "/zM1UUFXEhlc417nshpi3GyG9TzA.jpg",
     "production_companies": [
         {
@@ -142,6 +142,16 @@
     "vote_count": 59,
     "youtube_theme_added": 1722017966,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ki1W0wPtfR0"
+    },
     "youtube_theme_edited": 1722017966,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Ki1W0wPtfR0"

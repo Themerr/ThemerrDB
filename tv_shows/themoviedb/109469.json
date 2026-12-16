@@ -52,7 +52,7 @@
     "original_language": "ko",
     "original_name": "GO! GO! Giggles",
     "overview": "",
-    "popularity": 0.3098,
+    "popularity": 0.3423,
     "poster_path": "/vYRAyZvrio3tNP3VPBFqfG0aPL6.jpg",
     "production_companies": [
         {
@@ -89,6 +89,16 @@
     "vote_count": 0,
     "youtube_theme_added": 1716949280,
     "youtube_theme_added_by": "220715",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MKgZYzi1YsQ"
+    },
     "youtube_theme_edited": 1716949280,
     "youtube_theme_edited_by": "220715",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MKgZYzi1YsQ"

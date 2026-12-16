@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Eastwick",
     "overview": "Three very different women find themselves drawn together by a mysterious man who unleashes unique powers in each of them, and this small New England town will never be the same.",
-    "popularity": 7.6162,
+    "popularity": 7.249,
     "poster_path": "/8WIzfyNrdovzu1gMYIUFU06faku.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -106,6 +106,16 @@
     "vote_count": 53,
     "youtube_theme_added": 1791018486,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IAw4TNhfaUQ"
+    },
     "youtube_theme_edited": 1791018486,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=IAw4TNhfaUQ"

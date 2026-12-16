@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The End of Oak Street",
     "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-    "popularity": 32.3822,
+    "popularity": 33.2728,
     "poster_path": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
     "production_companies": [
         {
@@ -85,10 +85,20 @@
     "tagline": "Where goes the neighborhood.",
     "title": "The End of Oak Street",
     "video": false,
-    "vote_average": 6.948,
-    "vote_count": 2762,
+    "vote_average": 6.946,
+    "vote_count": 2770,
     "youtube_theme_added": 1795374594,
     "youtube_theme_added_by": "317604442",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PxXFVuoUhpg"
+    },
     "youtube_theme_edited": 1795374594,
     "youtube_theme_edited_by": "317604442",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PxXFVuoUhpg"

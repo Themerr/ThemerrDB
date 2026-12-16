@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Unchosen",
     "overview": "When a young mother from a sheltered cult crosses paths with a mysterious stranger, she embarks on a risky affair that awakens desires and dark secrets.",
-    "popularity": 8.6606,
+    "popularity": 8.1497,
     "poster_path": "/oVl01a7R8rfmWrolWtrlPXYQqzj.jpg",
     "production_companies": [
         {
@@ -102,6 +102,16 @@
     "vote_count": 93,
     "youtube_theme_added": 1790012737,
     "youtube_theme_added_by": "146159240",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "M5gGUyKbtGE"
+    },
     "youtube_theme_edited": 1790012737,
     "youtube_theme_edited_by": "146159240",
     "youtube_theme_url": "https://www.youtube.com/watch?v=M5gGUyKbtGE"

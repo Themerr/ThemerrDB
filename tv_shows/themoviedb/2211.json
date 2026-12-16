@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "'Allo 'Allo!",
     "overview": "The misadventures of hapless cafe owner Ren\u00e9 Artois and his escapades with the Resistance in occupied France.",
-    "popularity": 26.3549,
+    "popularity": 25.5299,
     "poster_path": "/8r9k5JfEkewyCEORQ4qOcuDgZKY.jpg",
     "production_companies": [
         {
@@ -206,6 +206,16 @@
     "vote_count": 291,
     "youtube_theme_added": 1788548198,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PIhSAGwqsUg"
+    },
     "youtube_theme_edited": 1788548198,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PIhSAGwqsUg"

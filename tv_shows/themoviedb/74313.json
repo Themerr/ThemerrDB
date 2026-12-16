@@ -56,7 +56,7 @@
     "original_language": "en",
     "original_name": "Blue Planet II",
     "overview": "There is nowhere more powerful and unforgiving yet more beautiful and compelling than the ocean. Join us and explore the greatest yet least known parts of our planet.",
-    "popularity": 8.3814,
+    "popularity": 8.0628,
     "poster_path": "/j1NsoYYDYHnPkRr7Enqr8tlexgO.jpg",
     "production_companies": [
         {
@@ -155,6 +155,16 @@
     "vote_count": 394,
     "youtube_theme_added": 1711226294,
     "youtube_theme_added_by": "95215142",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ps2Bzu5tG3A"
+    },
     "youtube_theme_edited": 1711226294,
     "youtube_theme_edited_by": "95215142",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Ps2Bzu5tG3A"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Farewell",
     "overview": "A headstrong Chinese-American woman returns to China when her beloved grandmother is given a terminal diagnosis. Billi struggles with her family's decision to keep grandma in the dark about her own illness as they all stage an impromptu wedding to see grandma one last time.",
-    "popularity": 4.7456,
+    "popularity": 4.2071,
     "poster_path": "/7ht2IMGynDSVQGvAXhAb83DLET8.jpg",
     "production_companies": [
         {
@@ -86,9 +86,19 @@
     "title": "The Farewell",
     "video": false,
     "vote_average": 7.412,
-    "vote_count": 1627,
+    "vote_count": 1628,
     "youtube_theme_added": 1694870775,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OIV4HAz6n3M"
+    },
     "youtube_theme_edited": 1694870775,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OIV4HAz6n3M"

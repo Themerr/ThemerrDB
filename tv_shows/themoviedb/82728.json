@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Bluey",
     "overview": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience.",
-    "popularity": 69.4977,
+    "popularity": 68.0488,
     "poster_path": "/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg",
     "production_companies": [
         {
@@ -192,10 +192,24 @@
     "status": "Returning Series",
     "tagline": "For real life?!",
     "type": "Scripted",
-    "vote_average": 8.582,
-    "vote_count": 771,
+    "vote_average": 8.584,
+    "vote_count": 772,
     "youtube_theme_added": 1790735504,
     "youtube_theme_added_by": "117934231",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "AU"
+            ]
+        },
+        "status": "available",
+        "video_id": "JXOTmWl5t3A"
+    },
     "youtube_theme_edited": 1790735504,
     "youtube_theme_edited_by": "117934231",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JXOTmWl5t3A"

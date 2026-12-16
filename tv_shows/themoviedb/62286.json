@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/92B6765nyQkIW8yLWt3pNcS6Cip.jpg",
+    "backdrop_path": "/dvDkq5Mcv27vpHRvF1ywFGroh03.jpg",
     "created_by": [
         {
             "credit_id": "5521364b9251417be2002abc",
@@ -220,10 +220,20 @@
     "status": "Ended",
     "tagline": "Every decision is life or death.",
     "type": "Scripted",
-    "vote_average": 7.598,
+    "vote_average": 7.6,
     "vote_count": 5287,
     "youtube_theme_added": 1717945672,
     "youtube_theme_added_by": "46075675",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MVJKNXcR8GE"
+    },
     "youtube_theme_edited": 1717945672,
     "youtube_theme_edited_by": "46075675",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MVJKNXcR8GE"

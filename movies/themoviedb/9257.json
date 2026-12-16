@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "S.W.A.T.",
     "overview": "Hondo Harrelson recruits Jim Street to join an elite unit of the Los Angeles Police Department. Together they seek out more members, including tough Deke Kay and single mom Chris Sanchez. The team's first big assignment is to escort crime boss Alex Montel to prison. It seems routine, but when Montel offers a huge reward to anyone who can break him free, criminals of various stripes step up for the prize.",
-    "popularity": 6.1448,
+    "popularity": 5.9125,
     "poster_path": "/bf1tgM4V6NoMjOhejwaRMBKThTT.jpg",
     "production_companies": [
         {
@@ -97,9 +97,19 @@
     "title": "S.W.A.T.",
     "video": false,
     "vote_average": 6.159,
-    "vote_count": 2855,
+    "vote_count": 2856,
     "youtube_theme_added": 1722890210,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "O2vnqUufAFA"
+    },
     "youtube_theme_edited": 1722890210,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=O2vnqUufAFA"

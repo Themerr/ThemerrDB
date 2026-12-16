@@ -32,7 +32,7 @@
     "original_language": "en",
     "original_title": "Underworld",
     "overview": "Vampires and werewolves have waged a nocturnal war against each other for centuries. But all bets are off when a female vampire warrior named Selene, who's famous for her strength and werewolf-hunting prowess, becomes smitten with a peace-loving male werewolf, Michael, who wants to end the war.",
-    "popularity": 8.567,
+    "popularity": 7.9387,
     "poster_path": "/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "An immortal battle for supremacy.",
     "title": "Underworld",
     "video": false,
-    "vote_average": 6.859,
-    "vote_count": 6944,
+    "vote_average": 6.858,
+    "vote_count": 6945,
     "youtube_theme_added": 1790285320,
     "youtube_theme_added_by": "170228439",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Q03tQNojZog"
+    },
     "youtube_theme_edited": 1790285320,
     "youtube_theme_edited_by": "170228439",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Q03tQNojZog"

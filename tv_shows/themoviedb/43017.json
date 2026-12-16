@@ -66,7 +66,7 @@
     "original_language": "ja",
     "original_name": "GTO",
     "overview": "A former gang member wants to be Japan's best teacher. When he's hired to supervise a class of hopeless cases, it's his chance to prove himself.",
-    "popularity": 50.7119,
+    "popularity": 52.1926,
     "poster_path": "/cgcvNzLUQUjkur8zfhHwcadwzVz.jpg",
     "production_companies": [
         {
@@ -121,6 +121,20 @@
     "vote_count": 298,
     "youtube_theme_added": 1780063704,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "NP2qIy9AB9Q"
+    },
     "youtube_theme_edited": 1780085616,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NP2qIy9AB9Q"

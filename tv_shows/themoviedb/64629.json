@@ -58,7 +58,7 @@
     "original_language": "fr",
     "original_name": "Des trains pas comme les autres",
     "overview": "French presenter Philippe Gougler travels the world by train, from crowded local lines and night trains to legendary railways, meeting the passengers, railway workers and people who live along the tracks. Each episode is one country, seen from the carriage window.",
-    "popularity": 3.6899,
+    "popularity": 3.564,
     "poster_path": "/gzLeBtUGCt0ZgIBx6BmDBNvohMd.jpg",
     "production_companies": [
         {
@@ -267,6 +267,16 @@
     "vote_count": 9,
     "youtube_theme_added": 1790299862,
     "youtube_theme_added_by": "151870339",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MkvbIMlKv-Y"
+    },
     "youtube_theme_edited": 1790299862,
     "youtube_theme_edited_by": "151870339",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MkvbIMlKv-Y"

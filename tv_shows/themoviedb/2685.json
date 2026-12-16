@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Family Matters",
     "overview": "A long-running dramedy centering on the Winslow family, a middle-class African American family living in Chicago, and their pesky next-door neighbor, ultra-nerd Steve Urkel. A spin-off of Perfect Strangers.",
-    "popularity": 58.2506,
+    "popularity": 54.9852,
     "poster_path": "/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg",
     "production_companies": [
         {
@@ -218,6 +218,16 @@
     "vote_count": 385,
     "youtube_theme_added": 1719322088,
     "youtube_theme_added_by": "154247555",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KS6yHCOp3WY"
+    },
     "youtube_theme_edited": 1719322088,
     "youtube_theme_edited_by": "154247555",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KS6yHCOp3WY"

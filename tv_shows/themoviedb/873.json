@@ -54,8 +54,8 @@
         "season_number": 10,
         "show_id": 873,
         "still_path": "/fZY8Hh6CBCoJRJyI3HQNYgkGuJx.jpg",
-        "vote_average": 7.3,
-        "vote_count": 22
+        "vote_average": 7.217,
+        "vote_count": 23
     },
     "name": "Columbo",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Columbo",
     "overview": "Columbo is a friendly, verbose, disheveled-looking police detective who is consistently underestimated by his suspects. Despite his unprepossessing appearance and apparent absentmindedness, he shrewdly solves all of his cases and secures all evidence needed for indictment. His formidable eye for detail and meticulously dedicated approach often become clear to the killer only late in the storyline.",
-    "popularity": 92.4107,
+    "popularity": 88.2304,
     "poster_path": "/2JCD8vab3fircOU8cM2HJCxfv4I.jpg",
     "production_companies": [
         {
@@ -144,7 +144,7 @@
             "overview": "",
             "poster_path": "/hPQgn3TEQVmaVat0E0jao2ASv0b.jpg",
             "season_number": 2,
-            "vote_average": 7.2
+            "vote_average": 7.3
         },
         {
             "air_date": "1973-09-23",
@@ -214,7 +214,7 @@
             "overview": "",
             "poster_path": "/bfqROgt6p8g91wrMoEXuMFkNsnJ.jpg",
             "season_number": 9,
-            "vote_average": 6.9
+            "vote_average": 7.0
         },
         {
             "air_date": "1990-12-09",

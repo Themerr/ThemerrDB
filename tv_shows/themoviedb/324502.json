@@ -37,8 +37,8 @@
         "season_number": 1,
         "show_id": 324502,
         "still_path": "/noqO7Rzbe6c9GsE1ThdMozdChaA.jpg",
-        "vote_average": 7.5,
-        "vote_count": 2
+        "vote_average": 7.0,
+        "vote_count": 3
     },
     "name": "Overgeared",
     "networks": [
@@ -143,7 +143,7 @@
             "overview": "",
             "poster_path": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
             "season_number": 1,
-            "vote_average": 7.6
+            "vote_average": 7.5
         }
     ],
     "softcore": false,
@@ -157,8 +157,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.621,
-    "vote_count": 29,
+    "vote_average": 7.6,
+    "vote_count": 30,
     "youtube_theme_added": 1792882846,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_edited": 1792882846,

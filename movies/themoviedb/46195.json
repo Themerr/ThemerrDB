@@ -78,9 +78,19 @@
     "title": "Rio",
     "video": false,
     "vote_average": 6.776,
-    "vote_count": 7466,
+    "vote_count": 7467,
     "youtube_theme_added": 1675711143,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JlhDdJvzI48"
+    },
     "youtube_theme_edited": 1796011893,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JlhDdJvzI48"

@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Weekend in Taipei",
     "overview": "A former DEA agent and a former undercover operative revisit their romance during a fateful weekend in Taipei, unaware of the dangerous consequences of their past.",
-    "popularity": 5.39,
+    "popularity": 4.8973,
     "poster_path": "/qSc0AUvs8mRy00R9y8QYEHWIAQ9.jpg",
     "production_companies": [
         {
@@ -82,6 +82,21 @@
     "vote_count": 326,
     "youtube_theme_added": 1793011248,
     "youtube_theme_added_by": "1378057",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "AT",
+                "DE"
+            ]
+        },
+        "status": "available",
+        "video_id": "JuLaCexTXdo"
+    },
     "youtube_theme_edited": 1793011248,
     "youtube_theme_edited_by": "1378057",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JuLaCexTXdo"

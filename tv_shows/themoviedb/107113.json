@@ -43,19 +43,19 @@
     ],
     "last_air_date": "2026-12-08",
     "last_episode_to_air": {
-        "air_date": "2026-12-08",
-        "episode_number": 2,
+        "air_date": "2026-12-15",
+        "episode_number": 4,
         "episode_type": "standard",
-        "id": 8151095,
-        "name": "The Girl with the Curls",
-        "overview": "After a disturbing discovery and a disastrous prison visit, the trio dig deeper into Cinda Canning's final investigation. As clues pull them from the tabloids to a royal estate, the trio begin to question everything they thought they knew about the case\u2026 and realize they may not be the only ones searching for answers.",
+        "id": 8151099,
+        "name": "Doubles",
+        "overview": "With Gemma's trial underway, Charles, Oliver, and Mabel race to uncover evidence that could free her. Their investigation draws them closer to an elite tennis star, where unlikely partnerships, public personas, and carefully choreographed relationships make it harder than ever to separate truth from performance on the grass courts.",
         "production_code": null,
-        "runtime": 37,
+        "runtime": 34,
         "season_number": 6,
         "show_id": 107113,
-        "still_path": "/b9pw99Cr6dTBxz8dFFS07XcXEuI.jpg",
-        "vote_average": 9.2,
-        "vote_count": 25
+        "still_path": "/mkUo3aNOvKBZ9Idu8BJ6she5m9b.jpg",
+        "vote_average": 9.591,
+        "vote_count": 22
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -67,19 +67,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 3,
+        "air_date": "2026-12-22",
+        "episode_number": 5,
         "episode_type": "standard",
-        "id": 8151097,
-        "name": "The Hothouse Flower",
-        "overview": "The trio trace a mysterious gift to the infamous House of Haxton. As they descend into London's distinctive world of fashion, they encounter a legendary British designer and a fresh trail of clues that suggest two murder cases may be more connected than they first believed.",
+        "id": 8151100,
+        "name": "Forced Perspective",
+        "overview": "",
         "production_code": null,
         "runtime": null,
         "season_number": 6,
         "show_id": 107113,
-        "still_path": "/1ZmEmv8xcIgVpKczbUEfIVp8QfU.jpg",
+        "still_path": null,
         "vote_average": 10.0,
-        "vote_count": 18
+        "vote_count": 5
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 134.3353,
+    "popularity": 174.7974,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -182,7 +182,7 @@
             "overview": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
             "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
             "season_number": 6,
-            "vote_average": 9.7
+            "vote_average": 9.5
         }
     ],
     "softcore": false,
@@ -196,8 +196,8 @@
     "status": "Returning Series",
     "tagline": "The building always wins.",
     "type": "Scripted",
-    "vote_average": 8.386,
-    "vote_count": 2386,
+    "vote_average": 8.4,
+    "vote_count": 2385,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {

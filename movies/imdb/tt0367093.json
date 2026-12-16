@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Starship Troopers 2: Hero of the Federation",
     "overview": "A group of troopers take refuge in an abandoned outpost after fighting alien bugs, failing to realize that more danger lays in wait.",
-    "popularity": 3.5528,
+    "popularity": 3.4483,
     "poster_path": "/9iqrqOjLaFcGNnSQlJxYLfgrhqn.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 762,
     "youtube_theme_added": 1723057353,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Mj8IzB-rJ_4"
+    },
     "youtube_theme_edited": 1723057353,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Mj8IzB-rJ_4"

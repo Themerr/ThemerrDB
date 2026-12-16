@@ -85,10 +85,25 @@
     "tagline": "Watch your back.",
     "title": "Mean Girls",
     "video": false,
-    "vote_average": 7.228,
-    "vote_count": 9864,
+    "vote_average": 7.227,
+    "vote_count": 9866,
     "youtube_theme_added": 1710010701,
     "youtube_theme_added_by": "11501201",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "O3ve7MWwdG8"
+    },
     "youtube_theme_edited": 1710010701,
     "youtube_theme_edited_by": "11501201",
     "youtube_theme_url": "https://www.youtube.com/watch?v=O3ve7MWwdG8"

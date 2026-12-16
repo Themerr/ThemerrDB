@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Mad Men",
     "overview": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
-    "popularity": 75.6711,
+    "popularity": 70.1905,
     "poster_path": "/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
     "production_companies": [
         {
@@ -187,9 +187,19 @@
     "tagline": "Where the truth lies.",
     "type": "Scripted",
     "vote_average": 8.1,
-    "vote_count": 1679,
+    "vote_count": 1680,
     "youtube_theme_added": 1790726692,
     "youtube_theme_added_by": "178345140",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NJ5-sdHP0YQ"
+    },
     "youtube_theme_edited": 1790726692,
     "youtube_theme_edited_by": "178345140",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NJ5-sdHP0YQ"

@@ -90,7 +90,7 @@
     "original_language": "en",
     "original_name": "LEGO Star Wars: The Freemaker Adventures",
     "overview": "Set between The Empire Strikes Back and Return of the Jedi, The Freemaker Adventures centers on a family of three young siblings\u2014young boy Rowan, his sister Kordi, and their brother Zander\u2014known as the Freemakers, who salvage parts from destroyed or damaged ships which they use to build new ones, which they sell in order to make their living. They are accompanied by their salvaged battle droid Roger.",
-    "popularity": 16.6648,
+    "popularity": 14.7155,
     "poster_path": "/wmY6axhpMkZJhLY4agymOlZ2xHx.jpg",
     "production_companies": [
         {
@@ -176,6 +176,16 @@
     "vote_count": 59,
     "youtube_theme_added": 1797154055,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "LImCdSERJi8"
+    },
     "youtube_theme_edited": 1797154055,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=LImCdSERJi8"

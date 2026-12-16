@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "East of Eden",
     "overview": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
-    "popularity": 18.2538,
+    "popularity": 17.5473,
     "poster_path": "/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
     "production_companies": [
         {
@@ -114,6 +114,16 @@
     "vote_count": 192,
     "youtube_theme_added": 1793023140,
     "youtube_theme_added_by": "184402288",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "I06sOxEQekM"
+    },
     "youtube_theme_edited": 1793023140,
     "youtube_theme_edited_by": "184402288",
     "youtube_theme_url": "https://www.youtube.com/watch?v=I06sOxEQekM"

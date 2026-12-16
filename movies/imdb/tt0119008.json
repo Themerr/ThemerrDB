@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Donnie Brasco",
     "overview": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
-    "popularity": 7.6347,
+    "popularity": 7.3292,
     "poster_path": "/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
     "production_companies": [
         {
@@ -86,9 +86,19 @@
     "title": "Donnie Brasco",
     "video": false,
     "vote_average": 7.534,
-    "vote_count": 5126,
+    "vote_count": 5127,
     "youtube_theme_added": 1719518037,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KQV47Hh-sfQ"
+    },
     "youtube_theme_edited": 1719518037,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KQV47Hh-sfQ"

@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Freelancers",
     "overview": "Five broke millennials struggle to build their video production company despite their limited resources, lack of experience, and living in a small, quirky town.",
-    "popularity": 2.3506,
+    "popularity": 2.4216,
     "poster_path": "/dk1ZjSTgxLrwrZeXqkbuTuCh9YQ.jpg",
     "production_companies": [
         {
@@ -142,6 +142,23 @@
     "vote_count": 1,
     "youtube_theme_added": 1719324080,
     "youtube_theme_added_by": "39831475",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AU",
+                "CA",
+                "NZ",
+                "US"
+            ]
+        },
+        "status": "available",
+        "video_id": "LGUDg23Z79M"
+    },
     "youtube_theme_edited": 1719324080,
     "youtube_theme_edited_by": "39831475",
     "youtube_theme_url": "https://www.youtube.com/watch?v=LGUDg23Z79M"

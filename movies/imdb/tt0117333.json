@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Phenomenon",
     "overview": "An ordinary man sees a bright light descend from the sky, and discovers he now has super-intelligence and telekinesis.",
-    "popularity": 5.1379,
+    "popularity": 4.8996,
     "poster_path": "/5eK1HNf0Kl2vDPOeqf1kX4SKxrw.jpg",
     "production_companies": [
         {
@@ -61,6 +61,16 @@
     "vote_count": 1469,
     "youtube_theme_added": 1797049061,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IJgRpteDKW8"
+    },
     "youtube_theme_edited": 1797049061,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=IJgRpteDKW8"

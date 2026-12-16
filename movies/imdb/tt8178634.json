@@ -67,10 +67,20 @@
     "tagline": "Rise, Roar, Revolt",
     "title": "RRR",
     "video": false,
-    "vote_average": 7.724,
-    "vote_count": 1789,
+    "vote_average": 7.726,
+    "vote_count": 1790,
     "youtube_theme_added": 1675708747,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MtWKhtfZ3fc"
+    },
     "youtube_theme_edited": 1691262247,
     "youtube_theme_edited_by": "76162061",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MtWKhtfZ3fc"

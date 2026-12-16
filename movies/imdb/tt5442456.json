@@ -32,7 +32,7 @@
     "original_language": "en",
     "original_title": "24 Hours to Live",
     "overview": "An assassin seeks redemption after being given a second chance at life.",
-    "popularity": 3.5223,
+    "popularity": 3.408,
     "poster_path": "/w0MXP33x1bq48TDC7IaNqQ8nxcc.jpg",
     "production_companies": [
         {
@@ -97,6 +97,16 @@
     "vote_count": 747,
     "youtube_theme_added": 1721842670,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PY8_gJlXJF8"
+    },
     "youtube_theme_edited": 1721842670,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PY8_gJlXJF8"

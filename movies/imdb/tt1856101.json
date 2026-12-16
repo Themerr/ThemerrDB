@@ -127,9 +127,19 @@
     "title": "Blade Runner 2049",
     "video": false,
     "vote_average": 7.617,
-    "vote_count": 16236,
+    "vote_count": 16239,
     "youtube_theme_added": 1675719498,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NujlXgBmUoU"
+    },
     "youtube_theme_edited": 1675719498,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NujlXgBmUoU"

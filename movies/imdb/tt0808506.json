@@ -97,10 +97,20 @@
     "tagline": "There is a future that we can't wait for.",
     "title": "The Girl Who Leapt Through Time",
     "video": false,
-    "vote_average": 7.8,
+    "vote_average": 7.772,
     "vote_count": 2374,
     "youtube_theme_added": 1676063743,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QnSqHlG8Ucg"
+    },
     "youtube_theme_edited": 1676063743,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=QnSqHlG8Ucg"

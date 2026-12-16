@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Animal Control",
     "overview": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as\u00a0a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-    "popularity": 24.7497,
+    "popularity": 21.7951,
     "poster_path": "/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
     "production_companies": [
         {
@@ -186,10 +186,17 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.276,
-    "vote_count": 87,
+    "vote_average": 6.284,
+    "vote_count": 88,
     "youtube_theme_added": 1717354060,
     "youtube_theme_added_by": "20963352",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "M6yYq-vtuAU"
+    },
     "youtube_theme_edited": 1717354060,
     "youtube_theme_edited_by": "20963352",
     "youtube_theme_url": "https://www.youtube.com/watch?v=M6yYq-vtuAU"

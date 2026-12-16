@@ -56,7 +56,7 @@
     "original_language": "en",
     "original_name": "Have I Got a Bit More News for You",
     "overview": "Based on the week\u2019s news and fronted by guest hosts, this extended version of the satirical news quiz features more of the stuff that wouldn't fit into the regular programme.",
-    "popularity": 53.6607,
+    "popularity": 48.9746,
     "poster_path": "/aOZuKQ2uWRfZPzn61bnzQT5LhMR.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -457,6 +457,16 @@
     "vote_count": 20,
     "youtube_theme_added": 1791716856,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MrbHTnELen4"
+    },
     "youtube_theme_edited": 1791716856,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MrbHTnELen4"

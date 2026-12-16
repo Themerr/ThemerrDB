@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "The Stranger",
     "overview": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
-    "popularity": 7.8251,
+    "popularity": 6.934,
     "poster_path": "/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
     "production_companies": [
         {
@@ -106,6 +106,16 @@
     "vote_count": 619,
     "youtube_theme_added": 1797198485,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Kqg_QqikQjU"
+    },
     "youtube_theme_edited": 1797198485,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Kqg_QqikQjU"

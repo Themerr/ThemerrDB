@@ -70,7 +70,7 @@
     "original_language": "en",
     "original_name": "Fawlty Towers",
     "overview": "Owner Basil Fawlty, his wife Sybil, a chambermaid Polly, and Spanish waiter Manuel attempt to run their hotel amidst farcical situations and an array of demanding guests.",
-    "popularity": 10.8477,
+    "popularity": 10.4958,
     "poster_path": "/tvTYIjujN87dcKAmSLqcvAahykH.jpg",
     "production_companies": [
         {
@@ -128,6 +128,16 @@
     "vote_count": 882,
     "youtube_theme_added": 1718751633,
     "youtube_theme_added_by": "28728979",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PseBNmbIzGg"
+    },
     "youtube_theme_edited": 1718751633,
     "youtube_theme_edited_by": "28728979",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PseBNmbIzGg"

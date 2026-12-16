@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "CSI: Crime Scene Investigation",
     "overview": "A Las Vegas team of forensic investigators are trained to solve criminal cases by scouring the crime scene, collecting irrefutable evidence and finding the missing pieces that solve the mystery.",
-    "popularity": 206.2448,
+    "popularity": 193.8016,
     "poster_path": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
     "production_companies": [
         {
@@ -290,10 +290,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.591,
-    "vote_count": 1467,
+    "vote_average": 7.593,
+    "vote_count": 1468,
     "youtube_theme_added": 1722017157,
     "youtube_theme_added_by": "47780896",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KnATBxelyJE"
+    },
     "youtube_theme_edited": 1722017157,
     "youtube_theme_edited_by": "47780896",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KnATBxelyJE"

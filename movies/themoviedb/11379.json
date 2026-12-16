@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
     "overview": "Adventurer/surgeon/rock musician Buckaroo Banzai and his band of men, the Hong Kong Cavaliers, take on evil alien invaders from the 8th dimension.",
-    "popularity": 4.1275,
+    "popularity": 3.8896,
     "poster_path": "/jWZh2ChereoxKgTl3AmSAKNpnmO.jpg",
     "production_companies": [
         {
@@ -57,10 +57,20 @@
     "tagline": "Beings from another dimension have invaded your world. You can't see them... but they can see you. Your only hope is Buckaroo Banzai.",
     "title": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
     "video": false,
-    "vote_average": 5.958,
-    "vote_count": 538,
+    "vote_average": 5.955,
+    "vote_count": 540,
     "youtube_theme_added": 1788425141,
     "youtube_theme_added_by": "402608",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MAgnTREVCXk"
+    },
     "youtube_theme_edited": 1788425141,
     "youtube_theme_edited_by": "402608",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MAgnTREVCXk"

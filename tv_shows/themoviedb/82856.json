@@ -145,9 +145,19 @@
     "tagline": "Bounty hunting is a complicated profession.",
     "type": "Scripted",
     "vote_average": 8.395,
-    "vote_count": 11466,
+    "vote_count": 11468,
     "youtube_theme_added": 1710132248,
     "youtube_theme_added_by": "12233951",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PjjuSK1biv8"
+    },
     "youtube_theme_edited": 1790721843,
     "youtube_theme_edited_by": "17914534",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PjjuSK1biv8"

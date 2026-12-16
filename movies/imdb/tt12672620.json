@@ -31,7 +31,7 @@
     "original_language": "fr",
     "original_title": "Les Trois Mousquetaires : Milady",
     "overview": "D'Artagnan, on a quest to rescue the abducted Constance, runs into the mysterious Milady de Winter again. The tension between the Catholics and the Protestants finally escalates, as the king declares war \u2014 forcing the now four musketeers into battle. But as the war goes on, they are tested physically, mentally and emotionally.",
-    "popularity": 4.3056,
+    "popularity": 3.8171,
     "poster_path": "/3biswIjw14uDVil12nMOxcTAfmH.jpg",
     "production_companies": [
         {
@@ -115,10 +115,20 @@
     "tagline": "The epic adventure continues...",
     "title": "The Three Musketeers: Milady",
     "video": false,
-    "vote_average": 6.377,
-    "vote_count": 894,
+    "vote_average": 6.374,
+    "vote_count": 895,
     "youtube_theme_added": 1720461598,
     "youtube_theme_added_by": "9321129",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QUWlNhc4AE4"
+    },
     "youtube_theme_edited": 1720461598,
     "youtube_theme_edited_by": "9321129",
     "youtube_theme_url": "https://www.youtube.com/watch?v=QUWlNhc4AE4"

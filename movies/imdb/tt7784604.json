@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Hereditary",
     "overview": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
-    "popularity": 16.3278,
+    "popularity": 14.718,
     "poster_path": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
     "production_companies": [
         {
@@ -79,10 +79,24 @@
     "tagline": "Every family tree hides a secret.",
     "title": "Hereditary",
     "video": false,
-    "vote_average": 7.297,
-    "vote_count": 9212,
+    "vote_average": 7.3,
+    "vote_count": 9216,
     "youtube_theme_added": 1675724981,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "MVnSFj6XQZY"
+    },
     "youtube_theme_edited": 1675724981,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=MVnSFj6XQZY"

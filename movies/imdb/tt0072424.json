@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "The Year Without a Santa Claus",
     "overview": "Feeling forgotten by the children of the world, old St. Nick decides to skip his gift-giving journey and take a vacation. Mrs. Claus and two spunky little elves, Jingle and Jangle, set out to see to where all the season's cheer has disappeared. Aided by a magical snowfall, they reawaken the spirit of Christmas in children's hearts and put Santa back in action.",
-    "popularity": 4.1472,
+    "popularity": 4.0176,
     "poster_path": "/gc5vz1sZXk1DilIzkQLZ2ujuiWQ.jpg",
     "production_companies": [
         {
@@ -65,6 +65,16 @@
     "vote_count": 230,
     "youtube_theme_added": 1795273416,
     "youtube_theme_added_by": "213348271",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KOrascju8ms"
+    },
     "youtube_theme_edited": 1795273416,
     "youtube_theme_edited_by": "213348271",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KOrascju8ms"

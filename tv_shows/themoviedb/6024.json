@@ -99,6 +99,16 @@
     ],
     "seasons": [
         {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 564836,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
             "air_date": "1982-03-04",
             "episode_count": 6,
             "id": 16102,
@@ -120,7 +130,7 @@
     "status": "Canceled",
     "tagline": "There are 8 million stories in the Naked City. Here are six.",
     "type": "Scripted",
-    "vote_average": 7.872,
+    "vote_average": 7.9,
     "vote_count": 474,
     "youtube_theme_added": 1789719703,
     "youtube_theme_added_by": "34431195",

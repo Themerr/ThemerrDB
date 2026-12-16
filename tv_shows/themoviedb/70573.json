@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "GLOW",
     "overview": "In 1980s LA, a crew of misfits reinvent themselves as the Gorgeous Ladies of Wrestling.",
-    "popularity": 21.2566,
+    "popularity": 19.1647,
     "poster_path": "/aqQlgRgUwVTfbdxe33vfDEMiCa2.jpg",
     "production_companies": [
         {
@@ -140,6 +140,16 @@
     "vote_count": 461,
     "youtube_theme_added": 1719445612,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IOKqf1Xsgww"
+    },
     "youtube_theme_edited": 1719445612,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=IOKqf1Xsgww"

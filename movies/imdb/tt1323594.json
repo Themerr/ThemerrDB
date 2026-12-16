@@ -77,9 +77,19 @@
     "title": "Despicable Me",
     "video": false,
     "vote_average": 7.265,
-    "vote_count": 16690,
+    "vote_count": 16692,
     "youtube_theme_added": 1705359344,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KqRycXVP88k"
+    },
     "youtube_theme_edited": 1705359344,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KqRycXVP88k"

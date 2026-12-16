@@ -53,10 +53,20 @@
     "tagline": "Where your nightmares end...",
     "title": "Eraserhead",
     "video": false,
-    "vote_average": 7.318,
-    "vote_count": 2940,
+    "vote_average": 7.316,
+    "vote_count": 2941,
     "youtube_theme_added": 1717121773,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KSnUNwzssjU"
+    },
     "youtube_theme_edited": 1717121773,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KSnUNwzssjU"

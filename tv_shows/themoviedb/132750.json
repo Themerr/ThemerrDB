@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Dead Boy Detectives",
     "overview": "Two teen ghosts work alongside a clairvoyant to solve mysteries for their supernatural clientele \u2014 until a powerful witch complicates their plans.",
-    "popularity": 9.1435,
+    "popularity": 7.8783,
     "poster_path": "/346ju9C5zy0tkzfQoetOYtM74gw.jpg",
     "production_companies": [
         {
@@ -128,6 +128,21 @@
     "vote_count": 348,
     "youtube_theme_added": 1715472118,
     "youtube_theme_added_by": "70479098",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "NY7fMqqx8yo"
+    },
     "youtube_theme_edited": 1715472118,
     "youtube_theme_edited_by": "70479098",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NY7fMqqx8yo"

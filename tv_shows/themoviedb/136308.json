@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Stay Close",
     "overview": "When Carlton Flynn vanishes 17 years to the night after Stewart Green did, it sets off a chain reaction in the lives of people connected to both men.",
-    "popularity": 5.7439,
+    "popularity": 5.4595,
     "poster_path": "/dOxXkneHeiAVbdpkEbajgiwobO9.jpg",
     "production_companies": [
         {
@@ -110,6 +110,16 @@
     "vote_count": 312,
     "youtube_theme_added": 1795453048,
     "youtube_theme_added_by": "228987724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IqpXsu_4Ad0"
+    },
     "youtube_theme_edited": 1795453048,
     "youtube_theme_edited_by": "228987724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=IqpXsu_4Ad0"

@@ -26,8 +26,8 @@
             "softcore": false,
             "title": "Murder She Said",
             "video": false,
-            "vote_average": 7.337,
-            "vote_count": 254
+            "vote_average": 7.335,
+            "vote_count": 255
         },
         {
             "adult": false,
@@ -98,13 +98,23 @@
             "softcore": false,
             "title": "Murder at the Gallop",
             "video": false,
-            "vote_average": 7.1,
-            "vote_count": 196
+            "vote_average": 7.109,
+            "vote_count": 197
         }
     ],
     "poster_path": "/tJaL7nctFsHrqAzE2c1w06nlt6E.jpg",
     "youtube_theme_added": 1715469777,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "J9ILsxqdK7E"
+    },
     "youtube_theme_edited": 1715469777,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=J9ILsxqdK7E"

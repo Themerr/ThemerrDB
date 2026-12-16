@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Ballad of Buster Scruggs",
     "overview": "Vignettes weaving together the stories of six individuals in the old West at the end of the Civil War. Following the tales of a sharp-shooting songster, a wannabe bank robber, two weary traveling performers, a lone gold prospector, a woman traveling the West to an uncertain future, and a motley crew of strangers undertaking a carriage ride.",
-    "popularity": 7.442,
+    "popularity": 7.3604,
     "poster_path": "/voxl654m7p36y8FLu8oQD7dfwwK.jpg",
     "production_companies": [
         {
@@ -54,9 +54,23 @@
     "title": "The Ballad of Buster Scruggs",
     "video": false,
     "vote_average": 7.129,
-    "vote_count": 4695,
+    "vote_count": 4697,
     "youtube_theme_added": 1707608171,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "KF88u87LGgw"
+    },
     "youtube_theme_edited": 1707608171,
     "youtube_theme_edited_by": "19782651",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KF88u87LGgw"

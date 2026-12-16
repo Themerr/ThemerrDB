@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/f7RD6xGAWnFxHYz88HQLEqtlDJ3.jpg",
+    "backdrop_path": "/xvgRTytozdWE0cdZu1TLWVMvQlH.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/zFcRg5LPXMus6b6FvqHXzo2o3VD.jpg",
         "id": 1748896,
@@ -28,7 +28,7 @@
     "original_language": "it",
     "original_title": "...altrimenti ci arrabbiamo!",
     "overview": "After a tied 1st place in a local stunt race, two drivers start a contest to decide who of them will own the prize, a dune buggy. But when a mobster destroys the car, they are determined to get it back.",
-    "popularity": 3.1874,
+    "popularity": 3.0257,
     "poster_path": "/oERikPHC3cr9UDCale6YrQxkyNW.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "When the bad guys get mad, the good guys get mad and everything gets madder & madder & madder",
     "title": "Watch Out, We're Mad",
     "video": false,
-    "vote_average": 7.463,
-    "vote_count": 925,
+    "vote_average": 7.461,
+    "vote_count": 926,
     "youtube_theme_added": 1791719031,
     "youtube_theme_added_by": "157102639",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KeKQl6BD7yw"
+    },
     "youtube_theme_edited": 1791719031,
     "youtube_theme_edited_by": "157102639",
     "youtube_theme_url": "https://www.youtube.com/watch?v=KeKQl6BD7yw"

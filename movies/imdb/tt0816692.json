@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Interstellar",
     "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
-    "popularity": 72.9677,
+    "popularity": 70.4042,
     "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
     "production_companies": [
         {
@@ -73,10 +73,20 @@
     "tagline": "Mankind was born on Earth. It was never meant to die here.",
     "title": "Interstellar",
     "video": false,
-    "vote_average": 8.5,
-    "vote_count": 42273,
+    "vote_average": 8.495,
+    "vote_count": 42283,
     "youtube_theme_added": 1675910183,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JuSsvM8B4Jc"
+    },
     "youtube_theme_edited": 1719865913,
     "youtube_theme_edited_by": "38459569",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JuSsvM8B4Jc"

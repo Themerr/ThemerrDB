@@ -65,7 +65,7 @@
     "original_language": "fr",
     "original_name": "Lascars",
     "overview": "Lascars is a French animated series created by Boris Dolivet, aka El Diablo, it was aired on the French channel Canal + for the first time in 1998. This series spawned two seasons, the first one in 1998 and the second in 2007, a pilot for a project of a 20 minute series, a comic and a movie. The episodes follow the mishaps of young men living in a district, the series is rife with hip-hop culture, most of the voice cast are French rappers.\n\nLascars shorts aired in Canada on Teletoon under the title Homiez in English.",
-    "popularity": 9.1106,
+    "popularity": 8.4185,
     "poster_path": "/b45bxHEPMPsUrGlSyfo6p099b4J.jpg",
     "production_companies": [],
     "production_countries": [
@@ -121,6 +121,16 @@
     "vote_count": 20,
     "youtube_theme_added": 1795460390,
     "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PEF9DKgQ7nY"
+    },
     "youtube_theme_edited": 1795460390,
     "youtube_theme_edited_by": "91066652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PEF9DKgQ7nY"

@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u9b54\u6cd5\u9a0e\u58eb\u30ec\u30a4\u30a2\u30fc\u30b9",
     "overview": "While on a field trip to the Tokyo Tower, three middle school girls suddenly find themselves in another world and must save its princess to return home.",
-    "popularity": 23.3042,
+    "popularity": 21.8899,
     "poster_path": "/pm3hODqtNDLqucDVvakky8FrhMx.jpg",
     "production_companies": [
         {
@@ -124,9 +124,24 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.4,
-    "vote_count": 228,
+    "vote_count": 229,
     "youtube_theme_added": 1797052327,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Mh5gCbHYbJI"
+    },
     "youtube_theme_edited": 1797052327,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Mh5gCbHYbJI"

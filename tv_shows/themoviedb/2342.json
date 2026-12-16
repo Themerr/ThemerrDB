@@ -82,7 +82,7 @@
     "original_language": "en",
     "original_name": "Clone High",
     "overview": "A group of high-school teens are the products of government employees' secret experiment. They are the genetic clones of famous historical figures who have been dug up, re-created anew. Joan of Arc, Cleopatra, JFK, Gandhi, Abraham Lincoln and more are juxtaposed as teenagers dealing with teen issues in the 20th century.",
-    "popularity": 11.632,
+    "popularity": 10.8996,
     "poster_path": "/gGRcBuEG3JlXWg5wTyeQtkXmPtY.jpg",
     "production_companies": [
         {
@@ -158,6 +158,16 @@
     "vote_count": 105,
     "youtube_theme_added": 1780457306,
     "youtube_theme_added_by": "227925121",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Lw_1ElQXYOc"
+    },
     "youtube_theme_edited": 1780457306,
     "youtube_theme_edited_by": "227925121",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Lw_1ElQXYOc"

@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "The Newsroom",
     "overview": "A behind-the-scenes look at the people who make a nightly cable-news program. Focusing on a\u00a0network anchor, his new executive producer, the newsroom staff and their boss, the series tracks their quixotic mission to do the news well in the face of corporate and commercial obstacles-not to mention their own personal entanglements.",
-    "popularity": 28.695,
+    "popularity": 27.5736,
     "poster_path": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
     "production_companies": [
         {
@@ -134,6 +134,16 @@
     "vote_count": 816,
     "youtube_theme_added": 1722022579,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OeRLOOEYrSw"
+    },
     "youtube_theme_edited": 1722022579,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OeRLOOEYrSw"

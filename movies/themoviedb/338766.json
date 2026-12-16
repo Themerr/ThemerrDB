@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Hell or High Water",
     "overview": "A divorced dad and his ex-con brother resort to a desperate scheme in order to save their family's farm in West Texas.",
-    "popularity": 8.144,
+    "popularity": 8.4606,
     "poster_path": "/ljRRxqy2aXIkIBXLmOVifcOR021.jpg",
     "production_companies": [
         {
@@ -100,9 +100,19 @@
     "title": "Hell or High Water",
     "video": false,
     "vote_average": 7.308,
-    "vote_count": 5141,
+    "vote_count": 5143,
     "youtube_theme_added": 1719857160,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Of-TBy1R5pY"
+    },
     "youtube_theme_edited": 1719857160,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Of-TBy1R5pY"

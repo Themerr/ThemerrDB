@@ -77,7 +77,7 @@
     "original_language": "ko",
     "original_name": "\uc194\ub85c\uc9c0\uc625",
     "overview": "On a deserted island, flirtatious singles look for love, because only as a couple can they leave the island for a romantic date in paradise.",
-    "popularity": 31.9892,
+    "popularity": 29.7322,
     "poster_path": "/86zkkFCrNc4VeqvCANTmpGNgFEF.jpg",
     "production_companies": [
         {
@@ -166,6 +166,16 @@
     "vote_count": 102,
     "youtube_theme_added": 1797032185,
     "youtube_theme_added_by": "70479098",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "QzaBKTlfSos"
+    },
     "youtube_theme_edited": 1797032185,
     "youtube_theme_edited_by": "70479098",
     "youtube_theme_url": "https://www.youtube.com/watch?v=QzaBKTlfSos"

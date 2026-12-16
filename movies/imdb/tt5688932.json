@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Sorry to Bother You",
     "overview": "In an alternate present-day version of Oakland, black telemarketer Cassius Green discovers a magical key to professional success \u2013 which propels him into a macabre universe.",
-    "popularity": 5.0121,
+    "popularity": 5.3478,
     "poster_path": "/peTl1V04E9ppvhgvNmSX0r2ALqO.jpg",
     "production_companies": [
         {
@@ -82,9 +82,19 @@
     "title": "Sorry to Bother You",
     "video": false,
     "vote_average": 6.792,
-    "vote_count": 1919,
+    "vote_count": 1922,
     "youtube_theme_added": 1675701806,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JAxDgkVlve0"
+    },
     "youtube_theme_edited": 1675701806,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JAxDgkVlve0"

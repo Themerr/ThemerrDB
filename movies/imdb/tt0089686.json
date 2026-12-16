@@ -53,10 +53,6 @@
     ],
     "production_countries": [
         {
-            "iso_3166_1": "GB",
-            "name": "United Kingdom"
-        },
-        {
             "iso_3166_1": "US",
             "name": "United States"
         }
@@ -76,7 +72,7 @@
     "tagline": "The man of your dreams is back.",
     "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
     "video": false,
-    "vote_average": 5.801,
+    "vote_average": 5.8,
     "vote_count": 2271,
     "youtube_theme_added": 1702144506,
     "youtube_theme_added_by": "37486202",

@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "The Godfather",
             "video": false,
-            "vote_average": 8.691,
-            "vote_count": 24189
+            "vote_average": 8.7,
+            "vote_count": 24195
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "The Godfather Part II",
             "video": false,
             "vote_average": 8.575,
-            "vote_count": 14759
+            "vote_count": 14763
         },
         {
             "adult": false,
@@ -68,12 +68,22 @@
             "title": "The Godfather Part III",
             "video": false,
             "vote_average": 7.412,
-            "vote_count": 7268
+            "vote_count": 7271
         }
     ],
     "poster_path": "/kKjIYmvpBUIxcYJ0LL9YZwv4nrZ.jpg",
     "youtube_theme_added": 1691413555,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PPskYVBqdNw"
+    },
     "youtube_theme_edited": 1691413555,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PPskYVBqdNw"

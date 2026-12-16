@@ -157,9 +157,19 @@
     "tagline": "Reacher's back.",
     "type": "Scripted",
     "vote_average": 8.123,
-    "vote_count": 3670,
+    "vote_count": 3672,
     "youtube_theme_added": 1719578052,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NW9a6Ff0PnU"
+    },
     "youtube_theme_edited": 1719578052,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NW9a6Ff0PnU"

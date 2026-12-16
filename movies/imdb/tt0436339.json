@@ -77,10 +77,20 @@
     "tagline": "The world needs bigger heroes",
     "title": "G-Force",
     "video": false,
-    "vote_average": 5.499,
-    "vote_count": 2092,
+    "vote_average": 5.498,
+    "vote_count": 2093,
     "youtube_theme_added": 1797046143,
     "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ItnK8V4S_WY"
+    },
     "youtube_theme_edited": 1797046143,
     "youtube_theme_edited_by": "91066652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ItnK8V4S_WY"

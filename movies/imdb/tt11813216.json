@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "The Banshees of Inisherin",
     "overview": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
-    "popularity": 9.4229,
+    "popularity": 8.9405,
     "poster_path": "/4yFG6cSPaCaPhyJ1vtGOtMD1lgh.jpg",
     "production_companies": [
         {
@@ -86,10 +86,25 @@
     "tagline": "Everything was fine yesterday.",
     "title": "The Banshees of Inisherin",
     "video": false,
-    "vote_average": 7.469,
-    "vote_count": 3734,
+    "vote_average": 7.47,
+    "vote_count": 3737,
     "youtube_theme_added": 1674433062,
     "youtube_theme_added_by": 19782651,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "OTw4pJ6GwKk"
+    },
     "youtube_theme_edited": 1674433062,
     "youtube_theme_edited_by": 19782651,
     "youtube_theme_url": "https://www.youtube.com/watch?v=OTw4pJ6GwKk"

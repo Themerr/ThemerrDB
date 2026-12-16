@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "The Sinner",
     "overview": "In a small New York town, a haunted detective hunts for answers about perplexing crimes while wrestling with his own demons.",
-    "popularity": 23.4015,
+    "popularity": 21.7349,
     "poster_path": "/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
     "production_companies": [
         {
@@ -154,6 +154,16 @@
     "vote_count": 1353,
     "youtube_theme_added": 1795452842,
     "youtube_theme_added_by": "228987724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PqdE9LVE-ok"
+    },
     "youtube_theme_edited": 1795452842,
     "youtube_theme_edited_by": "228987724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PqdE9LVE-ok"

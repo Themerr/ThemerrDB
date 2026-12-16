@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Daredevil: Born Again",
     "overview": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
-    "popularity": 38.5509,
+    "popularity": 35.6367,
     "poster_path": "/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "production_companies": [
         {
@@ -142,6 +142,21 @@
     "vote_count": 1209,
     "youtube_theme_added": 1781013190,
     "youtube_theme_added_by": "39999320",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "OqwKSbqPLhI"
+    },
     "youtube_theme_edited": 1781013190,
     "youtube_theme_edited_by": "39999320",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OqwKSbqPLhI"

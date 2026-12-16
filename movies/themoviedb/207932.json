@@ -75,9 +75,19 @@
     "title": "Inferno",
     "video": false,
     "vote_average": 6.106,
-    "vote_count": 6914,
+    "vote_count": 6915,
     "youtube_theme_added": 1699800860,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JC-Y_rKM0zo"
+    },
     "youtube_theme_edited": 1699800860,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JC-Y_rKM0zo"

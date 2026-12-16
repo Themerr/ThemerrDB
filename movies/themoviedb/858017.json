@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "I Saw the TV Glow",
     "overview": "In late-'90s suburbia, lonely teenager Owen meets Maddy, who introduces him to a mysterious late-night TV show. Questions begin to arise about why the show sometimes seems more real than their own lives, as their view of reality begins to crack.",
-    "popularity": 6.7803,
+    "popularity": 6.8832,
     "poster_path": "/hS4GYkYpN1rfl4GIxyc02sCyfAj.jpg",
     "production_companies": [
         {
@@ -71,10 +71,20 @@
     "tagline": "There is still time.",
     "title": "I Saw the TV Glow",
     "video": false,
-    "vote_average": 6.185,
-    "vote_count": 898,
+    "vote_average": 6.184,
+    "vote_count": 900,
     "youtube_theme_added": 1719363558,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PshxeE7Ot7c"
+    },
     "youtube_theme_edited": 1797036240,
     "youtube_theme_edited_by": "53127687",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PshxeE7Ot7c"

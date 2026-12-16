@@ -82,9 +82,19 @@
     "title": "Fight Club",
     "video": false,
     "vote_average": 8.438,
-    "vote_count": 33600,
+    "vote_count": 33605,
     "youtube_theme_added": 1700185310,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OJ62RzJkYUo"
+    },
     "youtube_theme_edited": 1711932656,
     "youtube_theme_edited_by": "65250862",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OJ62RzJkYUo"

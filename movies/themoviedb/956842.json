@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Fly Me to the Moon",
     "overview": "Sparks fly in all directions as marketing maven Kelly Jones, brought in to fix NASA's public image, wreaks havoc on Apollo 11 launch director Cole Davis' already difficult task of putting a man on the moon. When the White House deems the mission too important to fail, Jones is directed to stage a fake moon landing as backup, and the countdown truly begins.",
-    "popularity": 7.6056,
+    "popularity": 7.1652,
     "poster_path": "/gjk8YdXpItoC1in53FCrZMFIuBx.jpg",
     "production_companies": [
         {
@@ -69,6 +69,16 @@
     "vote_count": 1290,
     "youtube_theme_added": 1791018813,
     "youtube_theme_added_by": "14978203",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "LsAsJUTsYxs"
+    },
     "youtube_theme_edited": 1791018813,
     "youtube_theme_edited_by": "14978203",
     "youtube_theme_url": "https://www.youtube.com/watch?v=LsAsJUTsYxs"

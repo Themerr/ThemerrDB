@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Room",
     "overview": "Johnny is a successful banker with great respect for and dedication to the people in his life, especially his future wife Lisa. The happy-go-lucky guy sees his world being torn apart when his friends begin to betray him one-by-one.",
-    "popularity": 4.1865,
+    "popularity": 3.6589,
     "poster_path": "/9QscHN4pXj6Ja1k7e1ZT4vWDGnr.jpg",
     "production_companies": [
         {
@@ -65,10 +65,20 @@
     "tagline": "Can you ever really trust anyone?",
     "title": "The Room",
     "video": false,
-    "vote_average": 4.0,
-    "vote_count": 1632,
+    "vote_average": 4.002,
+    "vote_count": 1633,
     "youtube_theme_added": 1675709246,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NZfox7y8VAg"
+    },
     "youtube_theme_edited": 1675709246,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NZfox7y8VAg"

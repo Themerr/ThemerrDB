@@ -58,10 +58,20 @@
     "tagline": "If you've got a taste for terror...Take Carrie to the prom!",
     "title": "Carrie",
     "video": false,
-    "vote_average": 7.344,
-    "vote_count": 4665,
+    "vote_average": 7.3,
+    "vote_count": 4666,
     "youtube_theme_added": 1701622219,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JTF5G-hsb1g"
+    },
     "youtube_theme_edited": 1701622219,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JTF5G-hsb1g"

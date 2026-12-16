@@ -24,7 +24,7 @@
             "id": 1219665,
             "name": "Mike Henry",
             "original_name": "Mike Henry",
-            "profile_path": "/4b2315JgnH0O0hJPwLvl01EZEjo.jpg"
+            "profile_path": "/wTdz5Kx8MtfLS57UNSiHxQKFDwN.jpg"
         }
     ],
     "episode_run_time": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "The Cleveland Show",
     "overview": "The bizarre adventures of Cleveland Brown and his family.",
-    "popularity": 36.6173,
+    "popularity": 33.1507,
     "poster_path": "/Qp4gvTc5Cp15VBdt77oXKQ54xF.jpg",
     "production_companies": [
         {
@@ -172,6 +172,16 @@
     "vote_count": 485,
     "youtube_theme_added": 1788491765,
     "youtube_theme_added_by": "212600392",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "LNDXrKBOKrw"
+    },
     "youtube_theme_edited": 1788491765,
     "youtube_theme_edited_by": "212600392",
     "youtube_theme_url": "https://www.youtube.com/watch?v=LNDXrKBOKrw"

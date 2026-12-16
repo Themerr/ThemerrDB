@@ -68,9 +68,19 @@
     "title": "Apocalypto",
     "video": false,
     "vote_average": 7.677,
-    "vote_count": 6872,
+    "vote_count": 6873,
     "youtube_theme_added": 1711227297,
     "youtube_theme_added_by": "24925448",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Qit1gSSrKg4"
+    },
     "youtube_theme_edited": 1711227297,
     "youtube_theme_edited_by": "24925448",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Qit1gSSrKg4"

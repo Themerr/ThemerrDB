@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Beauty and the Beast",
     "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
-    "popularity": 18.207,
+    "popularity": 17.5898,
     "poster_path": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
     "production_companies": [
         {
@@ -77,10 +77,20 @@
     "tagline": "The most beautiful love story ever told.",
     "title": "Beauty and the Beast",
     "video": false,
-    "vote_average": 7.7,
-    "vote_count": 11121,
+    "vote_average": 7.725,
+    "vote_count": 11123,
     "youtube_theme_added": 1697385900,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JW81PFSsNZs"
+    },
     "youtube_theme_edited": 1697385900,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JW81PFSsNZs"

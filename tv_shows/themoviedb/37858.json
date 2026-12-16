@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "Fate/stay night",
     "overview": "Shirou Emiya lost his parents in a fire when he was young and was later adopted by the sorcerer Kiritsugu Emiya. Shirou is drawn into the Holy Grail War summons a female \"Servant\" known as Saber to protect him and obtain the Holy Grail.",
-    "popularity": 15.7519,
+    "popularity": 14.9344,
     "poster_path": "/x7nYPOveHhINREhTtwBHot9ersB.jpg",
     "production_companies": [
         {
@@ -149,6 +149,13 @@
     "vote_count": 265,
     "youtube_theme_added": 1779969260,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "Qy7Q77ZD_ME"
+    },
     "youtube_theme_edited": 1779969260,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Qy7Q77ZD_ME"

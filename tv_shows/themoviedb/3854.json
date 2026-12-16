@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "The Spectacular Spider-Man",
     "overview": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school.",
-    "popularity": 19.6109,
+    "popularity": 19.0484,
     "poster_path": "/dCNxOhXT7c4lqYuRpdM3m8s9XDp.jpg",
     "production_companies": [
         {
@@ -156,6 +156,16 @@
     "vote_count": 962,
     "youtube_theme_added": 1794696441,
     "youtube_theme_added_by": "177166452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "JNA6pzYpwH0"
+    },
     "youtube_theme_edited": 1794696441,
     "youtube_theme_edited_by": "177166452",
     "youtube_theme_url": "https://www.youtube.com/watch?v=JNA6pzYpwH0"

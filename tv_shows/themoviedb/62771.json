@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Clipped",
     "overview": "Clipped centers on a group of barbershop coworkers who all went to high school together but ran in very different crowds. Now they find themselves working together at Buzzy's, a barbershop in Charlestown, Massachusetts.",
-    "popularity": 3.5106,
+    "popularity": 3.3901,
     "poster_path": "/cQqhmXvfB0QQl7fLz5Pila7zbuY.jpg",
     "production_companies": [
         {
@@ -118,6 +118,16 @@
     "vote_count": 23,
     "youtube_theme_added": 1796782653,
     "youtube_theme_added_by": "344495139",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OS3dlDa8EOM"
+    },
     "youtube_theme_edited": 1796782653,
     "youtube_theme_edited_by": "344495139",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OS3dlDa8EOM"

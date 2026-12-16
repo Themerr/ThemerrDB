@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Predators",
     "overview": "A group of cold-blooded killers find themselves trapped on an alien planet to be hunted by extraterrestrial Predators.",
-    "popularity": 9.0755,
+    "popularity": 8.0047,
     "poster_path": "/wdniP8NDaJIydi1hMxhpbJMUfr6.jpg",
     "production_companies": [
         {
@@ -91,9 +91,24 @@
     "title": "Predators",
     "video": false,
     "vote_average": 6.314,
-    "vote_count": 4898,
+    "vote_count": 4899,
     "youtube_theme_added": 1675717539,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "Pc0PxrHuYmM"
+    },
     "youtube_theme_edited": 1675717539,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Pc0PxrHuYmM"

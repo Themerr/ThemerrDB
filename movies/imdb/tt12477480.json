@@ -80,9 +80,19 @@
     "title": "Decision to Leave",
     "video": false,
     "vote_average": 7.32,
-    "vote_count": 1707,
+    "vote_count": 1708,
     "youtube_theme_added": 1683499011,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "PAKzo_k_cp8"
+    },
     "youtube_theme_edited": 1683499011,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=PAKzo_k_cp8"

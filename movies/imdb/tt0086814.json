@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Tales from the Darkside",
     "overview": "A compilation of episodes from the classic '80s horror anthology TV series \"Tales From The Darkside\" for the VHS market.",
-    "popularity": 0.9721,
+    "popularity": 0.7984,
     "poster_path": "/sBEK8XJNpOzX6x1ogHU7YTqyhW3.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -45,6 +45,16 @@
     "vote_count": 9,
     "youtube_theme_added": 1790296579,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ObvP-V79BPw"
+    },
     "youtube_theme_edited": 1790296579,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ObvP-V79BPw"

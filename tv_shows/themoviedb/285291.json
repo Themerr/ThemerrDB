@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u30c9\u30e9\u30b4\u30f3\u306e\u5375\u3060\u3063\u305f\uff5e\u6700\u5f37\u4ee5\u5916\u76ee\u6307\u3055\u306d\u3047\uff5e",
     "overview": "A hero, reborn as an egg in a forest surrounded by beasts, aims to become the strongest dragon, despite lacking fighting skills or magic powers.",
-    "popularity": 7.2108,
+    "popularity": 6.8072,
     "poster_path": "/iPMmOoyHEMUW4l5FAnox8lQmBjh.jpg",
     "production_companies": [
         {
@@ -157,6 +157,16 @@
     "vote_count": 20,
     "youtube_theme_added": 1797045068,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NuShGSV0m0c"
+    },
     "youtube_theme_edited": 1797045068,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NuShGSV0m0c"

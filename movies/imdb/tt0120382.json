@@ -60,9 +60,24 @@
     "title": "The Truman Show",
     "video": false,
     "vote_average": 8.164,
-    "vote_count": 21423,
+    "vote_count": 21427,
     "youtube_theme_added": 1675222473,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "R-WjAOdkU5E"
+    },
     "youtube_theme_edited": 1675222473,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=R-WjAOdkU5E"

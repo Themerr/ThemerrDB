@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Weekend at Bernie's",
     "overview": "Two young insurance corporation employees try to pretend that their murdered employer is alive by puppeteering his dead body, leading a hitman to attempt to track him down to finish him off.",
-    "popularity": 4.5116,
+    "popularity": 3.9792,
     "poster_path": "/xhjZPqqefyZQawSCnVUmCwkpaIw.jpg",
     "production_companies": [
         {
@@ -58,10 +58,20 @@
     "tagline": "Bernie may be dead, but he's still the life of the party!",
     "title": "Weekend at Bernie's",
     "video": false,
-    "vote_average": 6.421,
-    "vote_count": 1211,
+    "vote_average": 6.422,
+    "vote_count": 1212,
     "youtube_theme_added": 1674870926,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "L53cVLJekS8"
+    },
     "youtube_theme_edited": 1674870926,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=L53cVLJekS8"

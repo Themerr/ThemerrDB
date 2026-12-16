@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Mr. Monk's Last Case: A Monk Movie",
     "overview": "Monk steps out of retirement as his stepdaughter's wedding turns tragic when her fianc\u00e9 dies in a bungee jumping accident.",
-    "popularity": 3.7323,
+    "popularity": 3.1578,
     "poster_path": "/gj74sUGsPMg5qDQooh8GTs4MvbP.jpg",
     "production_companies": [
         {
@@ -82,6 +82,16 @@
     "vote_count": 275,
     "youtube_theme_added": 1722017214,
     "youtube_theme_added_by": "49635692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "L_IOsLYVKkY"
+    },
     "youtube_theme_edited": 1722017214,
     "youtube_theme_edited_by": "49635692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=L_IOsLYVKkY"

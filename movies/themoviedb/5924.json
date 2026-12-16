@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Papillon",
     "overview": "A man befriends a fellow criminal as the two of them begin serving their sentence on a dreadful prison island, which inspires the man to plot his escape.",
-    "popularity": 5.8185,
+    "popularity": 5.178,
     "poster_path": "/356oqQpug682OERsWV0bGZ0YxwQ.jpg",
     "production_companies": [
         {
@@ -78,6 +78,16 @@
     "vote_count": 2255,
     "youtube_theme_added": 1797040121,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Js69DkyaDVQ"
+    },
     "youtube_theme_edited": 1797040121,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=Js69DkyaDVQ"

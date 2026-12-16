@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Rememory",
     "overview": "The widow of a wise professor stumbles upon one of his inventions that's able to record and play a person's memory.",
-    "popularity": 2.4535,
+    "popularity": 2.2468,
     "poster_path": "/qz3mvkpTOQOEqzxenvaaObOMarj.jpg",
     "production_companies": [
         {
@@ -78,6 +78,16 @@
     "vote_count": 503,
     "youtube_theme_added": 1722545755,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NKyl0XAyyYw"
+    },
     "youtube_theme_edited": 1722545755,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=NKyl0XAyyYw"

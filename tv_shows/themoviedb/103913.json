@@ -85,7 +85,7 @@
     "original_language": "he",
     "original_name": "\u05d8\u05d4\u05e8\u05df",
     "overview": "Tamar is a Mossad hacker-agent who infiltrates Tehran under a false identity to help destroy Iran's nuclear reactor. But when her mission fails, Tamar must plan an operation that will place everyone dear to her in jeopardy.",
-    "popularity": 17.9404,
+    "popularity": 17.3137,
     "poster_path": "/2KWsTNaKpzxuxUnRFU3cZ1WleQC.jpg",
     "production_companies": [
         {
@@ -210,6 +210,16 @@
     "vote_count": 392,
     "youtube_theme_added": 1795453138,
     "youtube_theme_added_by": "228987724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "OCLzj2zZVMU"
+    },
     "youtube_theme_edited": 1795453138,
     "youtube_theme_edited_by": "228987724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=OCLzj2zZVMU"
