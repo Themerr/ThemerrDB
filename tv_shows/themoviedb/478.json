@@ -1,0 +1,222 @@
+{
+    "adult": false,
+    "backdrop_path": "/fnBiI05I0eFqPWUHvC0NdYz3skM.jpg",
+    "created_by": [
+        {
+            "credit_id": "6a627ecbace36b9f05e2220d",
+            "gender": 2,
+            "id": 106316,
+            "name": "Ted Turner",
+            "original_name": "Ted Turner",
+            "profile_path": "/gIL8vZ9M3QDEsOIsHgrVb2dSfEr.jpg"
+        }
+    ],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "1990-09-15",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "http://www.turner.com/planet/",
+    "id": 478,
+    "in_production": false,
+    "languages": [
+        "en",
+        "es"
+    ],
+    "last_air_date": "1996-05-11",
+    "last_episode_to_air": {
+        "air_date": "1996-05-11",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 23553,
+        "name": "101 Mutations",
+        "overview": "The Planeteers discover Dr. Blight has been experimenting with puppies at a dog pound she's secretly running. Unsuspecting people, including Wheeler's young cousin are adopting unhealthy dogs and it's up to Captain Planet and the Planeteers to put a stop to Blight.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 6,
+        "show_id": 478,
+        "still_path": "/lLRdJd7cTQtx0adDmFzvBMCx1dG.jpg",
+        "vote_average": 5.0,
+        "vote_count": 1
+    },
+    "name": "Captain Planet and the Planeteers",
+    "networks": [
+        {
+            "id": 68,
+            "logo_path": "/65r0kR6MfOBYF0gEQsJGM6v5fEG.png",
+            "name": "TBS",
+            "origin_country": "US"
+        },
+        {
+            "id": 184,
+            "logo_path": null,
+            "name": "Syndication",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 113,
+    "number_of_seasons": 6,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Captain Planet and the Planeteers",
+    "overview": "Eco-villains beware: Captain Planet is here to save the day! With the guidance of Gaia, five Planeteers - representing Earth, Fire, Water, Wind and Heart - come together to defend our planet from environmental destruction. With their powers combined, the team becomes the solution to pollution!",
+    "popularity": 29.2083,
+    "poster_path": "/dYHburcl1LKnUQrmB7BOUpOiHx.jpg",
+    "production_companies": [
+        {
+            "id": 207144,
+            "logo_path": "/i5aBhjfsg4W1yPbWhRrO4DfeRyZ.png",
+            "name": "Turner Program Services",
+            "origin_country": "US"
+        },
+        {
+            "id": 20477,
+            "logo_path": "/u0zjebYOFWdLcpR4hxE8o2zwHKQ.png",
+            "name": "DiC",
+            "origin_country": "US"
+        },
+        {
+            "id": 1353,
+            "logo_path": "/yXhCcOFK5Fy3ZBQwhBYx8Zu9ZIw.png",
+            "name": "Hanna-Barbera Cartoons",
+            "origin_country": "US"
+        },
+        {
+            "id": 118582,
+            "logo_path": "/cXLHEHGH6MMk6OKhjU0zlu8JK5H.png",
+            "name": "TBS Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": null,
+            "episode_count": 5,
+            "id": 1353,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1990-09-15",
+            "episode_count": 26,
+            "id": 1354,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lEaN8mvoTf63urQBHDfc9vhIBn8.jpg",
+            "season_number": 1,
+            "vote_average": 5.2
+        },
+        {
+            "air_date": "1991-09-14",
+            "episode_count": 26,
+            "id": 1356,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/hOPL1cZKikPfQoo6v8avFPjvDyF.jpg",
+            "season_number": 2,
+            "vote_average": 4.8
+        },
+        {
+            "air_date": "1992-09-12",
+            "episode_count": 13,
+            "id": 1359,
+            "name": "Season 3",
+            "overview": "",
+            "poster_path": "/ybpucJpszBosjMyK8OcO2LvY6Ww.jpg",
+            "season_number": 3,
+            "vote_average": 5.3
+        },
+        {
+            "air_date": "1993-09-11",
+            "episode_count": 22,
+            "id": 1357,
+            "name": "Season 4",
+            "overview": "",
+            "poster_path": "/p1acNRvf9vBESAhO2EKqkzO4zjJ.jpg",
+            "season_number": 4,
+            "vote_average": 5.0
+        },
+        {
+            "air_date": "1994-09-10",
+            "episode_count": 13,
+            "id": 1358,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": "/GKEpKXZr9aXkfPTTHS86ibksGS.jpg",
+            "season_number": 5,
+            "vote_average": 5.5
+        },
+        {
+            "air_date": "1995-09-09",
+            "episode_count": 13,
+            "id": 1355,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": "/8hK0xOR93cz2MLAeF2bR0MCUcTZ.jpg",
+            "season_number": 6,
+            "vote_average": 5.5
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.989,
+    "vote_count": 275,
+    "youtube_theme_added": 1797393567,
+    "youtube_theme_added_by": "42012448",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-16",
+        "checked_on": "2026-12-16",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CuIxgUdBHs8"
+    },
+    "youtube_theme_edited": 1797393567,
+    "youtube_theme_edited_by": "42012448",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=CuIxgUdBHs8"
+}
