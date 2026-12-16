@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Avenue 5",
     "overview": "40 years in the future, space captain Ryan Clark and the crew of the luxury space cruise ship Avenue 5 navigate disgruntled passengers and unexpected events after experiencing technical difficulties onboard.",
-    "popularity": 13.148,
+    "popularity": 12.0649,
     "poster_path": "/inSe4HBqnwIoeqoChGlagVs0avG.jpg",
     "production_companies": [
         {
@@ -127,13 +127,16 @@
     "youtube_theme_added": 1721674539,
     "youtube_theme_added_by": "9526631",
     "youtube_theme_availability": {
+        "age_restricted": false,
         "changed_on": "2026-12-16",
         "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "MwV3-snrb0g"
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "f2TKVLLoAyo"
     },
-    "youtube_theme_edited": 1721674539,
-    "youtube_theme_edited_by": "9526631",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=MwV3-snrb0g"
+    "youtube_theme_edited": 1797438311,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=f2TKVLLoAyo"
 }
