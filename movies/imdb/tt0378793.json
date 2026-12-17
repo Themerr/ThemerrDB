@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Speak",
     "overview": "Freshman high-school student Melinda has refused to speak ever since she called the cops on a popular summer party. With her old friends snubbing her for being a rat, and her parents too busy to notice her troubles, she folds into herself.",
-    "popularity": 3.2754,
+    "popularity": 3.3559,
     "poster_path": "/oRjQJG2PziTl2bUvzUCFS16ncfj.jpg",
     "production_companies": [
         {
@@ -58,13 +58,23 @@
         }
     ],
     "status": "Released",
-    "tagline": "The Truth Will Change Everything.",
+    "tagline": "The truth will change everything.",
     "title": "Speak",
     "video": false,
-    "vote_average": 7.095,
+    "vote_average": 7.1,
     "vote_count": 569,
     "youtube_theme_added": 1723059105,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gkjlqQmH6uM"
+    },
     "youtube_theme_edited": 1723059105,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gkjlqQmH6uM"

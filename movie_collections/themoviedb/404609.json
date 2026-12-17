@@ -18,14 +18,14 @@
             "original_language": "en",
             "original_title": "John Wick",
             "overview": "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
-            "popularity": 13.1052,
+            "popularity": 13.4471,
             "poster_path": "/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
             "release_date": "2014-10-16",
             "softcore": false,
             "title": "John Wick",
             "video": false,
-            "vote_average": 7.47,
-            "vote_count": 21806
+            "vote_average": 7.5,
+            "vote_count": 21809
         },
         {
             "adult": false,
@@ -40,14 +40,14 @@
             "original_language": "en",
             "original_title": "John Wick: Chapter 2",
             "overview": "John Wick is forced out of retirement by a former associate looking to seize control of a shadowy international assassins\u2019 guild. Bound by a blood oath to aid him, Wick travels to Rome and does battle against some of the world\u2019s most dangerous killers.",
-            "popularity": 16.3246,
+            "popularity": 16.938,
             "poster_path": "/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg",
             "release_date": "2017-02-08",
             "softcore": false,
             "title": "John Wick: Chapter 2",
             "video": false,
             "vote_average": 7.348,
-            "vote_count": 14978
+            "vote_count": 14981
         },
         {
             "adult": false,
@@ -62,13 +62,13 @@
             "original_language": "en",
             "original_title": "John Wick: Chapter 3 - Parabellum",
             "overview": "Super-assassin John Wick returns with a $14 million price tag on his head and an army of bounty-hunting killers on his trail. After killing a member of the shadowy international assassin\u2019s guild, the High Table, John Wick is excommunicado, but the world\u2019s most ruthless hit men and women await his every turn.",
-            "popularity": 14.7011,
+            "popularity": 14.9591,
             "poster_path": "/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg",
             "release_date": "2019-05-15",
             "softcore": false,
             "title": "John Wick: Chapter 3 - Parabellum",
             "video": false,
-            "vote_average": 7.436,
+            "vote_average": 7.437,
             "vote_count": 12408
         },
         {
@@ -84,19 +84,29 @@
             "original_language": "en",
             "original_title": "John Wick: Chapter 4",
             "overview": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
-            "popularity": 21.6494,
+            "popularity": 21.1408,
             "poster_path": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
             "release_date": "2023-03-21",
             "softcore": false,
             "title": "John Wick: Chapter 4",
             "video": false,
-            "vote_average": 7.706,
-            "vote_count": 8653
+            "vote_average": 7.707,
+            "vote_count": 8655
         }
     ],
     "poster_path": "/gOa5QhSrMKB4HrBtNUSFz4OjuAT.jpg",
     "youtube_theme_added": 1692979562,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "c3UQ76u0GUQ"
+    },
     "youtube_theme_edited": 1692979562,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=c3UQ76u0GUQ"

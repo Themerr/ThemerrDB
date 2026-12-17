@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "DOTA: Dragon's Blood",
     "overview": "After encounters with a dragon and a princess on her own mission, a Dragon Knight becomes embroiled in events larger than he could have ever imagined.",
-    "popularity": 15.94,
+    "popularity": 15.2139,
     "poster_path": "/s1wP1YeQS9fgSHiXZ3yJb2ufB2D.jpg",
     "production_companies": [
         {
@@ -142,6 +142,16 @@
     "vote_count": 499,
     "youtube_theme_added": 1715455293,
     "youtube_theme_added_by": "138393558",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_g8Dxvnwess"
+    },
     "youtube_theme_edited": 1715455293,
     "youtube_theme_edited_by": "138393558",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_g8Dxvnwess"

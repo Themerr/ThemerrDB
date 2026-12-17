@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Justified",
     "overview": "A character drama based on the 2001 Elmore Leonard short story \"Fire in the Hole.\" Leonard's tale centers around U.S. Marshal Raylan Givens of Kentucky, a quiet but strong-willed official of the law. The tale covers his high-stakes job, as well as his strained relationships with his ex-wife and father.",
-    "popularity": 45.8897,
+    "popularity": 48.428,
     "poster_path": "/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg",
     "production_companies": [
         {
@@ -176,10 +176,20 @@
     "status": "Ended",
     "tagline": "He's law and order.",
     "type": "Scripted",
-    "vote_average": 7.982,
-    "vote_count": 924,
+    "vote_average": 7.988,
+    "vote_count": 923,
     "youtube_theme_added": 1797198303,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "eAffMSpW8KM"
+    },
     "youtube_theme_edited": 1797198303,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=eAffMSpW8KM"

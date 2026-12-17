@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Guard",
     "overview": "When a small-town Irish cop with a crass personality is partnered with a straight-laced FBI agent to bust an international drug-trafficking ring, they must settle their differences in order to take down a dangerous gang.",
-    "popularity": 3.0163,
+    "popularity": 3.316,
     "poster_path": "/dtQiStID0le2EMTmJXupPRybARB.jpg",
     "production_companies": [
         {
@@ -117,10 +117,20 @@
     "tagline": "The FBI are about to discover that things work a little differently around here.",
     "title": "The Guard",
     "video": false,
-    "vote_average": 6.975,
-    "vote_count": 1511,
+    "vote_average": 6.978,
+    "vote_count": 1510,
     "youtube_theme_added": 1719364148,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_KvstwzGaSE"
+    },
     "youtube_theme_edited": 1719364148,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_KvstwzGaSE"

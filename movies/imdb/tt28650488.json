@@ -39,7 +39,7 @@
     "original_language": "en",
     "original_title": "The Super Mario Galaxy Movie",
     "overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
-    "popularity": 24.3959,
+    "popularity": 24.1101,
     "poster_path": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
     "production_companies": [
         {
@@ -86,10 +86,20 @@
     "tagline": "The galaxy awaits.",
     "title": "The Super Mario Galaxy Movie",
     "video": false,
-    "vote_average": 8.1,
-    "vote_count": 4075,
+    "vote_average": 8.145,
+    "vote_count": 4077,
     "youtube_theme_added": 1780266701,
     "youtube_theme_added_by": "26553241",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fNs71fBbs1M"
+    },
     "youtube_theme_edited": 1780266701,
     "youtube_theme_edited_by": "26553241",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fNs71fBbs1M"

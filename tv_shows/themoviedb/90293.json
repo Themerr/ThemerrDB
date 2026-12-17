@@ -73,7 +73,7 @@
     "original_language": "ja",
     "original_name": "\u653b\u6bbb\u6a5f\u52d5\u968a SAC_2045",
     "overview": "In the year 2045, cybernetic mercenary Motoko Kusanagi returns to Section 9 to face a dangerous new threat: the posthumans.",
-    "popularity": 11.0694,
+    "popularity": 10.9851,
     "poster_path": "/tPK8BER0Pyq68IGKHrTemGlxBV4.jpg",
     "production_companies": [
         {
@@ -156,6 +156,16 @@
     "vote_count": 159,
     "youtube_theme_added": 1715457185,
     "youtube_theme_added_by": "138393558",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fuXZMQAD9vU"
+    },
     "youtube_theme_edited": 1715457185,
     "youtube_theme_edited_by": "138393558",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fuXZMQAD9vU"

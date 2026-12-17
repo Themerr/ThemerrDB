@@ -86,7 +86,7 @@
     "original_language": "ja",
     "original_name": "3\u5e74Z\u7d44\u9280\u516b\u5148\u751f",
     "overview": "Class is in session\u2014and it\u2019s out of control! Sakata Ginpachi teaches Gintama High School\u2019s Class 3-Z, a ragtag bunch of idol otaku, stalkers, mayo guzzlers, sadists, and more. Fights break out, rules are ignored, and sanity is optional. Every day spirals into chaos, but Ginpachi somehow survives it all with nonchalance and almost zero effort. When the bell rings, chaos begins!",
-    "popularity": 6.7356,
+    "popularity": 6.641,
     "poster_path": "/nx7eCCvOWR9m9dw6LPOGMvFkoZO.jpg",
     "production_companies": [
         {
@@ -153,6 +153,20 @@
     "vote_count": 16,
     "youtube_theme_added": 1797045524,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "a8ZVyJiYpjQ"
+    },
     "youtube_theme_edited": 1797045524,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=a8ZVyJiYpjQ"

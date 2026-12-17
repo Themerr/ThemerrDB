@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Free Guy",
     "overview": "A bank teller discovers he is actually a background player in an open-world video game, and decides to become the hero of his own story. Now, in a world where there are no limits, he is determined to be the guy who saves his world his way before it's too late.",
-    "popularity": 18.9914,
+    "popularity": 39.9803,
     "poster_path": "/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
     "production_companies": [
         {
@@ -88,9 +88,19 @@
     "title": "Free Guy",
     "video": false,
     "vote_average": 7.417,
-    "vote_count": 10484,
+    "vote_count": 10489,
     "youtube_theme_added": 1674853722,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "i1TpRV9onfg"
+    },
     "youtube_theme_edited": 1674853722,
     "youtube_theme_edited_by": "19782651",
     "youtube_theme_url": "https://www.youtube.com/watch?v=i1TpRV9onfg"

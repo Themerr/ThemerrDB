@@ -70,7 +70,7 @@
     "original_language": "en",
     "original_name": "The Traitors",
     "overview": "Hosted by award-winning actor Alan Cumming at an ancient castle set deep in the Scottish Highlands, contestants work together on a series of exhilarating missions to build a prize fund worth up to $250,000. Hidden amongst the Faithful are the Traitors, whose goal is to eliminate the Faithful and claim the prize for themselves.",
-    "popularity": 19.3052,
+    "popularity": 19.821,
     "poster_path": "/rfTvW2h1k7LHWz9qYTC3kXUAOQZ.jpg",
     "production_companies": [
         {
@@ -173,6 +173,16 @@
     "vote_count": 77,
     "youtube_theme_added": 1797037966,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bxdQc81EO5U"
+    },
     "youtube_theme_edited": 1797037966,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bxdQc81EO5U"

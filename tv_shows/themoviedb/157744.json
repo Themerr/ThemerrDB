@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "1923",
     "overview": "Follow a new generation of the Dutton family during the early twentieth century when pandemics, historic drought, the end of Prohibition and the Great Depression all plague the mountain west, and the Duttons who call it home.",
-    "popularity": 25.8732,
+    "popularity": 27.3662,
     "poster_path": "/zgZRJZvZn5cpsWAB0zMUdad3iZd.jpg",
     "production_companies": [
         {
@@ -134,6 +134,20 @@
     "vote_count": 912,
     "youtube_theme_added": 1710131552,
     "youtube_theme_added_by": "12233951",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "clHR6ojUFPs"
+    },
     "youtube_theme_edited": 1710131552,
     "youtube_theme_edited_by": "12233951",
     "youtube_theme_url": "https://www.youtube.com/watch?v=clHR6ojUFPs"

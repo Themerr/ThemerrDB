@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Anora",
     "overview": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
-    "popularity": 21.8684,
+    "popularity": 21.9318,
     "poster_path": "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
     "production_companies": [
         {
@@ -73,10 +73,25 @@
     "tagline": "Love is a hustle.",
     "title": "Anora",
     "video": false,
-    "vote_average": 7.081,
-    "vote_count": 3771,
+    "vote_average": 7.082,
+    "vote_count": 3774,
     "youtube_theme_added": 1779838708,
     "youtube_theme_added_by": "125880550",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "cLNX4mBgnkE"
+    },
     "youtube_theme_edited": 1779838708,
     "youtube_theme_edited_by": "125880550",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cLNX4mBgnkE"

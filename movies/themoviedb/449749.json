@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Leisure Seeker",
     "overview": "A runaway couple go on an unforgettable journey from Boston to Key West, recapturing their passion for life and their love for each other on a road trip that provides revelation and surprise right up to the very end.",
-    "popularity": 2.0359,
+    "popularity": 2.06,
     "poster_path": "/1IOnJzgbgVj85vDEIf1fPmCQ7KP.jpg",
     "production_companies": [
         {
@@ -83,6 +83,16 @@
     "vote_count": 506,
     "youtube_theme_added": 1711468541,
     "youtube_theme_added_by": "66362185",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "flWwX2OaKAQ"
+    },
     "youtube_theme_edited": 1711468541,
     "youtube_theme_edited_by": "66362185",
     "youtube_theme_url": "https://www.youtube.com/watch?v=flWwX2OaKAQ"

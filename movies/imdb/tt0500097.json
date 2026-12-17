@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Bee Gees: One Night Only",
     "overview": "The brothers Gibb perform their greatest hits from the 60's, 70's, 80's and 90's including many songs written for and made hits by other artists but never recorded by the Bee Gees themselves.",
-    "popularity": 1.2425,
+    "popularity": 1.1097,
     "poster_path": "/emoibbenilnCSdrEU0GCCuRVZGn.jpg",
     "production_companies": [
         {
@@ -53,6 +53,16 @@
     "vote_count": 85,
     "youtube_theme_added": 1795495392,
     "youtube_theme_added_by": "239334652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "e4wucbMoInM"
+    },
     "youtube_theme_edited": 1795495392,
     "youtube_theme_edited_by": "239334652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=e4wucbMoInM"

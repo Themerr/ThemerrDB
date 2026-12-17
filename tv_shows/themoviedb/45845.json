@@ -75,7 +75,7 @@
     "original_language": "ja",
     "original_name": "Fate/Zero",
     "overview": "The Fourth Holy Grail War has begun, and seven mages must summon heroes from history to battle each other to the death. Only one mage-and-hero pair will remain to claim the Grail and have their wishes granted! Kiritsugu Emiya was once an assassin but now fights in this war to save the world from those who would destroy it with the Grail\u2019s power.",
-    "popularity": 24.3297,
+    "popularity": 25.9923,
     "poster_path": "/chUbHBiMX7buj8TzOEIjHHPCJfF.jpg",
     "production_companies": [
         {
@@ -168,6 +168,21 @@
     "vote_count": 411,
     "youtube_theme_added": 1717731474,
     "youtube_theme_added_by": "171479156",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "gCnCFtbY0ZI"
+    },
     "youtube_theme_edited": 1717731474,
     "youtube_theme_edited_by": "171479156",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gCnCFtbY0ZI"

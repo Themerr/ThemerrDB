@@ -39,7 +39,7 @@
     "original_language": "en",
     "original_title": "Shrek",
     "overview": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
-    "popularity": 26.0019,
+    "popularity": 28.1957,
     "poster_path": "/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
     "production_companies": [
         {
@@ -83,9 +83,19 @@
     "title": "Shrek",
     "video": false,
     "vote_average": 7.781,
-    "vote_count": 19761,
+    "vote_count": 19765,
     "youtube_theme_added": 1675704273,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aT5JaB5agSE"
+    },
     "youtube_theme_edited": 1701648506,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aT5JaB5agSE"

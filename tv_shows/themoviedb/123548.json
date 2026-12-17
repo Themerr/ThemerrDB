@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Castlevania: Nocturne",
     "overview": "As revolution sweeps France, Richter Belmont fights to uphold his family's legacy and prevent the rise of a ruthless, power-hungry vampire ruler.",
-    "popularity": 12.3588,
+    "popularity": 12.3164,
     "poster_path": "/4XJwo95ktJ7xupw1bCMuP91kyYr.jpg",
     "production_companies": [
         {
@@ -132,6 +132,16 @@
     "vote_count": 319,
     "youtube_theme_added": 1710440326,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aE6cx0_aBhc"
+    },
     "youtube_theme_edited": 1710440326,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aE6cx0_aBhc"

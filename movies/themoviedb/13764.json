@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Santa Claus: The Movie",
     "overview": "In ancient times, a man named Claus, who delivers toys in his small village, fulfills his destiny to become Santa Claus after meeting an expert toy-making elf, Patch, in the North Pole. In the present day, Santa Claus has become overwhelmed by his workload, and the disgruntled Patch flees the workshop to New York City. There, Patch unknowingly threatens the fate of Christmas by taking a job at a failing toy company run by a scheming businessman.",
-    "popularity": 4.6554,
+    "popularity": 5.1066,
     "poster_path": "/tZvGQF2623FD0MZgvOy18J5d7x5.jpg",
     "production_companies": [
         {
@@ -72,9 +72,19 @@
     "title": "Santa Claus: The Movie",
     "video": false,
     "vote_average": 6.3,
-    "vote_count": 312,
+    "vote_count": 314,
     "youtube_theme_added": 1795393686,
     "youtube_theme_added_by": "52577709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "eVuzy3ibCQI"
+    },
     "youtube_theme_edited": 1795393686,
     "youtube_theme_edited_by": "52577709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=eVuzy3ibCQI"

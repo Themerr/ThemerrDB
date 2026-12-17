@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Deadwood",
     "overview": "The story of the early days of Deadwood, South Dakota; woven around actual historic events with most of the main characters based on real people. Deadwood starts as a gold mining camp and gradually turns from a lawless wild-west community into an organized wild-west civilized town. The story focuses on the real-life characters Seth Bullock and Al Swearengen.",
-    "popularity": 28.4375,
+    "popularity": 29.9051,
     "poster_path": "/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg",
     "production_companies": [
         {
@@ -144,10 +144,20 @@
     "status": "Canceled",
     "tagline": "A hell of a place to make your fortune",
     "type": "Scripted",
-    "vote_average": 8.119,
-    "vote_count": 1037,
+    "vote_average": 8.115,
+    "vote_count": 1038,
     "youtube_theme_added": 1795530739,
     "youtube_theme_added_by": "112124049",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bbNfEcYFkm0"
+    },
     "youtube_theme_edited": 1795530739,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bbNfEcYFkm0"

@@ -8,7 +8,7 @@
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/y8Mabq84N0d5fm83CWb9Zkltkwr.jpg",
+            "backdrop_path": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
             "genre_ids": [
                 12,
                 16,
@@ -20,14 +20,14 @@
             "original_language": "en",
             "original_title": "The Polar Express",
             "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-            "popularity": 25.8946,
+            "popularity": 25.7286,
             "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
             "release_date": "2004-11-10",
             "softcore": false,
             "title": "The Polar Express",
             "video": false,
-            "vote_average": 6.728,
-            "vote_count": 7238
+            "vote_average": 6.7,
+            "vote_count": 7241
         },
         {
             "adult": false,
@@ -43,7 +43,7 @@
             "original_language": "en",
             "original_title": "The Polar Express 2",
             "overview": "In development. Plot TBA.",
-            "popularity": 0.7862,
+            "popularity": 0.864,
             "poster_path": "/pQxeNfk1mUI9bRHihcBTeWDX8ge.jpg",
             "release_date": "",
             "softcore": false,

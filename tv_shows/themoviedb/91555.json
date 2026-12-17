@@ -24,19 +24,19 @@
     ],
     "last_air_date": "2026-11-18",
     "last_episode_to_air": {
-        "air_date": "2026-12-09",
-        "episode_number": 49,
+        "air_date": "2026-12-16",
+        "episode_number": 50,
         "episode_type": "standard",
-        "id": 7833090,
-        "name": "December 9, 2026: Winter Is Coming 2026",
-        "overview": "AEW Dynamite: Winter Is Coming is live from Monterrey, Mexico for the first time. AEW Women's World Champion Mercedes Mon\u00e9 and The Cut clash with the Death Riders in Mixed Mayhem in Mexico. MJF and Kyle Fletcher speak ahead of their AEW World Title Ladder Match at AEW Worlds End. Continental Classic continues with three pivotal matches. In the Blue League, Jay White battles Konosuke Takeshita and Brody King faces his partner Bandido. Kevin Knight fights to stay alive against Gold League points leader Orange Cassidy.",
-        "production_code": "99",
-        "runtime": 146,
+        "id": 7833092,
+        "name": "December 16, 2026",
+        "overview": "AEW Honors Jim Ross: a special edition paying tribute to the legendary commentator, airing as the first part of a combined Dynamite and Collision broadcast from Oklahoma City. In the main event, \"Hangman\" Adam Page defeated Brody King in a Continental Classic Blue League match. Also on the card: Queen Aminata retained the TBS Championship against Thunder Rosa; Darby Allin retained the TNT Championship against Wardlow; Konosuke Takeshita defeated Ricochet in a Blue League match; and Jon Moxley defeated Nick Wayne in a Gold League match.",
+        "production_code": null,
+        "runtime": null,
         "season_number": 8,
         "show_id": 91555,
-        "still_path": "/vnIzu3CSGihmrgSXutMnytiMbqm.jpg",
-        "vote_average": 8.5,
-        "vote_count": 2
+        "still_path": null,
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "name": "All Elite Wrestling: Dynamite",
     "networks": [
@@ -54,11 +54,11 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 50,
+        "air_date": "2026-12-23",
+        "episode_number": 51,
         "episode_type": "standard",
-        "id": 7833092,
-        "name": "December 16, 2026",
+        "id": 8117238,
+        "name": "December 23, 2026: Holiday Bash 2026",
         "overview": "",
         "production_code": "",
         "runtime": null,
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 105.7045,
+    "popularity": 105.753,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {

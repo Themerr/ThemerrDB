@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Z Nation",
     "overview": "Three years after the zombie virus has gutted the country, a team of everyday heroes must transport the only known survivor of the plague from New York to California, where the last functioning viral lab waits for his blood.",
-    "popularity": 28.3159,
+    "popularity": 29.0413,
     "poster_path": "/gXfeDMkEcHoYBvtkbU11g3F81b.jpg",
     "production_companies": [
         {
@@ -132,7 +132,7 @@
             "overview": "",
             "poster_path": "/xxQmNzw0xFiYIE6kwqUBhNS6SOj.jpg",
             "season_number": 3,
-            "vote_average": 7.3
+            "vote_average": 7.2
         },
         {
             "air_date": "2017-09-29",
@@ -166,10 +166,20 @@
     "status": "Canceled",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.249,
-    "vote_count": 1009,
+    "vote_average": 7.247,
+    "vote_count": 1010,
     "youtube_theme_added": 1795460115,
     "youtube_theme_added_by": "42253558",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gZoBmxBYXfg"
+    },
     "youtube_theme_edited": 1795460115,
     "youtube_theme_edited_by": "42253558",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gZoBmxBYXfg"

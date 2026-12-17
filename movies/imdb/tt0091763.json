@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Platoon",
     "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
-    "popularity": 10.0267,
+    "popularity": 11.2858,
     "poster_path": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
     "production_companies": [
         {
@@ -72,10 +72,24 @@
     "tagline": "The first casualty of war is innocence.",
     "title": "Platoon",
     "video": false,
-    "vote_average": 7.745,
-    "vote_count": 5464,
+    "vote_average": 7.744,
+    "vote_count": 5467,
     "youtube_theme_added": 1701747194,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "US"
+            ]
+        },
+        "status": "available",
+        "video_id": "asa1_EBCbVM"
+    },
     "youtube_theme_edited": 1701747194,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=asa1_EBCbVM"

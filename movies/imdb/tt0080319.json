@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Nine to Five",
     "overview": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him.",
-    "popularity": 4.9834,
+    "popularity": 6.6157,
     "poster_path": "/wndwKY8WnSfhCUn7iSXI37dE7yo.jpg",
     "production_companies": [
         {
@@ -61,9 +61,19 @@
     "title": "Nine to Five",
     "video": false,
     "vote_average": 7.006,
-    "vote_count": 639,
+    "vote_count": 640,
     "youtube_theme_added": 1704261264,
     "youtube_theme_added_by": "154548452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "d_vPJjqWxZM"
+    },
     "youtube_theme_edited": 1704261264,
     "youtube_theme_edited_by": "154548452",
     "youtube_theme_url": "https://www.youtube.com/watch?v=d_vPJjqWxZM"

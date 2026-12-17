@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Superman & Lois",
     "overview": "After years of facing megalomaniacal supervillains, monsters wreaking havoc on Metropolis, and alien invaders intent on wiping out the human race, The Man of Steel aka Clark Kent and Lois Lane come face to face with one of their greatest challenges ever: dealing with all the stress, pressures and complexities that come with being working parents in today's society.",
-    "popularity": 44.8516,
+    "popularity": 46.371,
     "poster_path": "/vlv1gn98GqMnKHLSh0dNciqGfBl.jpg",
     "production_companies": [
         {
@@ -165,9 +165,19 @@
     "tagline": "New strength awakens.",
     "type": "Scripted",
     "vote_average": 8.043,
-    "vote_count": 2798,
+    "vote_count": 2799,
     "youtube_theme_added": 1704916444,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fb-Ngwq7eGk"
+    },
     "youtube_theme_edited": 1704916444,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fb-Ngwq7eGk"

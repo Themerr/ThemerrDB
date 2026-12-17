@@ -54,8 +54,8 @@
         "season_number": 5,
         "show_id": 214162,
         "still_path": "/bC62mSXcOs5m1X7csy5XiEmQ0L8.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.25,
+        "vote_count": 2
     },
     "name": "Animal Control",
     "networks": [
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Animal Control",
     "overview": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as\u00a0a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-    "popularity": 21.7951,
+    "popularity": 22.5674,
     "poster_path": "/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
     "production_companies": [
         {
@@ -166,13 +166,13 @@
         },
         {
             "air_date": "2026-09-27",
-            "episode_count": 13,
+            "episode_count": 12,
             "id": 529947,
             "name": "Season 5",
             "overview": "",
             "poster_path": "/shMeXvl5JmQSjTVDEVuUpLPWrnJ.jpg",
             "season_number": 5,
-            "vote_average": 7.4
+            "vote_average": 7.5
         }
     ],
     "softcore": false,

@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Masterminds",
     "overview": "A night guard at an armored car company in the Southern U.S. organizes one of the biggest bank heists in American history.",
-    "popularity": 4.2078,
+    "popularity": 4.7913,
     "poster_path": "/4CXgye1p8Vr7taDG389QhhHDUZ4.jpg",
     "production_companies": [
         {
@@ -74,10 +74,25 @@
     "tagline": "What would you do with $17 million?",
     "title": "Masterminds",
     "video": false,
-    "vote_average": 5.763,
-    "vote_count": 1938,
+    "vote_average": 5.762,
+    "vote_count": 1940,
     "youtube_theme_added": 1720640172,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "CA",
+                "US"
+            ]
+        },
+        "status": "available",
+        "video_id": "cr200B9f_P0"
+    },
     "youtube_theme_edited": 1720640172,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cr200B9f_P0"

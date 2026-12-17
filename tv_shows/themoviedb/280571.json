@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Murder Before Evensong",
     "overview": "In 1980s England, Canon Daniel Clement, the Rector of Champton, finds himself unexpectedly entangled in a murder case when a dead body turns up in the church. When Daniel announces a plan to modernize the church, the parish is suddenly divided. And then a body is found dead at the back of the church. As the police move in and the bodies start piling up, Daniel is the only one who can try and keep his fractured community together... and catch a killer.",
-    "popularity": 3.977,
+    "popularity": 3.8532,
     "poster_path": "/xn7TFZnR9U2KpJovIg5F1WZ1qs2.jpg",
     "production_companies": [
         {
@@ -128,6 +128,16 @@
     "vote_count": 23,
     "youtube_theme_added": 1797073525,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "evir1RTbSMs"
+    },
     "youtube_theme_edited": 1797073525,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=evir1RTbSMs"

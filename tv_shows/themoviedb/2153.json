@@ -98,7 +98,7 @@
     "original_language": "en",
     "original_name": "Arthur",
     "overview": "The show revolves around the lives of 8-year-old Arthur Read, an anthropomorphic aardvark, his friends and family, and their daily interactions with each other.",
-    "popularity": 37.6296,
+    "popularity": 36.5618,
     "poster_path": "/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
     "production_companies": [
         {
@@ -431,6 +431,16 @@
     "vote_count": 196,
     "youtube_theme_added": 1795319796,
     "youtube_theme_added_by": "13478274",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "b53WaK71sMM"
+    },
     "youtube_theme_edited": 1795319796,
     "youtube_theme_edited_by": "13478274",
     "youtube_theme_url": "https://www.youtube.com/watch?v=b53WaK71sMM"

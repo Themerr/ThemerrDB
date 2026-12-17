@@ -29,30 +29,6 @@
     ],
     "last_air_date": "2026-12-09",
     "last_episode_to_air": {
-        "air_date": "2026-12-09",
-        "episode_number": 13,
-        "episode_type": "standard",
-        "id": 8125299,
-        "name": "Hostess with the Roastest",
-        "overview": "Trouble in paradise continues as Heather struggles to keep up with the group. Whitney reveals a decision about her separation from Justin. Bronwyn reaches the end of her rope with several of the ladies while trying to make amends with Mary. Angie hosts a roast and completely burns a bridge with one of the women.",
-        "production_code": null,
-        "runtime": 42,
-        "season_number": 7,
-        "show_id": 110381,
-        "still_path": "/3cOEIudnm0hG4oLjcLWRCH2RUFx.jpg",
-        "vote_average": 8.7,
-        "vote_count": 3
-    },
-    "name": "The Real Housewives of Salt Lake City",
-    "networks": [
-        {
-            "id": 74,
-            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
-            "name": "Bravo",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-16",
         "episode_number": 14,
         "episode_type": "standard",
@@ -67,6 +43,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Real Housewives of Salt Lake City",
+    "networks": [
+        {
+            "id": 74,
+            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
+            "name": "Bravo",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-23",
+        "episode_number": 15,
+        "episode_type": "standard",
+        "id": 8206821,
+        "name": "Your Energy Is Tragic, Tragic",
+        "overview": "Lisa performs her new song at Premiere, but not everyone makes the guest list. Whitney has a difficult conversation with Justin about their future. Bronwyn shares shocking revelations about her relationship. Meredith and Seth try to settle their year-long score with her.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 7,
+        "show_id": 110381,
+        "still_path": "/uu0T2kW0IHmcg2XVzZkxsh3TGBo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 129,
     "number_of_seasons": 7,
     "origin_country": [
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Salt Lake City",
     "overview": "Fueled by multi-million-dollar businesses and brands, a hidden social circle of successful women have created their own paradise in the majestic mountains of Utah.",
-    "popularity": 15.7158,
+    "popularity": 16.9139,
     "poster_path": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
     "production_companies": [
         {
@@ -166,7 +166,7 @@
             "overview": "",
             "poster_path": "/kHcAT3xORSzptyFh28hs7G3ynY6.jpg",
             "season_number": 7,
-            "vote_average": 9.2
+            "vote_average": 8.9
         }
     ],
     "softcore": false,

@@ -56,7 +56,7 @@
     "original_language": "no",
     "original_name": "71\u00b0 nord - team",
     "overview": "",
-    "popularity": 3.9114,
+    "popularity": 3.8793,
     "poster_path": "/6kgMdhJQ2UiYOrdLo4o30WSV2Qh.jpg",
     "production_companies": [
         {
@@ -139,6 +139,16 @@
     "vote_count": 1,
     "youtube_theme_added": 1795495286,
     "youtube_theme_added_by": "78762281",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "h9OZj4lMvLI"
+    },
     "youtube_theme_edited": 1795495286,
     "youtube_theme_edited_by": "78762281",
     "youtube_theme_url": "https://www.youtube.com/watch?v=h9OZj4lMvLI"

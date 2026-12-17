@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Seinfeld",
     "overview": "A stand-up comedian and his three offbeat friends weather the pitfalls and payoffs of life in New York City in the '90s. It's a show about nothing.",
-    "popularity": 126.143,
+    "popularity": 133.909,
     "poster_path": "/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
     "production_companies": [
         {
@@ -170,7 +170,7 @@
             "overview": "",
             "poster_path": "/cdTAMv6JFM9IScpquCoO8LPQtX2.jpg",
             "season_number": 6,
-            "vote_average": 7.9
+            "vote_average": 7.8
         },
         {
             "air_date": "1995-09-21",
@@ -180,7 +180,7 @@
             "overview": "",
             "poster_path": "/u7eBxeqKg4B2V8BIT3sEuxN9JtE.jpg",
             "season_number": 7,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "1996-09-19",
@@ -190,7 +190,7 @@
             "overview": "",
             "poster_path": "/qI4dkI4YlCGqFMJX7y5knLRAQn5.jpg",
             "season_number": 8,
-            "vote_average": 8.1
+            "vote_average": 8.0
         },
         {
             "air_date": "1997-09-25",
@@ -200,7 +200,7 @@
             "overview": "",
             "poster_path": "/hMC8aWx5tM6PczhYebGi0yBWGB5.jpg",
             "season_number": 9,
-            "vote_average": 7.9
+            "vote_average": 7.8
         }
     ],
     "softcore": false,

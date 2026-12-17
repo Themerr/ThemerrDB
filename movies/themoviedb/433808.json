@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Ritual",
     "overview": "A group of university friends reunite for a hiking trip in Sweden, but are stalked by a menacing presence when they're diverted through the woods.",
-    "popularity": 6.5441,
+    "popularity": 6.5387,
     "poster_path": "/kJoFXZPTDwCy5ekrNV1JygBXvnD.jpg",
     "production_companies": [
         {
@@ -78,10 +78,20 @@
     "tagline": "Your darkest dream awaits you.",
     "title": "The Ritual",
     "video": false,
-    "vote_average": 6.313,
+    "vote_average": 6.315,
     "vote_count": 3702,
     "youtube_theme_added": 1675710814,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fSB1gSFzek0"
+    },
     "youtube_theme_edited": 1675710814,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fSB1gSFzek0"

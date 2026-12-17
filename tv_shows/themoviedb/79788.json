@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Watchmen",
     "overview": "Set in an alternate history where \u201csuperheroes\u201d are treated as outlaws, \u201cWatchmen\u201d embraces the nostalgia of the original groundbreaking graphic novel while attempting to break new ground of its own.",
-    "popularity": 16.8928,
+    "popularity": 16.879,
     "poster_path": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
     "production_companies": [
         {
@@ -132,6 +132,13 @@
     "vote_count": 1748,
     "youtube_theme_added": 1719578164,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "dNtEgqomlwg"
+    },
     "youtube_theme_edited": 1719578164,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dNtEgqomlwg"

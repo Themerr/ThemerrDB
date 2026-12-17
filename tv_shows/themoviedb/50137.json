@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "RWBY",
     "overview": "The future-fantasy world of Remnant is filled with ravenous monsters, treacherous terrain, and more villains than you can shake a sniper-scythe at. Fortunately, Beacon Academy is training Huntsmen and Huntresses to battle the evils of the world, and Ruby, Weiss, Blake, and Yang are ready for their first day of class.",
-    "popularity": 33.8311,
+    "popularity": 33.6367,
     "poster_path": "/pTLBkalS00rc9FSxgdt4bcwWdvH.jpg",
     "production_companies": [
         {
@@ -214,6 +214,16 @@
     "vote_count": 222,
     "youtube_theme_added": 1711425596,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_x9zjk2MgVQ"
+    },
     "youtube_theme_edited": 1711425596,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_x9zjk2MgVQ"

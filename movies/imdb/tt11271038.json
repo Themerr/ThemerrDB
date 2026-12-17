@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Licorice Pizza",
     "overview": "The story of Gary Valentine and Alana Kane growing up, running around and going through the treacherous navigation of first love in the San Fernando Valley, 1973.",
-    "popularity": 6.2144,
+    "popularity": 6.2136,
     "poster_path": "/ivXtvzfliGvoJ1DhSHIGyYBToWe.jpg",
     "production_companies": [
         {
@@ -91,9 +91,19 @@
     "title": "Licorice Pizza",
     "video": false,
     "vote_average": 6.937,
-    "vote_count": 2891,
+    "vote_count": 2892,
     "youtube_theme_added": 1694969294,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "agyL7YXaRS0"
+    },
     "youtube_theme_edited": 1694969294,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=agyL7YXaRS0"

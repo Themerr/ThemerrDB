@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Bottle Shock",
     "overview": "Paris-based wine expert Steven Spurrier heads to California in search of cheap wine that he can use for a blind taste test in the French capital. Stumbling upon the Napa Valley, the stuck-up Englishman is shocked to discover a winery turning out top-notch chardonnay. Determined to make a name for himself, he sets about getting the booze back to Paris.",
-    "popularity": 1.6846,
+    "popularity": 2.0611,
     "poster_path": "/DMc4eRfU0RA2SX2oGR3YllEhH7.jpg",
     "production_companies": [
         {
@@ -81,10 +81,20 @@
     "tagline": "Based on a true story of love, victory, and fermentation",
     "title": "Bottle Shock",
     "video": false,
-    "vote_average": 6.387,
-    "vote_count": 239,
+    "vote_average": 6.381,
+    "vote_count": 240,
     "youtube_theme_added": 1788460120,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fZaOg6qpkqM"
+    },
     "youtube_theme_edited": 1788460120,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fZaOg6qpkqM"

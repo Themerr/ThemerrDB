@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u9244\u306e\u30e9\u30a4\u30f3\u30d0\u30ec\u30eb",
     "overview": "Centers around Kouichi Hayase, a fourteen-year-old boy living a mediocre life, until an accident turns him into the pilot of a gigantic robot called \"Linebarrel\" and leads him to encounter a mysterious girl.",
-    "popularity": 8.6089,
+    "popularity": 8.1409,
     "poster_path": "/ieHjmuA24mG0InX2WZH7uQ9TfEy.jpg",
     "production_companies": [],
     "production_countries": [
@@ -106,6 +106,16 @@
     "vote_count": 9,
     "youtube_theme_added": 1792881153,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bIMT43RUpMw"
+    },
     "youtube_theme_edited": 1792881153,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bIMT43RUpMw"

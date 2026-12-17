@@ -70,7 +70,7 @@
     "original_language": "es",
     "original_name": "Celia",
     "overview": "\"Celia\" tells the story of one of the legends of Latin music's most internationally known: Celia Cruz.",
-    "popularity": 14.1386,
+    "popularity": 13.0759,
     "poster_path": "/fgcmTqdvc0W9D5FOSatGMBDtyIR.jpg",
     "production_companies": [],
     "production_countries": [
@@ -110,6 +110,20 @@
     "vote_count": 133,
     "youtube_theme_added": 1797030909,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "cW0XXJEvvnI"
+    },
     "youtube_theme_edited": 1797030909,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cW0XXJEvvnI"

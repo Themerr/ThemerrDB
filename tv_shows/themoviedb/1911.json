@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Bones",
     "overview": "Dr. Temperance Brennan and her\u00a0colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth\u00a0with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
-    "popularity": 163.1187,
+    "popularity": 171.2086,
     "poster_path": "/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
     "production_companies": [
         {
@@ -234,10 +234,20 @@
     "status": "Ended",
     "tagline": "Every body has secrets.",
     "type": "Scripted",
-    "vote_average": 8.166,
-    "vote_count": 3661,
+    "vote_average": 8.167,
+    "vote_count": 3662,
     "youtube_theme_added": 1783292864,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dNXMbOEzgKE"
+    },
     "youtube_theme_edited": 1783292864,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dNXMbOEzgKE"

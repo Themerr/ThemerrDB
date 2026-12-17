@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Spider-Man: No Way Home",
     "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
-    "popularity": 43.2602,
+    "popularity": 45.35,
     "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
     "production_companies": [
         {
@@ -80,9 +80,19 @@
     "title": "Spider-Man: No Way Home",
     "video": false,
     "vote_average": 7.943,
-    "vote_count": 23790,
+    "vote_count": 23796,
     "youtube_theme_added": 1675700239,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hIh-2Vd7VSs"
+    },
     "youtube_theme_edited": 1675700239,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hIh-2Vd7VSs"

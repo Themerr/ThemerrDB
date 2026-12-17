@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "A Perfect World",
     "overview": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
-    "popularity": 5.6611,
+    "popularity": 5.5877,
     "poster_path": "/kWX2CYM5TbWaZwll4ysh7OjVUmJ.jpg",
     "production_companies": [
         {
@@ -59,10 +59,20 @@
     "tagline": "A convict. A cop. A hostage that will make one of them a hero.",
     "title": "A Perfect World",
     "video": false,
-    "vote_average": 7.507,
+    "vote_average": 7.5,
     "vote_count": 1999,
     "youtube_theme_added": 1702159392,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aSjMxY1aG78"
+    },
     "youtube_theme_edited": 1702159392,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aSjMxY1aG78"

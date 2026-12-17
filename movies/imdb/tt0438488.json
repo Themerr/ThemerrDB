@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Terminator Salvation",
     "overview": "All grown up in post-apocalyptic 2018, John Connor must lead the resistance of humans against the increasingly dominating militaristic robots. But when Marcus Wright appears, his existence confuses the mission as Connor tries to determine whether Wright has come from the future or the past -- and whether he's friend or foe.",
-    "popularity": 9.078,
+    "popularity": 9.5315,
     "poster_path": "/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg",
     "production_companies": [
         {
@@ -104,9 +104,19 @@
     "title": "Terminator Salvation",
     "video": false,
     "vote_average": 6.11,
-    "vote_count": 7416,
+    "vote_count": 7417,
     "youtube_theme_added": 1675638748,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hJ7_UdVefdA"
+    },
     "youtube_theme_edited": 1675638748,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hJ7_UdVefdA"

@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "True Detective",
     "overview": "An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law.",
-    "popularity": 57.4799,
+    "popularity": 58.5057,
     "poster_path": "/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
     "production_companies": [
         {
@@ -200,10 +200,20 @@
     "status": "Returning Series",
     "tagline": "The truth lies in the dark.",
     "type": "Scripted",
-    "vote_average": 8.3,
-    "vote_count": 4558,
+    "vote_average": 8.299,
+    "vote_count": 4559,
     "youtube_theme_added": 1709767665,
     "youtube_theme_added_by": "112442672",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "a7kk0KSGPs0"
+    },
     "youtube_theme_edited": 1709767665,
     "youtube_theme_edited_by": "112442672",
     "youtube_theme_url": "https://www.youtube.com/watch?v=a7kk0KSGPs0"

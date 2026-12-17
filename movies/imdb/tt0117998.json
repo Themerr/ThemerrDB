@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Twister",
     "overview": "An unprecedented series of violent tornadoes is sweeping across Oklahoma. Tornado chasers, headed by Dr. Jo Harding, attempt to release a groundbreaking device that will allow them to track them and create a more advanced warning system. They are joined by Jo's soon to be ex-husband Bill, a former tornado chaser himself, and his girlfriend Melissa.",
-    "popularity": 8.2877,
+    "popularity": 8.1773,
     "poster_path": "/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "Twister",
     "video": false,
     "vote_average": 6.579,
-    "vote_count": 4110,
+    "vote_count": 4111,
     "youtube_theme_added": 1717354228,
     "youtube_theme_added_by": "170429187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dvfSZKddwdM"
+    },
     "youtube_theme_edited": 1717354228,
     "youtube_theme_edited_by": "170429187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dvfSZKddwdM"

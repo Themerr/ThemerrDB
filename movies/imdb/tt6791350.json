@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Guardians of the Galaxy Vol. 3",
     "overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
-    "popularity": 27.0705,
+    "popularity": 25.754,
     "poster_path": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
     "production_companies": [
         {
@@ -68,10 +68,20 @@
     "tagline": "Once more with feeling.",
     "title": "Guardians of the Galaxy Vol. 3",
     "video": false,
-    "vote_average": 7.9,
-    "vote_count": 9286,
+    "vote_average": 7.93,
+    "vote_count": 9287,
     "youtube_theme_added": 1689274456,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gdOGgFXqxLw"
+    },
     "youtube_theme_edited": 1722130106,
     "youtube_theme_edited_by": "121977106",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gdOGgFXqxLw"

@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "The Persuaders!",
     "overview": "An English aristocrat and an American millionaire come together to tackle crime.",
-    "popularity": 17.4754,
+    "popularity": 19.136,
     "poster_path": "/jDzoUNUwVKIPMaf67wAg4Nby3oo.jpg",
     "production_companies": [
         {
@@ -122,6 +122,16 @@
     "vote_count": 141,
     "youtube_theme_added": 1797034733,
     "youtube_theme_added_by": "9823805",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "b6Ljwz7SueY"
+    },
     "youtube_theme_edited": 1797034733,
     "youtube_theme_edited_by": "9823805",
     "youtube_theme_url": "https://www.youtube.com/watch?v=b6Ljwz7SueY"

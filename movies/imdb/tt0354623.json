@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Hellraiser: Hellworld",
     "overview": "When five hardcore Internet gamers are invited to a special party thrown by the website Hellworld, they endure a night of unspeakable terror.",
-    "popularity": 2.9001,
+    "popularity": 3.2005,
     "poster_path": "/jyeet52vADTNTw9X29e2AnSv49r.jpg",
     "production_companies": [
         {
@@ -84,6 +84,13 @@
     "vote_count": 421,
     "youtube_theme_added": 1719856680,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "femci_xt_2U"
+    },
     "youtube_theme_edited": 1719856680,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=femci_xt_2U"

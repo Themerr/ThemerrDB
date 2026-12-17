@@ -52,8 +52,8 @@
         "season_number": 12,
         "show_id": 326,
         "still_path": "/6Q0EdanIYYzoUSDpdmcXESHn4OJ.jpg",
-        "vote_average": 7.1,
-        "vote_count": 8
+        "vote_average": 7.111,
+        "vote_count": 9
     },
     "name": "Red Dwarf",
     "networks": [
@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Red Dwarf",
     "overview": "The adventures of the last human alive and his friends, stranded three million years into deep space on the mining ship Red Dwarf.",
-    "popularity": 42.8695,
+    "popularity": 42.9675,
     "poster_path": "/cU9RFlyvJXbzyCzCGRqRmZrTDZU.jpg",
     "production_companies": [
         {
@@ -172,7 +172,7 @@
             "overview": "",
             "poster_path": "/7jzaDiJ16XS0pdVAmf7BoTHytAM.jpg",
             "season_number": 5,
-            "vote_average": 7.8
+            "vote_average": 7.9
         },
         {
             "air_date": "1993-10-07",
@@ -182,7 +182,7 @@
             "overview": "",
             "poster_path": "/f1cUBZKaFV5QybAcW1ZlEjWjvh8.jpg",
             "season_number": 6,
-            "vote_average": 7.5
+            "vote_average": 7.6
         },
         {
             "air_date": "1997-01-17",
@@ -202,7 +202,7 @@
             "overview": "",
             "poster_path": "/ftqd389q7uXf0UwfC8UhbXhEpSj.jpg",
             "season_number": 8,
-            "vote_average": 6.8
+            "vote_average": 6.7
         },
         {
             "air_date": "2009-04-10",
@@ -212,7 +212,7 @@
             "overview": "",
             "poster_path": "/i9XbPo5Uv0Rluv72mirEXn0hxME.jpg",
             "season_number": 9,
-            "vote_average": 6.2
+            "vote_average": 6.3
         },
         {
             "air_date": "2012-10-04",
@@ -222,7 +222,7 @@
             "overview": "Red Dwarf X, the tenth series of the British science fiction sitcom Red Dwarf, was broadcast on UK television channel Dave between 4 October 2012 and 8 November 2012. There are six episodes and it is the first full series of Red Dwarf since 1999.",
             "poster_path": "/fe8ZlZPSmYbfVILyKkO4AYXRisB.jpg",
             "season_number": 10,
-            "vote_average": 7.7
+            "vote_average": 7.6
         },
         {
             "air_date": "2016-09-22",
@@ -256,8 +256,8 @@
     "status": "Ended",
     "tagline": "Smeg Head!",
     "type": "Scripted",
-    "vote_average": 8.1,
-    "vote_count": 480,
+    "vote_average": 8.067,
+    "vote_count": 481,
     "youtube_theme_added": 1797038559,
     "youtube_theme_added_by": "112124049",
     "youtube_theme_edited": 1797038559,

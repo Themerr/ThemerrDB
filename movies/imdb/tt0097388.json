@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Friday the 13th Part VIII: Jason Takes Manhattan",
     "overview": "Jason ships out aboard a teen-filled \"love boat\"  (also New York is there too)",
-    "popularity": 5.151,
+    "popularity": 5.5066,
     "poster_path": "/6ezOsZ9UzqGnbDokaatxdOWP6e9.jpg",
     "production_companies": [
         {
@@ -60,10 +60,20 @@
     "tagline": "Jason takes a boat ride I guess...",
     "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
     "video": false,
-    "vote_average": 4.945,
-    "vote_count": 1315,
+    "vote_average": 4.947,
+    "vote_count": 1314,
     "youtube_theme_added": 1719335555,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aNmrAIFyn3c"
+    },
     "youtube_theme_edited": 1719335555,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aNmrAIFyn3c"

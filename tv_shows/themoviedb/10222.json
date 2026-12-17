@@ -50,7 +50,21 @@
             "origin_country": "US"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-06-03",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8139917,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 21,
+        "show_id": 10222,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 367,
     "number_of_seasons": 21,
     "origin_country": [
@@ -59,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Orange County",
     "overview": "A view into the lives of several women and their families who live in one of the wealthiest communities in the country with the viewer taken \"inside the gates\" to show their lives aren't always perfect.",
-    "popularity": 39.8781,
+    "popularity": 38.7314,
     "poster_path": "/ahyf6NXilQ8Ea8C9iX8wkWLlQfY.jpg",
     "production_companies": [
         {
@@ -293,7 +307,7 @@
             "vote_average": 6.6
         },
         {
-            "air_date": null,
+            "air_date": "2027-06-03",
             "episode_count": 1,
             "id": 558107,
             "name": "Season 21",
@@ -318,6 +332,16 @@
     "vote_count": 73,
     "youtube_theme_added": 1790014041,
     "youtube_theme_added_by": "146159240",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fglREz58jtM"
+    },
     "youtube_theme_edited": 1790014041,
     "youtube_theme_edited_by": "146159240",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fglREz58jtM"

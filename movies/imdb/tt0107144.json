@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Hot Shots! Part Deux",
     "overview": "Topper Harley is found to be working as an odd-job-man in a monastery. The CIA want him to lead a rescue mission into Iraq, to rescue the last rescue team, who went in to rescue the last rescue team\u2014who went in to rescue hostages left behind after Desert Storm.",
-    "popularity": 5.4841,
+    "popularity": 5.3024,
     "poster_path": "/zh9EGK970GHo10ETclWBOjZVUOK.jpg",
     "production_companies": [
         {
@@ -66,6 +66,16 @@
     "vote_count": 2218,
     "youtube_theme_added": 1788800781,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "e42uaPiShqI"
+    },
     "youtube_theme_edited": 1788800781,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=e42uaPiShqI"

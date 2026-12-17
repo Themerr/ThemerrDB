@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Top Gear",
     "overview": "This fast-paced and stunt-filled motor show tests whether cars, both mundane and extraordinary, live up to their manufacturers' claims. The long-running show travels to locations around the world, performing extreme stunts and challenges to see what the featured cars are capable of doing. The current hosts are Paddy McGuinness, Chris Harris and Andrew \"Freddie\" Flintoff.",
-    "popularity": 73.2386,
+    "popularity": 76.7147,
     "poster_path": "/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
     "production_companies": [
         {
@@ -468,6 +468,16 @@
     "vote_count": 958,
     "youtube_theme_added": 1715471410,
     "youtube_theme_added_by": "111896665",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bwX-KS1816c"
+    },
     "youtube_theme_edited": 1715471410,
     "youtube_theme_edited_by": "111896665",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bwX-KS1816c"

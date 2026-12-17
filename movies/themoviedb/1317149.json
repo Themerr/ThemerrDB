@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "I Swear",
     "overview": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
-    "popularity": 13.9685,
+    "popularity": 13.9888,
     "poster_path": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
     "production_companies": [
         {
@@ -59,10 +59,20 @@
     "tagline": "I blink. I twitch. I jump. I click. I whistle. I shout.",
     "title": "I Swear",
     "video": false,
-    "vote_average": 8.271,
-    "vote_count": 752,
+    "vote_average": 8.269,
+    "vote_count": 754,
     "youtube_theme_added": 1797039143,
     "youtube_theme_added_by": "170107945",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dhZUsNJ-LQU"
+    },
     "youtube_theme_edited": 1797039143,
     "youtube_theme_edited_by": "170107945",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dhZUsNJ-LQU"

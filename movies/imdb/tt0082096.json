@@ -26,7 +26,7 @@
     "original_language": "de",
     "original_title": "Das Boot",
     "overview": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits.",
-    "popularity": 7.7223,
+    "popularity": 8.0475,
     "poster_path": "/hNfAYNCMRthp9iruF5Q6S1z4bVA.jpg",
     "production_companies": [
         {
@@ -73,10 +73,20 @@
     "tagline": "On land they dreamed of being heroes. Beneath the sea they pray to be survivors.",
     "title": "Das Boot",
     "video": false,
-    "vote_average": 8.088,
-    "vote_count": 2748,
+    "vote_average": 8.1,
+    "vote_count": 2749,
     "youtube_theme_added": 1710010621,
     "youtube_theme_added_by": "56964851",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dkgtA30tZn8"
+    },
     "youtube_theme_edited": 1710010621,
     "youtube_theme_edited_by": "56964851",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dkgtA30tZn8"

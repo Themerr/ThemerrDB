@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "The Brothers Sun",
     "overview": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
-    "popularity": 9.1016,
+    "popularity": 9.4858,
     "poster_path": "/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
     "production_companies": [
         {
@@ -134,6 +134,16 @@
     "vote_count": 246,
     "youtube_theme_added": 1797037187,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "crIbT9se3pU"
+    },
     "youtube_theme_edited": 1797037187,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=crIbT9se3pU"

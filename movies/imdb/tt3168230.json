@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Mr. Holmes",
     "overview": "In 1947, long-retired and near the end of his life, Sherlock Holmes grapples with an unreliable memory and must rely on his housekeeper's son as he revisits the still-unsolved case that led to his retirement.",
-    "popularity": 3.7355,
+    "popularity": 4.4195,
     "poster_path": "/iNnHMoj2oldH7O9uL08iGhfHzh.jpg",
     "production_companies": [
         {
@@ -102,6 +102,16 @@
     "vote_count": 2030,
     "youtube_theme_added": 1720810118,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "boXoJi0x638"
+    },
     "youtube_theme_edited": 1720810118,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=boXoJi0x638"

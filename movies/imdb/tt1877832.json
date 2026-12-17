@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "X-Men: Days of Future Past",
     "overview": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past \u2013 to save our future.",
-    "popularity": 22.0443,
+    "popularity": 22.3743,
     "poster_path": "/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
     "production_companies": [
         {
@@ -107,10 +107,20 @@
     "tagline": "To save the future, they must alter the past.",
     "title": "X-Men: Days of Future Past",
     "video": false,
-    "vote_average": 7.541,
-    "vote_count": 17032,
+    "vote_average": 7.542,
+    "vote_count": 17036,
     "youtube_theme_added": 1674860607,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hFFdFaLbhYc"
+    },
     "youtube_theme_edited": 1674860607,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hFFdFaLbhYc"

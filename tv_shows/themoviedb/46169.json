@@ -56,7 +56,7 @@
     "original_language": "ja",
     "original_name": "\u307e\u3088\u30c1\u30ad\uff01",
     "overview": "Sakamachi Kinjiro discovers that the most popular student in their school, Subaru Konoe\u2014the butler of the headmaster\u2019s daughter, Kanade Suzutsuki\u2014is actually a girl.",
-    "popularity": 7.5289,
+    "popularity": 7.1287,
     "poster_path": "/cwJSH6wTdOA1TnGsRQD3UjLWKZW.jpg",
     "production_companies": [],
     "production_countries": [
@@ -92,6 +92,16 @@
     "vote_count": 64,
     "youtube_theme_added": 1792880887,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gcHaPxPGkuc"
+    },
     "youtube_theme_edited": 1792880887,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gcHaPxPGkuc"

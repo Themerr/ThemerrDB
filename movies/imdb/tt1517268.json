@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Barbie",
     "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
-    "popularity": 27.4964,
+    "popularity": 28.2151,
     "poster_path": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
     "production_companies": [
         {
@@ -86,9 +86,19 @@
     "title": "Barbie",
     "video": false,
     "vote_average": 6.9,
-    "vote_count": 11990,
+    "vote_count": 11993,
     "youtube_theme_added": 1694724192,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hCLkVrp_4CE"
+    },
     "youtube_theme_edited": 1694724192,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hCLkVrp_4CE"

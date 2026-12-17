@@ -2,7 +2,7 @@
     "adult": false,
     "backdrop_path": "/574x1IR4TwHPOmMEol5tGe2aEfh.jpg",
     "belongs_to_collection": {
-        "backdrop_path": "/scBzORmLqP00h8hPKS19TLtyRQm.jpg",
+        "backdrop_path": "/9zoZ4WhdYFPhKVGjh7RzDMKO9s2.jpg",
         "id": 382685,
         "name": "Now You See Me Collection",
         "poster_path": "/n2B51uCX5r960pFbEl9jMbTMuvq.jpg"
@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Now You See Me",
     "overview": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
-    "popularity": 12.9725,
+    "popularity": 14.2042,
     "poster_path": "/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
     "production_companies": [
         {
@@ -70,9 +70,19 @@
     "title": "Now You See Me",
     "video": false,
     "vote_average": 7.323,
-    "vote_count": 17474,
+    "vote_count": 17478,
     "youtube_theme_added": 1701573508,
     "youtube_theme_added_by": "10240016",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ei4eH-aYiRo"
+    },
     "youtube_theme_edited": 1701573508,
     "youtube_theme_edited_by": "10240016",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ei4eH-aYiRo"

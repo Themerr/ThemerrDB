@@ -28,7 +28,7 @@
     "original_language": "en",
     "original_title": "Hellraiser: Hellseeker",
     "overview": "After a car crash, a shady stockbroker suffers from amnesia. This leaves him in a hazy limbo of sex and murder. But, as in a predestined journey, he takes the bait and follows the marked-out clues all the way to Pinhead.",
-    "popularity": 2.4895,
+    "popularity": 2.5116,
     "poster_path": "/ge4qvedBvuOBgNACtDJK6vGBbSv.jpg",
     "production_companies": [
         {
@@ -81,10 +81,20 @@
     "tagline": "Evil. Deadly. Immortal.",
     "title": "Hellraiser: Hellseeker",
     "video": false,
-    "vote_average": 4.95,
+    "vote_average": 5.0,
     "vote_count": 436,
     "youtube_theme_added": 1719856737,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hwt7okBeS2o"
+    },
     "youtube_theme_edited": 1719856737,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hwt7okBeS2o"

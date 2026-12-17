@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "BLACK LAGOON",
     "overview": "The story follows a team of pirate mercenaries known as the Lagoon Company, that smuggles goods in and around the seas of Southeast Asia in the early to mid 1990s. Their base of operations is located in the fictional harbor city of Roanapur in southeast Thailand near the border of Cambodia.",
-    "popularity": 28.7911,
+    "popularity": 32.4832,
     "poster_path": "/oZvUMGTASnjdl9Dfq8OOl85qCML.jpg",
     "production_companies": [
         {
@@ -123,6 +123,21 @@
     "vote_count": 568,
     "youtube_theme_added": 1792884421,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "dWfxcRj39tg"
+    },
     "youtube_theme_edited": 1792884421,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dWfxcRj39tg"

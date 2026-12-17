@@ -56,7 +56,7 @@
     "original_language": "en",
     "original_name": "The Shining",
     "overview": "A new caretaker moves with his family into the mysterious Overlook Hotel for the winter.",
-    "popularity": 9.9173,
+    "popularity": 9.8634,
     "poster_path": "/YTH851DpQxoWFRu9gAYwPM56Yy.jpg",
     "production_companies": [
         {
@@ -105,6 +105,16 @@
     "vote_count": 368,
     "youtube_theme_added": 1790377535,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cvJNtuhhbUU"
+    },
     "youtube_theme_edited": 1790377535,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cvJNtuhhbUU"

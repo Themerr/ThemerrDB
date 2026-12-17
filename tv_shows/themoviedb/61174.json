@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Bee and PuppyCat",
     "overview": "On a charming magical island, the impulsive Bee and her furry pal get up to all sorts of adventures while working for an intergalactic temp agency.",
-    "popularity": 7.5479,
+    "popularity": 8.4354,
     "poster_path": "/2qwIq9Dqceine5TPwf50iQdqL3G.jpg",
     "production_companies": [
         {
@@ -136,6 +136,20 @@
     "vote_count": 70,
     "youtube_theme_added": 1711226656,
     "youtube_theme_added_by": "95215142",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "h04C28iXOU4"
+    },
     "youtube_theme_edited": 1711226656,
     "youtube_theme_edited_by": "95215142",
     "youtube_theme_url": "https://www.youtube.com/watch?v=h04C28iXOU4"

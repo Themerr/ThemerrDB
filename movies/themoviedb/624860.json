@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Matrix Resurrections",
     "overview": "Plagued by strange memories, Neo's life takes an unexpected turn when he finds himself back inside the Matrix.",
-    "popularity": 11.9516,
+    "popularity": 12.6069,
     "poster_path": "/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "The Matrix Resurrections",
     "video": false,
     "vote_average": 6.294,
-    "vote_count": 6960,
+    "vote_count": 6961,
     "youtube_theme_added": 1694834000,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "buy91P-XYVI"
+    },
     "youtube_theme_edited": 1694834000,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=buy91P-XYVI"

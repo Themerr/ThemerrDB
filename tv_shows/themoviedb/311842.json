@@ -14,15 +14,19 @@
         {
             "id": 35,
             "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
         }
     ],
     "homepage": "https://fxkurumi-info.com",
     "id": 311842,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-03",
+    "last_air_date": "2026-12-10",
     "last_episode_to_air": {
         "air_date": "2026-12-10",
         "episode_number": 11,
@@ -53,12 +57,12 @@
         "episode_type": "finale",
         "id": 7895710,
         "name": "My Position",
-        "overview": "",
+        "overview": "With the USD/JPY market making unpredictable moves, Kurumi and Mebuki both have some soul searching to do.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 311842,
-        "still_path": "/uReE46Hz0UeRgRB46zP6IOFjubQ.jpg",
+        "still_path": "/ql54tdAYAsSt2dmgEA68HEjbWH5.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -70,7 +74,7 @@
     "original_language": "ja",
     "original_name": "FX\u6226\u58eb\u304f\u308b\u307f\u3061\u3083\u3093",
     "overview": "Buy! Sell! Profit...or lose it all! University student Kurumi Fukuga jumps into the fast-moving world of foreign exchange trading to recover the 20 million yen her late mother lost. Together with fellow FX enthusiasts Mochiko, Mebuki, and Yasuko, she\u2019ll battle volatile markets where every decision can lead to fortune\u2014or disaster!",
-    "popularity": 7.8271,
+    "popularity": 7.8738,
     "poster_path": "/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
     "production_companies": [
         {
@@ -154,7 +158,7 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.7,

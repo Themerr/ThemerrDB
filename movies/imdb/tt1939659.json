@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Carrie",
     "overview": "An awkward, telekinetic teenage girl is the object of relentless bullying at school and an oppressively religious mother at home.",
-    "popularity": 6.6822,
+    "popularity": 6.4218,
     "poster_path": "/kloXz9qwO23z9Kbt3z3MgnjF4xO.jpg",
     "production_companies": [
         {
@@ -65,10 +65,20 @@
     "tagline": "You will know her name.",
     "title": "Carrie",
     "video": false,
-    "vote_average": 6.1,
-    "vote_count": 4956,
+    "vote_average": 6.077,
+    "vote_count": 4955,
     "youtube_theme_added": 1717510119,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fzA8E9roV3I"
+    },
     "youtube_theme_edited": 1717510119,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fzA8E9roV3I"

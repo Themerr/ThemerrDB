@@ -72,7 +72,7 @@
     "original_language": "en",
     "original_name": "The Sympathizer",
     "overview": "Near the end of the Vietnam War, a spy who was embedded in the South Vietnam army flees to the United States and takes up residence in a refugee community, where he continues to gather intelligence and report back to the Viet Cong.",
-    "popularity": 12.183,
+    "popularity": 12.0523,
     "poster_path": "/zAxObqiOEooIuQtH338b8zOaFEu.jpg",
     "production_companies": [
         {
@@ -152,6 +152,21 @@
     "vote_count": 147,
     "youtube_theme_added": 1797037873,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "dZKbV_h6XcE"
+    },
     "youtube_theme_edited": 1797037873,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dZKbV_h6XcE"

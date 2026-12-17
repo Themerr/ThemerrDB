@@ -38,7 +38,7 @@
     "original_language": "fr",
     "original_title": "Les L\u00e9gendaires",
     "overview": "They are brave, intrepid, indomitable, and they turned back to children! While fighting the terrible sorcerer Darkhell, the official heros of Alysia: The Legendaries accidentally broke the Jovenia stone, the one of eternal youth. This is how the whole kingdom of Alysia, and especially our champions, has fallen back into childhood. No more birth, but people keep on dying of accident or sickness\u2026 Humanity is then doomed to extinction. A real curse! And quite a blow to the myth of \"The Legendaries\". The five warriors, formerly admired, have now to lie low\u2026 Today blamed and discredited, they are well decided to break the spell and fix their mistake. \"Nothing is impossible for a willing heart\"\u2026 Even at 10!",
-    "popularity": 1.5963,
+    "popularity": 1.409,
     "poster_path": "/AlfndBQucnWC7igEIG2L0sk6tiF.jpg",
     "production_companies": [
         {
@@ -95,6 +95,21 @@
     "vote_count": 32,
     "youtube_theme_added": 1797049677,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "dFbTSB7OEeE"
+    },
     "youtube_theme_edited": 1797049677,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dFbTSB7OEeE"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Romeo + Juliet",
     "overview": "In this contemporary take on William Shakespeare's classic tragedy, the Montagues and Capulets have moved their ongoing feud to the sweltering suburb of Verona Beach, where Romeo and Juliet fall in love and secretly wed. Though the film is visually modern, the bard's dialogue remains.",
-    "popularity": 9.1136,
+    "popularity": 9.2026,
     "poster_path": "/dJCDUkXhfRdc4q8e4VCKEBbqzBT.jpg",
     "production_companies": [
         {
@@ -64,9 +64,19 @@
     "title": "Romeo + Juliet",
     "video": false,
     "vote_average": 6.772,
-    "vote_count": 5566,
+    "vote_count": 5567,
     "youtube_theme_added": 1722625908,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "c0AFtDl0U-A"
+    },
     "youtube_theme_edited": 1722625908,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=c0AFtDl0U-A"

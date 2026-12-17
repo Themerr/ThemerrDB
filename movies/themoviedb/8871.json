@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "How the Grinch Stole Christmas",
     "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-    "popularity": 37.5101,
+    "popularity": 37.8876,
     "poster_path": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
     "production_companies": [
         {
@@ -78,10 +78,20 @@
     "tagline": "You better watch out!",
     "title": "How the Grinch Stole Christmas",
     "video": false,
-    "vote_average": 6.8,
-    "vote_count": 8690,
+    "vote_average": 6.784,
+    "vote_count": 8693,
     "youtube_theme_added": 1694722969,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_Sqqzi3zlko"
+    },
     "youtube_theme_edited": 1694722969,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_Sqqzi3zlko"

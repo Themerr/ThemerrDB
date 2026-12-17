@@ -1,6 +1,6 @@
 {
-  "videos_checked": 4624,
-  "videos_total": 7957,
+  "videos_checked": 5781,
+  "videos_total": 7964,
   "items": [
     {
       "item_type": "movie",
@@ -22,12 +22,48 @@
     },
     {
       "item_type": "movie",
+      "id": 9612,
+      "title": "Coneheads",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=aeyDtTcRvIs",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
       "id": 9614,
       "title": "Happy Gilmore",
       "youtube_theme_url": "https://www.youtube.com/watch?v=ZoTIL99TTOY",
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 9890,
+      "title": "The Stepford Wives",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=c8yygOkG7qM",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 11460,
+      "title": "Red Eye",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=bPHGALoZfag",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 11619,
+      "title": "Flushed Away",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=eri0fFbXtPI",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
     },
     {
       "item_type": "movie",
@@ -40,12 +76,66 @@
     },
     {
       "item_type": "movie",
+      "id": 12699,
+      "title": "Hellraiser: Hellworld",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=femci_xt_2U",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
       "id": 13485,
       "title": "Holiday Inn",
       "youtube_theme_url": "https://www.youtube.com/watch?v=RmKZpfTzjeQ",
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 15263,
+      "title": "McLintock!",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=bASQvwQBGQ8",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 15300,
+      "title": "Newsies",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=fHk9AG6X6sQ",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 17609,
+      "title": "Antichrist",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=_bv45yjPRAE",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 22832,
+      "title": "Ninja Assassin",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=eQOljfklhTs",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 94104,
+      "title": "3, 2, 1... Frankie Go Boom",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=hCNI_XY2k9Q",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
     },
     {
       "item_type": "movie",
@@ -76,6 +166,15 @@
     },
     {
       "item_type": "movie",
+      "id": 329833,
+      "title": "Zoolander 2",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=abTnybPfG54",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
       "id": 331313,
       "title": "Keeping Up with the Joneses",
       "youtube_theme_url": "https://www.youtube.com/watch?v=RYSqKlBpGGM",
@@ -94,6 +193,15 @@
     },
     {
       "item_type": "movie",
+      "id": 480042,
+      "title": "Escape Plan: The Extractors",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=hgmr2atxSaY",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
       "id": 484641,
       "title": "Anna",
       "youtube_theme_url": "https://www.youtube.com/watch?v=UPVduXszOnY",
@@ -109,6 +217,24 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 555974,
+      "title": "Brahms: The Boy II",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=fcbtZVj0UjM",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 744276,
+      "title": "After Ever Happy",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=eFI0DBIlt_U",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
     },
     {
       "item_type": "movie",
@@ -148,6 +274,15 @@
     },
     {
       "item_type": "tv_show",
+      "id": 1895,
+      "title": "Jonathan Creek",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=_t-GjtV4ZnE",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "tv_show",
       "id": 3796,
       "title": "Trailer Park Boys",
       "youtube_theme_url": "https://www.youtube.com/watch?v=1bhC0cbmre4",
@@ -163,6 +298,33 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 79788,
+      "title": "Watchmen",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=dNtEgqomlwg",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 81114,
+      "title": "God Friended Me",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=h691JQPor2U",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 88939,
+      "title": "Back to Field",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=eXJXcqByaUc",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
     },
     {
       "item_type": "tv_show",
@@ -190,6 +352,15 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 240735,
+      "title": "Very Important People",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=c3-iCDtyefA",
+      "reason": "not_returned",
+      "checked_on": "2026-12-17",
+      "changed_on": "2026-12-17"
     },
     {
       "item_type": "tv_show",

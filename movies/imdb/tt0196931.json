@@ -34,7 +34,7 @@
     "original_language": "en",
     "original_title": "Scooby-Doo! and the Witch's Ghost",
     "overview": "Scooby-Doo and the Mystery Gang visit Oakhaven, Massachusetts to seek strange goings on involving a famous horror novelist and his ancestor who is rumored to have been a witch.",
-    "popularity": 3.6253,
+    "popularity": 3.301,
     "poster_path": "/ljEEGImypBFGoXU7eZSTo4vE9nC.jpg",
     "production_companies": [
         {
@@ -87,10 +87,20 @@
     "tagline": "",
     "title": "Scooby-Doo! and the Witch's Ghost",
     "video": false,
-    "vote_average": 7.414,
-    "vote_count": 525,
+    "vote_average": 7.415,
+    "vote_count": 526,
     "youtube_theme_added": 1722888360,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fP-ajsoiwHw"
+    },
     "youtube_theme_edited": 1722888360,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fP-ajsoiwHw"

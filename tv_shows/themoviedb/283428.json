@@ -35,8 +35,8 @@
         "season_number": 1,
         "show_id": 283428,
         "still_path": "/v3VZcdnLmomqWiwWotY1wbx2LCT.jpg",
-        "vote_average": 9.5,
-        "vote_count": 2
+        "vote_average": 9.0,
+        "vote_count": 3
     },
     "name": "The Ramparts of Ice",
     "networks": [
@@ -217,7 +217,7 @@
         "name": "Episode 26",
         "overview": "",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 283428,
         "still_path": "/zPcj0zlWqTRRC8erg60HPO5b4Ut.jpg",
@@ -232,7 +232,7 @@
     "original_language": "ja",
     "original_name": "\u6c37\u306e\u57ce\u58c1",
     "overview": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length \u2014 until three schoolmates draw her out of her shell.",
-    "popularity": 25.1506,
+    "popularity": 26.4195,
     "poster_path": "/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
     "production_companies": [
         {
@@ -269,7 +269,7 @@
     "seasons": [
         {
             "air_date": "2026-04-02",
-            "episode_count": 28,
+            "episode_count": 27,
             "id": 440547,
             "name": "Season 1",
             "overview": "",

@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Vampire Diaries",
     "overview": "The story of two vampire brothers obsessed with the same girl, who bears a striking resemblance to the beautiful but ruthless vampire they knew and loved in 1864.",
-    "popularity": 109.4104,
+    "popularity": 111.2435,
     "poster_path": "/aBkVgChtyyJaHyZh1gfd8DbzQon.jpg",
     "production_companies": [
         {
@@ -216,10 +216,20 @@
     "status": "Ended",
     "tagline": "You remember your first kiss forever... and ever.",
     "type": "Scripted",
-    "vote_average": 8.294,
-    "vote_count": 9888,
+    "vote_average": 8.293,
+    "vote_count": 9889,
     "youtube_theme_added": 1791242831,
     "youtube_theme_added_by": "24606346",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_SdVRUbdu5s"
+    },
     "youtube_theme_edited": 1791242831,
     "youtube_theme_edited_by": "24606346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_SdVRUbdu5s"

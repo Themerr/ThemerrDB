@@ -55,7 +55,7 @@
     "original_language": "ko",
     "original_name": "2020\ub144 \uc6b0\uc8fc\uc758 \uc6d0\ub354\ud0a4\ub514",
     "overview": "",
-    "popularity": 0.5417,
+    "popularity": 0.4864,
     "poster_path": "/9CAjMJ6984zgjvVnfFCBvJiIb8m.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -86,6 +86,16 @@
     "vote_count": 0,
     "youtube_theme_added": 1717119537,
     "youtube_theme_added_by": "220715",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bhaSJ9nFPQA"
+    },
     "youtube_theme_edited": 1717119537,
     "youtube_theme_edited_by": "220715",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bhaSJ9nFPQA"

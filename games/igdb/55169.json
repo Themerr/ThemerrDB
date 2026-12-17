@@ -20,6 +20,16 @@
     "url": "https://www.igdb.com/games/csr-racing-2",
     "youtube_theme_added": 1788578675,
     "youtube_theme_added_by": "6615410",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cIzY0ndOgdw"
+    },
     "youtube_theme_edited": 1788578675,
     "youtube_theme_edited_by": "6615410",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cIzY0ndOgdw"

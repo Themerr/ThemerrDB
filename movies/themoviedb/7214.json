@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Coach Carter",
     "overview": "Based on a true story, in which Richmond High School head basketball coach Ken Carter made headlines in 1999 for benching his undefeated team due to poor academic results.",
-    "popularity": 6.6025,
+    "popularity": 6.6678,
     "poster_path": "/y3HOTTyM5nLsdUzXFtFCohG28qj.jpg",
     "production_companies": [
         {
@@ -76,9 +76,19 @@
     "title": "Coach Carter",
     "video": false,
     "vote_average": 7.587,
-    "vote_count": 3483,
+    "vote_count": 3484,
     "youtube_theme_added": 1699741288,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "fp5Cv_JrXlk"
+    },
     "youtube_theme_edited": 1699741288,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fp5Cv_JrXlk"

@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Creed II",
     "overview": "Between personal obligations and training for his next big fight against an opponent with ties to his family's past, Adonis Creed is up against the challenge of his life.",
-    "popularity": 12.3,
+    "popularity": 10.9982,
     "poster_path": "/v3QyboWRoA4O9RbcsqH8tJMe8EB.jpg",
     "production_companies": [
         {
@@ -71,10 +71,20 @@
     "tagline": "There's more to lose than a title.",
     "title": "Creed II",
     "video": false,
-    "vote_average": 7.033,
-    "vote_count": 6046,
+    "vote_average": 7.034,
+    "vote_count": 6048,
     "youtube_theme_added": 1675720626,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gKnrRL9Fmig"
+    },
     "youtube_theme_edited": 1675720626,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gKnrRL9Fmig"

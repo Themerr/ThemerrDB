@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/gHFuLHxruielBcMEZx1WowxbRWS.jpg",
+    "backdrop_path": "/kFuLFXEhECl1vOfw066vvlkMRnX.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/mW1NQFOSCwwgk03SpcpwiQEL2Lo.jpg",
         "id": 86028,
@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Nutty Professor",
     "overview": "When beautiful Carla Purty joins the university faculty, genetic professor Dr. Sherman Klump grows desperate to whittle his 400-pound frame down to size and win her heart. So, with one swig of his experimental fat-reducing serum, Sherman becomes 'Buddy Love', a fast-talking, pumped-up, plumped down Don Juan.",
-    "popularity": 5.0954,
+    "popularity": 5.2803,
     "poster_path": "/fMtb5aZoLRNbMnCkatFsTmPRfl5.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "Inside Sherman Klump, a party animal is about to break out.",
     "title": "The Nutty Professor",
     "video": false,
-    "vote_average": 5.647,
-    "vote_count": 3286,
+    "vote_average": 5.648,
+    "vote_count": 3287,
     "youtube_theme_added": 1721839618,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gncPB8R31Iw"
+    },
     "youtube_theme_edited": 1721839618,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gncPB8R31Iw"

@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Blast from the Past",
     "overview": "Following a bomb scare in the 1960s that locked the Webbers into their bomb shelter for 35 years, Adam now ventures forth into Los Angeles to obtain food and supplies for his family, and a non-mutant wife for himself.",
-    "popularity": 3.8547,
+    "popularity": 4.6395,
     "poster_path": "/qVN4bbVX2tzaNbAdEJT5eOPq26c.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "She'd never met anyone like him. He's never met anyone... Period.",
     "title": "Blast from the Past",
     "video": false,
-    "vote_average": 6.824,
-    "vote_count": 1332,
+    "vote_average": 6.823,
+    "vote_count": 1333,
     "youtube_theme_added": 1697902761,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cTGlAVddTV0"
+    },
     "youtube_theme_edited": 1697902761,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cTGlAVddTV0"

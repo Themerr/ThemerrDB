@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "The Terminal List",
     "overview": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible.",
-    "popularity": 48.2726,
+    "popularity": 49.8086,
     "poster_path": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
     "production_companies": [
         {
@@ -148,10 +148,20 @@
     "status": "Returning Series",
     "tagline": "The mission isn't over.",
     "type": "Scripted",
-    "vote_average": 7.985,
+    "vote_average": 7.984,
     "vote_count": 1373,
     "youtube_theme_added": 1797043064,
     "youtube_theme_added_by": "3836170",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hIHRRIa2CB8"
+    },
     "youtube_theme_edited": 1797043064,
     "youtube_theme_edited_by": "3836170",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hIHRRIa2CB8"

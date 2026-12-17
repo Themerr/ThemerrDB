@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Glory",
     "overview": "Robert Gould Shaw leads the US Civil War's first all-black volunteer company, fighting prejudices of both his own Union army and the Confederates.",
-    "popularity": 5.4303,
+    "popularity": 5.6935,
     "poster_path": "/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
     "production_companies": [
         {
@@ -67,6 +67,16 @@
     "vote_count": 1934,
     "youtube_theme_added": 1717733093,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dZcWKN69HRs"
+    },
     "youtube_theme_edited": 1717733093,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dZcWKN69HRs"

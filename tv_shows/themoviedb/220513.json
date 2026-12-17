@@ -8,7 +8,7 @@
             "id": 1457161,
             "name": "Paco Caballero",
             "original_name": "Paco Caballero",
-            "profile_path": "/oa1etPU56zIgSt0R9vseATBXYL7.jpg"
+            "profile_path": null
         }
     ],
     "episode_run_time": [],
@@ -67,7 +67,7 @@
     "original_language": "es",
     "original_name": "Invisible",
     "overview": "Capi, a twelve-year-old boy with a normal life, has suffered a terrible accident that has left him with severe post-traumatic stress disorder. Neither the school, nor his friends, nor his family can explain what has happened. However, the psychologist who treats him is determined to delve into his story and discover the reasons that led him to this situation.",
-    "popularity": 4.3942,
+    "popularity": 4.2671,
     "poster_path": "/ww4pfCaHONwPpdSTrP4cZU1pfBL.jpg",
     "production_companies": [
         {
@@ -116,6 +116,16 @@
     "vote_count": 106,
     "youtube_theme_added": 1797039452,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "faW3ZdkQ0Jc"
+    },
     "youtube_theme_edited": 1797039452,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=faW3ZdkQ0Jc"

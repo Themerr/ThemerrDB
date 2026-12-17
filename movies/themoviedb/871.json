@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Planet of the Apes",
     "overview": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport. Soon Taylor finds himself among the hunted, his life in the hands of a benevolent chimpanzee scientist.",
-    "popularity": 9.9302,
+    "popularity": 11.0678,
     "poster_path": "/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
     "production_companies": [
         {
@@ -73,9 +73,19 @@
     "title": "Planet of the Apes",
     "video": false,
     "vote_average": 7.658,
-    "vote_count": 4240,
+    "vote_count": 4241,
     "youtube_theme_added": 1717121535,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "a1rq6NoddX0"
+    },
     "youtube_theme_edited": 1717121535,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=a1rq6NoddX0"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Pacific Rim: Uprising",
     "overview": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns.",
-    "popularity": 8.6806,
+    "popularity": 9.4493,
     "poster_path": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
     "production_companies": [
         {
@@ -72,6 +72,20 @@
     "vote_count": 5620,
     "youtube_theme_added": 1715361144,
     "youtube_theme_added_by": "9715435",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "fNfw3DHyfsE"
+    },
     "youtube_theme_edited": 1715361144,
     "youtube_theme_edited_by": "9715435",
     "youtube_theme_url": "https://www.youtube.com/watch?v=fNfw3DHyfsE"

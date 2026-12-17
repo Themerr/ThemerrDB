@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Heart of the Hunter",
     "overview": "A retired assassin is pulled back into action when his friend uncovers a dangerous conspiracy at the heart of the South African government.",
-    "popularity": 1.5909,
+    "popularity": 1.5877,
     "poster_path": "/n726fdyL1dGwt15bY7Nj3XOXc4Q.jpg",
     "production_companies": [
         {
@@ -53,6 +53,16 @@
     "vote_count": 143,
     "youtube_theme_added": 1722534533,
     "youtube_theme_added_by": "121977106",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "emxnNmR7dhA"
+    },
     "youtube_theme_edited": 1722534533,
     "youtube_theme_edited_by": "121977106",
     "youtube_theme_url": "https://www.youtube.com/watch?v=emxnNmR7dhA"

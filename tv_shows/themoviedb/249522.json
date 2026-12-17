@@ -49,21 +49,21 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-02-25",
+    "last_air_date": "2026-12-16",
     "last_episode_to_air": {
-        "air_date": "2026-02-25",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "id": 6705031,
-        "name": "$5,000,000 Decision",
-        "overview": "Former alliances are shattered as the final six contestants backstab and scheme their way to bring $5,000,000 home. A truly life-changing amount of money is at their fingertips, but will it be Team Strong or Team Smart that is ultimately crowned the next Beast Games champion?!",
-        "production_code": "",
-        "runtime": 61,
-        "season_number": 2,
+        "air_date": "2026-12-16",
+        "episode_number": 3,
+        "episode_type": "standard",
+        "id": 8138148,
+        "name": "The Price of Power",
+        "overview": "Three captains decide how much they're willing to sacrifice to protect their teams from elimination. Underground in Elimination City, the first chance at redemption demands more than a steady hand. Who can keep their cool when a sudden twist slithers in?",
+        "production_code": null,
+        "runtime": 55,
+        "season_number": 3,
         "show_id": 249522,
-        "still_path": "/feyj8edd04hL3LEl6gDiWDT1rAT.jpg",
-        "vote_average": 5.2,
-        "vote_count": 6
+        "still_path": "/4fJ3z1c2EU5ffc1IAbnl0mFyu4l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Beast Games",
     "networks": [
@@ -75,17 +75,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 1,
+        "air_date": "2026-12-23",
+        "episode_number": 4,
         "episode_type": "standard",
-        "id": 8138146,
-        "name": "The World Competes for $5,000,000",
-        "overview": "MrBeast gathers players from 196 nations to compete in an epic battle to win $5,000,000. Only half will survive the explosive opening games. Who will rise and be crowned the Beast Games World Champion?",
+        "id": 8138149,
+        "name": "Episode 4",
+        "overview": "",
         "production_code": null,
-        "runtime": 51,
+        "runtime": null,
         "season_number": 3,
         "show_id": 249522,
-        "still_path": "/kqpucqKrs1ZQ8noBZwTyXmiC6FU.jpg",
+        "still_path": "/68POlhSpu4Ay6qnhnEgzOTAk7GU.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Beast Games",
     "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-    "popularity": 14.7495,
+    "popularity": 31.6002,
     "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
     "production_companies": [
         {
@@ -176,7 +176,7 @@
             "overview": "In Season Three, MrBeast unites competitors from every corner of the planet, each representing their nation in the battle for $5,000,000. Challenges of strength, skill, and strategy push every player to their limit, while bribes, betrayals, and twists reveal just how far they'll go for a chance at life-changing money. Alliances cross borders. Rivalries divide continents. Only one will emerge victorious. Who will take home the glory for their nation and be crowned the Beast Games world champion?",
             "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
             "season_number": 3,
-            "vote_average": 0.0
+            "vote_average": 10.0
         }
     ],
     "softcore": false,
@@ -191,7 +191,7 @@
     "tagline": "1,000 players. 5 million dollars. 1 winner.",
     "type": "Reality",
     "vote_average": 7.3,
-    "vote_count": 261,
+    "vote_count": 265,
     "youtube_theme_added": 1797031497,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

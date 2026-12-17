@@ -27,7 +27,7 @@
     "original_language": "nl",
     "original_title": "New Kids Turbo",
     "overview": "Five friends from 'Maaskantje' are getting fired because of the economic crisis. They decide that they won't pay for anything anymore.",
-    "popularity": 1.3351,
+    "popularity": 1.3469,
     "poster_path": "/5nD9368gG2b0uGLHC2vWRTN8PQu.jpg",
     "production_companies": [
         {
@@ -86,6 +86,16 @@
     "vote_count": 368,
     "youtube_theme_added": 1792837239,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aN-yX4rXTcM"
+    },
     "youtube_theme_edited": 1792837239,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aN-yX4rXTcM"

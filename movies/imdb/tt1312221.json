@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Frankenstein",
     "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
-    "popularity": 18.1827,
+    "popularity": 17.9994,
     "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
     "production_companies": [
         {
@@ -83,10 +83,20 @@
     "tagline": "Only monsters play God.",
     "title": "Frankenstein",
     "video": false,
-    "vote_average": 7.588,
-    "vote_count": 4191,
+    "vote_average": 7.589,
+    "vote_count": 4196,
     "youtube_theme_added": 1790291960,
     "youtube_theme_added_by": "177166452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aIepw6PA-5c"
+    },
     "youtube_theme_edited": 1790291960,
     "youtube_theme_edited_by": "177166452",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aIepw6PA-5c"

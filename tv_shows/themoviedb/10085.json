@@ -86,7 +86,7 @@
     "original_language": "ja",
     "original_name": "\u30c8\u30e9\u30f3\u30b9\u30d5\u30a9\u30fc\u30de\u30fc \u30ae\u30e3\u30e9\u30af\u30b7\u30fc\u30d5\u30a9\u30fc\u30b9",
     "overview": "The Autobots embark on a quest to locate mystical artifacts to save their homeworld of Cybertron from being sucked into a black hole.",
-    "popularity": 10.7513,
+    "popularity": 10.5994,
     "poster_path": "/ul8l6uP1nUeFKQXiElI6pHzMeat.jpg",
     "production_companies": [
         {
@@ -129,6 +129,16 @@
     "vote_count": 20,
     "youtube_theme_added": 1791747241,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dXxZyDYINFQ"
+    },
     "youtube_theme_edited": 1791747241,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dXxZyDYINFQ"

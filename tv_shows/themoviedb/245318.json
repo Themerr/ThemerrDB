@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Margo's Got Money Troubles",
     "overview": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward.",
-    "popularity": 13.8887,
+    "popularity": 13.8134,
     "poster_path": "/fRR0Ho2c1nFJQiXWg4LNIgRPbg0.jpg",
     "production_companies": [
         {
@@ -120,10 +120,20 @@
     "status": "Returning Series",
     "tagline": "Everyone's got a side hustle.",
     "type": "Scripted",
-    "vote_average": 7.824,
-    "vote_count": 219,
+    "vote_average": 7.818,
+    "vote_count": 220,
     "youtube_theme_added": 1790716075,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "d7095BjCtKU"
+    },
     "youtube_theme_edited": 1790716075,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=d7095BjCtKU"

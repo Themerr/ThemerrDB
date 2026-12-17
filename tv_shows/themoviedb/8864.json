@@ -91,7 +91,7 @@
     "original_language": "ja",
     "original_name": ".hack",
     "overview": ".hack follows several young players as they navigate the vast, mysterious MMORPG known as \u201cThe World\u201d \u2013 a place, it turns out, that is sometimes impossible to leave.",
-    "popularity": 27.9128,
+    "popularity": 26.5579,
     "poster_path": "/ukZD1VYRQbFLrwZX6CejZBpJlBE.jpg",
     "production_companies": [
         {
@@ -169,6 +169,29 @@
     "vote_count": 47,
     "youtube_theme_added": 1791640894,
     "youtube_theme_added_by": "4711931",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BN",
+                "ID",
+                "KH",
+                "LA",
+                "MM",
+                "MY",
+                "PH",
+                "SG",
+                "TH",
+                "VN"
+            ]
+        },
+        "status": "available",
+        "video_id": "bpOdFxTC8ZQ"
+    },
     "youtube_theme_edited": 1791640894,
     "youtube_theme_edited_by": "4711931",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bpOdFxTC8ZQ"

@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Very Important People",
     "overview": "Comedians are given makeovers to be transformed into someone completely new, and then have a fully-improvised interview with host Vic Michaelis.",
-    "popularity": 18.4979,
+    "popularity": 18.6656,
     "poster_path": "/aSFobr0lugnxJLmb7ssSINLXORI.jpg",
     "production_companies": [
         {
@@ -158,6 +158,13 @@
     "vote_count": 14,
     "youtube_theme_added": 1776475623,
     "youtube_theme_added_by": "121971714",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "c3-iCDtyefA"
+    },
     "youtube_theme_edited": 1776475623,
     "youtube_theme_edited_by": "121971714",
     "youtube_theme_url": "https://www.youtube.com/watch?v=c3-iCDtyefA"

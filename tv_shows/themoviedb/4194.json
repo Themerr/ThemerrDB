@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Star Wars: The Clone Wars",
     "overview": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists.",
-    "popularity": 83.8787,
+    "popularity": 86.5351,
     "poster_path": "/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg",
     "production_companies": [
         {
@@ -128,7 +128,7 @@
             "overview": "The Jedi heroes Yoda, Anakin, Obi-Wan, and newcomer Ahsoka fight against the evil Separatists led by Count Dooku, the assassin Asajj Ventress, and the mechanical General Grievous. Each episode is an action-packed adventure that introduces new characters and explores new planets as the Jedi and their valiant clone troopers defend the Star Wars galaxy.",
             "poster_path": "/A3ahBR0y45LjKQeLEu6PU5UwTQs.jpg",
             "season_number": 1,
-            "vote_average": 7.4
+            "vote_average": 7.3
         },
         {
             "air_date": "2009-10-02",
@@ -202,10 +202,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.458,
-    "vote_count": 2494,
+    "vote_average": 8.456,
+    "vote_count": 2497,
     "youtube_theme_added": 1715445840,
     "youtube_theme_added_by": "49787110",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "i5chHfK6sCc"
+    },
     "youtube_theme_edited": 1715445840,
     "youtube_theme_edited_by": "49787110",
     "youtube_theme_url": "https://www.youtube.com/watch?v=i5chHfK6sCc"

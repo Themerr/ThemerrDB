@@ -18,7 +18,7 @@
     "original_language": "ko",
     "original_title": "\uc9d1\uc73c\ub85c...",
     "overview": "This is the story of a 7-year-old boy, Sang-woo, born and raised in the big city, and his mute grandmother, who has spent her whole life in a small rural village.",
-    "popularity": 1.9185,
+    "popularity": 1.9705,
     "poster_path": "/z2NTGih179RkIN7EQntiFy5RZiF.jpg",
     "production_companies": [
         {
@@ -61,10 +61,20 @@
     "tagline": "Discover the magical movie that has captured the heart of a nation.",
     "title": "The Way Home",
     "video": false,
-    "vote_average": 8.004,
-    "vote_count": 245,
+    "vote_average": 7.996,
+    "vote_count": 246,
     "youtube_theme_added": 1711424399,
     "youtube_theme_added_by": "66362185",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "__VubNjJ1ME"
+    },
     "youtube_theme_edited": 1711424399,
     "youtube_theme_edited_by": "66362185",
     "youtube_theme_url": "https://www.youtube.com/watch?v=__VubNjJ1ME"

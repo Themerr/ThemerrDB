@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "The Evil Dead",
     "overview": "In 1979, a group of college students find a Sumerian Book of the Dead in an old wilderness cabin they've rented for a weekend getaway.",
-    "popularity": 11.2513,
+    "popularity": 11.3672,
     "poster_path": "/54C1qdaiSijIU5NeNb4WsPJdNkG.jpg",
     "production_companies": [
         {
@@ -55,9 +55,19 @@
     "title": "The Evil Dead",
     "video": false,
     "vote_average": 7.258,
-    "vote_count": 4881,
+    "vote_count": 4882,
     "youtube_theme_added": 1721675027,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ejUSeE8S4HA"
+    },
     "youtube_theme_edited": 1721675027,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ejUSeE8S4HA"

@@ -62,7 +62,7 @@
     "original_language": "de",
     "original_name": "Meine Freundin Conni",
     "overview": "Curious Conni explores everyday life with her family and friends. Small adventures help her learn about friendship, courage, and growing up.",
-    "popularity": 2.8016,
+    "popularity": 3.0104,
     "poster_path": "/64B5Z5HYzoE8c6P7S8OoJfIFW93.jpg",
     "production_companies": [
         {
@@ -127,6 +127,16 @@
     "vote_count": 2,
     "youtube_theme_added": 1797034824,
     "youtube_theme_added_by": "9823805",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_jB-nokZWWI"
+    },
     "youtube_theme_edited": 1797034824,
     "youtube_theme_edited_by": "9823805",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_jB-nokZWWI"

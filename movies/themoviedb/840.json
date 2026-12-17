@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Close Encounters of the Third Kind",
     "overview": "After an encounter with UFOs, an electricity linesman feels undeniably drawn to an isolated area in the wilderness where something spectacular is about to happen.",
-    "popularity": 9.3823,
+    "popularity": 9.6219,
     "poster_path": "/dTWvLWur0XM7YezSTSoZxZ7gDfM.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "We are not alone.",
     "title": "Close Encounters of the Third Kind",
     "video": false,
-    "vote_average": 7.353,
-    "vote_count": 4964,
+    "vote_average": 7.352,
+    "vote_count": 4965,
     "youtube_theme_added": 1700582467,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aE5gPDdJEvU"
+    },
     "youtube_theme_edited": 1700582467,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=aE5gPDdJEvU"

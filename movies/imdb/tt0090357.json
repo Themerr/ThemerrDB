@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Young Sherlock Holmes",
     "overview": "Sherlock Holmes and Dr. Watson meet as boys in an English Boarding school. Holmes is known for his deductive ability even as a youth, amazing his classmates with his abilities. When they discover a plot to murder a series of British business men by an Egyptian cult, they move to stop it.",
-    "popularity": 3.3177,
+    "popularity": 3.0683,
     "poster_path": "/aOxVYvQoAfNSns4hW5Ah55GBzgq.jpg",
     "production_companies": [
         {
@@ -67,6 +67,16 @@
     "vote_count": 759,
     "youtube_theme_added": 1776475944,
     "youtube_theme_added_by": "51765699",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gQdhwifyzlY"
+    },
     "youtube_theme_edited": 1776475944,
     "youtube_theme_edited_by": "51765699",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gQdhwifyzlY"

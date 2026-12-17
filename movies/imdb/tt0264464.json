@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Catch Me If You Can",
     "overview": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
-    "popularity": 16.8351,
+    "popularity": 18.2975,
     "poster_path": "/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
     "production_companies": [
         {
@@ -83,9 +83,19 @@
     "title": "Catch Me If You Can",
     "video": false,
     "vote_average": 7.978,
-    "vote_count": 18049,
+    "vote_count": 18054,
     "youtube_theme_added": 1697555931,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hcOkk03PnZE"
+    },
     "youtube_theme_edited": 1697555931,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hcOkk03PnZE"

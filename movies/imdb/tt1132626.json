@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Saw V",
     "overview": "Following Jigsaw's grisly demise, Detective Mark Hoffman is commended as a hero, but Agent Strahm is suspicious, and delves into Hoffman's past. Meanwhile, another group of people are put through a series of gruesome tests.",
-    "popularity": 4.9935,
+    "popularity": 5.3036,
     "poster_path": "/rKl79KqLXg60KFyKsLe4wSSjQ08.jpg",
     "production_companies": [
         {
@@ -68,10 +68,20 @@
     "tagline": "You won't believe how it ends.",
     "title": "Saw V",
     "video": false,
-    "vote_average": 6.178,
-    "vote_count": 4004,
+    "vote_average": 6.18,
+    "vote_count": 4006,
     "youtube_theme_added": 1675707730,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bCU4_JAWmoo"
+    },
     "youtube_theme_edited": 1675707730,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bCU4_JAWmoo"

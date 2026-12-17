@@ -19,14 +19,14 @@
             "original_language": "en",
             "original_title": "The Batman",
             "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
-            "popularity": 34.4977,
+            "popularity": 34.5188,
             "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
             "release_date": "2022-03-01",
             "softcore": false,
             "title": "The Batman",
             "video": false,
-            "vote_average": 7.676,
-            "vote_count": 13093
+            "vote_average": 7.677,
+            "vote_count": 13098
         },
         {
             "adult": false,
@@ -41,7 +41,7 @@
             "original_language": "en",
             "original_title": "The Batman: Part II",
             "overview": "Sequel to the 2022 film The Batman.",
-            "popularity": 6.4919,
+            "popularity": 6.9614,
             "poster_path": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
             "release_date": "2028-02-17",
             "softcore": false,
@@ -54,6 +54,16 @@
     "poster_path": "/jauF9NsYc97khPSENLLHGXT09bg.jpg",
     "youtube_theme_added": 1790914208,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_WEonvtesdc"
+    },
     "youtube_theme_edited": 1790914208,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_WEonvtesdc"

@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Tomorrowland",
     "overview": "Bound by a shared destiny, a bright, optimistic teen bursting with scientific curiosity and a former boy-genius inventor jaded by disillusionment embark on a danger-filled mission to unearth the secrets of an enigmatic place somewhere in time and space that exists in their collective memory as \"Tomorrowland.\"",
-    "popularity": 9.774,
+    "popularity": 9.78,
     "poster_path": "/kziYpr5Nfw60P0My8aj1sgCEqed.jpg",
     "production_companies": [
         {
@@ -71,6 +71,16 @@
     "vote_count": 7625,
     "youtube_theme_added": 1790377069,
     "youtube_theme_added_by": "132199071",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_GgBARoeJT8"
+    },
     "youtube_theme_edited": 1790377069,
     "youtube_theme_edited_by": "132199071",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_GgBARoeJT8"

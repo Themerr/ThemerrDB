@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Doctor Who",
     "overview": "The Seventh Doctor becomes the Eighth. And on the streets of San Francisco \u2013 alongside new ally Grace Holloway - he battles the Master.",
-    "popularity": 2.4083,
+    "popularity": 2.3314,
     "poster_path": "/cwae2p7JcRNtz1CvNCzpX5ad96V.jpg",
     "production_companies": [
         {
@@ -90,6 +90,16 @@
     "vote_count": 258,
     "youtube_theme_added": 1711934634,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "f6DdbgaGf_4"
+    },
     "youtube_theme_edited": 1711934634,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=f6DdbgaGf_4"

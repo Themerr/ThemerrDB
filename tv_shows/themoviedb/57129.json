@@ -77,7 +77,7 @@
     "original_language": "no",
     "original_name": "71\u00b0 nord - Norges t\u00f8ffeste kjendis",
     "overview": "",
-    "popularity": 15.7025,
+    "popularity": 16.1358,
     "poster_path": "/41TSsrTUGdGyGVGnYfWCHgLFcep.jpg",
     "production_companies": [
         {
@@ -300,6 +300,16 @@
     "vote_count": 2,
     "youtube_theme_added": 1795495232,
     "youtube_theme_added_by": "78762281",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "h9OZj4lMvLI"
+    },
     "youtube_theme_edited": 1795495232,
     "youtube_theme_edited_by": "78762281",
     "youtube_theme_url": "https://www.youtube.com/watch?v=h9OZj4lMvLI"

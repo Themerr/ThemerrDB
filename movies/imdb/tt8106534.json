@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "6 Underground",
     "overview": "After faking his death, a tech billionaire recruits a team of international operatives for a bold and bloody mission to take down a brutal dictator.",
-    "popularity": 6.4561,
+    "popularity": 7.2001,
     "poster_path": "/lnWkyG3LLgbbrIEeyl5mK5VRFe4.jpg",
     "production_companies": [
         {
@@ -60,9 +60,19 @@
     "title": "6 Underground",
     "video": false,
     "vote_average": 6.317,
-    "vote_count": 5447,
+    "vote_count": 5448,
     "youtube_theme_added": 1684686473,
     "youtube_theme_added_by": "28462047",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gj3s74bOBdU"
+    },
     "youtube_theme_edited": 1684686473,
     "youtube_theme_edited_by": "28462047",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gj3s74bOBdU"

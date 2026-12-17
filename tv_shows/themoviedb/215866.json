@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "American Primeval",
     "overview": "A mother and son fleeing from their past form a found family while confronting a harsh landscape of freedom and cruelty in the American West.",
-    "popularity": 10.805,
+    "popularity": 11.2599,
     "poster_path": "/ff0s9OHGNSZL6cVteIb7LNvTnJD.jpg",
     "production_companies": [
         {
@@ -116,6 +116,16 @@
     "vote_count": 561,
     "youtube_theme_added": 1795311022,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gxLThetV8zE"
+    },
     "youtube_theme_edited": 1795311022,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=gxLThetV8zE"

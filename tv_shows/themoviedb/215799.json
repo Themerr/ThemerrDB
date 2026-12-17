@@ -226,7 +226,7 @@
     "original_language": "ja",
     "original_name": "\u6226\u968a\u5927\u5931\u683c",
     "overview": "With their old hideout and bosses wiped out, the surviving Dusters make a secret agreement with the Ranger Force to engage in the weekly Sunday Showdown - one where they will always be defeated. Tired of this charade, Fighter D finally steps up to make a change once and for all!",
-    "popularity": 22.7058,
+    "popularity": 25.3471,
     "poster_path": "/gc00vfnacYJQDGbMNeaitXcd8Vs.jpg",
     "production_companies": [
         {
@@ -305,6 +305,20 @@
     "vote_count": 66,
     "youtube_theme_added": 1718751689,
     "youtube_theme_added_by": "16854045",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "bG0cGW35-TI"
+    },
     "youtube_theme_edited": 1718751689,
     "youtube_theme_edited_by": "16854045",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bG0cGW35-TI"

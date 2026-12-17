@@ -50,7 +50,7 @@
     "original_language": "en",
     "original_name": "Squid Game: The Challenge",
     "overview": "In this reality competition show inspired by \"Squid Game,\" 456 players put their skills to the ultimate test for a life-changing $4.56 million prize.",
-    "popularity": 8.6386,
+    "popularity": 9.5499,
     "poster_path": "/eAjXAgdjPMZH9Ugub7XYPowFoS1.jpg",
     "production_companies": [
         {
@@ -109,6 +109,16 @@
     "vote_count": 657,
     "youtube_theme_added": 1711125597,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "g0e5mLT3jd4"
+    },
     "youtube_theme_edited": 1711125597,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=g0e5mLT3jd4"

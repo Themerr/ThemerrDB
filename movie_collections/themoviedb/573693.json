@@ -19,14 +19,14 @@
             "original_language": "en",
             "original_title": "Aquaman",
             "overview": "Half-human, half-Atlantean Arthur Curry is taken on the journey of his lifetime to discover if he is worth of being a king.",
-            "popularity": 9.0544,
+            "popularity": 10.3386,
             "poster_path": "/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
             "release_date": "2018-12-07",
             "softcore": false,
             "title": "Aquaman",
             "video": false,
             "vote_average": 6.858,
-            "vote_count": 15459
+            "vote_count": 15461
         },
         {
             "adult": false,
@@ -41,19 +41,29 @@
             "original_language": "en",
             "original_title": "Aquaman and the Lost Kingdom",
             "overview": "Black Manta seeks revenge on Aquaman for his father's death. Wielding the Black Trident's power, he becomes a formidable foe. To defend Atlantis, Arthur (Aquaman) forges an alliance with his imprisoned brother. They must protect the kingdom.",
-            "popularity": 12.1955,
+            "popularity": 12.2865,
             "poster_path": "/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg",
             "release_date": "2023-12-20",
             "softcore": false,
             "title": "Aquaman and the Lost Kingdom",
             "video": false,
-            "vote_average": 6.469,
-            "vote_count": 3825
+            "vote_average": 6.468,
+            "vote_count": 3826
         }
     ],
     "poster_path": "/jhD3r3Jy2PcyKcyjWXFixesLz2p.jpg",
     "youtube_theme_added": 1701739132,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "d6UVxI7xw9s"
+    },
     "youtube_theme_edited": 1701739132,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=d6UVxI7xw9s"

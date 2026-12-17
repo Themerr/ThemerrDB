@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Taking of Pelham 1 2 3",
     "overview": "Armed men hijack a New York City subway train, holding the passengers hostage in return for a ransom, and turning an ordinary day's work for dispatcher Walter Garber into a face-off with the mastermind behind the crime.",
-    "popularity": 4.2099,
+    "popularity": 4.3132,
     "poster_path": "/baRXNiLDOpz3rH3VyjhayhgkWll.jpg",
     "production_companies": [
         {
@@ -86,10 +86,20 @@
     "tagline": "I can't get it out of my head. I'm gonna die today.",
     "title": "The Taking of Pelham 1 2 3",
     "video": false,
-    "vote_average": 6.369,
-    "vote_count": 3594,
+    "vote_average": 6.367,
+    "vote_count": 3595,
     "youtube_theme_added": 1763181660,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "hLwP6AM4l5U"
+    },
     "youtube_theme_edited": 1763181660,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=hLwP6AM4l5U"

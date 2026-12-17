@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Dexter: New Blood",
     "overview": "10 years after Dexter went missing in the eye of Hurricane Laura, we find him living under an assumed name in the small town of Iron Lake, New York.  Dexter may be embracing his new life, but in the wake of unexpected events in this close-knit community, his Dark Passenger beckons.",
-    "popularity": 17.5265,
+    "popularity": 18.61,
     "poster_path": "/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
     "production_companies": [
         {
@@ -130,10 +130,20 @@
     "status": "Ended",
     "tagline": "You can hide from your past, but you can't run away.",
     "type": "Miniseries",
-    "vote_average": 7.9,
-    "vote_count": 1785,
+    "vote_average": 7.905,
+    "vote_count": 1788,
     "youtube_theme_added": 1717178737,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "e2xxizpHuoo"
+    },
     "youtube_theme_edited": 1717178737,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=e2xxizpHuoo"

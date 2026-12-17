@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Minder",
     "overview": "Roguish comedy drama following the misadventures of small-time crook Arthur Daley.",
-    "popularity": 45.2024,
+    "popularity": 47.7851,
     "poster_path": "/4s9hiyQvTaMe1bK91HRCTgDTAoF.jpg",
     "production_companies": [
         {
@@ -224,6 +224,16 @@
     "vote_count": 31,
     "youtube_theme_added": 1788428842,
     "youtube_theme_added_by": "192108971",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bNRkwNC9Ms4"
+    },
     "youtube_theme_edited": 1788428842,
     "youtube_theme_edited_by": "192108971",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bNRkwNC9Ms4"

@@ -54,7 +54,7 @@
     "original_language": "en",
     "original_name": "The Adventures of Rocky and Bullwinkle and Friends",
     "overview": "Rocky, a plucky flying squirrel and Bullwinkle, a bumbling but lovable moose, have a series of ongoing adventures.",
-    "popularity": 21.6871,
+    "popularity": 21.7156,
     "poster_path": "/9PPb1vcRpkY94D4dpUsteVif8ql.jpg",
     "production_companies": [
         {
@@ -141,6 +141,16 @@
     "vote_count": 3,
     "youtube_theme_added": 1791923686,
     "youtube_theme_added_by": "240800476",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dA54cJhCMAo"
+    },
     "youtube_theme_edited": 1791923686,
     "youtube_theme_edited_by": "240800476",
     "youtube_theme_url": "https://www.youtube.com/watch?v=dA54cJhCMAo"

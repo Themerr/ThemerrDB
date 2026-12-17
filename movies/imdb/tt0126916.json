@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "For Love of the Game",
     "overview": "A baseball legend almost finished with his distinguished career at the age of forty has one last chance to prove who he is, what he is capable of, and win the heart of the woman he has loved for the past four years.",
-    "popularity": 3.6016,
+    "popularity": 3.8712,
     "poster_path": "/vkeKxoSXE1qMArcFNTNBBH8TjKZ.jpg",
     "production_companies": [
         {
@@ -75,6 +75,21 @@
     "vote_count": 503,
     "youtube_theme_added": 1701628786,
     "youtube_theme_added_by": "100123062",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "g-0Mfxiz2UQ"
+    },
     "youtube_theme_edited": 1701628786,
     "youtube_theme_edited_by": "100123062",
     "youtube_theme_url": "https://www.youtube.com/watch?v=g-0Mfxiz2UQ"

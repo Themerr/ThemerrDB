@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Rio 2",
     "overview": "It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law.",
-    "popularity": 7.8747,
+    "popularity": 8.0078,
     "poster_path": "/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg",
     "production_companies": [
         {
@@ -78,9 +78,19 @@
     "title": "Rio 2",
     "video": false,
     "vote_average": 6.516,
-    "vote_count": 3930,
+    "vote_count": 3931,
     "youtube_theme_added": 1797036021,
     "youtube_theme_added_by": "132591222",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_cl5c-Q1BC4"
+    },
     "youtube_theme_edited": 1797036021,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=_cl5c-Q1BC4"

@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "DRIFTERS",
     "overview": "Shimazu Toyohisa is a real-life samurai who fought in the pivotal Battle of Sekigahara. In his dying moments, Shimazu is transported to a world of magic with other famous warriors throughout history. These warriors are forced to fight each other in an endless battle.",
-    "popularity": 27.423,
+    "popularity": 26.6186,
     "poster_path": "/1r91JxYLyfEULX19EjFZqiOjl4m.jpg",
     "production_companies": [
         {
@@ -129,6 +129,16 @@
     "vote_count": 121,
     "youtube_theme_added": 1779924170,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cXabZ_-QPb0"
+    },
     "youtube_theme_edited": 1779924170,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=cXabZ_-QPb0"

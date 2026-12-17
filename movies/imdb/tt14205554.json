@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "KPop Demon Hunters",
     "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
-    "popularity": 20.4666,
+    "popularity": 20.6642,
     "poster_path": "/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
     "production_companies": [
         {
@@ -71,10 +71,25 @@
     "tagline": "They sing. They dance. They battle demons.",
     "title": "KPop Demon Hunters",
     "video": false,
-    "vote_average": 7.949,
-    "vote_count": 3445,
+    "vote_average": 7.948,
+    "vote_count": 3447,
     "youtube_theme_added": 1783457210,
     "youtube_theme_added_by": "275524737",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "htk6MRjmcnQ"
+    },
     "youtube_theme_edited": 1783457210,
     "youtube_theme_edited_by": "275524737",
     "youtube_theme_url": "https://www.youtube.com/watch?v=htk6MRjmcnQ"

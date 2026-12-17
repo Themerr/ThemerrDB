@@ -38,7 +38,7 @@
         "id": 6363233,
         "name": "Field Trip",
         "overview": "Rudo and the other child Cleaners take a trip to Canvas Town while Corvus entertains some unwanted guests.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 23,
         "season_number": 1,
         "show_id": 256721,
@@ -232,7 +232,7 @@
     "original_language": "ja",
     "original_name": "\u30ac\u30c1\u30a2\u30af\u30bf",
     "overview": "Accused of murder and thrown into the Pit, a young orphan joins a group of monster fighters with special powers to uncover the truth and seek vengeance.",
-    "popularity": 21.5612,
+    "popularity": 23.5863,
     "poster_path": "/jH78nLFrTU6aP7hY7KO6DZHFLoX.jpg",
     "production_companies": [
         {
@@ -317,8 +317,8 @@
     "status": "Returning Series",
     "tagline": "My goal has worth!",
     "type": "Scripted",
-    "vote_average": 8.503,
-    "vote_count": 357,
+    "vote_average": 8.5,
+    "vote_count": 358,
     "youtube_theme_added": 1779968073,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {

@@ -70,7 +70,7 @@
     "original_language": "ja",
     "original_name": "BEASTARS",
     "overview": "In a world where beasts of all kinds coexist, a gentle wolf awakens to his own predatory urges as his school deals with a murder within its midst.",
-    "popularity": 30.277,
+    "popularity": 32.295,
     "poster_path": "/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
     "production_companies": [
         {
@@ -187,6 +187,16 @@
     "vote_count": 1370,
     "youtube_theme_added": 1715472007,
     "youtube_theme_added_by": "122589832",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bgo9dJB_icw"
+    },
     "youtube_theme_edited": 1715472007,
     "youtube_theme_edited_by": "122589832",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bgo9dJB_icw"

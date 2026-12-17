@@ -57,9 +57,9 @@
         "episode_number": 1,
         "episode_type": "standard",
         "id": 8241572,
-        "name": "Episode 1",
+        "name": "Joe Wilkinson, Harry Aikines-Aryeetey, Kelly Cates & Donna Preston",
         "overview": "Team captains Lee Mack and David Mitchell are joined by guest panellists Joe Wilkinson, Harry Aikines-Aryeetey, Kelly Cates and Donna Preston.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 28,
         "season_number": 20,
         "show_id": 4775,
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Would I Lie to You?",
     "overview": "A comedic panel show featuring team captains Lee Mack and David Mitchell plus two guests per side, hosted by Rob Brydon (formerly Angus Deayton). Each person must reveal embarrassing facts and outrageous lies during a series of different rounds including \"Home Truths\", \"This Is My...\" and \"Quickfire Lies\". It is up to the opposing team to tell tall tales from fantastic facts.",
-    "popularity": 44.4657,
+    "popularity": 43.4371,
     "poster_path": "/cFaW1pAjZpQ90I42Nj4f27tAdS7.jpg",
     "production_companies": [
         {
@@ -294,7 +294,7 @@
         },
         {
             "air_date": "2027-01-08",
-            "episode_count": 1,
+            "episode_count": 2,
             "id": 563805,
             "name": "Series 20",
             "overview": "",
@@ -318,6 +318,16 @@
     "vote_count": 138,
     "youtube_theme_added": 1788459792,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-17",
+        "checked_on": "2026-12-17",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bvCKL3JBXrk"
+    },
     "youtube_theme_edited": 1788459792,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=bvCKL3JBXrk"
