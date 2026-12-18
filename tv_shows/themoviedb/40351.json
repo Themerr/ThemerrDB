@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Green Lantern: The Animated Series",
     "overview": "The Green Lanterns Hal and his partner Kilowog fight against the forces of the Red Lanterns.",
-    "popularity": 16.3778,
+    "popularity": 16.4191,
     "poster_path": "/xNrJgBSjVLFaQcxkFbkWtjIuq01.jpg",
     "production_companies": [
         {
@@ -136,6 +136,16 @@
     "vote_count": 237,
     "youtube_theme_added": 1797046226,
     "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "o-Xm4wNqMMM"
+    },
     "youtube_theme_edited": 1797046226,
     "youtube_theme_edited_by": "91066652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=o-Xm4wNqMMM"

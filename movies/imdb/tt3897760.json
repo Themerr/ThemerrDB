@@ -34,7 +34,7 @@
     "original_language": "ko",
     "original_title": "\uc6b0\ub9ac\ubcc4 \uc77c\ud638\uc640 \uc5bc\ub8e9\uc18c",
     "overview": "Il-ho, a satellite girl, wants to learn about human emotions, and crash lands on Earth. She transforms into a human girl and tries to help Kyung-chun after he is transformed into a milk cow.",
-    "popularity": 0.8615,
+    "popularity": 0.8522,
     "poster_path": "/rXDJwfaECWJvt3FBcUpb9LfLn7U.jpg",
     "production_companies": [
         {
@@ -75,6 +75,16 @@
     "vote_count": 33,
     "youtube_theme_added": 1721340899,
     "youtube_theme_added_by": "39831475",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oG8SW0KayFE"
+    },
     "youtube_theme_edited": 1721340899,
     "youtube_theme_edited_by": "39831475",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oG8SW0KayFE"

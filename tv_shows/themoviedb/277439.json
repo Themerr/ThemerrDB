@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Cape Fear",
     "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
-    "popularity": 79.917,
+    "popularity": 55.1035,
     "poster_path": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
     "production_companies": [
         {
@@ -120,10 +120,20 @@
     "status": "Ended",
     "tagline": "Do you feel safe?",
     "type": "Miniseries",
-    "vote_average": 7.133,
-    "vote_count": 222,
+    "vote_average": 7.141,
+    "vote_count": 223,
     "youtube_theme_added": 1790596994,
     "youtube_theme_added_by": "168275562",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mlc0NIDz2T8"
+    },
     "youtube_theme_edited": 1790596994,
     "youtube_theme_edited_by": "168275562",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mlc0NIDz2T8"

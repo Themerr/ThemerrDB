@@ -26,7 +26,7 @@
     "original_language": "fr",
     "original_title": "Le Grand M\u00e9chant Renard et autres contes...",
     "overview": "The countryside isn't always as calm and peaceful as it's made out to be, and the animals on this farm are particularly agitated: a fox who mothers a family of chicks, a rabbit who plays the stork, and a duck who wants to be Santa Claus.",
-    "popularity": 3.1578,
+    "popularity": 6.1062,
     "poster_path": "/3Nib5a3p2O7yPFSTTNwChp0cnsh.jpg",
     "production_companies": [
         {
@@ -102,10 +102,20 @@
     "tagline": "",
     "title": "The Big Bad Fox and Other Tales",
     "video": false,
-    "vote_average": 7.715,
+    "vote_average": 7.7,
     "vote_count": 331,
     "youtube_theme_added": 1797034022,
     "youtube_theme_added_by": "224398041",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ppgz_OR0ffs"
+    },
     "youtube_theme_edited": 1797034022,
     "youtube_theme_edited_by": "224398041",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ppgz_OR0ffs"

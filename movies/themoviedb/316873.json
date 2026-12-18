@@ -35,7 +35,7 @@
     "original_language": "ja",
     "original_title": "\u540d\u63a2\u5075\u30b3\u30ca\u30f3 \u696d\u706b\u306e\u5411\u65e5\u8475",
     "overview": "Conan tries to track down Kaito Kid, who supposedly steals a replica of one of Van Gogh's Sunflowers paintings during an auction.",
-    "popularity": 5.0628,
+    "popularity": 4.7515,
     "poster_path": "/phTv5vD6nLCLrtUKWRHMBJGU7Bi.jpg",
     "production_companies": [
         {
@@ -106,6 +106,16 @@
     "vote_count": 149,
     "youtube_theme_added": 1704410628,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mfyXy_-DTpI"
+    },
     "youtube_theme_edited": 1704410628,
     "youtube_theme_edited_by": "19782651",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mfyXy_-DTpI"

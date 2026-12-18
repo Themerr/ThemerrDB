@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "Mike Tyson Mysteries",
     "overview": "Mike Tyson is taking the fight from the boxing ring to the streets \u2026 by solving mysteries! Aided by the Mike Tyson Mystery Team \u2014 the Ghost of the Marquess of Queensberry, Mike\u2019s adopted Korean daughter and a pigeon who was once a man \u2014 Mike Tyson will answer any plea sent to him.",
-    "popularity": 13.9981,
+    "popularity": 13.9333,
     "poster_path": "/iQq8OApBL5sCgtLGnKKWwAgN8Zy.jpg",
     "production_companies": [
         {
@@ -164,6 +164,16 @@
     "vote_count": 69,
     "youtube_theme_added": 1797030057,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "lTcWKRa5AYE"
+    },
     "youtube_theme_edited": 1797030057,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=lTcWKRa5AYE"

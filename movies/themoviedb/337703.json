@@ -31,7 +31,7 @@
     "original_language": "fr",
     "original_title": "La Tortue rouge",
     "overview": "The dialogue-less film follows the major life stages of a castaway on a deserted tropical island populated by turtles, crabs and birds.",
-    "popularity": 4.3875,
+    "popularity": 4.5325,
     "poster_path": "/wOBU3SLjQ9358Km9YWYasPZyebp.jpg",
     "production_companies": [
         {
@@ -128,6 +128,16 @@
     "vote_count": 1441,
     "youtube_theme_added": 1675714617,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "m6JfRmOaYqM"
+    },
     "youtube_theme_edited": 1675714617,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=m6JfRmOaYqM"

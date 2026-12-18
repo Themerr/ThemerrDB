@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Halloween",
     "overview": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
-    "popularity": 16.5012,
+    "popularity": 15.326,
     "poster_path": "/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
     "production_companies": [
         {
@@ -65,9 +65,19 @@
     "title": "Halloween",
     "video": false,
     "vote_average": 7.553,
-    "vote_count": 6613,
+    "vote_count": 6615,
     "youtube_theme_added": 1675824705,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pT4FY3NrhGg"
+    },
     "youtube_theme_edited": 1675824705,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pT4FY3NrhGg"

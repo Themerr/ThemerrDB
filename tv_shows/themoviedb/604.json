@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "Teen Titans",
     "overview": "Fighting for truth, justice and the last slice of pizza, these five superheroes are living proof you're never too young to save the planet. Protecting Earth and beyond, the Teen Titans use martial arts and gadgetry to battle villains.",
-    "popularity": 34.6957,
+    "popularity": 33.7189,
     "poster_path": "/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
     "production_companies": [
         {
@@ -163,6 +163,16 @@
     "vote_count": 1384,
     "youtube_theme_added": 1719578403,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mQ6c52DR-ks"
+    },
     "youtube_theme_edited": 1719578403,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mQ6c52DR-ks"

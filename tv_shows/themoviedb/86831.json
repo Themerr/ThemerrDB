@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Love, Death & Robots",
     "overview": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher.",
-    "popularity": 38.319,
+    "popularity": 38.2008,
     "poster_path": "/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
     "production_companies": [
         {
@@ -132,10 +132,20 @@
     "status": "Canceled",
     "tagline": "The threesome you've been waiting for.",
     "type": "Scripted",
-    "vote_average": 8.197,
-    "vote_count": 4308,
+    "vote_average": 8.196,
+    "vote_count": 4310,
     "youtube_theme_added": 1795233152,
     "youtube_theme_added_by": "337251551",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "n2Hhh626k40"
+    },
     "youtube_theme_edited": 1795233152,
     "youtube_theme_edited_by": "337251551",
     "youtube_theme_url": "https://www.youtube.com/watch?v=n2Hhh626k40"

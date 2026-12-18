@@ -24,7 +24,7 @@
             "id": 3730008,
             "name": "Steve Gerben",
             "original_name": "Steve Gerben",
-            "profile_path": "/ih16WqF2Dpt2tC8T2RSOlHnMlJo.jpg"
+            "profile_path": null
         }
     ],
     "episode_run_time": [],
@@ -75,8 +75,8 @@
     "original_language": "en",
     "original_name": "Tires",
     "overview": "At his father's auto shop, a hapless manager strives to improve customer service and drive profits while keeping his troublemaking cousin in line.",
-    "popularity": 13.5753,
-    "poster_path": "/cNHTFUV39qyEsm7edSaJdSqJYtJ.jpg",
+    "popularity": 13.0421,
+    "poster_path": "/1GV37YUYJrsi4frLZfEzLnoeILT.jpg",
     "production_companies": [
         {
             "id": 20848,
@@ -110,7 +110,7 @@
             "id": 460655,
             "name": "Specials",
             "overview": "",
-            "poster_path": "/hniwttCkNq5NyIdW2YZ4XWGFttm.jpg",
+            "poster_path": "/ei4Rq8RDHD3pShR7XeQr2eMTy6y.jpg",
             "season_number": 0,
             "vote_average": 0.0
         },
@@ -120,7 +120,7 @@
             "id": 381130,
             "name": "Season 1",
             "overview": "",
-            "poster_path": "/jMhq74ok3D84lHHm8rttMDmbqd6.jpg",
+            "poster_path": "/cNHTFUV39qyEsm7edSaJdSqJYtJ.jpg",
             "season_number": 1,
             "vote_average": 7.9
         },
@@ -130,7 +130,7 @@
             "id": 449272,
             "name": "Season 2",
             "overview": "In Season 2, after the unexpected success of their big marketing idea, Will and Shane rush to grow personally and professionally without fully realizing the cost of doing business.",
-            "poster_path": "/3pHhjuex9rWmlxgK3U39u75GpQr.jpg",
+            "poster_path": "/A5pblX4SU0gVDcw5ngs3CqFccku.jpg",
             "season_number": 2,
             "vote_average": 8.4
         },
@@ -140,7 +140,7 @@
             "id": 525759,
             "name": "Season 3",
             "overview": "",
-            "poster_path": "/vzVW4UAGi8JcvN8qWU7hBVCrZpd.jpg",
+            "poster_path": "/p5S9g4Df2J2mS7PO1IA9cJYaU5u.jpg",
             "season_number": 3,
             "vote_average": 7.6
         }

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Transformers",
     "overview": "Young teenager Sam Witwicky becomes involved in the ancient struggle between two extraterrestrial factions of transforming robots \u2013 the heroic Autobots and the evil Decepticons. Sam holds the clue to unimaginable power and the Decepticons will stop at nothing to retrieve it.",
-    "popularity": 4.516,
+    "popularity": 4.3177,
     "poster_path": "/lkZ9gqCEjzX85lKR6Jjd1uGAXNp.jpg",
     "production_companies": [
         {
@@ -85,10 +85,20 @@
     "tagline": "Their war. Our world.",
     "title": "Transformers",
     "video": false,
-    "vote_average": 6.857,
-    "vote_count": 12863,
+    "vote_average": 6.856,
+    "vote_count": 12865,
     "youtube_theme_added": 1675535333,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "on-zrHgEbFg"
+    },
     "youtube_theme_edited": 1675827330,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=on-zrHgEbFg"

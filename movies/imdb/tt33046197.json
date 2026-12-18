@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "The Wrecking Crew",
     "overview": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
-    "popularity": 17.8062,
+    "popularity": 16.5563,
     "poster_path": "/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
     "production_companies": [
         {
@@ -124,6 +124,20 @@
     "vote_count": 1392,
     "youtube_theme_added": 1788552215,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "rE0pfdDl5nU"
+    },
     "youtube_theme_edited": 1788552215,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rE0pfdDl5nU"

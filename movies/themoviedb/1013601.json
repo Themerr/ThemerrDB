@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Alto Knights",
     "overview": "Two of New York's most notorious organized crime bosses, Frank Costello and Vito Genovese, vie for control of the city's streets. Once the best of friends, petty jealousies and a series of betrayals place them on a deadly collision course that will reshape the Mafia (and America) forever.",
-    "popularity": 5.0734,
+    "popularity": 5.0232,
     "poster_path": "/epGF8vv3caKLm6X8PKbD5xirFLa.jpg",
     "production_companies": [
         {
@@ -63,6 +63,21 @@
     "vote_count": 505,
     "youtube_theme_added": 1797047537,
     "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "q7fnUq229Iw"
+    },
     "youtube_theme_edited": 1797047537,
     "youtube_theme_edited_by": "315900601",
     "youtube_theme_url": "https://www.youtube.com/watch?v=q7fnUq229Iw"

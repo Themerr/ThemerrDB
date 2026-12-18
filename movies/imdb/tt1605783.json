@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Midnight in Paris",
     "overview": "While on a trip to Paris with his fianc\u00e9e's family, a nostalgic screenwriter finds himself mysteriously going back to the 1920s every day at midnight.",
-    "popularity": 7.1979,
+    "popularity": 7.0811,
     "poster_path": "/4wBG5kbfagTQclETblPRRGihk0I.jpg",
     "production_companies": [
         {
@@ -98,10 +98,20 @@
     "tagline": "Anything can happen in the city of light.",
     "title": "Midnight in Paris",
     "video": false,
-    "vote_average": 7.5,
-    "vote_count": 8054,
+    "vote_average": 7.505,
+    "vote_count": 8056,
     "youtube_theme_added": 1715445429,
     "youtube_theme_added_by": "44248506",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mWNhn7xB2w8"
+    },
     "youtube_theme_edited": 1715445429,
     "youtube_theme_edited_by": "44248506",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mWNhn7xB2w8"

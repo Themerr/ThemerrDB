@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Paddington",
     "overview": "A young Peruvian bear travels to London in search of a home. Finding himself lost and alone at Paddington Station, he meets the kindly Brown family, who offer him a temporary haven.",
-    "popularity": 9.8431,
+    "popularity": 9.5013,
     "poster_path": "/wpchRGhRhvhtU083PfX2yixXtiw.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "Please look after this bear. Thank you.",
     "title": "Paddington",
     "video": false,
-    "vote_average": 7.13,
-    "vote_count": 4506,
+    "vote_average": 7.1,
+    "vote_count": 4507,
     "youtube_theme_added": 1701627189,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rK9oaog_YtE"
+    },
     "youtube_theme_edited": 1701627189,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rK9oaog_YtE"

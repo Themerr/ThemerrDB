@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "The Office",
     "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
-    "popularity": 164.7075,
+    "popularity": 169.3701,
     "poster_path": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
     "production_companies": [
         {
@@ -178,7 +178,7 @@
             "overview": "In Season 7, Dwight is now the owner of the building, Andy is courting Erin, Jim and Pam struggle with being new parents, and past girlfriends haunt Michael.",
             "poster_path": "/uR3y9BwPA8gnk2nmB6ncQejEe8k.jpg",
             "season_number": 7,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "2011-09-22",
@@ -212,10 +212,20 @@
     "status": "Ended",
     "tagline": "A comedy for anyone whose boss is an idiot.",
     "type": "Scripted",
-    "vote_average": 8.583,
+    "vote_average": 8.6,
     "vote_count": 5830,
     "youtube_theme_added": 1704917198,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "o1-PFDEKJlQ"
+    },
     "youtube_theme_edited": 1704917198,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=o1-PFDEKJlQ"

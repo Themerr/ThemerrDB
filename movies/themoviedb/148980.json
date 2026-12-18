@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Battlestar Galactica",
     "overview": "After the destruction of the Twelve Colonies of Mankind, the last major fighter carrier leads a makeshift fugitive fleet in a desperate search for the legendary planet Earth.",
-    "popularity": 2.9519,
+    "popularity": 2.7931,
     "poster_path": "/96ETJEnHoVuptkCNMtxcEZ5iWzN.jpg",
     "production_companies": [
         {
@@ -74,6 +74,16 @@
     "vote_count": 227,
     "youtube_theme_added": 1711589990,
     "youtube_theme_added_by": "36286959",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pHp9oZPqs8E"
+    },
     "youtube_theme_edited": 1711589990,
     "youtube_theme_edited_by": "36286959",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pHp9oZPqs8E"

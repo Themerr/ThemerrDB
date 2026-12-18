@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Scrooge",
     "overview": "Ebenezer Scrooge malcontentedly shuffles through life as a cruel, miserly businessman, until he is visited by three spirits on Christmas Eve who show him how his unhappy childhood and adult behavior has left him a selfish, lonely old man.",
-    "popularity": 7.2519,
+    "popularity": 7.5287,
     "poster_path": "/sxLRt2u5xgUgkrIAPyE0KiiSVnX.jpg",
     "production_companies": [
         {
@@ -53,10 +53,20 @@
     "tagline": "Charles Dickens' Joyous Holliday Classic!",
     "title": "Scrooge",
     "video": false,
-    "vote_average": 7.428,
-    "vote_count": 396,
+    "vote_average": 7.4,
+    "vote_count": 398,
     "youtube_theme_added": 1797197866,
     "youtube_theme_added_by": "257997264",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ntxFds3mk6w"
+    },
     "youtube_theme_edited": 1797197866,
     "youtube_theme_edited_by": "257997264",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ntxFds3mk6w"

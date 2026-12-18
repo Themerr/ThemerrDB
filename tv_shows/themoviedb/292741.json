@@ -35,19 +35,19 @@
     ],
     "last_air_date": "2026-12-10",
     "last_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 8,
+        "air_date": "2026-12-17",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7480260,
-        "name": "Under and Alone",
-        "overview": "Saga strikes a dangerous deal with Jurek, while Ida's buried memories provide long-awaited answers.",
+        "id": 7480261,
+        "name": "Reunion",
+        "overview": "Jonah goes rogue to save Saga while Jurek closes in on unfinished business.",
         "production_code": null,
-        "runtime": 43,
+        "runtime": 41,
         "season_number": 1,
         "show_id": 292741,
-        "still_path": "/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg",
-        "vote_average": 8.056,
-        "vote_count": 18
+        "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
+        "vote_average": 4.5,
+        "vote_count": 2
     },
     "name": "Nocturne",
     "networks": [
@@ -59,19 +59,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-17",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 7480261,
-        "name": "Reunion",
-        "overview": "Jonah goes rogue to save Saga while Jurek closes in on unfinished business.",
+        "air_date": "2026-12-24",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 7480263,
+        "name": "No Good Deed",
+        "overview": "As the manhunt for Jurek reaches its breaking point, long-buried truths come to light.",
         "production_code": null,
         "runtime": 42,
         "season_number": 1,
         "show_id": 292741,
-        "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
-        "vote_average": 1.0,
-        "vote_count": 1
+        "still_path": "/p8cNXwCB2LJD7pj0KrRMOPONaqB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "number_of_episodes": 10,
     "number_of_seasons": 1,
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 48.1448,
+    "popularity": 47.9893,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -130,7 +130,7 @@
             "overview": "",
             "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "season_number": 1,
-            "vote_average": 6.0
+            "vote_average": 6.4
         }
     ],
     "softcore": false,
@@ -144,8 +144,8 @@
     "status": "Returning Series",
     "tagline": "Outthink the killer. Outrun the lies.",
     "type": "Scripted",
-    "vote_average": 7.57,
-    "vote_count": 93,
+    "vote_average": 7.616,
+    "vote_count": 95,
     "youtube_theme_added": 1797028564,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "The Sarah Jane Adventures",
     "overview": "Sarah Jane Smith is a truly remarkable woman who inhabits a world of mystery, danger and wonder; a world where aliens are commonplace and the Earth is under constant threat. A world that Maria Jackson, a seemingly ordinary girl, can only dream of \u2013 until she moves in next door. Nothing will ever be ordinary again.",
-    "popularity": 19.2121,
+    "popularity": 19.1444,
     "poster_path": "/hq0S1VtUabnORdp3l3m11OA67BP.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -160,6 +160,16 @@
     "vote_count": 117,
     "youtube_theme_added": 1795460285,
     "youtube_theme_added_by": "335733346",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "r3gkTZJWl1g"
+    },
     "youtube_theme_edited": 1795460285,
     "youtube_theme_edited_by": "335733346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=r3gkTZJWl1g"

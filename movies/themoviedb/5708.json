@@ -7,6 +7,10 @@
         {
             "id": 18,
             "name": "Drama"
+        },
+        {
+            "id": 10402,
+            "name": "Music"
         }
     ],
     "homepage": "",
@@ -18,7 +22,7 @@
     "original_language": "en",
     "original_title": "Control",
     "overview": "The story of Joy Division\u2019s lead singer Ian Curtis, from his schoolboy days in 1973 to his suicide on the eve of the band's first American tour in 1980.",
-    "popularity": 2.6199,
+    "popularity": 2.4475,
     "poster_path": "/jOJiaOhwrDdwqTRZvZOhbndqHGp.jpg",
     "production_companies": [
         {
@@ -71,7 +75,7 @@
     "tagline": "He had the spirit, but lost the feeling.",
     "title": "Control",
     "video": false,
-    "vote_average": 7.496,
+    "vote_average": 7.5,
     "vote_count": 1003,
     "youtube_theme_added": 1697057101,
     "youtube_theme_added_by": "5408803",

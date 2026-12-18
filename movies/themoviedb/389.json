@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "12 Angry Men",
     "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
-    "popularity": 27.3557,
+    "popularity": 27.974,
     "poster_path": "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
     "production_companies": [
         {
@@ -49,10 +49,20 @@
     "tagline": "It explodes like 12 sticks of dynamite!",
     "title": "12 Angry Men",
     "video": false,
-    "vote_average": 8.581,
-    "vote_count": 10742,
+    "vote_average": 8.582,
+    "vote_count": 10747,
     "youtube_theme_added": 1676428236,
     "youtube_theme_added_by": "78371753",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "iv6ux4rpGdc"
+    },
     "youtube_theme_edited": 1676428236,
     "youtube_theme_edited_by": "78371753",
     "youtube_theme_url": "https://www.youtube.com/watch?v=iv6ux4rpGdc"

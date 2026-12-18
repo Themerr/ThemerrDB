@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/kFXtr3TbiP0WMCD2U3DYqh7G0WD.jpg",
+    "backdrop_path": "/tQBVmuHhIycRg1BJaEZrBp9M9gM.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/9C08pJcp2gBlHrjb8ArYNG18xX4.jpg",
         "id": 363015,
@@ -20,6 +20,10 @@
         {
             "id": 10770,
             "name": "TV Movie"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
         }
     ],
     "homepage": "",
@@ -31,7 +35,7 @@
     "original_language": "en",
     "original_title": "Frosty Returns",
     "overview": "Mr. Twitchell, a greedy old businessman, has invented Summer Wheeze: a spray that instantly removes snow and slush! Now Holly has to keep Frosty from melting, and convince everybody that snow's actually a good thing.",
-    "popularity": 1.9045,
+    "popularity": 1.9881,
     "poster_path": "/r4XMrwhhhic6W6LvxBTxzs8kXlt.jpg",
     "production_companies": [
         {
@@ -78,6 +82,16 @@
     "vote_count": 119,
     "youtube_theme_added": 1704261528,
     "youtube_theme_added_by": "154548452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jLoMKXlIYbk"
+    },
     "youtube_theme_edited": 1790908971,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jLoMKXlIYbk"

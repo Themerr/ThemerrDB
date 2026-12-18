@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Westworld",
     "overview": "A dark odyssey about the dawn of artificial consciousness and the evolution of sin. Set at the intersection of the near future and the reimagined past, it explores a world in which every human appetite, no matter how noble or depraved, can be indulged.",
-    "popularity": 69.3032,
+    "popularity": 167.698,
     "poster_path": "/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
     "production_companies": [
         {
@@ -172,6 +172,16 @@
     "vote_count": 6556,
     "youtube_theme_added": 1710132390,
     "youtube_theme_added_by": "12233951",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rYelEUVQ50g"
+    },
     "youtube_theme_edited": 1710132390,
     "youtube_theme_edited_by": "12233951",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rYelEUVQ50g"

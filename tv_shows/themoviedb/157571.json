@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "Helck",
     "overview": "Three months have passed since the Demon Lord was struck down, and the Demon Realm is holding a tournament to select his replacement. The leading contestant is Helck, a human hero who claims to hate his own kind. Some aren't happy with the idea of a human becoming the next Demon Lord\u2014especially Vermilio the Red. She wants nothing more than to protect demonkind and prove Helck to be their enemy, even if she has to rig the competition to do it!",
-    "popularity": 18.946,
+    "popularity": 18.9866,
     "poster_path": "/u0vH3LAjFEp5q7HNo7EcoIbCyzp.jpg",
     "production_companies": [
         {
@@ -113,6 +113,16 @@
     "vote_count": 31,
     "youtube_theme_added": 1792884828,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mcyAS5BTnok"
+    },
     "youtube_theme_edited": 1792884828,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mcyAS5BTnok"

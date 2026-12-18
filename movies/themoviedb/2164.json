@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Stargate",
     "overview": "An interstellar teleportation device, found in Egypt, leads to a planet with humans resembling ancient Egyptians who worship the god Ra.",
-    "popularity": 8.7359,
+    "popularity": 8.7688,
     "poster_path": "/4T6Po0XnZlevmhfPh3ZfEs5butR.jpg",
     "production_companies": [
         {
@@ -89,10 +89,20 @@
     "tagline": "It will take you a million light years from home. But will it bring you back?",
     "title": "Stargate",
     "video": false,
-    "vote_average": 7.036,
-    "vote_count": 4104,
+    "vote_average": 7.035,
+    "vote_count": 4106,
     "youtube_theme_added": 1723058159,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pgPC4YwZFVE"
+    },
     "youtube_theme_edited": 1723058159,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pgPC4YwZFVE"

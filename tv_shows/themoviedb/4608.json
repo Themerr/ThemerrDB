@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "30 Rock",
     "overview": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream.",
-    "popularity": 69.3868,
+    "popularity": 67.4013,
     "poster_path": "/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
     "production_companies": [
         {
@@ -192,6 +192,16 @@
     "vote_count": 893,
     "youtube_theme_added": 1719322615,
     "youtube_theme_added_by": "154247555",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "l21Dl96ESok"
+    },
     "youtube_theme_edited": 1719322615,
     "youtube_theme_edited_by": "154247555",
     "youtube_theme_url": "https://www.youtube.com/watch?v=l21Dl96ESok"

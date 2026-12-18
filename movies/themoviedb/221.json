@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Rebel Without a Cause",
     "overview": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems. While searching for some stability, Stark forms a bond with a disturbed classmate, Plato, and falls for local girl Judy. However, Judy is the girlfriend of neighborhood tough, Buzz. When Buzz violently confronts Jim and challenges him to a drag race, the new kid's real troubles begin.",
-    "popularity": 5.0921,
+    "popularity": 5.0722,
     "poster_path": "/yHStsC8rRRfIjqRN38BQsLh6S7k.jpg",
     "production_companies": [
         {
@@ -53,6 +53,20 @@
     "vote_count": 1873,
     "youtube_theme_added": 1675714791,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "iFqZOzkGyW0"
+    },
     "youtube_theme_edited": 1675714791,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=iFqZOzkGyW0"

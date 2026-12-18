@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Barbershop",
     "overview": "A day in the life of a barbershop on the south side of Chicago. Calvin, who inherited the struggling business from his deceased father, views the shop as nothing but a burden and waste of his time. After selling the shop to a local loan shark, Calvin slowly begins to see his father's vision and legacy and struggles with the notion that he just sold it out.",
-    "popularity": 3.777,
+    "popularity": 3.2488,
     "poster_path": "/up8cEgEsl2Dq5Djb9lMZYBK0s84.jpg",
     "production_companies": [
         {
@@ -73,6 +73,16 @@
     "vote_count": 571,
     "youtube_theme_added": 1701637856,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pYx3mnM5jyA"
+    },
     "youtube_theme_edited": 1701637856,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pYx3mnM5jyA"

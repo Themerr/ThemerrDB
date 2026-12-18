@@ -42,8 +42,8 @@
         "season_number": 1,
         "show_id": 171802,
         "still_path": "/z5fOJ6kjz5jq5qEp5LVsb0BOGz.jpg",
-        "vote_average": 5.3,
-        "vote_count": 31
+        "vote_average": 5.391,
+        "vote_count": 32
     },
     "name": "Blade Runner 2099",
     "networks": [
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Blade Runner 2099",
     "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-    "popularity": 44.6743,
+    "popularity": 41.6955,
     "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
     "production_companies": [
         {
@@ -132,10 +132,20 @@
     "status": "Ended",
     "tagline": "Welcome to a future we no longer control.",
     "type": "Miniseries",
-    "vote_average": 6.449,
-    "vote_count": 196,
+    "vote_average": 6.5,
+    "vote_count": 199,
     "youtube_theme_added": 1797031579,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oqnQA60b9Q8"
+    },
     "youtube_theme_edited": 1797031579,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oqnQA60b9Q8"

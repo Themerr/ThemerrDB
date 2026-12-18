@@ -93,7 +93,7 @@
     "original_language": "en",
     "original_name": "Ben 10: Alien Force",
     "overview": "15-year-old Ben Tennyson chooses to once again put on the Omnitrix and discovers that it has recalibrated and can now transform him into 10 brand-new aliens. Joined by his super-powered cousin Gwen Tennyson and his equally powerful former enemy Kevin Levin, Ben is on a mission to find his missing Grandpa Max.",
-    "popularity": 26.0038,
+    "popularity": 24.6628,
     "poster_path": "/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
     "production_companies": [
         {
@@ -156,6 +156,16 @@
     "vote_count": 1210,
     "youtube_theme_added": 1780448266,
     "youtube_theme_added_by": "88799372",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "kdBp2Sh--vw"
+    },
     "youtube_theme_edited": 1780448266,
     "youtube_theme_edited_by": "88799372",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kdBp2Sh--vw"

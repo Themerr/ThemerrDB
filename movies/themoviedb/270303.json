@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "It Follows",
     "overview": "A young woman is followed by an unknown supernatural force after a sexual encounter.",
-    "popularity": 14.2711,
+    "popularity": 15.3181,
     "poster_path": "/iwnQ1JH1wdWrGYkgWySptJ5284A.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "It doesn't think. It doesn't feel. It doesn't give up.",
     "title": "It Follows",
     "video": false,
-    "vote_average": 6.58,
-    "vote_count": 7343,
+    "vote_average": 6.581,
+    "vote_count": 7347,
     "youtube_theme_added": 1720030094,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mrqS96JxWVA"
+    },
     "youtube_theme_edited": 1720030094,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mrqS96JxWVA"

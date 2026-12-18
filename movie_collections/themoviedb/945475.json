@@ -18,14 +18,14 @@
             "original_language": "en",
             "original_title": "Beetlejuice",
             "overview": "A newly dead New England couple seeks help from a deranged demon exorcist to scare an affluent New York family out of their home.",
-            "popularity": 12.8796,
+            "popularity": 14.1226,
             "poster_path": "/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg",
             "release_date": "1988-03-30",
             "softcore": false,
             "title": "Beetlejuice",
             "video": false,
             "vote_average": 7.367,
-            "vote_count": 8925
+            "vote_count": 8928
         },
         {
             "adult": false,
@@ -40,14 +40,14 @@
             "original_language": "en",
             "original_title": "Beetlejuice Beetlejuice",
             "overview": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
-            "popularity": 13.4627,
+            "popularity": 18.2151,
             "poster_path": "/kKgQzkUCnQmeTPkyIwHly2t6ZFI.jpg",
             "release_date": "2024-09-04",
             "softcore": false,
             "title": "Beetlejuice Beetlejuice",
             "video": false,
-            "vote_average": 6.903,
-            "vote_count": 3514
+            "vote_average": 6.902,
+            "vote_count": 3518
         },
         {
             "adult": false,
@@ -62,7 +62,7 @@
             "original_language": "en",
             "original_title": "Untitled Beetlejuice 3",
             "overview": "The third and final installment in the franchise. Plot TBA.",
-            "popularity": 0.7945,
+            "popularity": 0.7798,
             "poster_path": null,
             "release_date": "",
             "softcore": false,
@@ -75,6 +75,16 @@
     "poster_path": "/ilsvBAZHOp91z8J7QVjedr0EokL.jpg",
     "youtube_theme_added": 1795064373,
     "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oZktSPrGSck"
+    },
     "youtube_theme_edited": 1795064373,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oZktSPrGSck"

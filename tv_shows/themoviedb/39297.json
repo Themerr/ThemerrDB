@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Last Man Standing",
     "overview": "A married father of three tries to maintain his manliness in a world increasingly dominated by women.",
-    "popularity": 49.9899,
+    "popularity": 49.9668,
     "poster_path": "/ofUvbcwxcA0E7qYUlhBx4gZmAzX.jpg",
     "production_companies": [
         {
@@ -236,6 +236,16 @@
     "vote_count": 388,
     "youtube_theme_added": 1704917842,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jeEbiEko-UM"
+    },
     "youtube_theme_edited": 1704917842,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jeEbiEko-UM"

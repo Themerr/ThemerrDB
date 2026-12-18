@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Tusk",
     "overview": "When his best friend and podcast co-host goes missing in the backwoods of Canada, a young guy joins forces with his friend's girlfriend to search for him.",
-    "popularity": 5.0404,
+    "popularity": 5.4703,
     "poster_path": "/pA2SgITmH0lzet9Nn5cxeinRKMv.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "A truly transformative tale",
     "title": "Tusk",
     "video": false,
-    "vote_average": 5.548,
-    "vote_count": 1775,
+    "vote_average": 5.549,
+    "vote_count": 1777,
     "youtube_theme_added": 1675222106,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nHu2YemwXLM"
+    },
     "youtube_theme_edited": 1675222106,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nHu2YemwXLM"

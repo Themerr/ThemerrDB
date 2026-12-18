@@ -50,7 +50,7 @@
     "original_language": "pl",
     "original_name": "1670",
     "overview": "A zany nobleman contends with family feuds and clashes with peasants in his quest to become the most famous person in Poland.",
-    "popularity": 6.8318,
+    "popularity": 6.4805,
     "poster_path": "/dQ0bRkuVK3Lla9AfFGo6CpVwlCb.jpg",
     "production_companies": [
         {
@@ -113,6 +113,16 @@
     "vote_count": 155,
     "youtube_theme_added": 1795897873,
     "youtube_theme_added_by": "336649316",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qeYZGqTPINA"
+    },
     "youtube_theme_edited": 1795897873,
     "youtube_theme_edited_by": "336649316",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qeYZGqTPINA"

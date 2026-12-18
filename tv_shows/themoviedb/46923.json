@@ -33,21 +33,21 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-03",
+    "last_air_date": "2026-12-17",
     "last_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 5,
-        "episode_type": "standard",
-        "id": 8172712,
-        "name": "Episode 5",
-        "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily.",
+        "air_date": "2026-12-17",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 8172713,
+        "name": "Episode 6",
+        "overview": "A confession from Emily throws new light on Linden\u2019s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder.",
         "production_code": null,
         "runtime": 58,
         "season_number": 11,
         "show_id": 46923,
-        "still_path": "/uHmmDDIXJceoa1Lq2YxhoLMZzjf.jpg",
-        "vote_average": 5.5,
-        "vote_count": 2
+        "still_path": "/drhZIA55vqJerqpGcZWjxXOn45S.jpg",
+        "vote_average": 1.0,
+        "vote_count": 1
     },
     "name": "Shetland",
     "networks": [
@@ -64,21 +64,7 @@
             "origin_country": "GB"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-17",
-        "episode_number": 6,
-        "episode_type": "finale",
-        "id": 8172713,
-        "name": "Episode 6",
-        "overview": "A confession from Emily throws new light on Linden\u2019s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder.",
-        "production_code": null,
-        "runtime": 58,
-        "season_number": 11,
-        "show_id": 46923,
-        "still_path": "/drhZIA55vqJerqpGcZWjxXOn45S.jpg",
-        "vote_average": 1.0,
-        "vote_count": 1
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 62,
     "number_of_seasons": 11,
     "origin_country": [
@@ -87,7 +73,7 @@
     "original_language": "en",
     "original_name": "Shetland",
     "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-    "popularity": 49.3842,
+    "popularity": 52.0217,
     "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
     "production_companies": [
         {
@@ -242,7 +228,7 @@
     "status": "Returning Series",
     "tagline": "Murder is only a ferry ride away.",
     "type": "Scripted",
-    "vote_average": 7.502,
+    "vote_average": 7.5,
     "vote_count": 223,
     "youtube_theme_added": 1719578837,
     "youtube_theme_added_by": "88998541",

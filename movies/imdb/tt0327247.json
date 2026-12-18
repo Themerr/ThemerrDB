@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Whole Ten Yards",
     "overview": "Jimmy \"The Tulip\" Tudeski now spends his days compulsively cleaning his house and perfecting his culinary skills with his wife, Jill, a purported assassin who has yet to pull off a clean hit. Suddenly, an uninvited and unwelcome connection to their past unexpectedly shows up on Jimmy and Jill's doorstep; it's Oz, and he's begging them to help him rescue his wife, Cynthia.",
-    "popularity": 3.4782,
+    "popularity": 3.256,
     "poster_path": "/4fbglyCpPqK1u40fhncLXKAF74A.jpg",
     "production_companies": [
         {
@@ -96,10 +96,20 @@
     "tagline": "They missed each other. This time, their aim is better.",
     "title": "The Whole Ten Yards",
     "video": false,
-    "vote_average": 5.74,
-    "vote_count": 1092,
+    "vote_average": 5.744,
+    "vote_count": 1093,
     "youtube_theme_added": 1701654918,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "l7QvRb9ez-g"
+    },
     "youtube_theme_edited": 1701654918,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=l7QvRb9ez-g"

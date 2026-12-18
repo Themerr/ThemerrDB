@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Page Eight",
     "overview": "Johnny is a long-serving MI5 officer. His boss dies suddenly, leaving behind an inexplicable file which threatens the stability of the organisation.",
-    "popularity": 3.0667,
+    "popularity": 2.6558,
     "poster_path": "/69q0ZufQqPCjFbyuTxXRtqQtDd6.jpg",
     "production_companies": [
         {
@@ -90,6 +90,16 @@
     "vote_count": 366,
     "youtube_theme_added": 1721854093,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "klg1OJZ9PGg"
+    },
     "youtube_theme_edited": 1721854093,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=klg1OJZ9PGg"

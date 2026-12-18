@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Elf",
     "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
-    "popularity": 29.7116,
+    "popularity": 29.3844,
     "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
     "production_companies": [
         {
@@ -64,9 +64,19 @@
     "title": "Elf",
     "video": false,
     "vote_average": 6.685,
-    "vote_count": 4865,
+    "vote_count": 4867,
     "youtube_theme_added": 1675906445,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mYkHQkCZUTo"
+    },
     "youtube_theme_edited": 1675906445,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mYkHQkCZUTo"

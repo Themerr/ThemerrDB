@@ -1,7 +1,16 @@
 {
-  "videos_checked": 5781,
-  "videos_total": 7964,
+  "videos_checked": 6951,
+  "videos_total": 7984,
   "items": [
+    {
+      "item_type": "movie",
+      "id": 532,
+      "title": "A Close Shave",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=jg5tqtVjCiA",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
     {
       "item_type": "movie",
       "id": 644,
@@ -10,6 +19,24 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 1273,
+      "title": "TMNT",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=mdTBNM64a8g",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 4256,
+      "title": "Scary Movie 3",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=nvNnBvXUUsU",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     },
     {
       "item_type": "movie",
@@ -46,6 +73,24 @@
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 9907,
+      "title": "Barnyard",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=iKhWmVR6t-M",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 11092,
+      "title": "Presumed Innocent",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=pRnEqpwSRwk",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     },
     {
       "item_type": "movie",
@@ -112,6 +157,15 @@
     },
     {
       "item_type": "movie",
+      "id": 15511,
+      "title": "The Pirates Who Don't Do Anything: A VeggieTales Movie",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=qSevAiCghu4",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
       "id": 17609,
       "title": "Antichrist",
       "youtube_theme_url": "https://www.youtube.com/watch?v=_bv45yjPRAE",
@@ -121,12 +175,57 @@
     },
     {
       "item_type": "movie",
+      "id": 20312,
+      "title": "Interstate 60",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=oE5QYFxZvJ8",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
       "id": 22832,
       "title": "Ninja Assassin",
       "youtube_theme_url": "https://www.youtube.com/watch?v=eQOljfklhTs",
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "movie",
+      "id": 22949,
+      "title": "Old Dogs",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=lrBOcqfJkAw",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 23048,
+      "title": "Hot Tub Time Machine",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=iMsDhrTpfG8",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 34205,
+      "title": "Halloweentown II: Kalabar's Revenge",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=n_Cq642sRMo",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 50698,
+      "title": "Grave Encounters",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=pRCd1D__PeE",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     },
     {
       "item_type": "movie",
@@ -229,6 +328,15 @@
     },
     {
       "item_type": "movie",
+      "id": 587807,
+      "title": "Tom & Jerry",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=jlFIcKI-vWo",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
       "id": 744276,
       "title": "After Ever Happy",
       "youtube_theme_url": "https://www.youtube.com/watch?v=eFI0DBIlt_U",
@@ -265,6 +373,24 @@
     },
     {
       "item_type": "movie",
+      "id": 823754,
+      "title": "Bo Burnham: Inside",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=rU5qiFMcGqw",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 845783,
+      "title": "Baghead",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=kykUAGzLzWc",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
       "id": 1053544,
       "title": "The Abyss",
       "youtube_theme_url": "https://www.youtube.com/watch?v=X31wrW_Qt5c",
@@ -289,6 +415,24 @@
       "reason": "not_returned",
       "checked_on": "2026-12-14",
       "changed_on": "2026-12-14"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 8607,
+      "title": "Defying Gravity",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=qfxjIeEk3oU",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 31132,
+      "title": "Regular Show",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=l13QI3mzRXE",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     },
     {
       "item_type": "tv_show",
@@ -337,6 +481,15 @@
     },
     {
       "item_type": "tv_show",
+      "id": 103147,
+      "title": "Heart Signal",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=rMSqGcQVJgU",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "tv_show",
       "id": 214162,
       "title": "Animal Control",
       "youtube_theme_url": "https://www.youtube.com/watch?v=M6yYq-vtuAU",
@@ -355,12 +508,48 @@
     },
     {
       "item_type": "tv_show",
+      "id": 219543,
+      "title": "Creature Commandos",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=nNPwzpinSIs",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 238846,
+      "title": "Brave Bang Bravern!",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=m5qPBuHyF8o",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 240682,
+      "title": "Astro Note",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=kDH_Vqv_3XQ",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "tv_show",
       "id": 240735,
       "title": "Very Important People",
       "youtube_theme_url": "https://www.youtube.com/watch?v=c3-iCDtyefA",
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 243117,
+      "title": "Plus belle la vie, encore plus belle",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=jueTaFBreAI",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     },
     {
       "item_type": "tv_show",
@@ -388,6 +577,15 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 316424,
+      "title": "Haibara's Teenage New Game+",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=m-g_uFejF9c",
+      "reason": "not_returned",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18"
     }
   ]
 }

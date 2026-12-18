@@ -59,10 +59,10 @@
         "name": "Episode 5",
         "overview": "",
         "production_code": null,
-        "runtime": null,
+        "runtime": 50,
         "season_number": 8,
         "show_id": 103397,
-        "still_path": null,
+        "still_path": "/kC2OpHpIxIptztrNM1pl412M9nw.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -74,7 +74,7 @@
     "original_language": "zh",
     "original_name": "\u5b88\u62a4\u89e3\u653e\u897f",
     "overview": "",
-    "popularity": 4.6006,
+    "popularity": 4.0211,
     "poster_path": "/3gIc5PjBV3LmMODWKkAaY5CnGy1.jpg",
     "production_companies": [
         {

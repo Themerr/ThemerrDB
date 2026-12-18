@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Altered Carbon",
     "overview": "After 250 years on ice, a prisoner returns to life in a new body with one chance to win his freedom: by solving a mind-bending murder.",
-    "popularity": 25.9047,
+    "popularity": 25.8538,
     "poster_path": "/AisK4uFsnwwmMkSynFpNl0VeGR.jpg",
     "production_companies": [
         {
@@ -134,6 +134,16 @@
     "vote_count": 2477,
     "youtube_theme_added": 1717222201,
     "youtube_theme_added_by": "3666446",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "kl6btb7HlRw"
+    },
     "youtube_theme_edited": 1717222710,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kl6btb7HlRw"

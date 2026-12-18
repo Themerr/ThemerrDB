@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "The Sandman",
     "overview": "After years of imprisonment, Morpheus \u2014 the King of Dreams \u2014 embarks on a journey across worlds to find what was stolen from him and restore his power.",
-    "popularity": 27.0965,
+    "popularity": 28.361,
     "poster_path": "/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
     "production_companies": [
         {
@@ -176,6 +176,16 @@
     "vote_count": 2840,
     "youtube_theme_added": 1797198761,
     "youtube_theme_added_by": "242273919",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "n2gCRK-f1pM"
+    },
     "youtube_theme_edited": 1797198761,
     "youtube_theme_edited_by": "242273919",
     "youtube_theme_url": "https://www.youtube.com/watch?v=n2gCRK-f1pM"

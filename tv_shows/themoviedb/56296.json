@@ -78,7 +78,7 @@
     "original_language": "en",
     "original_name": "Orphan Black",
     "overview": "A streetwise hustler is pulled into a compelling conspiracy after witnessing the suicide of a girl who looks just like her.",
-    "popularity": 28.0675,
+    "popularity": 29.0418,
     "poster_path": "/tjFYkWMafg71sihs1aa7IDx17aS.jpg",
     "production_companies": [
         {
@@ -187,6 +187,21 @@
     "vote_count": 1539,
     "youtube_theme_added": 1795831432,
     "youtube_theme_added_by": "349513901",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "CA",
+                "US"
+            ]
+        },
+        "status": "available",
+        "video_id": "oXstkAyssYM"
+    },
     "youtube_theme_edited": 1795831432,
     "youtube_theme_edited_by": "349513901",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oXstkAyssYM"

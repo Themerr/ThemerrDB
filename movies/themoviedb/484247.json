@@ -33,7 +33,7 @@
     "original_language": "en",
     "original_title": "A Simple Favor",
     "overview": "Stephanie, a dedicated mother and popular vlogger, befriends Emily, a mysterious upper-class woman whose son Nicky attends the same school as Miles, Stephanie's son. When Emily asks her to pick Nicky up from school and then disappears, Stephanie undertakes an investigation that will dive deep into Emily's cloudy past.",
-    "popularity": 11.1416,
+    "popularity": 10.202,
     "poster_path": "/aIYsjQM0piKc0ibPBCTWv3sqshj.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "A Simple Favor",
     "video": false,
     "vote_average": 6.632,
-    "vote_count": 4789,
+    "vote_count": 4790,
     "youtube_theme_added": 1715361375,
     "youtube_theme_added_by": "9715435",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oyQVl1Yc7l0"
+    },
     "youtube_theme_edited": 1715361375,
     "youtube_theme_edited_by": "9715435",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oyQVl1Yc7l0"

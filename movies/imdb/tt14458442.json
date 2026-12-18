@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Son",
     "overview": "A successful lawyer, with a new wife and infant, agrees to care for his teenage son from a previous marriage after his ex-wife becomes concerned about the boy's wayward behavior.",
-    "popularity": 3.6153,
+    "popularity": 3.8985,
     "poster_path": "/hYR2doH3arnX0Y6WULuBPbtaLjN.jpg",
     "production_companies": [
         {
@@ -87,10 +87,20 @@
     "tagline": "",
     "title": "The Son",
     "video": false,
-    "vote_average": 6.802,
-    "vote_count": 631,
+    "vote_average": 6.805,
+    "vote_count": 632,
     "youtube_theme_added": 1722971868,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nwD0O6lYeak"
+    },
     "youtube_theme_edited": 1722971868,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nwD0O6lYeak"

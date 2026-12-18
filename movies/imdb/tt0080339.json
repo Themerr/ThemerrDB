@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Airplane!",
     "overview": "An ex-fighter pilot is forced to take over the controls of an airliner when the flight crew succumbs to food poisoning.",
-    "popularity": 14.3185,
+    "popularity": 13.7781,
     "poster_path": "/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
     "production_companies": [
         {
@@ -61,9 +61,19 @@
     "title": "Airplane!",
     "video": false,
     "vote_average": 7.305,
-    "vote_count": 5437,
+    "vote_count": 5441,
     "youtube_theme_added": 1697037977,
     "youtube_theme_added_by": "46382192",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jlYcTXywx7Q"
+    },
     "youtube_theme_edited": 1697037977,
     "youtube_theme_edited_by": "46382192",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jlYcTXywx7Q"

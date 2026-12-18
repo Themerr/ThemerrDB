@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Monty Python's Flying Circus",
     "overview": "A British sketch comedy series with the shows being composed of surreality, risqu\u00e9 or innuendo-laden humour, sight gags and observational sketches without punchlines.",
-    "popularity": 20.2834,
+    "popularity": 19.644,
     "poster_path": "/hZtMtL8Pqv9FAMljN9911U4qBhI.jpg",
     "production_companies": [
         {
@@ -141,10 +141,20 @@
     "status": "Ended",
     "tagline": "And now for something completely different...",
     "type": "Scripted",
-    "vote_average": 8.279,
-    "vote_count": 773,
+    "vote_average": 8.277,
+    "vote_count": 775,
     "youtube_theme_added": 1791018644,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "q4kXZfX6sSo"
+    },
     "youtube_theme_edited": 1791018644,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=q4kXZfX6sSo"

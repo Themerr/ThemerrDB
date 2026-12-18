@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Mudbound",
     "overview": "In the post\u2013World War II South, two families are pitted against a barbaric social hierarchy and an unrelenting landscape as they simultaneously fight the battle at home and the battle abroad.",
-    "popularity": 2.787,
+    "popularity": 2.9395,
     "poster_path": "/tf21kSKepMOlnorszWaiFwksKU4.jpg",
     "production_companies": [
         {
@@ -80,9 +80,19 @@
     "title": "Mudbound",
     "video": false,
     "vote_average": 7.351,
-    "vote_count": 1360,
+    "vote_count": 1361,
     "youtube_theme_added": 1720809898,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "o7Y7VKMdZzc"
+    },
     "youtube_theme_edited": 1720809898,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=o7Y7VKMdZzc"

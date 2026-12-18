@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Ghostbusters II",
     "overview": "The discovery of a massive river of ectoplasm and a resurgence of spectral activity allows the staff of Ghostbusters to revive the business.",
-    "popularity": 8.4065,
+    "popularity": 7.7891,
     "poster_path": "/iUZPi31KDP0n5ycpycEsvl51BdV.jpg",
     "production_companies": [
         {
@@ -58,10 +58,24 @@
     "tagline": "Guess who's coming to save the world again?",
     "title": "Ghostbusters II",
     "video": false,
-    "vote_average": 6.601,
-    "vote_count": 5146,
+    "vote_average": 6.602,
+    "vote_count": 5148,
     "youtube_theme_added": 1682017641,
     "youtube_theme_added_by": "7228178",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "kWyTnn6UB_w"
+    },
     "youtube_theme_edited": 1682017641,
     "youtube_theme_edited_by": "7228178",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kWyTnn6UB_w"

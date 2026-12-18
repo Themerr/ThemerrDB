@@ -33,7 +33,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-05-04",
+    "last_air_date": "2026-08-12",
     "last_episode_to_air": {
         "air_date": "2026-08-12",
         "episode_number": 1,
@@ -63,17 +63,17 @@
         "episode_number": 1,
         "episode_type": "standard",
         "id": 7708032,
-        "name": "Episode 1",
-        "overview": "",
-        "production_code": "",
+        "name": "Once Upon a Time",
+        "overview": "Nolan, Harper and Lopez risk everything on a rogue mission to rescue Tim and Lucy. Meanwhile, Miles and Celina struggle to keep calm, and Lt. Grey seeks out information from an unusual source.",
+        "production_code": null,
         "runtime": 43,
         "season_number": 9,
         "show_id": 79744,
-        "still_path": null,
+        "still_path": "/401LcUVbYST8O1wbZZWHAqh8Uoj.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 145,
+    "number_of_episodes": 162,
     "number_of_seasons": 9,
     "origin_country": [
         "US"
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "The Rookie",
     "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-    "popularity": 197.3237,
+    "popularity": 201.9854,
     "poster_path": "/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
     "production_companies": [
         {
@@ -214,7 +214,7 @@
         },
         {
             "air_date": "2027-01-06",
-            "episode_count": 1,
+            "episode_count": 18,
             "id": 514233,
             "name": "Season 9",
             "overview": "",
@@ -234,8 +234,8 @@
     "status": "Returning Series",
     "tagline": "Never off duty.",
     "type": "Scripted",
-    "vote_average": 8.527,
-    "vote_count": 3677,
+    "vote_average": 8.528,
+    "vote_count": 3679,
     "youtube_theme_added": 1704916951,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_availability": {

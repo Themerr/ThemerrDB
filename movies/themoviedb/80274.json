@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Ender's Game",
     "overview": "Based on the classic novel by Orson Scott Card, Ender's Game is the story of the Earth's most gifted children training to defend their homeplanet in the space wars of the future.",
-    "popularity": 6.9379,
+    "popularity": 6.4462,
     "poster_path": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
     "production_companies": [
         {
@@ -82,9 +82,19 @@
     "title": "Ender's Game",
     "video": false,
     "vote_average": 6.596,
-    "vote_count": 6595,
+    "vote_count": 6596,
     "youtube_theme_added": 1694543447,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qz7INAiBXhA"
+    },
     "youtube_theme_edited": 1694543447,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qz7INAiBXhA"

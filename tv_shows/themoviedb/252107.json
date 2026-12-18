@@ -83,8 +83,8 @@
     "original_language": "en",
     "original_name": "Star City",
     "overview": "Step into a thrilling chapter inspired by For All Mankind. Same alt-history universe. Different perspective: the Soviet Union's. Go behind the Iron Curtain with the cosmonauts, engineers, and intelligence officers who risked it all in the race for the Moon.",
-    "popularity": 11.3889,
-    "poster_path": "/b8VtW6IEIyEWYdnJHx8bG8RdAak.jpg",
+    "popularity": 11.3525,
+    "poster_path": "/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
     "production_companies": [
         {
             "id": 11073,
@@ -134,10 +134,20 @@
     "status": "Returning Series",
     "tagline": "In the race for glory, every secret has gravity.",
     "type": "Scripted",
-    "vote_average": 7.568,
+    "vote_average": 7.6,
     "vote_count": 103,
     "youtube_theme_added": 1788459660,
     "youtube_theme_added_by": "28492134",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jA8ft5y4mBc"
+    },
     "youtube_theme_edited": 1788459660,
     "youtube_theme_edited_by": "28492134",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jA8ft5y4mBc"

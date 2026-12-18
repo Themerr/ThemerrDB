@@ -90,7 +90,7 @@
     "original_language": "ja",
     "original_name": "\u30c8\u30e9\u30f3\u30b9\u30d5\u30a9\u30fc\u30de\u30fc \u30b9\u30fc\u30d1\u30fc\u30ea\u30f3\u30af",
     "overview": "Years after \"Transformers Armada\", the Autobots continue to battle the Decepticons to prevent the resurrection of Unicron.",
-    "popularity": 15.8647,
+    "popularity": 16.7085,
     "poster_path": "/bNoznz2CDSWbarJ1NuT0m6zU2SP.jpg",
     "production_companies": [
         {
@@ -149,6 +149,28 @@
     "vote_count": 21,
     "youtube_theme_added": 1791746844,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "HK",
+                "ID",
+                "KP",
+                "KR",
+                "MY",
+                "PH",
+                "SG",
+                "TH",
+                "TW"
+            ]
+        },
+        "status": "available",
+        "video_id": "jVTyVjIAQJE"
+    },
     "youtube_theme_edited": 1791746844,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jVTyVjIAQJE"

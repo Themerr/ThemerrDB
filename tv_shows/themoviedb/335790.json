@@ -26,7 +26,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-07",
+    "last_air_date": "2026-12-14",
     "last_episode_to_air": {
         "air_date": "2026-12-14",
         "episode_number": 11,
@@ -64,11 +64,11 @@
         "id": 7905983,
         "name": "Episode 12",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 1,
         "show_id": 335790,
-        "still_path": null,
+        "still_path": "/cjqgJFx8iLLmGbkaI8a0jVGaNxl.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -80,7 +80,7 @@
     "original_language": "ja",
     "original_name": "\u30c0\u30fc\u30af\u30b5\u30e2\u30ca\u30fc\u3068\u30c7\u30ad\u3066\u3044\u308b",
     "overview": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
-    "popularity": 20.7053,
+    "popularity": 19.452,
     "poster_path": "/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
     "production_companies": [
         {
@@ -147,7 +147,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.684,
+    "vote_average": 8.7,
     "vote_count": 19,
     "youtube_theme_added": 1792881271,
     "youtube_theme_added_by": "30657709",

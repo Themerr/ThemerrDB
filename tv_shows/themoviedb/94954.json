@@ -72,7 +72,7 @@
     "original_language": "en",
     "original_name": "Hazbin Hotel",
     "overview": "In attempt to find a non-violent alternative for reducing Hell's overpopulation, the daughter of Lucifer opens a rehabilitation hotel that offers a group of misfit demons a chance at redemption.",
-    "popularity": 55.6249,
+    "popularity": 42.253,
     "poster_path": "/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
     "production_companies": [
         {
@@ -182,6 +182,16 @@
     "vote_count": 1688,
     "youtube_theme_added": 1715446509,
     "youtube_theme_added_by": "57844837",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "lyDUfn5f-Lc"
+    },
     "youtube_theme_edited": 1715446509,
     "youtube_theme_edited_by": "57844837",
     "youtube_theme_url": "https://www.youtube.com/watch?v=lyDUfn5f-Lc"

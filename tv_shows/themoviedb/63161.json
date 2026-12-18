@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Crazy Ex-Girlfriend",
     "overview": "Rebecca Bunch is a successful, driven, and possibly crazy young woman who impulsively gives up everything - her partnership at a prestigious law firm and her upscale apartment in Manhattan - in a desperate attempt to find love and happiness in that exotic hotbed of romance and adventure: suburban West Covina, California.",
-    "popularity": 21.3296,
+    "popularity": 21.7568,
     "poster_path": "/pvYh3fdrRvreWmqw4onWJJmRXf5.jpg",
     "production_companies": [
         {
@@ -180,6 +180,16 @@
     "vote_count": 201,
     "youtube_theme_added": 1790596686,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qzY3EaJTuJk"
+    },
     "youtube_theme_edited": 1790596686,
     "youtube_theme_edited_by": "176828345",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qzY3EaJTuJk"

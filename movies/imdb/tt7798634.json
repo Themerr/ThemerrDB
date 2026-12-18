@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Ready or Not",
     "overview": "A young bride's wedding night turns into her worst nightmare when her ridiculously rich in-laws force her to play a gruesome game of hide-and-seek.",
-    "popularity": 11.5684,
+    "popularity": 11.2503,
     "poster_path": "/oJD9KQFoObZmxAS1je56SIFVNJt.jpg",
     "production_companies": [
         {
@@ -82,10 +82,20 @@
     "tagline": "A killer game of hide and seek.",
     "title": "Ready or Not",
     "video": false,
-    "vote_average": 7.094,
-    "vote_count": 6126,
+    "vote_average": 7.093,
+    "vote_count": 6130,
     "youtube_theme_added": 1675714941,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pKmTMrsfUWQ"
+    },
     "youtube_theme_edited": 1675714941,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pKmTMrsfUWQ"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Blair Witch Project",
     "overview": "In October of 1994 three student filmmakers disappeared in the woods near Burkittsville, Maryland, while shooting a documentary. A year later their footage was found.",
-    "popularity": 8.0761,
+    "popularity": 7.563,
     "poster_path": "/9050VGrYjYrEjpOvDZVAngLbg1f.jpg",
     "production_companies": [
         {
@@ -64,10 +64,20 @@
     "tagline": "Everything you've heard is true.",
     "title": "The Blair Witch Project",
     "video": false,
-    "vote_average": 6.367,
-    "vote_count": 5856,
+    "vote_average": 6.368,
+    "vote_count": 5859,
     "youtube_theme_added": 1704393816,
     "youtube_theme_added_by": "154548452",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "peO7k9LVSyY"
+    },
     "youtube_theme_edited": 1704393816,
     "youtube_theme_edited_by": "154548452",
     "youtube_theme_url": "https://www.youtube.com/watch?v=peO7k9LVSyY"

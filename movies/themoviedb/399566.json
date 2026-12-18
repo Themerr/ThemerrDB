@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Godzilla vs. Kong",
     "overview": "In a time when monsters walk the Earth, humanity\u2019s fight for its future sets Godzilla and Kong on a collision course that will see the two most powerful forces of nature on the planet collide in a spectacular battle for the ages.",
-    "popularity": 15.386,
+    "popularity": 14.8708,
     "poster_path": "/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg",
     "production_companies": [
         {
@@ -63,9 +63,19 @@
     "title": "Godzilla vs. Kong",
     "video": false,
     "vote_average": 7.499,
-    "vote_count": 11026,
+    "vote_count": 11029,
     "youtube_theme_added": 1701818768,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qBbALsmj9IM"
+    },
     "youtube_theme_edited": 1701818768,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qBbALsmj9IM"

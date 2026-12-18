@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Serpico",
     "overview": "New York cop Frank Serpico blows the whistle on the rampant corruption in the force only to have his comrades turn against him.",
-    "popularity": 4.6816,
+    "popularity": 4.7259,
     "poster_path": "/pRagfd10PPWryFRSzLPIivfAXHJ.jpg",
     "production_companies": [
         {
@@ -80,9 +80,19 @@
     "title": "Serpico",
     "video": false,
     "vote_average": 7.518,
-    "vote_count": 2366,
+    "vote_count": 2365,
     "youtube_theme_added": 1776478482,
     "youtube_theme_added_by": "51765699",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "r1DMnQHvN7A"
+    },
     "youtube_theme_edited": 1776478482,
     "youtube_theme_edited_by": "51765699",
     "youtube_theme_url": "https://www.youtube.com/watch?v=r1DMnQHvN7A"

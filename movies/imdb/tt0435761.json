@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Toy Story 3",
     "overview": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy.",
-    "popularity": 19.0542,
+    "popularity": 18.602,
     "poster_path": "/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
     "production_companies": [
         {
@@ -67,10 +67,20 @@
     "tagline": "No toy gets left behind.",
     "title": "Toy Story 3",
     "video": false,
-    "vote_average": 7.8,
-    "vote_count": 16578,
+    "vote_average": 7.819,
+    "vote_count": 16585,
     "youtube_theme_added": 1675538420,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nzgokBsZaEY"
+    },
     "youtube_theme_edited": 1675538420,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nzgokBsZaEY"

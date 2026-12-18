@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Spin City",
     "overview": "Workaholic Mike Flaherty is the Deputy Mayor of New York City, serving as Mayor Randall Winston's key strategist and much-needed handler. Mike runs the city with the help of his oddball staff: an anxious and insecure press secretary; a sexist, boorish chief of staff; an impeccably groomed gay activist running minority affairs; a sharp and efficient, man-crazy accountant; and an idealistic young speechwriter. Like Mike, they are all professionally capable but personally challenged.",
-    "popularity": 47.3633,
+    "popularity": 45.7968,
     "poster_path": "/3Ksmbpg33PigXKWncD8rFMl24vF.jpg",
     "production_companies": [
         {
@@ -182,6 +182,16 @@
     "vote_count": 361,
     "youtube_theme_added": 1790324822,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pPQ0g82ZPOs"
+    },
     "youtube_theme_edited": 1790324822,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pPQ0g82ZPOs"

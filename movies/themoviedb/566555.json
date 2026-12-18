@@ -39,7 +39,7 @@
     "original_language": "ja",
     "original_title": "\u540d\u63a2\u5075\u30b3\u30ca\u30f3 \u7d3a\u9752\u306e\u62f3\uff08\u30d5\u30a3\u30b9\u30c8\uff09",
     "overview": "The world's greatest blue sapphire, the \"blue lapis fist\", said to have sunk in a pirate ship in the late 19th century, on the coasts of Singapore. A local millionaire plots to retrieve it, and when it's exhibited in an exhibition at the Singaporean Marina Sands hotel, a murder takes place.",
-    "popularity": 1.7164,
+    "popularity": 1.847,
     "poster_path": "/IkaZMxpOEFG9lk0T3fpDGAUv3.jpg",
     "production_companies": [
         {
@@ -104,6 +104,16 @@
     "vote_count": 190,
     "youtube_theme_added": 1704410483,
     "youtube_theme_added_by": "19782651",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rPv6Dx2aUCo"
+    },
     "youtube_theme_edited": 1704410483,
     "youtube_theme_edited_by": "19782651",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rPv6Dx2aUCo"

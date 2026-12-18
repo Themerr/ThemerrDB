@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Falling Down",
     "overview": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them.",
-    "popularity": 7.2626,
+    "popularity": 6.8219,
     "poster_path": "/7ujqyF96Zg3rfrsh9M0cEF0Yzqj.jpg",
     "production_companies": [
         {
@@ -96,9 +96,19 @@
     "title": "Falling Down",
     "video": false,
     "vote_average": 7.403,
-    "vote_count": 4395,
+    "vote_count": 4397,
     "youtube_theme_added": 1704055000,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pQDGgAv5W1Q"
+    },
     "youtube_theme_edited": 1704055000,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pQDGgAv5W1Q"

@@ -39,7 +39,7 @@
     "original_language": "en",
     "original_title": "Batman: Return of the Caped Crusaders",
     "overview": "Adam West and Burt Ward return to their iconic roles of Batman and Robin. The film sees the superheroes going up against classic villains like The Joker, The Riddler, The Penguin and Catwoman, both in Gotham City\u2026 and in space.",
-    "popularity": 3.161,
+    "popularity": 2.5604,
     "poster_path": "/kXV5rVxxRYWHksELUi6dxzWG7Sj.jpg",
     "production_companies": [
         {
@@ -80,6 +80,16 @@
     "vote_count": 311,
     "youtube_theme_added": 1790596862,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pytrQF6o9So"
+    },
     "youtube_theme_edited": 1790596862,
     "youtube_theme_edited_by": "176828345",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pytrQF6o9So"

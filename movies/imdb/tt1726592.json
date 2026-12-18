@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Before I Go to Sleep",
     "overview": "A woman wakes up every day, remembering nothing as a result of a traumatic accident in her past. One day, new terrifying truths emerge that force her to question everyone around her.",
-    "popularity": 5.2394,
+    "popularity": 5.5174,
     "poster_path": "/1sSWpTupVixOanIpZdLGzsKvcZS.jpg",
     "production_companies": [
         {
@@ -96,9 +96,19 @@
     "title": "Before I Go to Sleep",
     "video": false,
     "vote_average": 6.489,
-    "vote_count": 2258,
+    "vote_count": 2260,
     "youtube_theme_added": 1697903388,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jPWTKrhj6y4"
+    },
     "youtube_theme_edited": 1697903388,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jPWTKrhj6y4"

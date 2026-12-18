@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Queen Charlotte: A Bridgerton Story",
     "overview": "Young Queen Charlotte's marriage to King George of England sparks an epic love story and transforms high society in this \"Bridgerton\" universe prequel.",
-    "popularity": 9.6589,
+    "popularity": 8.7801,
     "poster_path": "/kFSaVIlBRycGNfrLzJZX7dgSQ1o.jpg",
     "production_companies": [
         {
@@ -98,10 +98,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Miniseries",
-    "vote_average": 7.975,
-    "vote_count": 766,
+    "vote_average": 7.977,
+    "vote_count": 767,
     "youtube_theme_added": 1722276540,
     "youtube_theme_added_by": "175335713",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qigMb8oSh5c"
+    },
     "youtube_theme_edited": 1722276540,
     "youtube_theme_edited_by": "175335713",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qigMb8oSh5c"

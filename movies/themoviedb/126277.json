@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "American Mary",
     "overview": "A young medical student struggling to pay tuition is drawn into the shady world of underground body-modification.",
-    "popularity": 2.5158,
+    "popularity": 2.9318,
     "poster_path": "/oHwyNKHm41Y6WPRCHL0zOzytGvL.jpg",
     "production_companies": [
         {
@@ -71,10 +71,20 @@
     "tagline": "Appearances are everything.",
     "title": "American Mary",
     "video": false,
-    "vote_average": 6.289,
-    "vote_count": 636,
+    "vote_average": 6.29,
+    "vote_count": 637,
     "youtube_theme_added": 1797052099,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pvb1vpUFLpA"
+    },
     "youtube_theme_edited": 1797052099,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pvb1vpUFLpA"

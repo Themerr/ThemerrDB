@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Phantom of the Opera",
     "overview": "The deformed Phantom who haunts the Paris Opera House causes murder and mayhem in an attempt to make the woman he loves a star.",
-    "popularity": 7.7533,
+    "popularity": 7.2077,
     "poster_path": "/aTsp2VTaCBiGs8w05OTXfD97FRZ.jpg",
     "production_companies": [
         {
@@ -75,10 +75,20 @@
     "tagline": "Let the fantasy begin.",
     "title": "The Phantom of the Opera",
     "video": false,
-    "vote_average": 7.3,
-    "vote_count": 1888,
+    "vote_average": 7.271,
+    "vote_count": 1889,
     "youtube_theme_added": 1721931084,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pgz6PnHkmpY"
+    },
     "youtube_theme_edited": 1795316784,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pgz6PnHkmpY"

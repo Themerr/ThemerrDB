@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Raiders of the Lost Ark",
     "overview": "When Dr. Indiana Jones \u2013 the tweed-suited professor who just happens to be a celebrated archaeologist \u2013 is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
-    "popularity": 18.3585,
+    "popularity": 18.033,
     "poster_path": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
     "production_companies": [
         {
@@ -89,10 +89,20 @@
     "tagline": "The return of the great adventure.",
     "title": "Raiders of the Lost Ark",
     "video": false,
-    "vote_average": 7.93,
-    "vote_count": 14371,
+    "vote_average": 7.931,
+    "vote_count": 14373,
     "youtube_theme_added": 1675620898,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ntXJJwEk1NA"
+    },
     "youtube_theme_edited": 1675620898,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ntXJJwEk1NA"

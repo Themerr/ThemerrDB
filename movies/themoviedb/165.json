@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Back to the Future Part II",
     "overview": "Marty and Doc are at it again as the time-traveling duo head to 2015 to nip some McFly family woes in the bud. But things go awry thanks to bully Biff Tannen and a pesky sports almanac. In a last-ditch attempt to set things straight, Marty finds himself bound for 1955 and face to face with his teenage parents -- again.",
-    "popularity": 13.4808,
+    "popularity": 13.5847,
     "poster_path": "/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
     "production_companies": [
         {
@@ -69,9 +69,19 @@
     "title": "Back to the Future Part II",
     "video": false,
     "vote_average": 7.783,
-    "vote_count": 14660,
+    "vote_count": 14664,
     "youtube_theme_added": 1695998650,
     "youtube_theme_added_by": "133672088",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qzEU3hcfFgY"
+    },
     "youtube_theme_edited": 1715444150,
     "youtube_theme_edited_by": "59452141",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qzEU3hcfFgY"

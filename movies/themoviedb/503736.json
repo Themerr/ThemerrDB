@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Army of the Dead",
     "overview": "Following a zombie outbreak in Las Vegas, a group of mercenaries take the ultimate gamble: venturing into the quarantine zone to pull off the greatest heist ever attempted.",
-    "popularity": 8.7666,
+    "popularity": 8.3223,
     "poster_path": "/gCIsRxzcxvmuLYeAvWgoOuSxszF.jpg",
     "production_companies": [
         {
@@ -73,9 +73,19 @@
     "title": "Army of the Dead",
     "video": false,
     "vote_average": 6.175,
-    "vote_count": 4668,
+    "vote_count": 4670,
     "youtube_theme_added": 1700185354,
     "youtube_theme_added_by": "100123062",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ps9EnWq5aOU"
+    },
     "youtube_theme_edited": 1700185354,
     "youtube_theme_edited_by": "100123062",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ps9EnWq5aOU"

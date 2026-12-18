@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "There Will Be Blood",
     "overview": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
-    "popularity": 11.9595,
+    "popularity": 11.7277,
     "poster_path": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
     "production_companies": [
         {
@@ -67,10 +67,25 @@
     "tagline": "There will be greed. There will be vengeance.",
     "title": "There Will Be Blood",
     "video": false,
-    "vote_average": 8.061,
-    "vote_count": 8008,
+    "vote_average": 8.062,
+    "vote_count": 8013,
     "youtube_theme_added": 1675633046,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "ppPu17iWpKE"
+    },
     "youtube_theme_edited": 1675633046,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ppPu17iWpKE"

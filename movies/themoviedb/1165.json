@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Queen",
     "overview": "The Queen is an intimate behind the scenes glimpse at the interaction between HM Elizabeth II and Prime Minister Tony Blair during their struggle, following the death of Diana, to reach a compromise between what was a private tragedy for the Royal family and the public's demand for an overt display of mourning.",
-    "popularity": 4.7548,
+    "popularity": 3.8862,
     "poster_path": "/v08RH5Cx9EFAQMBWQuE5jHAgHYs.jpg",
     "production_companies": [
         {
@@ -87,6 +87,16 @@
     "vote_count": 1500,
     "youtube_theme_added": 1722547328,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jfHsv8we_r4"
+    },
     "youtube_theme_edited": 1722547328,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jfHsv8we_r4"

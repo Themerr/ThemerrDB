@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Child's Play 2",
     "overview": "Chucky is reconstructed by a toy factory to dispel the negative publicity surrounding the doll, and tracks young Andy Barclay to a foster home where the chase begins again.",
-    "popularity": 5.781,
+    "popularity": 5.2303,
     "poster_path": "/2tPQbPQeHEYAGoXFSW61IWNmoce.jpg",
     "production_companies": [
         {
@@ -64,6 +64,16 @@
     "vote_count": 2164,
     "youtube_theme_added": 1715468103,
     "youtube_theme_added_by": "147501187",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jmBbt_cipxM"
+    },
     "youtube_theme_edited": 1715468103,
     "youtube_theme_edited_by": "147501187",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jmBbt_cipxM"

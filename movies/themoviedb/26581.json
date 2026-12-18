@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Dr. Who and the Daleks",
     "overview": "Scientist Doctor Who accidentally activates his new invention, the Tardis, a time machine disguised as a police telephone box. Who, his two granddaughters Barbara and Susan, and Barbara's boyfriend Ian are transported through time and space to the planet Skaro, where a peaceful race of Thals are under threat of nuclear attack from the planet's other inhabitants: the robotic mutant Daleks.",
-    "popularity": 1.5883,
+    "popularity": 1.4499,
     "poster_path": "/qhCHlQFb3DoI0JcofRdN8F1PBSh.jpg",
     "production_companies": [
         {
@@ -72,6 +72,16 @@
     "vote_count": 134,
     "youtube_theme_added": 1790596646,
     "youtube_theme_added_by": "176828345",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "k07VL4s6lY0"
+    },
     "youtube_theme_edited": 1790596646,
     "youtube_theme_edited_by": "176828345",
     "youtube_theme_url": "https://www.youtube.com/watch?v=k07VL4s6lY0"

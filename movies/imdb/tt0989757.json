@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Dear John",
     "overview": "While Sergeant John Tyree is home on two weeks leave from Germany, he meets Savannah after he dives into the ocean to retrieve Savannah's purse that had fallen off a pier. John eventually falls in love with Savannah, who promises to write to him until he returns from overseas.",
-    "popularity": 4.9884,
+    "popularity": 5.3224,
     "poster_path": "/2lAPv2jQ5eh54l4EttA9wjDljED.jpg",
     "production_companies": [
         {
@@ -70,9 +70,28 @@
     "title": "Dear John",
     "video": false,
     "vote_average": 6.829,
-    "vote_count": 4379,
+    "vote_count": 4380,
     "youtube_theme_added": 1719518879,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AS",
+                "GU",
+                "MP",
+                "PR",
+                "US",
+                "VI"
+            ]
+        },
+        "status": "available",
+        "video_id": "m-oTExjrmWs"
+    },
     "youtube_theme_edited": 1719518879,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=m-oTExjrmWs"

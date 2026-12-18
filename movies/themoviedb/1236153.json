@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Mercy",
     "overview": "In the near future, a detective stands on trial accused of murdering his wife. He has ninety minutes to prove his innocence to the advanced AI Judge he once championed, before it determines his fate.",
-    "popularity": 11.233,
+    "popularity": 10.2062,
     "poster_path": "/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg",
     "production_companies": [
         {
@@ -83,10 +83,20 @@
     "tagline": "Prove your innocence to an AI judge or face execution.",
     "title": "Mercy",
     "video": false,
-    "vote_average": 7.052,
-    "vote_count": 1878,
+    "vote_average": 7.05,
+    "vote_count": 1879,
     "youtube_theme_added": 1788551842,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qOphsCTcmFM"
+    },
     "youtube_theme_edited": 1788551842,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qOphsCTcmFM"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "LBJ",
     "overview": "The story of U.S. President Lyndon Baines Johnson from his young days in West Texas to the White House.",
-    "popularity": 2.1254,
+    "popularity": 1.9029,
     "poster_path": "/780oVVWLDHMx2DCn0xUHeOEw0na.jpg",
     "production_companies": [
         {
@@ -81,6 +81,16 @@
     "vote_count": 187,
     "youtube_theme_added": 1720404845,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "o6YfF-pVujU"
+    },
     "youtube_theme_edited": 1720404845,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=o6YfF-pVujU"

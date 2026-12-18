@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "King Kong",
     "overview": "In 1933 New York, an overly ambitious movie producer coerces his cast and hired ship crew to travel to mysterious Skull Island, where they encounter Kong, a giant ape who is immediately smitten with the leading lady.",
-    "popularity": 13.8202,
+    "popularity": 13.4219,
     "poster_path": "/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg",
     "production_companies": [
         {
@@ -84,9 +84,19 @@
     "title": "King Kong",
     "video": false,
     "vote_average": 6.908,
-    "vote_count": 8937,
+    "vote_count": 8938,
     "youtube_theme_added": 1701622322,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qIUDuO3sAd8"
+    },
     "youtube_theme_edited": 1701622322,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qIUDuO3sAd8"

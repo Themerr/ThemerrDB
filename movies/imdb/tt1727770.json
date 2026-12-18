@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Absolutely Anything",
     "overview": "Eccentric aliens give a man the power to do anything he wants to determine if Earth is worth saving.",
-    "popularity": 3.1619,
+    "popularity": 3.2468,
     "poster_path": "/8tkhYdm324iCX1LaUc1EmY2Pth7.jpg",
     "production_companies": [
         {
@@ -71,10 +71,38 @@
     "tagline": "Great power. Total irresponsibility.",
     "title": "Absolutely Anything",
     "video": false,
-    "vote_average": 5.92,
-    "vote_count": 1736,
+    "vote_average": 5.921,
+    "vote_count": 1737,
     "youtube_theme_added": 1710009176,
     "youtube_theme_added_by": "10757795",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "AE",
+                "BH",
+                "EG",
+                "IQ",
+                "IR",
+                "JO",
+                "KW",
+                "LB",
+                "LY",
+                "OM",
+                "PS",
+                "QA",
+                "SA",
+                "SY",
+                "YE"
+            ]
+        },
+        "status": "available",
+        "video_id": "qvncT8Qh19Y"
+    },
     "youtube_theme_edited": 1710009176,
     "youtube_theme_edited_by": "10757795",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qvncT8Qh19Y"

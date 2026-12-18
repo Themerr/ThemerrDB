@@ -59,7 +59,7 @@
     "original_language": "ja",
     "original_name": "\u65e5\u672c\u4e09\u570b",
     "overview": "A revolution sparked by nuclear war, natural disaster, and misrule leads to the collapse of Japanese society. The country splits into three nations vying for hegemony, and the Sangoku era begins. Aoteru Misumi, a former agricultural officer, vows to reunify Japan. He rises through the ranks with only his knowledge and eloquence. Witness the legend of the man later hailed as a genius strategist.",
-    "popularity": 9.8756,
+    "popularity": 9.7565,
     "poster_path": "/sM7zYE6xOmaNwC28LR7cEneAtuN.jpg",
     "production_companies": [
         {
@@ -128,6 +128,20 @@
     "vote_count": 74,
     "youtube_theme_added": 1788458648,
     "youtube_theme_added_by": "36780703",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "nW2CpHcmlo4"
+    },
     "youtube_theme_edited": 1788458648,
     "youtube_theme_edited_by": "36780703",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nW2CpHcmlo4"

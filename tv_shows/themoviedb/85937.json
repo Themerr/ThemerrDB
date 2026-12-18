@@ -244,7 +244,7 @@
     "original_language": "ja",
     "original_name": "\u9b3c\u6ec5\u306e\u5203",
     "overview": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-    "popularity": 22.3096,
+    "popularity": 22.675,
     "poster_path": "/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
     "production_companies": [
         {
@@ -349,6 +349,16 @@
     "vote_count": 7606,
     "youtube_theme_added": 1706583653,
     "youtube_theme_added_by": "12708526",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pmanD_s7G3U"
+    },
     "youtube_theme_edited": 1706583653,
     "youtube_theme_edited_by": "12708526",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pmanD_s7G3U"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Jingle Bell Heist",
     "overview": "Two down-on-their-luck hourly workers team up to rob a posh London department store on Christmas Eve. Will they steal each other's hearts along the way?",
-    "popularity": 3.8234,
+    "popularity": 3.4792,
     "poster_path": "/rVOQF2Ucekug1B80A9crVx7Jn90.jpg",
     "production_companies": [
         {
@@ -72,6 +72,16 @@
     "vote_count": 302,
     "youtube_theme_added": 1792836967,
     "youtube_theme_added_by": "93882479",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ih3MJ-ovNdA"
+    },
     "youtube_theme_edited": 1792836967,
     "youtube_theme_edited_by": "93882479",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ih3MJ-ovNdA"

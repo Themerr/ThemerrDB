@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Paper",
     "overview": "The documentary crew that immortalized Dunder Mifflin's Scranton branch is in search of a new subject when they discover a historic Toledo newspaper, The Truth Teller, and the eager publisher trying to revive it.",
-    "popularity": 14.792,
+    "popularity": 16.2554,
     "poster_path": "/ySA5MvhoxTdezNUMe0ifPmhxH4w.jpg",
     "production_companies": [
         {
@@ -132,6 +132,16 @@
     "vote_count": 125,
     "youtube_theme_added": 1776475026,
     "youtube_theme_added_by": "121971714",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "m6ZhAWh-2gQ"
+    },
     "youtube_theme_edited": 1776475026,
     "youtube_theme_edited_by": "121971714",
     "youtube_theme_url": "https://www.youtube.com/watch?v=m6ZhAWh-2gQ"

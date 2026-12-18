@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Brooklyn Nine-Nine",
     "overview": "A single-camera ensemble comedy following the lives of an eclectic group of detectives in a New York precinct, including one slacker who is forced to shape up when he gets a new boss.",
-    "popularity": 82.678,
+    "popularity": 84.2091,
     "poster_path": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
     "production_companies": [
         {
@@ -215,9 +215,19 @@
     "tagline": "The law. Without the order.",
     "type": "Scripted",
     "vote_average": 8.204,
-    "vote_count": 4308,
+    "vote_count": 4309,
     "youtube_theme_added": 1706664685,
     "youtube_theme_added_by": "112442672",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ourfSzoC7pA"
+    },
     "youtube_theme_edited": 1706664685,
     "youtube_theme_edited_by": "112442672",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ourfSzoC7pA"

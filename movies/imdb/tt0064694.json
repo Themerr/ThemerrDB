@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "More",
     "overview": "A German student, Stefan, now finished with his studies, hitchhikes to Paris. There he meets a free-spirited American girl, Estelle, who he follows to Ibiza. The two begin a sad and dark path into heroin addiction.",
-    "popularity": 1.5864,
+    "popularity": 1.3533,
     "poster_path": "/kUwWvHuqJFWfYAREKQ52KNbHOxV.jpg",
     "production_companies": [
         {
@@ -90,6 +90,20 @@
     "vote_count": 93,
     "youtube_theme_added": 1792125336,
     "youtube_theme_added_by": "202340650",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "kEW83Ma9f5Q"
+    },
     "youtube_theme_edited": 1792125336,
     "youtube_theme_edited_by": "202340650",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kEW83Ma9f5Q"

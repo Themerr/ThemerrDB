@@ -194,7 +194,7 @@
     "original_language": "ja",
     "original_name": "\u30ef\u30f3\u30c0\u30f3\u30b9",
     "overview": "Kabo is a high school student with a stutter who struggles to express his feelings. He finds himself drawn to his classmate Wanda, who pursues dance without worrying about how others see her. Seeking a form of freestyle expression, Kabo takes on the unfamiliar world of dance.",
-    "popularity": 51.523,
+    "popularity": 41.4165,
     "poster_path": "/tb09vxLJ5yf7pMbmWqRvWE6bL5y.jpg",
     "production_companies": [
         {
@@ -261,6 +261,16 @@
     "vote_count": 12,
     "youtube_theme_added": 1792879896,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "kUFrJ5XO3bU"
+    },
     "youtube_theme_edited": 1792879896,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kUFrJ5XO3bU"

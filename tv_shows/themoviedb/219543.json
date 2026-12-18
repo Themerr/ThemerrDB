@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Creature Commandos",
     "overview": "Follow the exploits of the Creature Commandos, a secret team of incarcerated monsters recruited for missions deemed too dangerous for humans. When all else fails... they're your last, worst option.",
-    "popularity": 14.7989,
+    "popularity": 14.0598,
     "poster_path": "/bB3G6Ug1jfsOUptb0RJsqrgMVta.jpg",
     "production_companies": [
         {
@@ -150,6 +150,13 @@
     "vote_count": 421,
     "youtube_theme_added": 1788458926,
     "youtube_theme_added_by": "210354602",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "nNPwzpinSIs"
+    },
     "youtube_theme_edited": 1788458926,
     "youtube_theme_edited_by": "210354602",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nNPwzpinSIs"

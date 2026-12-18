@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "The Bourne Ultimatum",
     "overview": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him.",
-    "popularity": 12.331,
+    "popularity": 12.0914,
     "poster_path": "/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
     "production_companies": [
         {
@@ -109,9 +109,19 @@
     "title": "The Bourne Ultimatum",
     "video": false,
     "vote_average": 7.454,
-    "vote_count": 8842,
+    "vote_count": 8843,
     "youtube_theme_added": 1697351820,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rLEklOAf-dM"
+    },
     "youtube_theme_edited": 1697351820,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rLEklOAf-dM"

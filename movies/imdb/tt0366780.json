@@ -19,7 +19,7 @@
     "original_language": "en",
     "original_title": "MirrorMask",
     "overview": "In a fantasy world of opposing kingdoms, a 15-year old girl must find the fabled MirrorMask in order to save the kingdom and get home.",
-    "popularity": 2.0821,
+    "popularity": 1.7731,
     "poster_path": "/itIJU3NKbdgScA1WPIxXzOlm0Uj.jpg",
     "production_companies": [
         {
@@ -66,6 +66,16 @@
     "vote_count": 385,
     "youtube_theme_added": 1795743914,
     "youtube_theme_added_by": "170754089",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pTjaMDUvm8U"
+    },
     "youtube_theme_edited": 1795743914,
     "youtube_theme_edited_by": "170754089",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pTjaMDUvm8U"

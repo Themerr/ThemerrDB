@@ -30,7 +30,7 @@
         "id": 6813037,
         "name": "Morning Is Here",
         "overview": "A chance meeting at the station leads Asa to invite Chiyo to her band club\u2019s upcoming performance.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 253476,
@@ -56,7 +56,7 @@
     "original_language": "ja",
     "original_name": "\u9055\u56fd\u65e5\u8a18",
     "overview": "Reclusive novelist Makio Koudai has always preferred the company of books\u2014but when her sister and brother-in-law pass away, Makio unexpectedly becomes the guardian of her 15-year-old niece, Asa Takumi. As they navigate grief, clashing personalities, and the challenges of living together, the two slowly open their hearts to each other, discovering warmth, understanding, and the meaning of family.",
-    "popularity": 16.2976,
+    "popularity": 13.7076,
     "poster_path": "/g6lhU9a8YOWKJyfJ7J2aajzKm4k.jpg",
     "production_companies": [
         {
@@ -129,6 +129,16 @@
     "vote_count": 29,
     "youtube_theme_added": 1783457003,
     "youtube_theme_added_by": "275524737",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rTCruzbXBWY"
+    },
     "youtube_theme_edited": 1783457003,
     "youtube_theme_edited_by": "275524737",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rTCruzbXBWY"

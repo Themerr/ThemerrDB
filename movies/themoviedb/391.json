@@ -18,7 +18,7 @@
     "original_language": "it",
     "original_title": "Per un pugno di dollari",
     "overview": "The Man With No Name enters the Mexican village of San Miguel in the midst of a power struggle among the three Rojo brothers and sheriff John Baxter. When a regiment of Mexican soldiers bearing gold intended to pay for new weapons is waylaid by the Rojo brothers, the stranger inserts himself into the middle of the long-simmering battle, selling false information to both sides for his own benefit.",
-    "popularity": 8.899,
+    "popularity": 8.8846,
     "poster_path": "/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
     "production_companies": [
         {
@@ -81,9 +81,19 @@
     "title": "A Fistful of Dollars",
     "video": false,
     "vote_average": 7.817,
-    "vote_count": 5020,
+    "vote_count": 5021,
     "youtube_theme_added": 1701624835,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oMMh2ibYhKw"
+    },
     "youtube_theme_edited": 1701624835,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oMMh2ibYhKw"

@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u6771\u4eac\u55b0\u7a2e\u30c8\u30fc\u30ad\u30e7\u30fc\u30b0\u30fc\u30eb",
     "overview": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
-    "popularity": 51.8015,
+    "popularity": 51.3514,
     "poster_path": "/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg",
     "production_companies": [
         {
@@ -151,10 +151,20 @@
     "status": "Ended",
     "tagline": "He is what he eats and that's the problem.",
     "type": "Scripted",
-    "vote_average": 8.24,
-    "vote_count": 2647,
+    "vote_average": 8.239,
+    "vote_count": 2648,
     "youtube_theme_added": 1706981410,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "kuIgwZTkSoQ"
+    },
     "youtube_theme_edited": 1706981410,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kuIgwZTkSoQ"

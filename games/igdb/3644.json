@@ -16,6 +16,16 @@
     "url": "https://www.igdb.com/games/wwf-no-mercy",
     "youtube_theme_added": 1676168767,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "k_SSu9r0K8g"
+    },
     "youtube_theme_edited": 1676168767,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=k_SSu9r0K8g"

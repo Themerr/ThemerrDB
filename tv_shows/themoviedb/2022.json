@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "The Batman",
     "overview": "A young billionaire Bruce Wayne fights crime and evil as the mysterious vigilante, The Batman.",
-    "popularity": 30.8429,
+    "popularity": 29.4883,
     "poster_path": "/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
     "production_companies": [
         {
@@ -178,6 +178,16 @@
     "vote_count": 519,
     "youtube_theme_added": 1788460644,
     "youtube_theme_added_by": "15265925",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rIJaN5SBHEw"
+    },
     "youtube_theme_edited": 1788460644,
     "youtube_theme_edited_by": "15265925",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rIJaN5SBHEw"

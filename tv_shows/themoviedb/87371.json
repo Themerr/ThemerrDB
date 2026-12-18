@@ -73,7 +73,7 @@
     "original_language": "ko",
     "original_name": "\uc544\uae30\uacf5\ub8e1 \ub458\ub9ac",
     "overview": "Dooly the Little Dinosaur is a 2009 Korean children's animated series that ran from January 8, to February 7.",
-    "popularity": 3.1536,
+    "popularity": 2.8877,
     "poster_path": "/qvt2kf43LVDp4kgMCvwTifRb8Dj.jpg",
     "production_companies": [
         {
@@ -116,6 +116,16 @@
     "vote_count": 0,
     "youtube_theme_added": 1717121125,
     "youtube_theme_added_by": "220715",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nF3EmbRepzk"
+    },
     "youtube_theme_edited": 1717121125,
     "youtube_theme_edited_by": "220715",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nF3EmbRepzk"

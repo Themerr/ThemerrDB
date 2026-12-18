@@ -59,7 +59,7 @@
     "original_language": "en",
     "original_name": "Bridgerton",
     "overview": "Wealth, lust, and betrayal set in the backdrop of Regency era England, seen through the eyes of the powerful Bridgerton family.",
-    "popularity": 50.8932,
+    "popularity": 48.7774,
     "poster_path": "/uXTg565ahu9RwonCX1V2Hex1NU6.jpg",
     "production_companies": [
         {
@@ -145,9 +145,19 @@
     "tagline": "Even a wallflower can bloom.",
     "type": "Scripted",
     "vote_average": 8.037,
-    "vote_count": 3476,
+    "vote_count": 3477,
     "youtube_theme_added": 1719323498,
     "youtube_theme_added_by": "18548570",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ngbdH0UWIHc"
+    },
     "youtube_theme_edited": 1719323498,
     "youtube_theme_edited_by": "18548570",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ngbdH0UWIHc"

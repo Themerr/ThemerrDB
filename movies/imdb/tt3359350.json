@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Road House",
     "overview": "Ex-UFC fighter Dalton takes a job as a bouncer at a Florida Keys roadhouse, only to discover that this paradise is not all it seems.",
-    "popularity": 11.4662,
+    "popularity": 11.3384,
     "poster_path": "/fDEdtS4P0gJsxHDIt8dG8TR5dx1.jpg",
     "production_companies": [
         {
@@ -69,9 +69,23 @@
     "title": "Road House",
     "video": false,
     "vote_average": 6.906,
-    "vote_count": 3394,
+    "vote_count": 3396,
     "youtube_theme_added": 1715528154,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "rPxQUjLVuZk"
+    },
     "youtube_theme_edited": 1795747461,
     "youtube_theme_edited_by": "132591222",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rPxQUjLVuZk"

@@ -28,7 +28,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-09",
+    "last_air_date": "2026-12-16",
     "last_episode_to_air": {
         "air_date": "2026-12-16",
         "episode_number": 11,
@@ -41,8 +41,8 @@
         "season_number": 1,
         "show_id": 321518,
         "still_path": "/3o3Ua3DTvrByWbRjBRQGBGdmoFe.jpg",
-        "vote_average": 6.0,
-        "vote_count": 1
+        "vote_average": 6.5,
+        "vote_count": 2
     },
     "name": "The World's Strongest Witch",
     "networks": [
@@ -76,7 +76,7 @@
     "original_language": "ja",
     "original_name": "\u4e16\u754c\u6700\u5f37\u306e\u9b54\u5973\u3001\u59cb\u3081\u307e\u3057\u305f",
     "overview": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, \u201cInternet,\u201d is an SSS-rank cheat that grants her access to the entirety of the world\u2019s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the \u201cworld\u2019s weakest witch\u201d suddenly becomes very powerful, landing in one chaotic adventure after another.",
-    "popularity": 8.1959,
+    "popularity": 8.2486,
     "poster_path": "/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
     "production_companies": [
         {
@@ -155,6 +155,16 @@
     "vote_count": 8,
     "youtube_theme_added": 1792884093,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "kX0ZBPvZc-4"
+    },
     "youtube_theme_edited": 1792884093,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kX0ZBPvZc-4"

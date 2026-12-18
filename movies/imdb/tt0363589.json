@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Elephant",
     "overview": "Several ordinary high school students go through their daily routine as two others prepare for something more malevolent.",
-    "popularity": 3.9437,
+    "popularity": 4.6037,
     "poster_path": "/1a4VU9z2hxEvugHMK7VsobB9xTX.jpg",
     "production_companies": [
         {
@@ -65,10 +65,24 @@
     "tagline": "An ordinary high school day. Except that it's not.",
     "title": "Elephant",
     "video": false,
-    "vote_average": 7.0,
-    "vote_count": 2224,
+    "vote_average": 6.999,
+    "vote_count": 2227,
     "youtube_theme_added": 1717384290,
     "youtube_theme_added_by": "46075675",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "kpG2pCfDV0s"
+    },
     "youtube_theme_edited": 1717384290,
     "youtube_theme_edited_by": "46075675",
     "youtube_theme_url": "https://www.youtube.com/watch?v=kpG2pCfDV0s"

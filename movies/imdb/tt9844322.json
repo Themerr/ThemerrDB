@@ -31,7 +31,7 @@
     "original_language": "fr",
     "original_title": "Kaamelott : Premier Volet",
     "overview": "Hidden in Rome, King Arthur is planning his return to oppose the army of his former friend Lancelot.",
-    "popularity": 2.0546,
+    "popularity": 1.8931,
     "poster_path": "/hfq2Wgm86DeXGxcBrrpk9EShAZ8.jpg",
     "production_companies": [
         {
@@ -116,10 +116,20 @@
     "tagline": "Patience is better served with sauce",
     "title": "Kaamelott: The First Chapter",
     "video": false,
-    "vote_average": 6.594,
-    "vote_count": 780,
+    "vote_average": 6.593,
+    "vote_count": 781,
     "youtube_theme_added": 1795553158,
     "youtube_theme_added_by": "224398041",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "lVoLqas1T_o"
+    },
     "youtube_theme_edited": 1795553158,
     "youtube_theme_edited_by": "224398041",
     "youtube_theme_url": "https://www.youtube.com/watch?v=lVoLqas1T_o"

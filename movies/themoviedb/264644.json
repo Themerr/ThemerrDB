@@ -17,20 +17,15 @@
     "id": 264644,
     "imdb_id": "tt3170832",
     "origin_country": [
-        "US"
+        "CA",
+        "IE"
     ],
     "original_language": "en",
     "original_title": "Room",
     "overview": "Held captive for 7 years in an enclosed space, a woman and her young son finally gain their freedom, allowing the boy to experience the outside world for the first time.",
-    "popularity": 7.347,
+    "popularity": 6.9383,
     "poster_path": "/2hHDMeYyZjbGWn0BeNH1cTMxuM7.jpg",
     "production_companies": [
-        {
-            "id": 806,
-            "logo_path": "/kcNh09qqR2Pkw1JAzRW4CommrW4.png",
-            "name": "T\u00e9l\u00e9film Canada",
-            "origin_country": "CA"
-        },
         {
             "id": 3353,
             "logo_path": "/hUw1iTY3hdjyb2zXT9KxupHbL4M.png",
@@ -38,16 +33,10 @@
             "origin_country": "IE"
         },
         {
-            "id": 7493,
-            "logo_path": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
-            "name": "FilmNation Entertainment",
-            "origin_country": "US"
-        },
-        {
             "id": 35846,
             "logo_path": "/tOJlsgZNRdMurnJgSiuRFIUz0te.png",
             "name": "No Trace Camping",
-            "origin_country": "US"
+            "origin_country": "CA"
         },
         {
             "id": 6705,
@@ -56,10 +45,10 @@
             "origin_country": "GB"
         },
         {
-            "id": 1898,
-            "logo_path": "/8ix6SGlJiyuUDxLBtY8E0PY2G7w.png",
-            "name": "F\u00eds \u00c9ireann/Screen Ireland",
-            "origin_country": "IE"
+            "id": 69847,
+            "logo_path": null,
+            "name": "Duperele Films",
+            "origin_country": ""
         }
     ],
     "production_countries": [
@@ -74,10 +63,6 @@
         {
             "iso_3166_1": "GB",
             "name": "United Kingdom"
-        },
-        {
-            "iso_3166_1": "US",
-            "name": "United States"
         }
     ],
     "release_date": "2015-10-16",
@@ -95,7 +80,7 @@
     "tagline": "Love knows no boundaries.",
     "title": "Room",
     "video": false,
-    "vote_average": 7.982,
+    "vote_average": 8.0,
     "vote_count": 10014,
     "youtube_theme_added": 1675709161,
     "youtube_theme_added_by": "15357950",

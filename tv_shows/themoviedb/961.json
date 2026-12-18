@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "B. J. and the Bear",
     "overview": "B.J. and the Bear is an American comedy series which aired on NBC from 1979 to 1981. Created by Christopher Crowe and Glen A. Larson, the series stars Greg Evigan and Claude Akins.",
-    "popularity": 11.4134,
+    "popularity": 11.2581,
     "poster_path": "/pFYowtsK6oYOZySPnNXf4TlIoBT.jpg",
     "production_companies": [
         {
@@ -139,6 +139,16 @@
     "vote_count": 25,
     "youtube_theme_added": 1795831743,
     "youtube_theme_added_by": "253154860",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "lvRjFvX_n0o"
+    },
     "youtube_theme_edited": 1795831743,
     "youtube_theme_edited_by": "253154860",
     "youtube_theme_url": "https://www.youtube.com/watch?v=lvRjFvX_n0o"

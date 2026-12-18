@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "I Love Lucy",
     "overview": "Cuban Bandleader Ricky Ricardo would be happy if his wife Lucy would just be a housewife. Instead she tries constantly to perform at the Tropicana where he works, and make life comically frantic in the apartment building they share with landlords Fred and Ethel Mertz, who also happen to be their best friends.",
-    "popularity": 44.7942,
+    "popularity": 45.3652,
     "poster_path": "/mPUSrFTvQqwEqTtfukxJBtkbxWj.jpg",
     "production_companies": [
         {
@@ -182,6 +182,16 @@
     "vote_count": 275,
     "youtube_theme_added": 1792124821,
     "youtube_theme_added_by": "312200561",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mn6RGtJnT68"
+    },
     "youtube_theme_edited": 1792124821,
     "youtube_theme_edited_by": "312200561",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mn6RGtJnT68"

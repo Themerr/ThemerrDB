@@ -68,7 +68,7 @@
     "original_language": "en",
     "original_name": "MythBusters",
     "overview": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
-    "popularity": 52.0569,
+    "popularity": 53.5551,
     "poster_path": "/lvRnMu00NLGiTPijGZg9CRF3nuY.jpg",
     "production_companies": [
         {
@@ -285,6 +285,16 @@
     "vote_count": 679,
     "youtube_theme_added": 1717127848,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "q0eTXZgTBUk"
+    },
     "youtube_theme_edited": 1717127848,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=q0eTXZgTBUk"

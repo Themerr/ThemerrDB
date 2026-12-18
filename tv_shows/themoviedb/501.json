@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Battlestar Galactica",
     "overview": "When the 12 Colonies of Man are wiped out by a cybernetic race called the Cylons, Commander Adama and the crew of the battlestar Galactica lead a ragtag fleet of human survivors in search of a \"mythical planet\" called Earth.",
-    "popularity": 15.132,
+    "popularity": 15.1107,
     "poster_path": "/27jl4H9PauenZlmVBbOO1pr1lGf.jpg",
     "production_companies": [
         {
@@ -112,6 +112,16 @@
     "vote_count": 313,
     "youtube_theme_added": 1797054724,
     "youtube_theme_added_by": "335733346",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pHp9oZPqs8E"
+    },
     "youtube_theme_edited": 1797054724,
     "youtube_theme_edited_by": "335733346",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pHp9oZPqs8E"

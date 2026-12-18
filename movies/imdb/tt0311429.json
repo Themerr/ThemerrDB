@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The League of Extraordinary Gentlemen",
     "overview": "To prevent a world war from breaking out, famous characters from Victorian literature band together to do battle against a cunning villain.",
-    "popularity": 7.6475,
+    "popularity": 6.9152,
     "poster_path": "/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
     "production_companies": [
         {
@@ -88,10 +88,27 @@
     "tagline": "The power of seven become a league of one.",
     "title": "The League of Extraordinary Gentlemen",
     "video": false,
-    "vote_average": 6.015,
-    "vote_count": 4642,
+    "vote_average": 6.016,
+    "vote_count": 4644,
     "youtube_theme_added": 1694835269,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "IQ",
+                "LB",
+                "SY",
+                "YE"
+            ]
+        },
+        "status": "available",
+        "video_id": "oqVELQwoFWE"
+    },
     "youtube_theme_edited": 1694835269,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oqVELQwoFWE"

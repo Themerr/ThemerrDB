@@ -15,6 +15,10 @@
         {
             "id": 53,
             "name": "Thriller"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
         }
     ],
     "homepage": "https://www.searchlightpictures.com/nightmarealley/",
@@ -26,7 +30,7 @@
     "original_language": "en",
     "original_title": "Nightmare Alley",
     "overview": "An ambitious carnival man with a talent for manipulating people with a few well-chosen words hooks up with a female psychologist who is even more dangerous than he is.",
-    "popularity": 6.7137,
+    "popularity": 6.5407,
     "poster_path": "/vfn1feL0V9HNSXuLLpaxAW8O6LO.jpg",
     "production_companies": [
         {
@@ -63,7 +67,7 @@
     "tagline": "Man or beast.",
     "title": "Nightmare Alley",
     "video": false,
-    "vote_average": 6.938,
+    "vote_average": 6.9,
     "vote_count": 3603,
     "youtube_theme_added": 1676036989,
     "youtube_theme_added_by": "87816856",

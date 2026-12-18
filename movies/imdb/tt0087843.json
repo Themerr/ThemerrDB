@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Once Upon a Time in America",
     "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
-    "popularity": 14.6597,
+    "popularity": 14.0881,
     "poster_path": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "Crime, passion and lust for power.",
     "title": "Once Upon a Time in America",
     "video": false,
-    "vote_average": 8.364,
-    "vote_count": 6381,
+    "vote_average": 8.365,
+    "vote_count": 6382,
     "youtube_theme_added": 1795831958,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ogT4Zopl9hI"
+    },
     "youtube_theme_edited": 1795831958,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ogT4Zopl9hI"

@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Designated Survivor",
     "overview": "Tom Kirkman, a low-level cabinet member is suddenly appointed President of the United States after a catastrophic attack during the State of the Union kills everyone above him in the Presidential line of succession.",
-    "popularity": 36.869,
+    "popularity": 36.9912,
     "poster_path": "/5R125JAIh1N38pzHp2dRsBpOVNY.jpg",
     "production_companies": [
         {
@@ -144,6 +144,16 @@
     "vote_count": 1238,
     "youtube_theme_added": 1704918536,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "n_beBnqlfJE"
+    },
     "youtube_theme_edited": 1704918536,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=n_beBnqlfJE"

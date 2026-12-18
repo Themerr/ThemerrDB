@@ -58,8 +58,8 @@
         "season_number": 1,
         "show_id": 279323,
         "still_path": "/eYVnQymmcplrnK8eg337E7GuCTv.jpg",
-        "vote_average": 7.6,
-        "vote_count": 7
+        "vote_average": 7.625,
+        "vote_count": 8
     },
     "name": "The East Palace",
     "networks": [
@@ -79,7 +79,7 @@
     "original_language": "ko",
     "original_name": "\ub3d9\uad81",
     "overview": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders \u2014 can they unravel its dark secrets?",
-    "popularity": 8.9295,
+    "popularity": 8.8875,
     "poster_path": "/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
     "production_companies": [
         {
@@ -110,7 +110,7 @@
             "overview": "Set during a fictionalized Joseon Dynasty, it follows Gu-cheon, an arrogant ghost-slayer who can walk between worlds, and Saeng-gang, a lowly court lady who hears the dead, as they team up to save the last royal heir.",
             "poster_path": "/mUoFBZvlnmiKBXFsH1Z5JpS6MHr.jpg",
             "season_number": 1,
-            "vote_average": 7.9
+            "vote_average": 8.0
         }
     ],
     "softcore": false,

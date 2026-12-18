@@ -1,40 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/6oxQe4fyYJQT77NBNLQzbW7pf4Z.jpg",
-    "created_by": [
-        {
-            "credit_id": "64107f40e18e3f07d0554280",
-            "gender": 1,
-            "id": 1251237,
-            "name": "Hong Mi-ran",
-            "original_name": "\ud64d\ubbf8\ub780",
-            "profile_path": "/zdsUkZRfYZdh76Y6Cd2g9wTcFW1.jpg"
-        },
-        {
-            "credit_id": "64107f97a6c10400c0c595e0",
-            "gender": 0,
-            "id": 3962493,
-            "name": "Kim Byeong-su",
-            "original_name": "Kim Byeong-su",
-            "profile_path": null
-        },
-        {
-            "credit_id": "64107fad323eba010b91d947",
-            "gender": 2,
-            "id": 3141735,
-            "name": "Park Hong-kyun",
-            "original_name": "\ubc15\ud64d\uade0",
-            "profile_path": null
-        },
-        {
-            "credit_id": "64107f32ede1b028a2b7bf5f",
-            "gender": 1,
-            "id": 1251238,
-            "name": "Hong Jeong-eun",
-            "original_name": "\ud64d\uc815\uc740",
-            "profile_path": "/esIyjpCEh7MK087ivjOisJ7ZOKj.jpg"
-        }
-    ],
+    "created_by": [],
     "episode_run_time": [
         75
     ],
@@ -97,7 +64,7 @@
     "original_language": "ko",
     "original_name": "\ud654\uc720\uae30",
     "overview": "A self-serving mythical creature's bid for invincibility backfires when he finds himself at the mercy of a woman who can see otherworldly beings.",
-    "popularity": 10.8397,
+    "popularity": 11.066,
     "poster_path": "/uJfF9m2bDXZf6Lng8kkyd0o0Qjz.jpg",
     "production_companies": [
         {

@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Zootopia",
     "overview": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery.",
-    "popularity": 26.5332,
+    "popularity": 26.0965,
     "poster_path": "/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
     "production_companies": [
         {
@@ -67,9 +67,19 @@
     "title": "Zootopia",
     "video": false,
     "vote_average": 7.765,
-    "vote_count": 18901,
+    "vote_count": 18904,
     "youtube_theme_added": 1674857042,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jpqV3dzYOgk"
+    },
     "youtube_theme_edited": 1674857042,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jpqV3dzYOgk"

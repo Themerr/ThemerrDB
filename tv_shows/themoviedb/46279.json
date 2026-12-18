@@ -91,7 +91,7 @@
     "original_language": "ja",
     "original_name": "\u30e8\u30eb\u30e0\u30f3\u30ac\u30f3\u30c9",
     "overview": "Jonah is a child soldier and the newest bodyguard for Koko, an international arms dealer with an entourage of hired guns. The cold-blooded kid hates Koko\u2019s line of work, but following her into the darkest corners of the black market might be the only way he can find those responsible for his family\u2019s slaughter. Besides, his employer isn\u2019t like most merchants of death. She uses guile and cutthroat tactics to keep her clients armed to the teeth\u2014all while cultivating her own warped plan for the future of world peace. With the CIA desperate for her capture, assassins eager to collect her head, and the potential for every contract to end in ultra-violence, Koko and her comrades in arms bring the boom to every corner of the world.",
-    "popularity": 11.185,
+    "popularity": 10.9706,
     "poster_path": "/2v886zu4uziTmmtjRWXaWjf1QeU.jpg",
     "production_companies": [
         {
@@ -159,6 +159,20 @@
     "vote_count": 86,
     "youtube_theme_added": 1780058578,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY"
+            ]
+        },
+        "status": "available",
+        "video_id": "oKj1zTbZ-iE"
+    },
     "youtube_theme_edited": 1780058578,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oKj1zTbZ-iE"

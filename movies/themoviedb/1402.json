@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Pursuit of Happyness",
     "overview": "A struggling salesman takes custody of his son as he's poised to begin a life-changing professional career.",
-    "popularity": 15.9346,
+    "popularity": 15.7461,
     "poster_path": "/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "For his son, one man will reach for the impossible.",
     "title": "The Pursuit of Happyness",
     "video": false,
-    "vote_average": 7.883,
-    "vote_count": 11124,
+    "vote_average": 7.9,
+    "vote_count": 11127,
     "youtube_theme_added": 1722547463,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nT2007xg_3A"
+    },
     "youtube_theme_edited": 1722547463,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nT2007xg_3A"

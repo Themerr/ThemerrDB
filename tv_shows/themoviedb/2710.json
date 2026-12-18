@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "It's Always Sunny in Philadelphia",
     "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get worse before they get better.",
-    "popularity": 92.9349,
+    "popularity": 95.0116,
     "poster_path": "/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
     "production_companies": [
         {
@@ -306,6 +306,16 @@
     "vote_count": 1495,
     "youtube_theme_added": 1707663502,
     "youtube_theme_added_by": "111395016",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "idoYCVLh2qI"
+    },
     "youtube_theme_edited": 1707663502,
     "youtube_theme_edited_by": "111395016",
     "youtube_theme_url": "https://www.youtube.com/watch?v=idoYCVLh2qI"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "50/50",
     "overview": "Inspired by a true story, a comedy centered on a 27-year-old guy who learns of his cancer diagnosis and his subsequent struggle to beat the disease.",
-    "popularity": 5.6185,
+    "popularity": 5.0142,
     "poster_path": "/8f9tM9JVB4ETBhxlQcXIjLckArl.jpg",
     "production_companies": [
         {
@@ -60,9 +60,19 @@
     "title": "50/50",
     "video": false,
     "vote_average": 7.201,
-    "vote_count": 4382,
+    "vote_count": 4383,
     "youtube_theme_added": 1702142979,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qzqa3EFwm4s"
+    },
     "youtube_theme_edited": 1702142979,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qzqa3EFwm4s"

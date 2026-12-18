@@ -54,7 +54,7 @@
     "original_language": "en",
     "original_name": "Clarkson's Farm",
     "overview": "Follow Jeremy Clarkson as he embarks on his latest adventure, farming. The man who on several occasions claims to be allergic to manual labour takes on the most manually labour intensive job there is. What could possibly go wrong?",
-    "popularity": 15.7871,
+    "popularity": 16.9245,
     "poster_path": "/toVhyqMT3ICfahE7Ad8obJvZHpX.jpg",
     "production_companies": [
         {
@@ -139,10 +139,20 @@
     "status": "Returning Series",
     "tagline": "It\u2019s the pig one.",
     "type": "Reality",
-    "vote_average": 8.522,
-    "vote_count": 507,
+    "vote_average": 8.515,
+    "vote_count": 508,
     "youtube_theme_added": 1795829789,
     "youtube_theme_added_by": "61314426",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jKCvYyVTJ6Q"
+    },
     "youtube_theme_edited": 1795829789,
     "youtube_theme_edited_by": "61314426",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jKCvYyVTJ6Q"

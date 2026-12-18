@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "The Life of David Gale",
     "overview": "A man against capital punishment is accused of murdering a fellow activist and is sent to death row.",
-    "popularity": 5.0051,
+    "popularity": 5.8143,
     "poster_path": "/7tcAvE82JyxIi79cwQV5br90KVz.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "The crime is clear. The truth is not.",
     "title": "The Life of David Gale",
     "video": false,
-    "vote_average": 7.435,
-    "vote_count": 2325,
+    "vote_average": 7.436,
+    "vote_count": 2327,
     "youtube_theme_added": 1720402596,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "l2PBLBx3c1g"
+    },
     "youtube_theme_edited": 1720402596,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=l2PBLBx3c1g"

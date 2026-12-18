@@ -34,7 +34,7 @@
     "original_language": "en",
     "original_title": "King Arthur",
     "overview": "The story of the Arthurian legend, based on the 'Sarmatian hypothesis' which contends that the legend has a historical nucleus in the Sarmatian heavy cavalry troops stationed in Britain, and that the Roman-British military commander, Lucius Artorius Castus is the historical person behind the legend.",
-    "popularity": 6.186,
+    "popularity": 6.1134,
     "poster_path": "/iKLZEAnjzr51Ij7TJtNejc5CN3i.jpg",
     "production_companies": [
         {
@@ -112,9 +112,19 @@
     "title": "King Arthur",
     "video": false,
     "vote_average": 6.307,
-    "vote_count": 3081,
+    "vote_count": 3083,
     "youtube_theme_added": 1720037643,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "nQ4fkLBo_fA"
+    },
     "youtube_theme_edited": 1720037643,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=nQ4fkLBo_fA"

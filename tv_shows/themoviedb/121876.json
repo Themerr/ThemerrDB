@@ -18,7 +18,7 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-10-23",
+    "last_air_date": "2026-11-27",
     "last_episode_to_air": {
         "air_date": "2026-11-27",
         "episode_number": 19,
@@ -50,7 +50,7 @@
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 127,
+    "number_of_episodes": 126,
     "number_of_seasons": 8,
     "origin_country": [
         "CN"
@@ -58,7 +58,7 @@
     "original_language": "zh",
     "original_name": "\u82b1\u513f\u4e0e\u5c11\u5e74",
     "overview": "",
-    "popularity": 38.0805,
+    "popularity": 41.137,
     "poster_path": "/tuVhPysPDyWFfuKu8zwc1x6btwx.jpg",
     "production_companies": [
         {
@@ -77,7 +77,7 @@
     "seasons": [
         {
             "air_date": "2022-06-10",
-            "episode_count": 215,
+            "episode_count": 216,
             "id": 297865,
             "name": "Specials",
             "overview": "",

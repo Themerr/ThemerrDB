@@ -50,7 +50,7 @@
         "season_number": 29,
         "show_id": 2190,
         "still_path": "/d7xoaHy1sCrZoaDkGO55NK1rLke.jpg",
-        "vote_average": 6.545,
+        "vote_average": 6.5,
         "vote_count": 11
     },
     "name": "South Park",
@@ -64,14 +64,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 337,
-    "number_of_seasons": 29,
+    "number_of_seasons": 30,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "South Park",
     "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "popularity": 141.2183,
+    "popularity": 140.9963,
     "poster_path": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
     "production_companies": [
         {
@@ -230,7 +230,7 @@
             "overview": "It\u2019s a season of diabolical secrets as Cartman covers up a salacious photo and the boys reveal a bizarre Easter society. An explosive visit from Hillary Clinton, a world-record crap and the Imaginationland trilogy only add to the awesomeness of Season 11.",
             "poster_path": "/cVfhCT2wZq3hHCp8i2II8hHjOOg.jpg",
             "season_number": 11,
-            "vote_average": 8.2
+            "vote_average": 8.1
         },
         {
             "air_date": "2008-03-12",
@@ -360,7 +360,7 @@
             "overview": "Join Stan, Kyle, Cartman, and Kenny as they navigate the COVID-19 pandemic. Will the broship survive as vaccines become available? For them, it\u2019s all part of growing up in South Park!",
             "poster_path": "/cNvCPsrRifVGbvk55umABfEpcwW.jpg",
             "season_number": 24,
-            "vote_average": 7.4
+            "vote_average": 7.3
         },
         {
             "air_date": "2022-02-02",
@@ -411,6 +411,16 @@
             "poster_path": "/lBHaNYZatm23Ujy7qaki7LambBm.jpg",
             "season_number": 29,
             "vote_average": 6.1
+        },
+        {
+            "air_date": null,
+            "episode_count": 10,
+            "id": 565286,
+            "name": "Season 30",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 30,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -422,10 +432,10 @@
         }
     ],
     "status": "Returning Series",
-    "tagline": "Four boys. One f**ked-up town.",
+    "tagline": "Four boys. One fucked-up town.",
     "type": "Scripted",
     "vote_average": 8.332,
-    "vote_count": 5337,
+    "vote_count": 5339,
     "youtube_theme_added": 1704916549,
     "youtube_theme_added_by": "42013603",
     "youtube_theme_availability": {

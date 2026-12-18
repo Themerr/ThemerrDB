@@ -33,11 +33,11 @@
     ],
     "last_air_date": "2026-10-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 248,
+        "air_date": "2026-12-17",
+        "episode_number": 249,
         "episode_type": "standard",
-        "id": 8169293,
-        "name": "Episode 248",
+        "id": 8169294,
+        "name": "Episode 249",
         "overview": "",
         "production_code": "",
         "runtime": 20,
@@ -57,11 +57,11 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-17",
-        "episode_number": 249,
+        "air_date": "2026-12-18",
+        "episode_number": 250,
         "episode_type": "standard",
-        "id": 8169294,
-        "name": "Episode 249",
+        "id": 8169295,
+        "name": "Episode 250",
         "overview": "",
         "production_code": "",
         "runtime": 20,
@@ -79,7 +79,7 @@
     "original_language": "fr",
     "original_name": "Plus belle la vie, encore plus belle",
     "overview": "",
-    "popularity": 56.9825,
+    "popularity": 54.7541,
     "poster_path": "/ps0WuyL384MahVCxysxOfF1fhgq.jpg",
     "production_companies": [
         {
@@ -158,6 +158,13 @@
     "vote_count": 12,
     "youtube_theme_added": 1721842370,
     "youtube_theme_added_by": "49635692",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "jueTaFBreAI"
+    },
     "youtube_theme_edited": 1721842370,
     "youtube_theme_edited_by": "49635692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jueTaFBreAI"

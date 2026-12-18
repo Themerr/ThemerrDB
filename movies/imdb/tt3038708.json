@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Iron Sky: The Coming Race",
     "overview": "29 years after the events of Iron Sky, the former Nazi Moonbase has become the last refuge of mankind. Earth was devastated by a nuclear war, but buried deep under the wasteland lies a power that could save the last of humanity - or destroy it once and for all. An old enemy leads our heroes on an adventure into the Hollow Earth. To save humanity, they must battle the Vril, an ancient shapeshifting reptilian race, and their army of dinosaurs.",
-    "popularity": 2.7745,
+    "popularity": 2.6777,
     "poster_path": "/l5t2Nf1F7iQUKTrODg93xmQzZLj.jpg",
     "production_companies": [
         {
@@ -82,10 +82,36 @@
     "tagline": "Let's make Earth great again",
     "title": "Iron Sky: The Coming Race",
     "video": false,
-    "vote_average": 5.2,
-    "vote_count": 500,
+    "vote_average": 5.164,
+    "vote_count": 501,
     "youtube_theme_added": 1722535338,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": false,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "AF",
+                "BD",
+                "BT",
+                "DK",
+                "FI",
+                "IN",
+                "IS",
+                "LK",
+                "MV",
+                "NO",
+                "NP",
+                "PK",
+                "SE"
+            ]
+        },
+        "status": "available",
+        "video_id": "oEgNem_bPRA"
+    },
     "youtube_theme_edited": 1722535338,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oEgNem_bPRA"

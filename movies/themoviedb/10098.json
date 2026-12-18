@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "The Kid",
     "overview": "A tramp cares for a boy after he's abandoned as a newborn by his mother. Later the mother has a change of heart and aches to be reunited with her son.",
-    "popularity": 4.6988,
+    "popularity": 4.5725,
     "poster_path": "/drgMcyTsySQBnUPGaBThCHGdlWT.jpg",
     "production_companies": [
         {
@@ -57,6 +57,16 @@
     "vote_count": 2517,
     "youtube_theme_added": 1797033511,
     "youtube_theme_added_by": "224398041",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qGGTgmorunc"
+    },
     "youtube_theme_edited": 1797033511,
     "youtube_theme_edited_by": "224398041",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qGGTgmorunc"

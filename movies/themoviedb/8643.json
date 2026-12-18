@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "The Exorcism of Emily Rose",
     "overview": "When a young girl called Emily Rose dies, everyone puts blame on the exorcism which was performed on her by Father Moore prior to her death. The priest is arrested on suspicion of murder. The trial begins with lawyer Erin Bruner representing Moore, but it is not going to be easy, as no one wants to believe what Father Moore says is true.",
-    "popularity": 6.0371,
+    "popularity": 6.2746,
     "poster_path": "/qMN0HIP34f736kkQcfvTfmL9TP3.jpg",
     "production_companies": [
         {
@@ -73,10 +73,20 @@
     "tagline": "One person's story of faith and possession.",
     "title": "The Exorcism of Emily Rose",
     "video": false,
-    "vote_average": 6.608,
-    "vote_count": 3217,
+    "vote_average": 6.609,
+    "vote_count": 3218,
     "youtube_theme_added": 1700949903,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jBisRnj-ULI"
+    },
     "youtube_theme_edited": 1700949903,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=jBisRnj-ULI"

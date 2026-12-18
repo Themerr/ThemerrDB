@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Creed",
     "overview": "The former World Heavyweight Champion Rocky Balboa serves as a trainer and mentor to Adonis Johnson, the son of his late friend and former rival Apollo Creed.",
-    "popularity": 11.3247,
+    "popularity": 11.6763,
     "poster_path": "/1BfTsk5VWuw8FCocAhCyqnRbEzq.jpg",
     "production_companies": [
         {
@@ -72,9 +72,19 @@
     "title": "Creed",
     "video": false,
     "vote_average": 7.409,
-    "vote_count": 8315,
+    "vote_count": 8319,
     "youtube_theme_added": 1675720533,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mKeqZ_AcL_A"
+    },
     "youtube_theme_edited": 1675720533,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mKeqZ_AcL_A"

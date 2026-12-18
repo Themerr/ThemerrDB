@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "GoldenEye",
     "overview": "When a powerful secret defense system is stolen, James Bond is assigned to stop a Russian crime syndicate from using it.",
-    "popularity": 13.9266,
+    "popularity": 12.7237,
     "poster_path": "/z0ljRnNxIO7CRBhLEO0DvLgAFPR.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "No limits. No fears. No substitutes.",
     "title": "GoldenEye",
     "video": false,
-    "vote_average": 6.9,
-    "vote_count": 4634,
+    "vote_average": 6.907,
+    "vote_count": 4635,
     "youtube_theme_added": 1663196896,
     "youtube_theme_added_by": 42013603,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qGPBFvDz_HM"
+    },
     "youtube_theme_edited": 1663196896,
     "youtube_theme_edited_by": 42013603,
     "youtube_theme_url": "https://www.youtube.com/watch?v=qGPBFvDz_HM"

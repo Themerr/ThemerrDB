@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Scream 3",
     "overview": "As bodies begin dropping around the Hollywood set of STAB 3, the third film based on the gruesome Woodsboro killings, Sidney and other survivors are once again terrorized by another Ghostface killer.",
-    "popularity": 10.0915,
+    "popularity": 10.7262,
     "poster_path": "/iFrDIex06Jpgs3dTI8vXlVB1jd.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "The most terrifying scream is always the last.",
     "title": "Scream 3",
     "video": false,
-    "vote_average": 6.005,
-    "vote_count": 4305,
+    "vote_average": 6.0,
+    "vote_count": 4308,
     "youtube_theme_added": 1722887528,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "iK--QK5T-YI"
+    },
     "youtube_theme_edited": 1722887528,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=iK--QK5T-YI"

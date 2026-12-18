@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Star Trek: The Next Generation",
     "overview": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds.",
-    "popularity": 118.6978,
+    "popularity": 119.4927,
     "poster_path": "/vkLzXddgUKH5VcpnYiRzpJFrZhz.jpg",
     "production_companies": [
         {
@@ -188,10 +188,20 @@
     "status": "Ended",
     "tagline": "New stars. New stories. New worlds to explore.",
     "type": "Scripted",
-    "vote_average": 8.38,
-    "vote_count": 1930,
+    "vote_average": 8.381,
+    "vote_count": 1932,
     "youtube_theme_added": 1714079383,
     "youtube_theme_added_by": "12914999",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "p5kcBxL7-qI"
+    },
     "youtube_theme_edited": 1714079383,
     "youtube_theme_edited_by": "12914999",
     "youtube_theme_url": "https://www.youtube.com/watch?v=p5kcBxL7-qI"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Transformers: Dark of the Moon",
     "overview": "The Autobots continue to work for NEST, now no longer in secret. But after discovering a strange artifact during a mission in Chernobyl, it becomes apparent to Optimus Prime that the United States government has been less than forthright with them.",
-    "popularity": 2.8434,
+    "popularity": 2.7569,
     "poster_path": "/28YlCLrFhONteYSs9hKjD1Km0Cj.jpg",
     "production_companies": [
         {
@@ -81,9 +81,19 @@
     "title": "Transformers: Dark of the Moon",
     "video": false,
     "vote_average": 6.243,
-    "vote_count": 9358,
+    "vote_count": 9359,
     "youtube_theme_added": 1675535077,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mRdwKq4meVY"
+    },
     "youtube_theme_edited": 1675535077,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mRdwKq4meVY"

@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Cyborg",
     "overview": "A martial artist hunts a killer in a plague-infested urban dump of the future.",
-    "popularity": 4.4206,
+    "popularity": 4.1105,
     "poster_path": "/nOspcG8HP6KPdMvzezavRbzYCEw.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "He's the first hero of the 21st Century... and he's our only hope.",
     "title": "Cyborg",
     "video": false,
-    "vote_average": 5.657,
-    "vote_count": 895,
+    "vote_average": 5.655,
+    "vote_count": 896,
     "youtube_theme_added": 1694872267,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ob6A0Ai9NIQ"
+    },
     "youtube_theme_edited": 1694872267,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ob6A0Ai9NIQ"

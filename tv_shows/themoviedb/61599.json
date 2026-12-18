@@ -41,7 +41,7 @@
         "id": 1404038,
         "name": "And the Echoes of Memory",
         "overview": "After the world is morphed into a horrible and unrecognizable place \u2013 one where the Library never existed \u2013 it's up to Baird to bring the Librarians together before this bleak, knowledge-less world becomes the new reality.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 41,
         "season_number": 4,
         "show_id": 61599,
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Librarians",
     "overview": "A group of librarians set off on adventures in an effort to save mysterious, ancient artifacts. Based on the series of \"The Librarian\" movies.",
-    "popularity": 26.1451,
+    "popularity": 25.4007,
     "poster_path": "/jnEzRcKFqaSXLAP87gVKTXawwGg.jpg",
     "production_companies": [
         {
@@ -142,8 +142,8 @@
     "status": "Ended",
     "tagline": "Filing evil under history.",
     "type": "Scripted",
-    "vote_average": 7.152,
-    "vote_count": 557,
+    "vote_average": 7.151,
+    "vote_count": 558,
     "youtube_theme_added": 1791243777,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

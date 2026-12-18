@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "John Wick: Chapter 4",
     "overview": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
-    "popularity": 21.1408,
+    "popularity": 20.4776,
     "poster_path": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
     "production_companies": [
         {
@@ -124,10 +124,20 @@
     "tagline": "No way back, one way out.",
     "title": "John Wick: Chapter 4",
     "video": false,
-    "vote_average": 7.707,
-    "vote_count": 8655,
+    "vote_average": 7.7,
+    "vote_count": 8658,
     "youtube_theme_added": 1692977000,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qQEoevHhhbU"
+    },
     "youtube_theme_edited": 1692977000,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qQEoevHhhbU"

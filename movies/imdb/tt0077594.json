@@ -5,7 +5,7 @@
         "backdrop_path": "/4nwtnqpDpa8LtuMjUtQLyjPQQVA.jpg",
         "id": 1755848,
         "name": "Game of Death Collection",
-        "poster_path": "/4jM69iQ7aR3lJeZl74i2hntNFTd.jpg"
+        "poster_path": "/9AGmj9qBFjH1eutqRKM8CkYtwZb.jpg"
     },
     "budget": 850000,
     "genres": [
@@ -31,7 +31,7 @@
     "original_language": "cn",
     "original_title": "\u6b7b\u4ea1\u904a\u6232",
     "overview": "A martial arts movie star must fake his death to find the people who are trying to kill him.",
-    "popularity": 6.1014,
+    "popularity": 4.8309,
     "poster_path": "/c6jgLHaQpdIPH1rC94KkjAqgE7O.jpg",
     "production_companies": [
         {
@@ -87,6 +87,16 @@
     "vote_count": 785,
     "youtube_theme_added": 1791017697,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "paPFl5WMZqs"
+    },
     "youtube_theme_edited": 1791017697,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=paPFl5WMZqs"

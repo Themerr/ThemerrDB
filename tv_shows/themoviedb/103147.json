@@ -52,7 +52,7 @@
     "original_language": "zh",
     "original_name": "\u5fc3\u52a8\u7684\u4fe1\u53f7",
     "overview": "A dating reality show about eight strangers, 4 men and 4 women, living together in the Signal House.",
-    "popularity": 42.7919,
+    "popularity": 45.0283,
     "poster_path": "/goGRtZKhPhLGgtxVA5gBdDfFcDe.jpg",
     "production_companies": [
         {
@@ -185,6 +185,13 @@
     "vote_count": 7,
     "youtube_theme_added": 1711125899,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "reason": "not_returned",
+        "status": "unavailable",
+        "video_id": "rMSqGcQVJgU"
+    },
     "youtube_theme_edited": 1711125899,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rMSqGcQVJgU"

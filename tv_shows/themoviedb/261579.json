@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 261579,
         "still_path": "/A0eSztjkZpxf6YOSDluXnFdn3RK.jpg",
-        "vote_average": 5.5,
-        "vote_count": 49
+        "vote_average": 5.42,
+        "vote_count": 50
     },
     "name": "Secret Level",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Secret Level",
     "overview": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
-    "popularity": 20.086,
+    "popularity": 18.6998,
     "poster_path": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
     "production_companies": [
         {
@@ -108,7 +108,7 @@
             "overview": "",
             "poster_path": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
             "season_number": 1,
-            "vote_average": 6.8
+            "vote_average": 6.7
         },
         {
             "air_date": null,
@@ -132,10 +132,20 @@
     "status": "Returning Series",
     "tagline": "A revolutionary gaming anthology series.",
     "type": "Scripted",
-    "vote_average": 7.392,
-    "vote_count": 631,
+    "vote_average": 7.388,
+    "vote_count": 632,
     "youtube_theme_added": 1795496011,
     "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pBLc49Qx288"
+    },
     "youtube_theme_edited": 1795496011,
     "youtube_theme_edited_by": "91066652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=pBLc49Qx288"

@@ -24,19 +24,19 @@
     ],
     "last_air_date": "2026-12-10",
     "last_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 25,
+        "air_date": "2026-12-17",
+        "episode_number": 26,
         "episode_type": "standard",
-        "id": 7899776,
-        "name": "Weekend",
-        "overview": "As Koyuki and Minato enjoy their first date, Miki braces for the most terrifying moment of her life \u2014 telling Yota she likes him. How will he respond?",
+        "id": 7899779,
+        "name": "Existence",
+        "overview": "The holidays bring gifts, new milestones and tender moments for Koyuki and Minato. But on her birthday, a wave of loneliness catches her off guard.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 283428,
-        "still_path": "/v3VZcdnLmomqWiwWotY1wbx2LCT.jpg",
-        "vote_average": 9.0,
-        "vote_count": 3
+        "still_path": "/zPcj0zlWqTRRC8erg60HPO5b4Ut.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "The Ramparts of Ice",
     "networks": [
@@ -210,21 +210,21 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-17",
-        "episode_number": 26,
-        "episode_type": "standard",
-        "id": 7899779,
-        "name": "Episode 26",
+        "air_date": "2026-12-24",
+        "episode_number": 27,
+        "episode_type": "finale",
+        "id": 7899782,
+        "name": "Episode 27",
         "overview": "",
-        "production_code": null,
-        "runtime": 24,
+        "production_code": "",
+        "runtime": null,
         "season_number": 1,
         "show_id": 283428,
-        "still_path": "/zPcj0zlWqTRRC8erg60HPO5b4Ut.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 28,
+    "number_of_episodes": 27,
     "number_of_seasons": 1,
     "origin_country": [
         "JP"
@@ -232,8 +232,8 @@
     "original_language": "ja",
     "original_name": "\u6c37\u306e\u57ce\u58c1",
     "overview": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length \u2014 until three schoolmates draw her out of her shell.",
-    "popularity": 26.4195,
-    "poster_path": "/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
+    "popularity": 27.8292,
+    "poster_path": "/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
     "production_companies": [
         {
             "id": 125523,

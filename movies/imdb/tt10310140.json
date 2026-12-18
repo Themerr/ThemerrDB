@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Fatman",
     "overview": "A rowdy, unorthodox Santa Claus is fighting to save his declining business. Meanwhile, Billy, a neglected and precocious 12 year old, hires a hit man to kill Santa after receiving a lump of coal in his stocking.",
-    "popularity": 4.3866,
+    "popularity": 4.0247,
     "poster_path": "/4n8QNNdk4BOX9Dslfbz5Dy6j1HK.jpg",
     "production_companies": [
         {
@@ -101,10 +101,20 @@
     "tagline": "You Better Watch Out.",
     "title": "Fatman",
     "video": false,
-    "vote_average": 5.576,
+    "vote_average": 5.6,
     "vote_count": 1024,
     "youtube_theme_added": 1704429488,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mUUg2e21SRc"
+    },
     "youtube_theme_edited": 1704429488,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mUUg2e21SRc"

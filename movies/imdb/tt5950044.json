@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Superman",
     "overview": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
-    "popularity": 26.1929,
+    "popularity": 26.4543,
     "poster_path": "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
     "production_companies": [
         {
@@ -90,10 +90,25 @@
     "tagline": "Look up.",
     "title": "Superman",
     "video": false,
-    "vote_average": 7.308,
-    "vote_count": 5917,
+    "vote_average": 7.3,
+    "vote_count": 5920,
     "youtube_theme_added": 1778716954,
     "youtube_theme_added_by": "6266356",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "qds6YCGmgKY"
+    },
     "youtube_theme_edited": 1778716954,
     "youtube_theme_edited_by": "6266356",
     "youtube_theme_url": "https://www.youtube.com/watch?v=qds6YCGmgKY"

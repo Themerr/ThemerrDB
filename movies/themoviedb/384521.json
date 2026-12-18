@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Cloverfield Paradox",
     "overview": "Orbiting above a planet on the brink of war, scientists test a device to solve an energy crisis and end up face-to-face with a dark alternate reality.",
-    "popularity": 4.7697,
+    "popularity": 4.6983,
     "poster_path": "/vJi2ExTcWdJR3150VPKqqtdGxsT.jpg",
     "production_companies": [
         {
@@ -63,10 +63,20 @@
     "tagline": "The future unleashed every thing.",
     "title": "The Cloverfield Paradox",
     "video": false,
-    "vote_average": 5.634,
-    "vote_count": 3779,
+    "vote_average": 5.635,
+    "vote_count": 3781,
     "youtube_theme_added": 1715361011,
     "youtube_theme_added_by": "9715435",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oXV5RZOpkAg"
+    },
     "youtube_theme_edited": 1715361011,
     "youtube_theme_edited_by": "9715435",
     "youtube_theme_url": "https://www.youtube.com/watch?v=oXV5RZOpkAg"

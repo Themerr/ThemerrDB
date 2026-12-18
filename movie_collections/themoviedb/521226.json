@@ -19,14 +19,14 @@
             "original_language": "en",
             "original_title": "A Quiet Place",
             "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
-            "popularity": 17.1406,
+            "popularity": 16.9731,
             "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
             "release_date": "2018-04-03",
             "softcore": false,
             "title": "A Quiet Place",
             "video": false,
             "vote_average": 7.393,
-            "vote_count": 16086
+            "vote_count": 16091
         },
         {
             "adult": false,
@@ -41,14 +41,14 @@
             "original_language": "en",
             "original_title": "A Quiet Place Part II",
             "overview": "Following the events at home, the Abbott family now face the terrors of the outside world. Forced to venture into the unknown, they realize that the creatures that hunt by sound are not the only threats that lurk beyond the sand path.",
-            "popularity": 11.3566,
+            "popularity": 11.3892,
             "poster_path": "/4q2hz2m8hubgvijz8Ez0T2Os2Yv.jpg",
             "release_date": "2021-05-21",
             "softcore": false,
             "title": "A Quiet Place Part II",
             "video": false,
-            "vote_average": 7.422,
-            "vote_count": 7875
+            "vote_average": 7.421,
+            "vote_count": 7878
         },
         {
             "adult": false,
@@ -63,7 +63,7 @@
             "original_language": "en",
             "original_title": "A Quiet Place Part III",
             "overview": "The third installment in the franchise. Plot TBA.",
-            "popularity": 3.3579,
+            "popularity": 3.7927,
             "poster_path": "/37XcaePjgtaga0gB3dFNSc7QnuS.jpg",
             "release_date": "2027-07-28",
             "softcore": false,
@@ -76,6 +76,20 @@
     "poster_path": "/7WkFgOFJ6kKpqfEUo78zS3gjDlm.jpg",
     "youtube_theme_added": 1720403909,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "mISdt52VCts"
+    },
     "youtube_theme_edited": 1720403909,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=mISdt52VCts"

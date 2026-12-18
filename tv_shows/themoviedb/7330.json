@@ -98,7 +98,7 @@
     "original_language": "en",
     "original_name": "Iron Man: Armored Adventures",
     "overview": "As Iron Man, teenage child prodigy Tony Stark uses his technological inventions to fight various similarly technologically advanced threats. His friends, James \"Rhodey\" Rhodes and Pepper Potts, help him on his courageous and dangerous adventures.",
-    "popularity": 11.8871,
+    "popularity": 12.6538,
     "poster_path": "/kIJGgBwh37V2nfgnJFaN7zDIjdv.jpg",
     "production_companies": [
         {
@@ -199,6 +199,16 @@
     "vote_count": 168,
     "youtube_theme_added": 1795495956,
     "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "iWpiAG1f3JA"
+    },
     "youtube_theme_edited": 1795495956,
     "youtube_theme_edited_by": "91066652",
     "youtube_theme_url": "https://www.youtube.com/watch?v=iWpiAG1f3JA"
