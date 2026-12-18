@@ -1,0 +1,129 @@
+{
+    "adult": false,
+    "backdrop_path": "/4Xz2CIdTFU0bwMBTaolFxfhU0Uo.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        22
+    ],
+    "first_air_date": "2021-07-01",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        }
+    ],
+    "homepage": "https://www.max.com/shows/e54d023e-55ad-4c1a-9b16-319a41cb6a4f",
+    "id": 127445,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2021-11-18",
+    "last_episode_to_air": {
+        "air_date": "2021-11-18",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 3343511,
+        "name": "Planet of Mice / Ball of Fun / Big Apple / Flamingo A-Go-Go",
+        "overview": "Tom has a nightmare about a super-intelligent mouse takeover. Jerry inherits a hamster ball. An epic chase through NYC turns into a musical tribute to the city. At the Zoo, a flock of flamingoes protects Jerry and Tuffy from Tom.",
+        "production_code": "",
+        "runtime": 22,
+        "season_number": 2,
+        "show_id": 127445,
+        "still_path": "/iYd0OGIQVolE2dbTz8UV4zpGmVG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Tom and Jerry in New York",
+    "networks": [
+        {
+            "id": 3186,
+            "logo_path": "/nmU0UMDJB3dRRQSTUqawzF2Od1a.png",
+            "name": "HBO Max",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 13,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Tom and Jerry in New York",
+    "overview": "Follow the iconic cat and mouse duo as they settle in to their new digs at the Royal Gate Hotel and unleash mayhem across the big city, inciting hilarious chaos uptown, downtown and everywhere their manic escapades take them.",
+    "popularity": 7.4907,
+    "poster_path": "/bLVyhu8d9oIanVqVLCV0b1jqhzE.jpg",
+    "production_companies": [
+        {
+            "id": 2785,
+            "logo_path": "/l5zW8jjmQOCx2dFmvnmbYmqoBmL.png",
+            "name": "Warner Bros. Animation",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2021-07-01",
+            "episode_count": 7,
+            "id": 199004,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/5nvIUVjFpRAiMziG5zP2KR1uLHV.jpg",
+            "season_number": 1,
+            "vote_average": 9.5
+        },
+        {
+            "air_date": "2021-11-18",
+            "episode_count": 6,
+            "id": 216637,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/bLVyhu8d9oIanVqVLCV0b1jqhzE.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.039,
+    "vote_count": 203,
+    "youtube_theme_added": 1797611609,
+    "youtube_theme_added_by": "315900601",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-18",
+        "checked_on": "2026-12-18",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_UMqldYcv9E"
+    },
+    "youtube_theme_edited": 1797611609,
+    "youtube_theme_edited_by": "315900601",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_UMqldYcv9E"
+}
