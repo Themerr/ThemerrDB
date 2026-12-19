@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Passengers",
     "overview": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early.",
-    "popularity": 8.0128,
+    "popularity": 7.342,
     "poster_path": "/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
     "production_companies": [
         {
@@ -94,9 +94,19 @@
     "title": "Passengers",
     "video": false,
     "vote_average": 6.955,
-    "vote_count": 14779,
+    "vote_count": 14782,
     "youtube_theme_added": 1711425459,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tR_4gaZmmg8"
+    },
     "youtube_theme_edited": 1711425459,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tR_4gaZmmg8"

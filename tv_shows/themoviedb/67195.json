@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Legion",
     "overview": "David Haller, AKA Legion, is a troubled young man who may be more than human. Diagnosed as schizophrenic, David has been in and out of psychiatric hospitals for years. But after a strange encounter with a fellow patient, he\u2019s confronted with the possibility that the voices he hears and the visions he sees might be real.",
-    "popularity": 20.3473,
+    "popularity": 19.0559,
     "poster_path": "/xhJtYVTsdXQCIlB5hAXkMCPUG9y.jpg",
     "production_companies": [
         {
@@ -162,6 +162,16 @@
     "vote_count": 1649,
     "youtube_theme_added": 1719502303,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rzDUXNLUYjw"
+    },
     "youtube_theme_edited": 1719502303,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rzDUXNLUYjw"

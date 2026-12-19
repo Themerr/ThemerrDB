@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Kingsman: The Secret Service",
     "overview": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius.",
-    "popularity": 14.7166,
+    "popularity": 14.3896,
     "poster_path": "/r6q9wZK5a2K51KFj4LWVID6Ja1r.jpg",
     "production_companies": [
         {
@@ -95,9 +95,19 @@
     "title": "Kingsman: The Secret Service",
     "video": false,
     "vote_average": 7.613,
-    "vote_count": 18552,
+    "vote_count": 18554,
     "youtube_theme_added": 1675911557,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "yZ5GO7L89Dg"
+    },
     "youtube_theme_edited": 1675911557,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=yZ5GO7L89Dg"

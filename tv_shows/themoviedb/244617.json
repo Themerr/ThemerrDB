@@ -68,7 +68,7 @@
     "original_language": "ja",
     "original_name": "\u771f\u591c\u4e2d\u3071\u3093\u30c1",
     "overview": "Meet Masaki, the now former member of the popular NewTuber group, Harikiri Sisters. After a career setback, aka getting fired unexpectedly via a livestream, she joins forces with Live, a partner with superhuman abilities. Together, they aim to create sensational content and reach 1 million subscribers. Will they reach their content dreams or be hit with the block button?",
-    "popularity": 8.6725,
+    "popularity": 7.9128,
     "poster_path": "/swn5NHufGGFOYShducrbaHN9Oyb.jpg",
     "production_companies": [
         {
@@ -145,6 +145,16 @@
     "vote_count": 19,
     "youtube_theme_added": 1722276737,
     "youtube_theme_added_by": "175335713",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uDdjID9tgh0"
+    },
     "youtube_theme_edited": 1722276737,
     "youtube_theme_edited_by": "175335713",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uDdjID9tgh0"

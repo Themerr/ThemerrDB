@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Demolition",
     "overview": "An emotionally desperate investment banker finds hope through a woman he meets.",
-    "popularity": 5.7333,
+    "popularity": 4.9902,
     "poster_path": "/4t56LZ1KbOOxgKfqMKN6truBDVc.jpg",
     "production_companies": [
         {
@@ -72,9 +72,19 @@
     "title": "Demolition",
     "video": false,
     "vote_average": 6.869,
-    "vote_count": 2700,
+    "vote_count": 2701,
     "youtube_theme_added": 1699801511,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zMe6yEAW6bs"
+    },
     "youtube_theme_edited": 1699801511,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zMe6yEAW6bs"

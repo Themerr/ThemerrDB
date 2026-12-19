@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Straight Outta Compton",
     "overview": "In 1987, five young men, using brutally honest rhymes and hardcore beats, put their frustration and anger about life in the most dangerous place in America into the most powerful weapon they had: their music.  Taking us back to where it all began, Straight Outta Compton tells the true story of how these cultural rebels\u2014armed only with their lyrics, swagger, bravado and raw talent\u2014stood up to the authorities that meant to keep them down and formed the world\u2019s most dangerous group, N.W.A.  And as they spoke the truth that no one had before and exposed life in the hood, their voice ignited a social revolution that is still reverberating today.",
-    "popularity": 5.7973,
+    "popularity": 5.3311,
     "poster_path": "/1CiLJx8Xtv3TbbFj6k7BboSmKgC.jpg",
     "production_companies": [
         {
@@ -103,10 +103,20 @@
     "tagline": "The world's most dangerous times created the world's most dangerous group.",
     "title": "Straight Outta Compton",
     "video": false,
-    "vote_average": 7.774,
+    "vote_average": 7.775,
     "vote_count": 4401,
     "youtube_theme_added": 1675704436,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rhOGaNmFPAU"
+    },
     "youtube_theme_edited": 1675704436,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rhOGaNmFPAU"

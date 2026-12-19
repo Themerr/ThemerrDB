@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Alive",
     "overview": "The amazing true story of a Uruguayan rugby team's plane that crashed in the middle of the Andes mountains, and their immense will to survive and pull through alive, forced to do anything and everything they could to stay alive on meager rations and through the freezing cold.",
-    "popularity": 5.2241,
+    "popularity": 5.396,
     "poster_path": "/uQACcCZqd7WCTRin9xRIW5gr1bd.jpg",
     "production_companies": [
         {
@@ -70,9 +70,19 @@
     "title": "Alive",
     "video": false,
     "vote_average": 6.898,
-    "vote_count": 1677,
+    "vote_count": 1678,
     "youtube_theme_added": 1717504904,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wMT0QK4kWZE"
+    },
     "youtube_theme_edited": 1717504904,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wMT0QK4kWZE"

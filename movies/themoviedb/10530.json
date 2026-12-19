@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Pocahontas",
     "overview": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia.",
-    "popularity": 8.5876,
+    "popularity": 8.0651,
     "poster_path": "/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "An American legend comes to life.",
     "title": "Pocahontas",
     "video": false,
-    "vote_average": 6.904,
-    "vote_count": 6306,
+    "vote_average": 6.905,
+    "vote_count": 6310,
     "youtube_theme_added": 1720403853,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rbrmXqc2kf8"
+    },
     "youtube_theme_edited": 1720403853,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rbrmXqc2kf8"

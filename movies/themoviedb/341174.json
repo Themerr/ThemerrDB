@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Fifty Shades Darker",
     "overview": "When a wounded Christian Grey tries to entice a cautious Ana Steele back into his life, she demands a new arrangement before she will give him another chance. As the two begin to build trust and find stability, shadowy figures from Christian\u2019s past start to circle the couple, determined to destroy their hopes for a future together.",
-    "popularity": 8.131,
+    "popularity": 7.4303,
     "poster_path": "/w3qa274gvca9t8pkUoG8nfQgTU3.jpg",
     "production_companies": [
         {
@@ -71,9 +71,19 @@
     "title": "Fifty Shades Darker",
     "video": false,
     "vote_average": 6.459,
-    "vote_count": 8074,
+    "vote_count": 8075,
     "youtube_theme_added": 1700185492,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xcVvPJldZFc"
+    },
     "youtube_theme_edited": 1700185492,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xcVvPJldZFc"

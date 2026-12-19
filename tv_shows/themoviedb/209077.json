@@ -226,7 +226,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30f3\u30c7\u30c3\u30c9\u30a2\u30f3\u30e9\u30c3\u30af",
     "overview": "Andy, a Negator with the ability \"Undead,\" has been long in search for someone with the ability to give him a 'real death.' Fuko Izumo brings misfortune to those around her due to her ability \"Unluck.\" The two decide to join the Union, an organization which aims to control and protect the world from unidentified phenomena. The two uncover the mystery of the world as they search for the \"greatest death ever.\"",
-    "popularity": 22.9693,
+    "popularity": 20.8942,
     "poster_path": "/vcd9WHPHOEoiFEbz2EBN58IT7ab.jpg",
     "production_companies": [
         {
@@ -303,6 +303,21 @@
     "vote_count": 158,
     "youtube_theme_added": 1706583264,
     "youtube_theme_added_by": "12708526",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "stzAsF51T_w"
+    },
     "youtube_theme_edited": 1706583264,
     "youtube_theme_edited_by": "12708526",
     "youtube_theme_url": "https://www.youtube.com/watch?v=stzAsF51T_w"

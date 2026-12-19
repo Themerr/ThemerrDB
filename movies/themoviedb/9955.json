@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Blades of Glory",
     "overview": "When a much-publicized ice-skating scandal strips them of their gold medals, two world-class athletes skirt their way back onto the ice via a loophole that allows them to compete together as a pairs team.",
-    "popularity": 4.6255,
+    "popularity": 4.3051,
     "poster_path": "/yclY3zyzrL1MS9b6Eygs9ks0ZTY.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "Kick Some Ice",
     "title": "Blades of Glory",
     "video": false,
-    "vote_average": 6.129,
-    "vote_count": 2039,
+    "vote_average": 6.128,
+    "vote_count": 2041,
     "youtube_theme_added": 1717505922,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tREEvctJ_t0"
+    },
     "youtube_theme_edited": 1717505922,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tREEvctJ_t0"

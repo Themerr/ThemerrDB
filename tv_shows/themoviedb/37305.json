@@ -64,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u30bd\u30a6\u30eb\u30a4\u30fc\u30bf\u30fc",
     "overview": "Set in the Shinigami technical school for weapon meisters, the series revolves around 3 groups of each a weapon meister and a human weapon. Trying to make the latter a \"Death Scythe\" which is the highest title for a weapon and thus fit for use by the Shinigami, they must collect the souls of 99 evil humans and 1 witch. Maka & Soul Eater, Black Star & Tsubaki, and Death the Kid with Patty and Liz Thompson are the characters Soul Eater revolves around. Besides taking the time to gather souls, these students of Shibusen defend Death City from some of the most powerful of creatures while still attending school and trying to become stronger.",
-    "popularity": 55.8728,
+    "popularity": 52.1589,
     "poster_path": "/8ROoGBnHBscVIIomFl7DjlGidYk.jpg",
     "production_companies": [
         {
@@ -129,6 +129,20 @@
     "vote_count": 380,
     "youtube_theme_added": 1792883388,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "zzJ8U8OtEsE"
+    },
     "youtube_theme_edited": 1792883388,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zzJ8U8OtEsE"

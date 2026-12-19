@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "Wonder Man",
     "overview": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
-    "popularity": 15.3583,
+    "popularity": 14.3195,
     "poster_path": "/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
     "production_companies": [
         {
@@ -120,6 +120,16 @@
     "vote_count": 423,
     "youtube_theme_added": 1776475523,
     "youtube_theme_added_by": "121971714",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "u2nIASWGErU"
+    },
     "youtube_theme_edited": 1776475523,
     "youtube_theme_edited_by": "121971714",
     "youtube_theme_url": "https://www.youtube.com/watch?v=u2nIASWGErU"

@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Star Wars: Visions",
     "overview": "This anthology of animated shorts from around the world celebrates the mythos of Star Wars through unique cultural lenses.",
-    "popularity": 23.7874,
+    "popularity": 23.6701,
     "poster_path": "/lG9ltUP4FwvsQBcwOJYceDbP48E.jpg",
     "production_companies": [
         {
@@ -318,6 +318,16 @@
     "vote_count": 512,
     "youtube_theme_added": 1791922467,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rlB66-aJPRY"
+    },
     "youtube_theme_edited": 1791922467,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rlB66-aJPRY"

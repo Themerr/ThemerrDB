@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "I Feel Pretty",
     "overview": "A head injury causes a woman to develop an extraordinary amount of confidence and believe she's drop dead gorgeous.",
-    "popularity": 4.3582,
+    "popularity": 4.0363,
     "poster_path": "/iuPs45XIxfARKPLEkCGXWUrBrTR.jpg",
     "production_companies": [
         {
@@ -81,10 +81,20 @@
     "tagline": "Change everything without changing anything.",
     "title": "I Feel Pretty",
     "video": false,
-    "vote_average": 6.364,
-    "vote_count": 2181,
+    "vote_average": 6.362,
+    "vote_count": 2182,
     "youtube_theme_added": 1707146525,
     "youtube_theme_added_by": "24925448",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "skX7ltXlweY"
+    },
     "youtube_theme_edited": 1707146525,
     "youtube_theme_edited_by": "24925448",
     "youtube_theme_url": "https://www.youtube.com/watch?v=skX7ltXlweY"

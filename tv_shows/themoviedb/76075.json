@@ -56,7 +56,7 @@
     "original_language": "ja",
     "original_name": "\u3086\u308b\u30ad\u30e3\u30f3\u25b3",
     "overview": "Nadeshiko, a high school student who had moved from Shizuoka to Yamanashi, decides to see the famous, 1000 yen-bill-featured Mount Fuji. Even though she manages to bike all the way to Motosu, she's forced to turn back because of worsening weather. Unable to set her eyes on her goal, she faints partway to her destination. When she wakes up, it's night, in a place she's never been before, with no way of knowing how to get home. Nadeshiko is saved when she encounters Rin, a girl who is out camping by herself. This outdoorsy girls story begins with this first encounter between Nadeshiko and Rin.",
-    "popularity": 48.9152,
+    "popularity": 45.9107,
     "poster_path": "/1c5xBDBQQwa1bvX5fibAeymReGg.jpg",
     "production_companies": [
         {
@@ -217,6 +217,20 @@
     "vote_count": 135,
     "youtube_theme_added": 1797043229,
     "youtube_theme_added_by": "22333709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "slBGf1_KF6Y"
+    },
     "youtube_theme_edited": 1797043229,
     "youtube_theme_edited_by": "22333709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=slBGf1_KF6Y"

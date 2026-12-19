@@ -11,9 +11,7 @@
             "profile_path": "/c2ZrKf9t9VqBbIskzJY58vgHN4m.jpg"
         }
     ],
-    "episode_run_time": [
-        11
-    ],
+    "episode_run_time": [],
     "first_air_date": "2013-11-04",
     "genres": [
         {
@@ -77,7 +75,7 @@
     "original_language": "en",
     "original_name": "Steven Universe",
     "overview": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers.",
-    "popularity": 63.0278,
+    "popularity": 61.8983,
     "poster_path": "/qkcZqbfvXEenUAwoFi6YTBB3WLO.jpg",
     "production_companies": [
         {
@@ -176,6 +174,26 @@
     "vote_count": 1417,
     "youtube_theme_added": 1719323292,
     "youtube_theme_added_by": "18548570",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "GB",
+                "GG",
+                "IE",
+                "IM",
+                "IT",
+                "JE",
+                "MT"
+            ]
+        },
+        "status": "available",
+        "video_id": "wSaoXwQzHnY"
+    },
     "youtube_theme_edited": 1719323292,
     "youtube_theme_edited_by": "18548570",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wSaoXwQzHnY"

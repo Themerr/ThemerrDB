@@ -27,7 +27,7 @@
     "original_language": "cn",
     "original_title": "\u82b1\u6a23\u5e74\u83ef",
     "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love.",
-    "popularity": 18.9897,
+    "popularity": 17.1812,
     "poster_path": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
     "production_companies": [
         {
@@ -84,10 +84,20 @@
     "tagline": "Feel the heat, keep the feeling burning, let the sensation explode.",
     "title": "In the Mood for Love",
     "video": false,
-    "vote_average": 8.091,
-    "vote_count": 3540,
+    "vote_average": 8.092,
+    "vote_count": 3541,
     "youtube_theme_added": 1711425303,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zZscBNqm1uU"
+    },
     "youtube_theme_edited": 1711425303,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zZscBNqm1uU"

@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Intern",
     "overview": "70-year-old widower Ben Whittaker has discovered that retirement isn't all it's cracked up to be. Seizing an opportunity to get back in the game, he becomes a senior intern at an online fashion site, founded and run by Jules Ostin.",
-    "popularity": 11.6327,
+    "popularity": 10.417,
     "poster_path": "/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg",
     "production_companies": [
         {
@@ -62,9 +62,19 @@
     "title": "The Intern",
     "video": false,
     "vote_average": 7.227,
-    "vote_count": 7667,
+    "vote_count": 7669,
     "youtube_theme_added": 1715445988,
     "youtube_theme_added_by": "49787110",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "t4jKOFNH21I"
+    },
     "youtube_theme_edited": 1715445988,
     "youtube_theme_edited_by": "49787110",
     "youtube_theme_url": "https://www.youtube.com/watch?v=t4jKOFNH21I"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Violent Night",
     "overview": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn\u2019t prepared for a surprise combatant: Santa Claus is on the grounds, and he\u2019s about to show why this Nick is no saint.",
-    "popularity": 19.8525,
+    "popularity": 18.799,
     "poster_path": "/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
     "production_companies": [
         {
@@ -75,9 +75,19 @@
     "title": "Violent Night",
     "video": false,
     "vote_average": 7.183,
-    "vote_count": 2788,
+    "vote_count": 2789,
     "youtube_theme_added": 1671842914,
     "youtube_theme_added_by": 5408803,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zfKQwwGLu4M"
+    },
     "youtube_theme_edited": 1671842914,
     "youtube_theme_edited_by": 5408803,
     "youtube_theme_url": "https://www.youtube.com/watch?v=zfKQwwGLu4M"

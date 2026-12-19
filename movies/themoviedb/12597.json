@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Hellraiser: Inferno",
     "overview": "A detective solves the puzzle box that releases the diabolical demon, Pinhead. As those around him begin to meet tragic fates, he sets out to conquer the horrifying villain.",
-    "popularity": 2.5536,
+    "popularity": 2.6454,
     "poster_path": "/yyiuRnEIDCjr0g2Fsal0isi9GcU.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "The terrifying new chapter in the \"Hellraiser\" legacy!",
     "title": "Hellraiser: Inferno",
     "video": false,
-    "vote_average": 5.391,
-    "vote_count": 571,
+    "vote_average": 5.399,
+    "vote_count": 572,
     "youtube_theme_added": 1719856593,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tMPydFvQzi4"
+    },
     "youtube_theme_edited": 1719856593,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tMPydFvQzi4"

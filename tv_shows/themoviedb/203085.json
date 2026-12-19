@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Star Wars: Tales of the Jedi",
     "overview": "Journey into the lives of two distinctly different Jedi from the prequel era \u2013 Ahsoka Tano and Count Dooku. Each will be put to the test as they make choices that will define their destinies.",
-    "popularity": 10.5391,
+    "popularity": 9.9853,
     "poster_path": "/k3nWQb0E8mLSR8acSkJP78VRVMv.jpg",
     "production_companies": [
         {
@@ -116,6 +116,21 @@
     "vote_count": 535,
     "youtube_theme_added": 1719578488,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "zTjmagIeYw4"
+    },
     "youtube_theme_edited": 1719578488,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zTjmagIeYw4"

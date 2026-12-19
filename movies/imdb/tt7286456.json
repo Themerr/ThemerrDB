@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Joker",
     "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
-    "popularity": 27.8397,
+    "popularity": 26.3112,
     "poster_path": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
     "production_companies": [
         {
@@ -90,10 +90,20 @@
     "tagline": "Put on a happy face.",
     "title": "Joker",
     "video": false,
-    "vote_average": 8.1,
-    "vote_count": 28922,
+    "vote_average": 8.11,
+    "vote_count": 28929,
     "youtube_theme_added": 1674353984,
     "youtube_theme_added_by": 19782651,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zWakSmT2c3A"
+    },
     "youtube_theme_edited": 1674353984,
     "youtube_theme_edited_by": 19782651,
     "youtube_theme_url": "https://www.youtube.com/watch?v=zWakSmT2c3A"

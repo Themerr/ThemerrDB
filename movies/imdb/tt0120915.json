@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Star Wars: Episode I - The Phantom Menace",
     "overview": "Anakin Skywalker, a young slave strong with the Force, is discovered on Tatooine. Meanwhile, the evil Sith have returned, enacting their plot for revenge against the Jedi.",
-    "popularity": 11.9405,
+    "popularity": 12.2251,
     "poster_path": "/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg",
     "production_companies": [
         {
@@ -63,9 +63,19 @@
     "title": "Star Wars: Episode I - The Phantom Menace",
     "video": false,
     "vote_average": 6.582,
-    "vote_count": 16578,
+    "vote_count": 16582,
     "youtube_theme_added": 1701750168,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xlYCxbBZUCY"
+    },
     "youtube_theme_edited": 1715445537,
     "youtube_theme_edited_by": "49787110",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xlYCxbBZUCY"

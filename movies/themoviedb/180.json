@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Minority Report",
     "overview": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
-    "popularity": 11.36,
+    "popularity": 11.1018,
     "poster_path": "/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg",
     "production_companies": [
         {
@@ -98,10 +98,20 @@
     "tagline": "Everybody runs.",
     "title": "Minority Report",
     "video": false,
-    "vote_average": 7.4,
-    "vote_count": 10254,
+    "vote_average": 7.363,
+    "vote_count": 10256,
     "youtube_theme_added": 1717117849,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rzO9VKiqGgo"
+    },
     "youtube_theme_edited": 1790909900,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rzO9VKiqGgo"

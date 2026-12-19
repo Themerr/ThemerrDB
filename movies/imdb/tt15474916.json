@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Smile",
     "overview": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
-    "popularity": 11.8365,
+    "popularity": 11.0627,
     "poster_path": "/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
     "production_companies": [
         {
@@ -70,10 +70,20 @@
     "tagline": "Once you see it, it's too late.",
     "title": "Smile",
     "video": false,
-    "vote_average": 6.664,
-    "vote_count": 4475,
+    "vote_average": 6.665,
+    "vote_count": 4477,
     "youtube_theme_added": 1674265057,
     "youtube_theme_added_by": 15357950,
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sgYKL1bfKRM"
+    },
     "youtube_theme_edited": 1674265057,
     "youtube_theme_edited_by": 15357950,
     "youtube_theme_url": "https://www.youtube.com/watch?v=sgYKL1bfKRM"

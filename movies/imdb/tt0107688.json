@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Nightmare Before Christmas",
     "overview": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
-    "popularity": 22.1305,
+    "popularity": 21.2303,
     "poster_path": "/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
     "production_companies": [
         {
@@ -63,10 +63,20 @@
     "tagline": "A holiday film for the whole family... except yours.",
     "title": "The Nightmare Before Christmas",
     "video": false,
-    "vote_average": 7.86,
-    "vote_count": 11051,
+    "vote_average": 7.859,
+    "vote_count": 11055,
     "youtube_theme_added": 1710526784,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "y8mHWEuFxCg"
+    },
     "youtube_theme_edited": 1710526784,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=y8mHWEuFxCg"

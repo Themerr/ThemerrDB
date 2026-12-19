@@ -24,7 +24,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-07",
+    "last_air_date": "2026-12-14",
     "last_episode_to_air": {
         "air_date": "2026-12-14",
         "episode_number": 8,
@@ -66,7 +66,7 @@
         "runtime": null,
         "season_number": 1,
         "show_id": 297903,
-        "still_path": null,
+        "still_path": "/nYOErTV2SsIJxB1V4nrLJukh4zZ.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -78,7 +78,7 @@
     "original_language": "ja",
     "original_name": "PSYREN -\u30b5\u30a4\u30ec\u30f3-",
     "overview": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins.",
-    "popularity": 8.9144,
+    "popularity": 8.5966,
     "poster_path": "/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
     "production_companies": [
         {
@@ -163,6 +163,20 @@
     "vote_count": 5,
     "youtube_theme_added": 1792879558,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "sJFMwJKrUaw"
+    },
     "youtube_theme_edited": 1792879558,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sJFMwJKrUaw"

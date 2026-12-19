@@ -46,8 +46,8 @@
         "season_number": 11,
         "show_id": 46923,
         "still_path": "/drhZIA55vqJerqpGcZWjxXOn45S.jpg",
-        "vote_average": 1.0,
-        "vote_count": 1
+        "vote_average": 5.5,
+        "vote_count": 2
     },
     "name": "Shetland",
     "networks": [
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Shetland",
     "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-    "popularity": 52.0217,
+    "popularity": 51.5364,
     "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
     "production_companies": [
         {
@@ -214,7 +214,7 @@
             "overview": "DI Ruth Calder and DI Tosh McIntosh investigate the disappearance of local GP Dr Raymond Linden after his car is dredged from the water with skeletal remains in the boot. The six-episode mystery uncovers links to Linden\u2019s past and the people around him, while a separate crisis puts Tosh in danger.",
             "poster_path": "/v5iYsYdyIpmV7txv6tqz5mGBqdF.jpg",
             "season_number": 11,
-            "vote_average": 3.0
+            "vote_average": 3.8
         }
     ],
     "softcore": false,

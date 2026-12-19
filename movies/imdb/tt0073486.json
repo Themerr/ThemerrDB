@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "One Flew Over the Cuckoo's Nest",
     "overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients\u2014and an enemy to the cruel, domineering nurse who runs the ward.",
-    "popularity": 15.8546,
+    "popularity": 15.0873,
     "poster_path": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg",
     "production_companies": [
         {
@@ -50,9 +50,24 @@
     "title": "One Flew Over the Cuckoo's Nest",
     "video": false,
     "vote_average": 8.402,
-    "vote_count": 12086,
+    "vote_count": 12091,
     "youtube_theme_added": 1701737980,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "uWsz5xMJF6k"
+    },
     "youtube_theme_edited": 1701737980,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uWsz5xMJF6k"

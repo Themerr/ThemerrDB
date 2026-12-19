@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "The Completely Made-Up Adventures of Dick Turpin",
     "overview": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws\u2014and tasked with outwitting utterly corrupt lawman Jonathan Wilde.",
-    "popularity": 7.7286,
+    "popularity": 7.5141,
     "poster_path": "/6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
     "production_companies": [
         {
@@ -118,10 +118,20 @@
     "status": "Canceled",
     "tagline": "You don't know Dick.",
     "type": "Scripted",
-    "vote_average": 6.452,
+    "vote_average": 6.43,
     "vote_count": 93,
     "youtube_theme_added": 1711934795,
     "youtube_theme_added_by": "68001202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vZHFos0_VOs"
+    },
     "youtube_theme_edited": 1711934795,
     "youtube_theme_edited_by": "68001202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vZHFos0_VOs"

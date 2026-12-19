@@ -236,12 +236,12 @@
         "episode_type": "standard",
         "id": 7932458,
         "name": "Reconciliation",
-        "overview": "",
+        "overview": "After an exhausting battle, Peru falls into a deep sleep and meets the Master, who wears the Mask of Dreams.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 295420,
-        "still_path": null,
+        "still_path": "/1d8QfJpGs8wDrdCy3UVJwfImdux.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -253,7 +253,7 @@
     "original_language": "ja",
     "original_name": "\u6731\u8272\u306e\u4eee\u9762",
     "overview": "Apprentice mask maker Peru should have known the perils of The Masks. Possessed by the Mask of the Warrior God, he unintentionally kills his friends and his master, the legendary Gaston Roux. Wracked with guilt, Peru vows to destroy every mask his master created before tragedy strikes again. As his mission takes him around the world, Peru makes friends, battles enemies, and reckons with his sins.",
-    "popularity": 7.3561,
+    "popularity": 7.8665,
     "poster_path": "/jIQ8cnTs7sCMzEfBviyyD4eXMiY.jpg",
     "production_companies": [
         {
@@ -314,6 +314,20 @@
     "vote_count": 14,
     "youtube_theme_added": 1792884006,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "w9Y4BqDs_DU"
+    },
     "youtube_theme_edited": 1792884006,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=w9Y4BqDs_DU"

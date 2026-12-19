@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Patriot Games",
     "overview": "When CIA Analyst Jack Ryan interferes with an IRA assassination, a renegade faction targets Jack and his family as revenge.",
-    "popularity": 4.4734,
+    "popularity": 4.9855,
     "poster_path": "/9IT7gnszrRthduYxCLqaIkM55Un.jpg",
     "production_companies": [
         {
@@ -72,10 +72,20 @@
     "tagline": "Not for honor. Not for country. For his wife and child.",
     "title": "Patriot Games",
     "video": false,
-    "vote_average": 6.7,
-    "vote_count": 1952,
+    "vote_average": 6.685,
+    "vote_count": 1953,
     "youtube_theme_added": 1676063832,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "y-Ze8oduFco"
+    },
     "youtube_theme_edited": 1676063832,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=y-Ze8oduFco"

@@ -56,7 +56,7 @@
     "original_language": "en",
     "original_name": "The Incredible Dr. Pol",
     "overview": "Set in Central Michigan's farm country, this reality series follows the work done at Pol Veterinary Services. Specializing in large farm animals, Dr. Pol treats horses, pigs, cows, sheep, alpacas, goats, chickens and even an occasional reindeer. The program also features Dr. Brenda Grettenberger, who has worked with Dr. Pol since 1992.",
-    "popularity": 8.3535,
+    "popularity": 7.8656,
     "poster_path": "/faMFGFfNVfoyFRzEW9xODCtatj7.jpg",
     "production_companies": [
         {
@@ -345,6 +345,16 @@
     "vote_count": 34,
     "youtube_theme_added": 1791923737,
     "youtube_theme_added_by": "273565834",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vvDwAOcFn18"
+    },
     "youtube_theme_edited": 1791923737,
     "youtube_theme_edited_by": "273565834",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vvDwAOcFn18"

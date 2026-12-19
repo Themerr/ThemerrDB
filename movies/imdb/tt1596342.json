@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Disenchanted",
     "overview": "Disillusioned with life in the city, feeling out of place in suburbia, and frustrated that her happily ever after hasn\u2019t been so easy to find, Giselle turns to the magic of Andalasia for help. Accidentally transforming the entire town into a real-life fairy tale and placing her family\u2019s future happiness in jeopardy, she must race against time to reverse the spell and determine what happily ever after truly means to her and her family.",
-    "popularity": 4.6685,
+    "popularity": 4.2805,
     "poster_path": "/uyNLq2Dc3s4IOdcYTU8ZtM2lTjb.jpg",
     "production_companies": [
         {
@@ -78,6 +78,21 @@
     "vote_count": 1234,
     "youtube_theme_added": 1698509048,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "sIb0dVuefgE"
+    },
     "youtube_theme_edited": 1698509048,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sIb0dVuefgE"

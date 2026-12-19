@@ -88,14 +88,14 @@
         "vote_count": 0
     },
     "number_of_episodes": 30,
-    "number_of_seasons": 6,
+    "number_of_seasons": 3,
     "origin_country": [
         "JP"
     ],
     "original_language": "ja",
     "original_name": "\u6df1\u591c\u98df\u5802: Tokyo Stories",
     "overview": "In an otherwise mundane diner open from midnight to 7 a.m., there is no menu \u2013 but the chef cooks anything his customers want. Each episode is about different a different customer, as they find simple yet profound connections with one another based on their shared love of a particular dish.",
-    "popularity": 13.5937,
+    "popularity": 12.2737,
     "poster_path": "/ww6hnnEnV6qM0LWkopDE7rMKAYr.jpg",
     "production_companies": [
         {
@@ -165,36 +165,6 @@
             "poster_path": "/9uzlsWEWJNCQjwC9NKDtfF2k6j8.jpg",
             "season_number": 3,
             "vote_average": 8.7
-        },
-        {
-            "air_date": null,
-            "episode_count": 0,
-            "id": 555267,
-            "name": "Season 4",
-            "overview": "",
-            "poster_path": null,
-            "season_number": 4,
-            "vote_average": 0.0
-        },
-        {
-            "air_date": null,
-            "episode_count": 0,
-            "id": 555268,
-            "name": "Season 5",
-            "overview": "",
-            "poster_path": null,
-            "season_number": 5,
-            "vote_average": 0.0
-        },
-        {
-            "air_date": null,
-            "episode_count": 0,
-            "id": 555269,
-            "name": "Season 6",
-            "overview": "",
-            "poster_path": null,
-            "season_number": 6,
-            "vote_average": 0.0
         }
     ],
     "softcore": false,

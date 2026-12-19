@@ -58,7 +58,7 @@
     "original_language": "en",
     "original_name": "Doctor Who",
     "overview": "The Doctor and his companion travel across time and space encountering incredible friends and foes.",
-    "popularity": 26.0088,
+    "popularity": 25.1179,
     "poster_path": "/2JP6NSmBwxg75uTcIHiv5R8PpPi.jpg",
     "production_companies": [
         {
@@ -127,6 +127,16 @@
     "vote_count": 361,
     "youtube_theme_added": 1722607398,
     "youtube_theme_added_by": "6755265",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "u0_lqGZ2Fq4"
+    },
     "youtube_theme_edited": 1722607398,
     "youtube_theme_edited_by": "6755265",
     "youtube_theme_url": "https://www.youtube.com/watch?v=u0_lqGZ2Fq4"

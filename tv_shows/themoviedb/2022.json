@@ -47,7 +47,7 @@
         "id": 138110,
         "name": "Lost Heroes (2)",
         "overview": "The Joining attempts a second invasion of Earth with the stolen powers of the newly formed Justice League. Only the non-powered heroes Batman and Green Arrow remain to gain back their friends' powers and stand between the Joining and world conquest.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 22,
         "season_number": 5,
         "show_id": 2022,
@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "The Batman",
     "overview": "A young billionaire Bruce Wayne fights crime and evil as the mysterious vigilante, The Batman.",
-    "popularity": 29.4883,
+    "popularity": 28.0665,
     "poster_path": "/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
     "production_companies": [
         {
@@ -174,7 +174,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.032,
+    "vote_average": 8.0,
     "vote_count": 519,
     "youtube_theme_added": 1788460644,
     "youtube_theme_added_by": "15265925",

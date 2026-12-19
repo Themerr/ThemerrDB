@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Adventures of Baron Munchausen",
     "overview": "An account of Baron Munchausen's supposed travels and fantastical experiences with his band of misfits.",
-    "popularity": 4.7574,
+    "popularity": 4.5951,
     "poster_path": "/oiOwGRqwrKpg1EMUlPgRjVC49bn.jpg",
     "production_companies": [
         {
@@ -87,6 +87,16 @@
     "vote_count": 1081,
     "youtube_theme_added": 1711294836,
     "youtube_theme_added_by": "36286959",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sOiKaCFwWF8"
+    },
     "youtube_theme_edited": 1711294836,
     "youtube_theme_edited_by": "36286959",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sOiKaCFwWF8"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "A Bridge Too Far",
     "overview": "The story of Operation Market Garden\u2014a failed attempt by the allies in the latter stages of WWII to end the war quickly by securing three bridges in Holland allowing access over the Rhine into Germany. A combination of poor allied intelligence and the presence of two crack German panzer divisions meant that the final part of this operation (the bridge in Arnhem over the Rhine) was doomed to failure.",
-    "popularity": 7.3934,
+    "popularity": 6.8256,
     "poster_path": "/gneIarUvpURo2pQZ7j1bL3EbAES.jpg",
     "production_companies": [
         {
@@ -88,10 +88,20 @@
     "tagline": "Out of the sky comes the screen's most incredible spectacle of men and war!",
     "title": "A Bridge Too Far",
     "video": false,
-    "vote_average": 7.2,
-    "vote_count": 1015,
+    "vote_average": 7.205,
+    "vote_count": 1016,
     "youtube_theme_added": 1717510711,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "y9QPM0rwGI8"
+    },
     "youtube_theme_edited": 1717510711,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=y9QPM0rwGI8"

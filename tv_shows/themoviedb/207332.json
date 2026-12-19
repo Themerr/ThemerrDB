@@ -102,7 +102,7 @@
     "original_language": "ja",
     "original_name": "SAKAMOTO DAYS",
     "overview": "Once the greatest hitman of all, Taro Sakamoto retired in the name of love. But when his past catches up, he must fight to protect his beloved family.",
-    "popularity": 28.2574,
+    "popularity": 26.5473,
     "poster_path": "/wRpCqsJFyKNuh5FMegNPrhzp2NF.jpg",
     "production_companies": [
         {
@@ -163,10 +163,25 @@
     "status": "Returning Series",
     "tagline": "They may be ordinary, but their days are anything but.",
     "type": "Scripted",
-    "vote_average": 8.0,
-    "vote_count": 389,
+    "vote_average": 8.019,
+    "vote_count": 390,
     "youtube_theme_added": 1792871990,
     "youtube_theme_added_by": "6615410",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "zkOYWw0u8as"
+    },
     "youtube_theme_edited": 1792871990,
     "youtube_theme_edited_by": "6615410",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zkOYWw0u8as"

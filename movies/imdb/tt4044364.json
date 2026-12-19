@@ -19,7 +19,7 @@
     "original_language": "en",
     "original_title": "Citizenfour",
     "overview": "In June 2013, Laura Poitras and reporter Glenn Greenwald flew to Hong Kong for the first of many meetings with Edward Snowden. She brought her camera with her.",
-    "popularity": 2.4554,
+    "popularity": 2.1176,
     "poster_path": "/nOVhX69EAxtSKEEnr5UcSd5UVci.jpg",
     "production_companies": [
         {
@@ -110,10 +110,20 @@
     "tagline": "",
     "title": "Citizenfour",
     "video": false,
-    "vote_average": 7.745,
-    "vote_count": 1493,
+    "vote_average": 7.741,
+    "vote_count": 1494,
     "youtube_theme_added": 1720403740,
     "youtube_theme_added_by": "47944724",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tI1vUKsHUUw"
+    },
     "youtube_theme_edited": 1720403740,
     "youtube_theme_edited_by": "47944724",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tI1vUKsHUUw"

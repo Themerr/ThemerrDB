@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Miracle on 34th Street",
     "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle\u2014Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all\u2014something to believe in.",
-    "popularity": 12.0198,
+    "popularity": 11.5913,
     "poster_path": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
     "production_companies": [
         {
@@ -64,9 +64,19 @@
     "title": "Miracle on 34th Street",
     "video": false,
     "vote_average": 6.777,
-    "vote_count": 1238,
+    "vote_count": 1239,
     "youtube_theme_added": 1795828204,
     "youtube_theme_added_by": "48568581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vOXYocZ_WEw"
+    },
     "youtube_theme_edited": 1795828204,
     "youtube_theme_edited_by": "48568581",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vOXYocZ_WEw"

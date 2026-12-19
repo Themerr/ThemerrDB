@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Unbroken",
     "overview": "A chronicle of the life of Louis Zamperini, an Olympic runner who was taken prisoner by Japanese forces during World War II.",
-    "popularity": 4.9528,
+    "popularity": 4.3687,
     "poster_path": "/vAlHUjHwLWMV5mg4epGR9WSIfiy.jpg",
     "production_companies": [
         {
@@ -80,10 +80,20 @@
     "tagline": "Survival Resilience Redemption",
     "title": "Unbroken",
     "video": false,
-    "vote_average": 7.408,
-    "vote_count": 4533,
+    "vote_average": 7.407,
+    "vote_count": 4535,
     "youtube_theme_added": 1790703753,
     "youtube_theme_added_by": "1378057",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xH0GRzhECzE"
+    },
     "youtube_theme_edited": 1790703753,
     "youtube_theme_edited_by": "1378057",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xH0GRzhECzE"

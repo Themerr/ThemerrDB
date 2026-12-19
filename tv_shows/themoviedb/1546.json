@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Recess",
     "overview": "Join a group of six fourth-grade best friends at Third Street Elementary School on their fun-filled adventures in their school playground. Through the ups-and-downs of adolescence, they must wrestle with authority, avoid the school snitch, and try their best to win at kick-ball.",
-    "popularity": 31.1024,
+    "popularity": 30.2798,
     "poster_path": "/nRKCxiZROeNaC5H80hVqSqWMYZr.jpg",
     "production_companies": [
         {
@@ -196,6 +196,16 @@
     "vote_count": 553,
     "youtube_theme_added": 1791716669,
     "youtube_theme_added_by": "297266467",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zObiglKZKZc"
+    },
     "youtube_theme_edited": 1791716669,
     "youtube_theme_edited_by": "297266467",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zObiglKZKZc"

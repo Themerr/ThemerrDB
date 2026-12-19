@@ -121,7 +121,7 @@
     "original_language": "ja",
     "original_name": "Fate/strange Fake",
     "overview": "In a Holy Grail War, Mages (Masters) and their Heroic Spirits (Servants) fight for the control of the Holy Grail\u2014an omnipotent wish-granting device said to fulfill any desire. Years have passed since the end of the Fifth Holy Grail War in Japan. Now, signs portend the emergence of a new Holy Grail in the western American city of Snowfield. Sure enough, Masters and Servants begin to gather... A missing Servant class... Impossible Servant summonings... A nation shrouded in secrecy... And a city created as a battleground. In the face of such irregularities, the Holy Grail War is twisted and driven into the depth of madness. Let the curtain rise on a masquerade of humans and heroes, made to dance upon the stage of a false Holy Grail.",
-    "popularity": 11.62,
+    "popularity": 10.8893,
     "poster_path": "/2r5MEaLYl5lZxzgfSmrDybipngl.jpg",
     "production_companies": [
         {
@@ -194,6 +194,20 @@
     "vote_count": 56,
     "youtube_theme_added": 1779969112,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "wxARt5MHo08"
+    },
     "youtube_theme_edited": 1779969112,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wxARt5MHo08"

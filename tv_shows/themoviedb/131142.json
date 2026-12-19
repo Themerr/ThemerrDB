@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Love Story",
     "overview": "An anthology of sweeping true love stories that captured the world\u2019s attention.",
-    "popularity": 10.4112,
+    "popularity": 9.9704,
     "poster_path": "/qp67ixTkVd4MEhMZhGorFoOXRxl.jpg",
     "production_companies": [
         {
@@ -120,6 +120,16 @@
     "vote_count": 71,
     "youtube_theme_added": 1797071233,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zd83g-VTocM"
+    },
     "youtube_theme_edited": 1797071233,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zd83g-VTocM"

@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Adventures of Sharkboy and Lavagirl",
     "overview": "Everyone always knew that Max had a wild imagination, but no one believed that his wildest creations -- a boy raised by watchful great white sharks and a girl with the force of a volcano -- were real. Now, these two pint-sized action masters will show Max that even an ordinary kid has what it takes to be extraordinary.",
-    "popularity": 5.1064,
+    "popularity": 5.3791,
     "poster_path": "/xpFbHSkRgOxOoutKqXob9T8iBPA.jpg",
     "production_companies": [
         {
@@ -66,6 +66,16 @@
     "vote_count": 1675,
     "youtube_theme_added": 1717504799,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xvBXzfNaIeE"
+    },
     "youtube_theme_edited": 1717504799,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xvBXzfNaIeE"

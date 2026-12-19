@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Mary and Max",
     "overview": "A tale of friendship between two unlikely pen pals: Mary, a lonely, eight-year-old girl living in the suburbs of Melbourne, and Max, a forty-four-year old, severely obese man living in New York.",
-    "popularity": 4.557,
+    "popularity": 4.2007,
     "poster_path": "/ebmsM382m9IClLUzKYY2U5biFwM.jpg",
     "production_companies": [
         {
@@ -84,6 +84,16 @@
     "vote_count": 2410,
     "youtube_theme_added": 1722965078,
     "youtube_theme_added_by": "65458960",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zguqSx-QN6Q"
+    },
     "youtube_theme_edited": 1722965078,
     "youtube_theme_edited_by": "65458960",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zguqSx-QN6Q"

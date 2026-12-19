@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Mission: Impossible - Rogue Nation",
     "overview": "Ethan and team take on their most impossible mission yet\u2014eradicating 'The Syndicate', an International and highly-skilled rogue organization committed to destroying the IMF.",
-    "popularity": 11.3853,
+    "popularity": 10.8127,
     "poster_path": "/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
     "production_companies": [
         {
@@ -102,10 +102,20 @@
     "tagline": "Desperate times. Desperate measures.",
     "title": "Mission: Impossible - Rogue Nation",
     "video": false,
-    "vote_average": 7.2,
-    "vote_count": 10202,
+    "vote_average": 7.227,
+    "vote_count": 10206,
     "youtube_theme_added": 1676063398,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ynAKkuH44Rs"
+    },
     "youtube_theme_edited": 1676063398,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ynAKkuH44Rs"

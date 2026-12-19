@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "BEEF",
     "overview": "Minor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
-    "popularity": 26.1693,
+    "popularity": 24.3146,
     "poster_path": "/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
     "production_companies": [
         {
@@ -146,6 +146,16 @@
     "vote_count": 1104,
     "youtube_theme_added": 1788547359,
     "youtube_theme_added_by": "188840204",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tZFwxTIWHRc"
+    },
     "youtube_theme_edited": 1788547359,
     "youtube_theme_edited_by": "188840204",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tZFwxTIWHRc"

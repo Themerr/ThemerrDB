@@ -28,7 +28,7 @@
     "original_language": "en",
     "original_title": "V/H/S: Viral",
     "overview": "As the streets of Los Angeles overflow with camera-wielding gawkers seeking to capture images of a bizarre police pursuit, the same people who sought to exploit the suffering of others for amusement on the Internet become the stars of a gruesome viral video from which no one gets out alive.",
-    "popularity": 2.4186,
+    "popularity": 2.3241,
     "poster_path": "/xe4S3x4Kq1UqCsDZdtLCeYt9moY.jpg",
     "production_companies": [
         {
@@ -117,10 +117,20 @@
     "tagline": "Mayhem goes viral.",
     "title": "V/H/S: Viral",
     "video": false,
-    "vote_average": 4.776,
-    "vote_count": 756,
+    "vote_average": 4.781,
+    "vote_count": 757,
     "youtube_theme_added": 1675134159,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zL24AL_Sh44"
+    },
     "youtube_theme_edited": 1675134159,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zL24AL_Sh44"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Spring Breakers",
     "overview": "After four college girls rob a restaurant to fund their spring break in Florida, they get entangled with a weird dude with his own criminal agenda.",
-    "popularity": 4.9211,
+    "popularity": 4.3508,
     "poster_path": "/9tyPnyEkL44qbAliM9jMRWc6bjg.jpg",
     "production_companies": [
         {
@@ -112,6 +112,21 @@
     "vote_count": 4159,
     "youtube_theme_added": 1675699594,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "upgo_u9r1fs"
+    },
     "youtube_theme_edited": 1675699594,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=upgo_u9r1fs"

@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Unsolved Mysteries",
     "overview": "Combines four to five segments of dramatic re-enactments, interviews and updates of real human and paranormal mysteries. An audience interactive call-to-action request allowed viewers to call in with tips to help solve the cases.",
-    "popularity": 26.9347,
+    "popularity": 26.825,
     "poster_path": "/1bOXbWqNsRU2ykPiE586I18coLf.jpg",
     "production_companies": [
         {
@@ -281,6 +281,16 @@
     "vote_count": 158,
     "youtube_theme_added": 1797132499,
     "youtube_theme_added_by": "367127266",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xC6Ufhjv9_8"
+    },
     "youtube_theme_edited": 1797132499,
     "youtube_theme_edited_by": "367127266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xC6Ufhjv9_8"

@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Remember the Titans",
     "overview": "After leading his football team to 15 winning seasons, coach Bill Yoast is demoted and replaced by Herman Boone \u2013 tough, opinionated and as different from the beloved Yoast as he could be. The two men learn to overcome their differences and turn a group of hostile young men into champions.",
-    "popularity": 6.2249,
+    "popularity": 6.5881,
     "poster_path": "/825ohvC4wZ3gCuncCaqkWeQnK8h.jpg",
     "production_companies": [
         {
@@ -67,10 +67,20 @@
     "tagline": "History is written by the winners.",
     "title": "Remember the Titans",
     "video": false,
-    "vote_average": 7.669,
-    "vote_count": 3174,
+    "vote_average": 7.668,
+    "vote_count": 3176,
     "youtube_theme_added": 1675714363,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xU0mu-qmy-U"
+    },
     "youtube_theme_edited": 1675714363,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xU0mu-qmy-U"

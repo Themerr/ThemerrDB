@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Morbius",
     "overview": "Dangerously ill with a rare blood disorder, and determined to save others suffering his same fate, Dr. Michael Morbius attempts a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease.",
-    "popularity": 9.854,
+    "popularity": 9.5571,
     "poster_path": "/Av8Z2jZhEm1FLkFzMThzz9hndJF.jpg",
     "production_companies": [
         {
@@ -85,9 +85,19 @@
     "title": "Morbius",
     "video": false,
     "vote_average": 5.883,
-    "vote_count": 5125,
+    "vote_count": 5128,
     "youtube_theme_added": 1676036794,
     "youtube_theme_added_by": "87816856",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xf_63f2RrPI"
+    },
     "youtube_theme_edited": 1676036794,
     "youtube_theme_edited_by": "87816856",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xf_63f2RrPI"

@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Bruce Almighty",
     "overview": "Bruce Nolan toils as a \"human interest\" television reporter in Buffalo, NY, but despite his high ratings and the love of his beautiful girlfriend, Bruce remains unfulfilled. At the end of the worst day in his life, he angrily ridicules God \u2014 and the Almighty responds, endowing Bruce with all of His divine powers.",
-    "popularity": 10.4281,
+    "popularity": 10.1126,
     "poster_path": "/wqkWrOFtYnZSvIMu8Lsmz7WIvKC.jpg",
     "production_companies": [
         {
@@ -77,9 +77,19 @@
     "title": "Bruce Almighty",
     "video": false,
     "vote_average": 6.731,
-    "vote_count": 11994,
+    "vote_count": 11999,
     "youtube_theme_added": 1697351709,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vmKUenbNnbI"
+    },
     "youtube_theme_edited": 1697351709,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vmKUenbNnbI"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "American Hustle",
     "overview": "A conman and his seductive partner are forced to work for a wild FBI agent, who pushes them into a world of Jersey power-brokers and the Mafia.",
-    "popularity": 6.7057,
+    "popularity": 6.1619,
     "poster_path": "/z6O1KDhfWDTm5ZBr6Ovr0eg8LqO.jpg",
     "production_companies": [
         {
@@ -60,9 +60,19 @@
     "title": "American Hustle",
     "video": false,
     "vote_average": 6.854,
-    "vote_count": 8072,
+    "vote_count": 8074,
     "youtube_theme_added": 1702143499,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sCgwFg6ti0c"
+    },
     "youtube_theme_edited": 1722130026,
     "youtube_theme_edited_by": "121977106",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sCgwFg6ti0c"

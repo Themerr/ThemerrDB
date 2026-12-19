@@ -22,7 +22,7 @@
     "original_language": "de",
     "original_title": "Nosferatu, eine Symphonie des Grauens",
     "overview": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal.",
-    "popularity": 8.3226,
+    "popularity": 7.406,
     "poster_path": "/zv7J85D8CC9qYagAEhPM63CIG6j.jpg",
     "production_companies": [
         {
@@ -54,9 +54,19 @@
     "title": "Nosferatu",
     "video": false,
     "vote_average": 7.637,
-    "vote_count": 2626,
+    "vote_count": 2627,
     "youtube_theme_added": 1797040511,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rzAjA-H2Q6s"
+    },
     "youtube_theme_edited": 1797040511,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rzAjA-H2Q6s"

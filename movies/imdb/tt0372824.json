@@ -26,7 +26,7 @@
     "original_language": "fr",
     "original_title": "Les Choristes",
     "overview": "In 1940s France, a new teacher at a school for disruptive boys gives hope and inspiration.",
-    "popularity": 6.049,
+    "popularity": 6.5109,
     "poster_path": "/hUl7gSvkGygyk9wt3zy5NqpC5bb.jpg",
     "production_companies": [
         {
@@ -85,10 +85,20 @@
     "tagline": "",
     "title": "The Chorus",
     "video": false,
-    "vote_average": 7.74,
-    "vote_count": 2732,
+    "vote_average": 7.741,
+    "vote_count": 2734,
     "youtube_theme_added": 1710526077,
     "youtube_theme_added_by": "4533568",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zxlQNBxM0bU"
+    },
     "youtube_theme_edited": 1710526077,
     "youtube_theme_edited_by": "4533568",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zxlQNBxM0bU"

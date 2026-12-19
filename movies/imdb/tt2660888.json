@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Star Trek Beyond",
     "overview": "The USS Enterprise crew explores the furthest reaches of uncharted space, where they encounter a mysterious new enemy who puts them and everything the Federation stands for to the test.",
-    "popularity": 8.179,
+    "popularity": 8.0814,
     "poster_path": "/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
     "production_companies": [
         {
@@ -87,9 +87,19 @@
     "title": "Star Trek Beyond",
     "video": false,
     "vote_average": 6.79,
-    "vote_count": 7437,
+    "vote_count": 7440,
     "youtube_theme_added": 1675698708,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "w5hBQDepXOE"
+    },
     "youtube_theme_edited": 1675698708,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=w5hBQDepXOE"

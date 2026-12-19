@@ -95,7 +95,7 @@
     "original_language": "en",
     "original_name": "The Mask: Animated Series",
     "overview": "Insecure bank clerk Stanley Ipkiss uses an ancient mask to gain superpowers while taking on the mischievous and cartoonish, but heroic and good-hearted personality of The Mask",
-    "popularity": 17.4225,
+    "popularity": 17.2402,
     "poster_path": "/8IuTg9XaviDwpfm99IXUUPukrVA.jpg",
     "production_companies": [
         {
@@ -176,6 +176,16 @@
     "vote_count": 530,
     "youtube_theme_added": 1797034643,
     "youtube_theme_added_by": "42012448",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tWiVAkWCzw4"
+    },
     "youtube_theme_edited": 1797034643,
     "youtube_theme_edited_by": "42012448",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tWiVAkWCzw4"

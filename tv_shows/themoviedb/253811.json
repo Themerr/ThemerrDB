@@ -26,18 +26,18 @@
     ],
     "last_air_date": "2026-12-11",
     "last_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7901230,
-        "name": "Annoyed",
-        "overview": "When Kuina comes across Yoichi and Fuwa fighting, all she cares about is finding Rokuro. She ignores Fuwa's offer to team up and punches Yoichi when he gets in her way. Even so, Fuwa fights to protect her, unaware that Rokuro is watching from his hiding place in the ceiling...",
+        "air_date": "2026-12-18",
+        "episode_number": 12,
+        "episode_type": "mid_season",
+        "id": 7901231,
+        "name": "The Warm-Up Is Over",
+        "overview": "Outside the lab, Mudano's battle with the Momotaro continues. Fifth Unit Vice-Captain Kokuryou Momosaka has sealed off Mudano's ability to use his blood, but Mudano still has the upper hand. He keeps the enemy focused on him while Shiki and the others make their way through the lab.",
         "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 253811,
-        "still_path": "/lZ4bgZ8b9cQ8b6J4HrRusFj6LIq.jpg",
-        "vote_average": 6.0,
+        "still_path": "/4ExSpcqzdmzsotnZkHpStRIoYCS.jpg",
+        "vote_average": 7.0,
         "vote_count": 1
     },
     "name": "Tougen Anki",
@@ -49,21 +49,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 12,
-        "episode_type": "mid_season",
-        "id": 7901231,
-        "name": "The Warm-up Is Over",
-        "overview": "",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 2,
-        "show_id": 253811,
-        "still_path": "/4ExSpcqzdmzsotnZkHpStRIoYCS.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 48,
     "number_of_seasons": 2,
     "origin_country": [
@@ -72,7 +58,7 @@
     "original_language": "ja",
     "original_name": "\u6843\u6e90\u6697\u9b3c",
     "overview": "After a Momotaro assassin suddenly kills his adoptive father, Shiki vows to avenge him. But first, he must learn to control his newly awakened Oni blood.",
-    "popularity": 28.9426,
+    "popularity": 28.8645,
     "poster_path": "/vnasRNhwT5M3OvTAMzYn4i5fQcT.jpg",
     "production_companies": [
         {
@@ -159,6 +145,16 @@
     "vote_count": 123,
     "youtube_theme_added": 1792870633,
     "youtube_theme_added_by": "305393226",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "yI3PSYmU8ig"
+    },
     "youtube_theme_edited": 1792870633,
     "youtube_theme_edited_by": "305393226",
     "youtube_theme_url": "https://www.youtube.com/watch?v=yI3PSYmU8ig"

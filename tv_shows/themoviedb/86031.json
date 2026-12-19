@@ -70,7 +70,7 @@
     "original_language": "ja",
     "original_name": "Dr.STONE",
     "overview": "One fateful day, all of humanity was petrified by a blinding flash of light. After several millennia, high schooler Taiju awakens and finds himself lost in a world of statues. However, he\u2019s not alone! His science-loving friend Senku\u2019s been up and running for a few months and he's got a grand plan in mind\u2014to kickstart civilization with the power of science!",
-    "popularity": 11.5581,
+    "popularity": 10.928,
     "poster_path": "/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
     "production_companies": [
         {
@@ -161,10 +161,20 @@
     "status": "Ended",
     "tagline": "This is exhilarating, get excited!",
     "type": "Scripted",
-    "vote_average": 8.531,
+    "vote_average": 8.5,
     "vote_count": 1827,
     "youtube_theme_added": 1715469223,
     "youtube_theme_added_by": "122589832",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tF4faMbs5oQ"
+    },
     "youtube_theme_edited": 1715469223,
     "youtube_theme_edited_by": "122589832",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tF4faMbs5oQ"

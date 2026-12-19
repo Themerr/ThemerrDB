@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "DuckTales",
     "overview": "The adventures of billionaire Scrooge McDuck and his nephews Huey, Dewey and Louie, their famous uncle Donald Duck, pilot extraordinaire Launchpad, Mrs. Beakly, Webby and Roboduck. Adventures and hidden treasures are everywhere, in their hometown Duckburg and all around the world.",
-    "popularity": 45.4509,
+    "popularity": 41.0309,
     "poster_path": "/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg",
     "production_companies": [
         {
@@ -158,6 +158,16 @@
     "vote_count": 343,
     "youtube_theme_added": 1797055610,
     "youtube_theme_added_by": "112124049",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wpb__gGjJbc"
+    },
     "youtube_theme_edited": 1797055610,
     "youtube_theme_edited_by": "112124049",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wpb__gGjJbc"

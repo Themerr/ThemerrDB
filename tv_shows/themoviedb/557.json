@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Camp Lazlo",
     "overview": "The series is set in a universe inhabited solely by anthropomorphic animals of many species and focuses on a trio of campers attending a poorly run summer camp known as Camp Kidney. The trio consists of Lazlo, the eccentric, optimistic spider monkey; Raj, the timid Indian elephant; and Clam, the quiet albino pygmy rhinoceros, and their multiple surreal misadventures.",
-    "popularity": 32.9126,
+    "popularity": 31.8563,
     "poster_path": "/9fZXdQbYeDMBTBtMNnsF2K2YWBh.jpg",
     "production_companies": [
         {
@@ -178,6 +178,16 @@
     "vote_count": 174,
     "youtube_theme_added": 1790596097,
     "youtube_theme_added_by": "324669497",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "x1bm_9_yhWs"
+    },
     "youtube_theme_edited": 1790596097,
     "youtube_theme_edited_by": "324669497",
     "youtube_theme_url": "https://www.youtube.com/watch?v=x1bm_9_yhWs"

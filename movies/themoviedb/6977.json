@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "No Country for Old Men",
     "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
-    "popularity": 19.2889,
+    "popularity": 18.0352,
     "poster_path": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
     "production_companies": [
         {
@@ -81,9 +81,19 @@
     "title": "No Country for Old Men",
     "video": false,
     "vote_average": 7.951,
-    "vote_count": 14250,
+    "vote_count": 14254,
     "youtube_theme_added": 1720461674,
     "youtube_theme_added_by": "9321129",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vwGnW5L_Zrw"
+    },
     "youtube_theme_edited": 1720461674,
     "youtube_theme_edited_by": "9321129",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vwGnW5L_Zrw"

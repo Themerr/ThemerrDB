@@ -19,13 +19,13 @@
             "original_language": "fr",
             "original_title": "Minuscule - La Vall\u00e9e des fourmis perdues",
             "overview": "In a peaceful little clearing, the remains of a hastily abandoned picnic sparks a battle between two tribes of ants. A bold young ladybug finds himself caught in the middle. He befriends the leader of the black ants, Mandible, and helps him save the anthill from the assault of the terrible red ant warriors, led by the fearful Butor. A fantastic journey at ground level.",
-            "popularity": 2.8344,
+            "popularity": 2.5747,
             "poster_path": "/tk4kHoeXx0i7TROwiOrcSEtHOEl.jpg",
             "release_date": "2013-11-17",
             "softcore": false,
             "title": "Minuscule: Valley of the Lost Ants",
             "video": false,
-            "vote_average": 6.974,
+            "vote_average": 7.0,
             "vote_count": 498
         },
         {
@@ -42,7 +42,7 @@
             "original_language": "fr",
             "original_title": "Minuscule 2 - Les Mandibules du bout du monde",
             "overview": "When the first snow falls in the valley, it is urgent to prepare its reserves for the winter. Alas, during the operation, a small ladybug is trapped in a box - to the Caribbean. One solution: reform the shock team.",
-            "popularity": 2.6527,
+            "popularity": 2.6735,
             "poster_path": "/QVglFM8WHuA5F07IMzFcKu6RXa.jpg",
             "release_date": "2019-01-30",
             "softcore": false,
@@ -55,6 +55,16 @@
     "poster_path": "/lrsNM3kgNK8tPyJkYq1UTm1QuwJ.jpg",
     "youtube_theme_added": 1717121996,
     "youtube_theme_added_by": "64153223",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "u-CHD7KPxTE"
+    },
     "youtube_theme_edited": 1717121996,
     "youtube_theme_edited_by": "64153223",
     "youtube_theme_url": "https://www.youtube.com/watch?v=u-CHD7KPxTE"

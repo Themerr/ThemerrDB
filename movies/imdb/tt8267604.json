@@ -18,7 +18,7 @@
     "original_language": "ar",
     "original_title": "\u06a9\u0641\u0631\u0646\u0627\u062d\u0648\u0645",
     "overview": "After running away from his negligent parents, committing a violent crime and being sentenced to five years in jail, a hardened, streetwise 12-year-old Lebanese boy sues his parents in protest of the life they have given him.",
-    "popularity": 5.7147,
+    "popularity": 5.1139,
     "poster_path": "/mFnfTVADj8yOxwzprYOmTPselk8.jpg",
     "production_companies": [
         {
@@ -108,10 +108,20 @@
     "tagline": "It takes courage to hope.",
     "title": "Capernaum",
     "video": false,
-    "vote_average": 8.133,
-    "vote_count": 2098,
+    "vote_average": 8.134,
+    "vote_count": 2099,
     "youtube_theme_added": 1721841541,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uWMFxkNCc70"
+    },
     "youtube_theme_edited": 1721841541,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uWMFxkNCc70"

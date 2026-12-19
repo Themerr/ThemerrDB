@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "High Life",
     "overview": "Monte and his daughter are the last survivors of a damned and dangerous mission to deep space. The crew\u2014death-row inmates led by a doctor with sinister motives\u2014has vanished. As the mystery of what happened onboard the ship is unraveled, father and daughter must rely on each other to survive as they hurtle toward the oblivion of a black hole.",
-    "popularity": 3.7039,
+    "popularity": 3.5098,
     "poster_path": "/wElOvH7H6sLElsTOLu1MY6oWRUx.jpg",
     "production_companies": [
         {
@@ -103,10 +103,20 @@
     "tagline": "Oblivion Awaits.",
     "title": "High Life",
     "video": false,
-    "vote_average": 5.71,
-    "vote_count": 1316,
+    "vote_average": 5.709,
+    "vote_count": 1318,
     "youtube_theme_added": 1694969783,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tOHFktF5E1o"
+    },
     "youtube_theme_edited": 1694969783,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tOHFktF5E1o"

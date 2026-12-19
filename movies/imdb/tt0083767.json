@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Creepshow",
     "overview": "Five grisly tales from a 1950s-style comic, including a murdered father rising from beyond, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
-    "popularity": 4.0397,
+    "popularity": 3.7981,
     "poster_path": "/4SoyTCEpsgLjX6yAyMsx3AsAyRQ.jpg",
     "production_companies": [
         {
@@ -64,10 +64,20 @@
     "tagline": "The most fun you'll ever have BEING SCARED!",
     "title": "Creepshow",
     "video": false,
-    "vote_average": 6.913,
-    "vote_count": 1227,
+    "vote_average": 6.912,
+    "vote_count": 1228,
     "youtube_theme_added": 1790297267,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xbmT041Oaoo"
+    },
     "youtube_theme_edited": 1790297267,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xbmT041Oaoo"

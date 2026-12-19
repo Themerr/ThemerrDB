@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "All the Bright Places",
     "overview": "Two teens facing personal struggles form a powerful bond as they embark on a cathartic journey chronicling the wonders of Indiana.",
-    "popularity": 3.3665,
+    "popularity": 3.4059,
     "poster_path": "/4SafxuMKQiw4reBiWKVZJpJn80I.jpg",
     "production_companies": [
         {
@@ -63,6 +63,16 @@
     "vote_count": 3105,
     "youtube_theme_added": 1717512145,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "yni82IQFsh8"
+    },
     "youtube_theme_edited": 1717512145,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=yni82IQFsh8"

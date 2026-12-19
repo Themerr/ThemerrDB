@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Philadelphia",
     "overview": "Two lawyers join forces to sue a prestigious law firm for AIDS discrimination. As their unlikely friendship develops, their courage overcomes the prejudice and corruption of their powerful adversaries.",
-    "popularity": 6.916,
+    "popularity": 7.1073,
     "poster_path": "/tFe5Yoo5zT495okA49bq1vPPkiV.jpg",
     "production_companies": [
         {
@@ -61,10 +61,25 @@
     "tagline": "No one would take on his case... until one man was willing to take on the system.",
     "title": "Philadelphia",
     "video": false,
-    "vote_average": 7.701,
-    "vote_count": 4871,
+    "vote_average": 7.7,
+    "vote_count": 4874,
     "youtube_theme_added": 1721930954,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "yq4yE_j3Vuk"
+    },
     "youtube_theme_edited": 1721930954,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=yq4yE_j3Vuk"

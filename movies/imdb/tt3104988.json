@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Crazy Rich Asians",
     "overview": "An American-born Chinese economics professor accompanies her boyfriend to Singapore for his best friend's wedding, only to get thrust into the lives of Asia's rich and famous.",
-    "popularity": 7.6399,
+    "popularity": 6.5608,
     "poster_path": "/1XxL4LJ5WHdrcYcihEZUCgNCpAW.jpg",
     "production_companies": [
         {
@@ -91,10 +91,20 @@
     "tagline": "The only thing crazier than love is family.",
     "title": "Crazy Rich Asians",
     "video": false,
-    "vote_average": 7.033,
-    "vote_count": 4153,
+    "vote_average": 7.032,
+    "vote_count": 4155,
     "youtube_theme_added": 1796244278,
     "youtube_theme_added_by": "37671266",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vzMCtzMFZ8g"
+    },
     "youtube_theme_edited": 1796244278,
     "youtube_theme_edited_by": "37671266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vzMCtzMFZ8g"

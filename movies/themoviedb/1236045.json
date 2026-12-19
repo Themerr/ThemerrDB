@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Animals",
     "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-    "popularity": 9.6914,
+    "popularity": 9.5591,
     "poster_path": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
     "production_companies": [
         {
@@ -78,10 +78,20 @@
     "tagline": "Power can't protect you.",
     "title": "Animals",
     "video": false,
-    "vote_average": 6.78,
-    "vote_count": 844,
+    "vote_average": 6.775,
+    "vote_count": 848,
     "youtube_theme_added": 1797046109,
     "youtube_theme_added_by": "183387396",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wvh0FEo8UGw"
+    },
     "youtube_theme_edited": 1797046109,
     "youtube_theme_edited_by": "183387396",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wvh0FEo8UGw"

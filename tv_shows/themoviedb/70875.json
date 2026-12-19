@@ -92,7 +92,7 @@
     "original_language": "ja",
     "original_name": "\u30bc\u30ed\u304b\u3089\u59cb\u3081\u308b\u9b54\u6cd5\u306e\u66f8",
     "overview": "When a half-beast mercenary teams up with a witch who is in search of a magical tome that can destroy the world, a grand adventure ensues.  Despite his hatred of witches, he enters an agreement that shewill make him human once she reaches her goal.",
-    "popularity": 4.6297,
+    "popularity": 4.2787,
     "poster_path": "/hqjNMqv0Pj4idFHsr5wUQRyJ8rV.jpg",
     "production_companies": [
         {
@@ -153,6 +153,23 @@
     "vote_count": 69,
     "youtube_theme_added": 1797050542,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "AT",
+                "CH",
+                "DE",
+                "JP"
+            ]
+        },
+        "status": "available",
+        "video_id": "rebY5tB1W6c"
+    },
     "youtube_theme_edited": 1797050542,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rebY5tB1W6c"

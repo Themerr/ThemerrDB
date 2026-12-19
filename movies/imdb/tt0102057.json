@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Hook",
     "overview": "The boy who wasn't supposed to grow up\u2014Peter Pan\u2014does just that, becoming a soulless corporate lawyer whose workaholism could cost him his wife and kids. During his trip to see Granny Wendy in London, the vengeful Capt. Hook kidnaps Peter's kids and forces Peter to return to Neverland.",
-    "popularity": 12.1028,
+    "popularity": 11.5097,
     "poster_path": "/a6rB1lGXoGms7gWxRfJneQmAjNV.jpg",
     "production_companies": [
         {
@@ -73,10 +73,20 @@
     "tagline": "To live would be an awfully big adventure.",
     "title": "Hook",
     "video": false,
-    "vote_average": 6.844,
-    "vote_count": 6020,
+    "vote_average": 6.845,
+    "vote_count": 6022,
     "youtube_theme_added": 1675909807,
     "youtube_theme_added_by": "2319445",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wdKYVxHr5kI"
+    },
     "youtube_theme_edited": 1675909807,
     "youtube_theme_edited_by": "2319445",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wdKYVxHr5kI"

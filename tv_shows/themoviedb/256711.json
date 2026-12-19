@@ -41,30 +41,6 @@
     ],
     "last_air_date": "2026-12-11",
     "last_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 8188252,
-        "name": "What You Have",
-        "overview": "The trial begins as Rudy, Deck and Bruiser race to find evidence before an explosive stand-off.",
-        "production_code": null,
-        "runtime": 43,
-        "season_number": 2,
-        "show_id": 256711,
-        "still_path": "/45sCAgWzJIi33AJ1GceKzTL1HuS.jpg",
-        "vote_average": 8.375,
-        "vote_count": 4
-    },
-    "name": "The Rainmaker",
-    "networks": [
-        {
-            "id": 30,
-            "logo_path": "/g1e0H0Ka97IG5SyInMXdJkHGKiH.png",
-            "name": "USA Network",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-18",
         "episode_number": 10,
         "episode_type": "finale",
@@ -79,6 +55,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Rainmaker",
+    "networks": [
+        {
+            "id": 30,
+            "logo_path": "/g1e0H0Ka97IG5SyInMXdJkHGKiH.png",
+            "name": "USA Network",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 20,
     "number_of_seasons": 2,
     "origin_country": [
@@ -87,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Rainmaker",
     "overview": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
-    "popularity": 35.6545,
+    "popularity": 34.8014,
     "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
     "production_companies": [
         {

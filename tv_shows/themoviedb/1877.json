@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "Phineas and Ferb",
     "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-    "popularity": 133.4033,
+    "popularity": 125.6151,
     "poster_path": "/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
     "production_companies": [
         {
@@ -194,6 +194,49 @@
     "vote_count": 1108,
     "youtube_theme_added": 1711934133,
     "youtube_theme_added_by": "28374251",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AR",
+                "AW",
+                "BO",
+                "BR",
+                "CA",
+                "CL",
+                "CO",
+                "CR",
+                "DO",
+                "EC",
+                "GF",
+                "GT",
+                "HK",
+                "HN",
+                "JM",
+                "KY",
+                "MQ",
+                "MX",
+                "NI",
+                "NZ",
+                "PA",
+                "PE",
+                "PY",
+                "SG",
+                "SV",
+                "TC",
+                "US",
+                "UY",
+                "VE",
+                "VI"
+            ]
+        },
+        "status": "available",
+        "video_id": "tz19bfsVlGs"
+    },
     "youtube_theme_edited": 1711934133,
     "youtube_theme_edited_by": "28374251",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tz19bfsVlGs"

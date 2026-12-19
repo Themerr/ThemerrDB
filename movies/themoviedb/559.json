@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Spider-Man 3",
     "overview": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
-    "popularity": 19.6301,
+    "popularity": 19.6012,
     "poster_path": "/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
     "production_companies": [
         {
@@ -80,9 +80,19 @@
     "title": "Spider-Man 3",
     "video": false,
     "vote_average": 6.49,
-    "vote_count": 16166,
+    "vote_count": 16168,
     "youtube_theme_added": 1675700689,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "toB4NJIX31U"
+    },
     "youtube_theme_edited": 1675700689,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=toB4NJIX31U"

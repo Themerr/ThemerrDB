@@ -24,6 +24,16 @@
     "url": "https://www.igdb.com/games/wwf-wrestlemania-2000",
     "youtube_theme_added": 1676166460,
     "youtube_theme_added_by": "42013603",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sGmvpt5o5Ws"
+    },
     "youtube_theme_edited": 1676166460,
     "youtube_theme_edited_by": "42013603",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sGmvpt5o5Ws"

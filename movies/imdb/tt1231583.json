@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Due Date",
     "overview": "Peter Highman must scramble across the US in five days to be present for the birth of his first child. He gets off to a bad start when his wallet and luggage are stolen, and put on the 'no-fly' list. Peter embarks on a terrifying journey when he accepts a ride from an actor.",
-    "popularity": 7.0878,
+    "popularity": 6.3825,
     "poster_path": "/sBxWS09pOOyXZ0dcnqfqqCAQGan.jpg",
     "production_companies": [
         {
@@ -71,9 +71,19 @@
     "title": "Due Date",
     "video": false,
     "vote_average": 6.391,
-    "vote_count": 6109,
+    "vote_count": 6110,
     "youtube_theme_added": 1699729630,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "w2LBIrx1SJ0"
+    },
     "youtube_theme_edited": 1699729630,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=w2LBIrx1SJ0"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Glory Road",
     "overview": "In 1966, Texas Western coach Don Haskins led the first all-black starting line-up for a college basketball team to the NCAA national championship.",
-    "popularity": 3.222,
+    "popularity": 3.0987,
     "poster_path": "/bGRSV5tStxDNPRLCewnOeeiZzrY.jpg",
     "production_companies": [
         {
@@ -63,6 +63,16 @@
     "vote_count": 843,
     "youtube_theme_added": 1719338026,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "t1e4yLrYVzM"
+    },
     "youtube_theme_edited": 1719338026,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=t1e4yLrYVzM"

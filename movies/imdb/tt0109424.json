@@ -26,7 +26,7 @@
     "original_language": "cn",
     "original_title": "\u91cd\u6176\u68ee\u6797",
     "overview": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant.",
-    "popularity": 14.1667,
+    "popularity": 12.8446,
     "poster_path": "/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg",
     "production_companies": [
         {
@@ -87,10 +87,20 @@
     "tagline": "If my memory of her has an expiration date, let it be 10,000 years...",
     "title": "Chungking Express",
     "video": false,
-    "vote_average": 8.0,
-    "vote_count": 2388,
+    "vote_average": 7.972,
+    "vote_count": 2389,
     "youtube_theme_added": 1711330045,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xwGZvpRf1GA"
+    },
     "youtube_theme_edited": 1711330045,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xwGZvpRf1GA"

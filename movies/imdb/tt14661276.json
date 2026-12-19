@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Ask Me to Dance",
     "overview": "Unlucky in love, Jack and Jill are destined to meet each other before the clock strikes midnight on New Years Eve.",
-    "popularity": 0.8411,
+    "popularity": 0.9218,
     "poster_path": "/u04ZJa53UZNfUEnv5H6bOZpLj73.jpg",
     "production_companies": [],
     "production_countries": [
@@ -50,6 +50,16 @@
     "vote_count": 13,
     "youtube_theme_added": 1723120161,
     "youtube_theme_added_by": "151985262",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "v7om-ZQS1Ss"
+    },
     "youtube_theme_edited": 1723120161,
     "youtube_theme_edited_by": "151985262",
     "youtube_theme_url": "https://www.youtube.com/watch?v=v7om-ZQS1Ss"

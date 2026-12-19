@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Moment",
     "overview": "A rising pop sensation navigates fame and industry pressures while preparing for her arena tour debut, revealing the transformation of underground culture into mainstream success.",
-    "popularity": 3.4179,
+    "popularity": 3.3271,
     "poster_path": "/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
     "production_companies": [
         {
@@ -81,10 +81,20 @@
     "tagline": "and it's a movie about brat and charli and a tour but none of it happened but maybe some of it did",
     "title": "The Moment",
     "video": false,
-    "vote_average": 6.205,
+    "vote_average": 6.168,
     "vote_count": 110,
     "youtube_theme_added": 1797036425,
     "youtube_theme_added_by": "53127687",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uqJ4aQRQ-G4"
+    },
     "youtube_theme_edited": 1797036425,
     "youtube_theme_edited_by": "53127687",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uqJ4aQRQ-G4"

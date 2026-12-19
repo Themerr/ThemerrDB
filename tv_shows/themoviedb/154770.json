@@ -56,11 +56,11 @@
         "id": 8219660,
         "name": "Episode 49",
         "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "production_code": null,
+        "runtime": 90,
         "season_number": 5,
         "show_id": 154770,
-        "still_path": null,
+        "still_path": "/kbi829qj6GEWADjznVi8nclWTiV.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -72,7 +72,7 @@
     "original_language": "zh",
     "original_name": "\u4f60\u597d\uff0c\u661f\u671f\u516d",
     "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
-    "popularity": 167.6292,
+    "popularity": 158.1705,
     "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
     "production_companies": [
         {
@@ -141,7 +141,7 @@
         },
         {
             "air_date": "2026-01-03",
-            "episode_count": 49,
+            "episode_count": 50,
             "id": 491437,
             "name": "2026",
             "overview": "",
@@ -165,6 +165,20 @@
     "vote_count": 12,
     "youtube_theme_added": 1711126207,
     "youtube_theme_added_by": "112841659",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "VN"
+            ]
+        },
+        "status": "available",
+        "video_id": "ySIC53Nak3Q"
+    },
     "youtube_theme_edited": 1711126207,
     "youtube_theme_edited_by": "112841659",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ySIC53Nak3Q"

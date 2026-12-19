@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Lost in Translation",
     "overview": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
-    "popularity": 11.8174,
+    "popularity": 9.9064,
     "poster_path": "/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
     "production_companies": [
         {
@@ -72,10 +72,25 @@
     "tagline": "Everyone wants to be found.",
     "title": "Lost in Translation",
     "video": false,
-    "vote_average": 7.377,
-    "vote_count": 8534,
+    "vote_average": 7.376,
+    "vote_count": 8537,
     "youtube_theme_added": 1777331926,
     "youtube_theme_added_by": "51765699",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "sCnBt9qCB8c"
+    },
     "youtube_theme_edited": 1777331926,
     "youtube_theme_edited_by": "51765699",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sCnBt9qCB8c"

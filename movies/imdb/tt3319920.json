@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Regression",
     "overview": "Minnesota, 1990. Detective Bruce Kenner investigates the case of young Angela, who accuses her father, John Gray, of an unspeakable crime. When John unexpectedly and without recollection admits guilt, renowned psychologist Dr. Raines is brought in to help him relive his memories and what they discover unmasks a horrifying nationwide mystery.",
-    "popularity": 4.0226,
+    "popularity": 3.6647,
     "poster_path": "/luHpMTmU1ygtEgdOTSSj0i9nd8E.jpg",
     "production_companies": [
         {
@@ -96,9 +96,19 @@
     "title": "Regression",
     "video": false,
     "vote_average": 5.597,
-    "vote_count": 1966,
+    "vote_count": 1968,
     "youtube_theme_added": 1722546069,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vax6vRHzNZM"
+    },
     "youtube_theme_edited": 1722546069,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vax6vRHzNZM"

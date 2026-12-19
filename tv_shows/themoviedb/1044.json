@@ -50,7 +50,7 @@
     "original_language": "en",
     "original_name": "Planet Earth",
     "overview": "David Attenborough celebrates the amazing variety of the natural world in this epic documentary series, filmed over four years across 64 different countries.",
-    "popularity": 19.7193,
+    "popularity": 19.7626,
     "poster_path": "/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
     "production_companies": [
         {
@@ -119,10 +119,20 @@
     "status": "Ended",
     "tagline": "Prepare to see it as never before.",
     "type": "Miniseries",
-    "vote_average": 8.654,
-    "vote_count": 1351,
+    "vote_average": 8.653,
+    "vote_count": 1352,
     "youtube_theme_added": 1719501645,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vohg2HaEYr4"
+    },
     "youtube_theme_edited": 1719501645,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vohg2HaEYr4"

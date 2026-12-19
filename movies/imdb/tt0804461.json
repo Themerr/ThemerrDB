@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Death Sentence",
     "overview": "Nick Hume is a mild-mannered executive with a perfect life, until one gruesome night he witnesses something that changes him forever. Transformed by grief, Hume eventually comes to the disturbing conclusion that no length is too great when protecting his family.",
-    "popularity": 3.8735,
+    "popularity": 3.7425,
     "poster_path": "/3rdEAMh4a3pc7GO6fSkJwpt7BWX.jpg",
     "production_companies": [
         {
@@ -73,10 +73,20 @@
     "tagline": "Protect what's yours.",
     "title": "Death Sentence",
     "video": false,
-    "vote_average": 6.821,
-    "vote_count": 1350,
+    "vote_average": 6.822,
+    "vote_count": 1352,
     "youtube_theme_added": 1699801229,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "s7cKgOmhkPE"
+    },
     "youtube_theme_edited": 1699801229,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=s7cKgOmhkPE"

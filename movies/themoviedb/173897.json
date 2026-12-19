@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Resident Evil: The Final Chapter",
     "overview": "Picking up immediately after the events in Resident Evil: Retribution, Alice is the only survivor of what was meant to be humanity's final stand against the undead. Now, she must return to where the nightmare began - The Hive in Raccoon City, where the Umbrella Corporation is gathering its forces for a final strike against the only remaining survivors of the apocalypse.",
-    "popularity": 0.4592,
+    "popularity": 0.418,
     "poster_path": "/xPGDyzKROsyPtrky9U6OwUP5k5n.jpg",
     "production_companies": [
         {
@@ -92,10 +92,20 @@
     "tagline": "Evil comes home.",
     "title": "Resident Evil: The Final Chapter",
     "video": false,
-    "vote_average": 6.103,
-    "vote_count": 3732,
+    "vote_average": 6.102,
+    "vote_count": 3733,
     "youtube_theme_added": 1675713697,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wLBgDOHAG-M"
+    },
     "youtube_theme_edited": 1675713697,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wLBgDOHAG-M"

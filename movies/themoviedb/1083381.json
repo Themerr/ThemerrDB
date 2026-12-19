@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Backrooms",
     "overview": "A strange doorway appears in the basement of a furniture showroom.",
-    "popularity": 28.5997,
+    "popularity": 28.9529,
     "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "See how far it goes.",
     "title": "Backrooms",
     "video": false,
-    "vote_average": 7.0,
-    "vote_count": 4343,
+    "vote_average": 6.972,
+    "vote_count": 4349,
     "youtube_theme_added": 1790209629,
     "youtube_theme_added_by": "273565834",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "s0e9ZqQQ4Bs"
+    },
     "youtube_theme_edited": 1790209629,
     "youtube_theme_edited_by": "273565834",
     "youtube_theme_url": "https://www.youtube.com/watch?v=s0e9ZqQQ4Bs"

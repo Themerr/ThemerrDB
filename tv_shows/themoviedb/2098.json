@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Batman: The Animated Series",
     "overview": "Vowing to avenge the murder of his parents, Bruce Wayne devotes his life to wiping out crime in Gotham City as the masked vigilante \"Batman\".",
-    "popularity": 56.4141,
+    "popularity": 53.8228,
     "poster_path": "/lBomQFW1vlm1yUYMNSbFZ45R4Ox.jpg",
     "production_companies": [
         {
@@ -168,6 +168,16 @@
     "vote_count": 1960,
     "youtube_theme_added": 1721342263,
     "youtube_theme_added_by": "99855636",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rrmUk2YUm14"
+    },
     "youtube_theme_edited": 1721342263,
     "youtube_theme_edited_by": "99855636",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rrmUk2YUm14"

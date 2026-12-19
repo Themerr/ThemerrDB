@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "GoodFellas",
     "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
-    "popularity": 26.3815,
+    "popularity": 25.1972,
     "poster_path": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
     "production_companies": [
         {
@@ -65,9 +65,19 @@
     "title": "GoodFellas",
     "video": false,
     "vote_average": 8.451,
-    "vote_count": 15198,
+    "vote_count": 15205,
     "youtube_theme_added": 1710130919,
     "youtube_theme_added_by": "99565232",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "udjS5yhtT8I"
+    },
     "youtube_theme_edited": 1710130919,
     "youtube_theme_edited_by": "99565232",
     "youtube_theme_url": "https://www.youtube.com/watch?v=udjS5yhtT8I"

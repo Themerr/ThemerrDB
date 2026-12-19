@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Billy the Kid",
     "overview": "An epic romantic adventure series based on the life of famous American outlaw Billy the Kid \u2014 from his humble Irish roots, to his early days as a cowboy and gunslinger in the American frontier, to his pivotal role in the Lincoln County War and beyond.",
-    "popularity": 16.253,
+    "popularity": 16.2633,
     "poster_path": "/hwPPA0sqlU9kGRHDDyl4cVp4Vum.jpg",
     "production_companies": [
         {
@@ -190,6 +190,16 @@
     "vote_count": 183,
     "youtube_theme_added": 1707663274,
     "youtube_theme_added_by": "17396210",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wN61uzyUTWA"
+    },
     "youtube_theme_edited": 1707663274,
     "youtube_theme_edited_by": "17396210",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wN61uzyUTWA"

@@ -22,7 +22,7 @@
     "original_language": "fr",
     "original_title": "Alexandre Astier - Que ma joie demeure !",
     "overview": "In 1733, Johann Sebastian Bach gives an explosive and unexpected music lesson at the Leipzig church.",
-    "popularity": 0.525,
+    "popularity": 0.6202,
     "poster_path": "/4TrWYJSjnJARUNo4jT5PfeIuUFW.jpg",
     "production_companies": [
         {
@@ -57,6 +57,16 @@
     "vote_count": 63,
     "youtube_theme_added": 1710008330,
     "youtube_theme_added_by": "6182107",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "t_JzlnatUj4"
+    },
     "youtube_theme_edited": 1710008330,
     "youtube_theme_edited_by": "6182107",
     "youtube_theme_url": "https://www.youtube.com/watch?v=t_JzlnatUj4"

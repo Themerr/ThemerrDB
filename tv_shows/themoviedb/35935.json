@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/99Y64VK0KwyRWfaW6VdpDfPKNMo.jpg",
+    "backdrop_path": "/bXi8lEPppxvtNFDkgIw7nj19psC.jpg",
     "created_by": [],
     "episode_run_time": [
         23
@@ -60,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u5263\u98a8\u4f1d\u5947\u30d9\u30eb\u30bb\u30eb\u30af",
     "overview": "Guts, a wandering mercenary, joins the Band of the Hawk after being defeated in a duel by Griffith, the group's leader and founder. Together, they dominate every battle, but something menacing lurks in the shadows.",
-    "popularity": 27.7836,
+    "popularity": 25.3694,
     "poster_path": "/xctRBSZzvoHDHz38ZZUGxRYetvG.jpg",
     "production_companies": [
         {
@@ -117,10 +117,20 @@
     "status": "Ended",
     "tagline": "This sword is the proof that I have lived.",
     "type": "Scripted",
-    "vote_average": 8.508,
+    "vote_average": 8.5,
     "vote_count": 894,
     "youtube_theme_added": 1711225726,
     "youtube_theme_added_by": "95215142",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vZa0Yh6e7dw"
+    },
     "youtube_theme_edited": 1711225726,
     "youtube_theme_edited_by": "95215142",
     "youtube_theme_url": "https://www.youtube.com/watch?v=vZa0Yh6e7dw"

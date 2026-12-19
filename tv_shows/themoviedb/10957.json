@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Australian Survivor",
     "overview": "Tough and tenacious people are marooned on a tropical island with little more than the clothes on their backs and the drive to be the sole survivor.",
-    "popularity": 26.3723,
+    "popularity": 24.7458,
     "poster_path": "/m80RILgjpxE4q2Iea0ZYMfe26AJ.jpg",
     "production_companies": [
         {
@@ -246,6 +246,16 @@
     "vote_count": 33,
     "youtube_theme_added": 1796090085,
     "youtube_theme_added_by": "63773570",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sJ_fzfqI_-I"
+    },
     "youtube_theme_edited": 1796090085,
     "youtube_theme_edited_by": "63773570",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sJ_fzfqI_-I"

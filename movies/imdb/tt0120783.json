@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Parent Trap",
     "overview": "Hallie Parker and Annie James are identical twins who were separated at a young age due to their parents' divorce. Unbeknownst to their parents, the girls are sent to the same summer camp, where they meet, discover the truth about their relationship, and come up with a plan to switch places in an effort to reunite their mother and father.",
-    "popularity": 11.9968,
+    "popularity": 11.0175,
     "poster_path": "/p4dGmi8u9W0HHyVXcgWPoiFfKTF.jpg",
     "production_companies": [
         {
@@ -68,10 +68,20 @@
     "tagline": "Twice the Fun, Double the Trouble.",
     "title": "The Parent Trap",
     "video": false,
-    "vote_average": 7.219,
-    "vote_count": 4775,
+    "vote_average": 7.218,
+    "vote_count": 4776,
     "youtube_theme_added": 1721853505,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uzwKtY9oM7Y"
+    },
     "youtube_theme_edited": 1721853505,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uzwKtY9oM7Y"

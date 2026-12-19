@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Children of the Corn",
     "overview": "A traveling couple end up in an abandoned Nebraska town inhabited by a cult of murderous children who worship a demon that lives in the local cornfields.",
-    "popularity": 3.9641,
+    "popularity": 3.6545,
     "poster_path": "/jJTrFHu3rjAgP1lryKGEsC9hqyM.jpg",
     "production_companies": [
         {
@@ -92,6 +92,20 @@
     "vote_count": 1219,
     "youtube_theme_added": 1788550598,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "xOXZbvF1UUk"
+    },
     "youtube_theme_edited": 1788550598,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xOXZbvF1UUk"

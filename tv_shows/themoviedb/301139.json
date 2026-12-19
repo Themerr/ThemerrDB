@@ -26,7 +26,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-21",
+    "last_air_date": "2026-12-12",
     "last_episode_to_air": {
         "air_date": "2026-12-12",
         "episode_number": 10,
@@ -188,10 +188,10 @@
         "episode_number": 11,
         "episode_type": "standard",
         "id": 7903668,
-        "name": "Episode 11",
-        "overview": "",
+        "name": "I'm Heading for the Underground Temple",
+        "overview": "Aki and her friends head to the underground temple. What awaits them there is...",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 301139,
         "still_path": "/5x4FrokyNcLyprnoQ858ak2HFyc.jpg",
@@ -206,7 +206,7 @@
     "original_language": "ja",
     "original_name": "#\u30be\u30f3\u30d3\u3055\u304c\u3057\u3066\u307e\u3059",
     "overview": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it's amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for survival outside the safety of their small village, yet they've never felt more alive.",
-    "popularity": 7.5344,
+    "popularity": 7.0992,
     "poster_path": "/c26lzZbNEJTX5zxhlLSYEZerS3V.jpg",
     "production_companies": [
         {
@@ -273,6 +273,16 @@
     "vote_count": 2,
     "youtube_theme_added": 1791928923,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zhK-ugQnTgA"
+    },
     "youtube_theme_edited": 1791928923,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zhK-ugQnTgA"

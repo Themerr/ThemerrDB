@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "The Mummy",
     "overview": "Dashing legionnaire Rick O'Connell stumbles upon the hidden ruins of Hamunaptra while in the midst of a battle to claim the area in 1920s Egypt. It has been over three thousand years since former High Priest Imhotep suffered a fate worse than death as a punishment for a forbidden love\u2014along with a curse that guarantees eternal doom upon the world if he is ever awoken.",
-    "popularity": 16.6154,
+    "popularity": 14.8989,
     "poster_path": "/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
     "production_companies": [
         {
@@ -67,10 +67,20 @@
     "tagline": "The sands will rise. The heavens will part. The power will be unleashed.",
     "title": "The Mummy",
     "video": false,
-    "vote_average": 7.006,
-    "vote_count": 10704,
+    "vote_average": 7.007,
+    "vote_count": 10706,
     "youtube_theme_added": 1684685874,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ulw6HpyH6_U"
+    },
     "youtube_theme_edited": 1684685874,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=ulw6HpyH6_U"

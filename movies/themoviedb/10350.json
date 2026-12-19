@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Wing Commander",
     "overview": "In the mid-27th century, the Terran Confederation is at war with the vicious alien Kilrathi Empire. When the Kilrathi capture a crucial navigational device that could lead them to Earth, the Confederation\u2019s only hope rests with a small group of young fighter pilots. Lieutenant Christopher Blair, along with his wingman Todd 'Maniac' Marshall and Commander Jeanette 'Angel' Deveraux, must intercept the alien fleet and prevent the destruction of mankind. Battling overwhelming odds and racing against time, they face not only external threats but also inner fears and rivalries as they fight to save Earth from annihilation.",
-    "popularity": 2.0167,
+    "popularity": 2.0381,
     "poster_path": "/e3p2vkA4mnFaBlyAIntkZWkzOJW.jpg",
     "production_companies": [
         {
@@ -95,6 +95,16 @@
     "vote_count": 306,
     "youtube_theme_added": 1697056669,
     "youtube_theme_added_by": "46382192",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "unlisted",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zmeetS-hcfM"
+    },
     "youtube_theme_edited": 1697056669,
     "youtube_theme_edited_by": "46382192",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zmeetS-hcfM"

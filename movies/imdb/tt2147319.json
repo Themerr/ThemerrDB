@@ -22,7 +22,7 @@
     "original_language": "ja",
     "original_title": "\u30d8\u30eb\u30bf\u30fc\u30b9\u30b1\u30eb\u30bf\u30fc",
     "overview": "Top model Lilico, having recently undergone multiple cosmetic surgeries, begins to experience troubling side effects. As she desperately tries to retain her perfect image, Lilico descends into a world of nightmares and makes those around her miserable.",
-    "popularity": 4.1376,
+    "popularity": 4.1052,
     "poster_path": "/nrTHLNNjejHgoVVkJUowkTpndI0.jpg",
     "production_companies": [
         {
@@ -95,10 +95,20 @@
     "tagline": "How far will you go for beauty?",
     "title": "Helter Skelter",
     "video": false,
-    "vote_average": 6.8,
-    "vote_count": 188,
+    "vote_average": 6.7,
+    "vote_count": 189,
     "youtube_theme_added": 1791018282,
     "youtube_theme_added_by": "34431195",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rp8cmzmsPaI"
+    },
     "youtube_theme_edited": 1791018282,
     "youtube_theme_edited_by": "34431195",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rp8cmzmsPaI"

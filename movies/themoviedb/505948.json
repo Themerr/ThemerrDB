@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "I Am Mother",
     "overview": "A teenage girl is raised underground by a robot \"Mother\", designed to repopulate the earth following an extinction event. But their unique bond is threatened when an inexplicable stranger arrives with alarming news.",
-    "popularity": 3.6159,
+    "popularity": 3.5241,
     "poster_path": "/ayPSqlpYIbeq1RiDekx6W9WUqrL.jpg",
     "production_companies": [
         {
@@ -92,10 +92,20 @@
     "tagline": "She\u2019ll keep you safe.",
     "title": "I Am Mother",
     "video": false,
-    "vote_average": 6.717,
-    "vote_count": 3025,
+    "vote_average": 6.716,
+    "vote_count": 3027,
     "youtube_theme_added": 1719865741,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wWFbmTqEcyM"
+    },
     "youtube_theme_edited": 1719865741,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wWFbmTqEcyM"

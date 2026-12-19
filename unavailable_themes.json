@@ -1,7 +1,16 @@
 {
-  "videos_checked": 6951,
+  "videos_checked": 7984,
   "videos_total": 7984,
   "items": [
+    {
+      "item_type": "movie",
+      "id": 15,
+      "title": "Citizen Kane",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=vINmw-FTuZM",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
     {
       "item_type": "movie",
       "id": 532,
@@ -19,6 +28,15 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 982,
+      "title": "The Manchurian Candidate",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=u4V0uQE-nRY",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "movie",
@@ -40,12 +58,48 @@
     },
     {
       "item_type": "movie",
+      "id": 7512,
+      "title": "Idiocracy",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=zRJ7jdI1YdQ",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
+      "id": 8669,
+      "title": "Charlie Bartlett",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=xopGSplKkW4",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
+      "id": 8766,
+      "title": "Hellraiser: Bloodline",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=z0AoEM26HG4",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
       "id": 9427,
       "title": "The Full Monty",
       "youtube_theme_url": "https://www.youtube.com/watch?v=SMu9yjlSWBw",
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 9530,
+      "title": "RV",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=sjzR6375QME",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "movie",
@@ -64,6 +118,15 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 9644,
+      "title": "National Lampoon's Loaded Weapon 1",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=rgZpHiwTzi0",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "movie",
@@ -166,6 +229,15 @@
     },
     {
       "item_type": "movie",
+      "id": 16363,
+      "title": "The Best Little Whorehouse in Texas",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=t4CZ1aBpxwQ",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
       "id": 17609,
       "title": "Antichrist",
       "youtube_theme_url": "https://www.youtube.com/watch?v=_bv45yjPRAE",
@@ -256,6 +328,15 @@
     },
     {
       "item_type": "movie",
+      "id": 261410,
+      "title": "VeggieTales: God Wants Me to Forgive Them!?!",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=uYQtl9RCWag",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
       "id": 302666,
       "title": "10.0 Earthquake",
       "youtube_theme_url": "https://www.youtube.com/watch?v=52Y1hHjRaJM",
@@ -283,12 +364,39 @@
     },
     {
       "item_type": "movie",
+      "id": 345887,
+      "title": "The Equalizer 2",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=yM_mIz1Rs0k",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
       "id": 397243,
       "title": "The Autopsy of Jane Doe",
       "youtube_theme_url": "https://www.youtube.com/watch?v=Vc94ON-289E",
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "movie",
+      "id": 457799,
+      "title": "Extremely Wicked, Shockingly Evil and Vile",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=wI8y4VdsMGk",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
+      "id": 475303,
+      "title": "A Rainy Day in New York",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=u5e---kJoQs",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "movie",
@@ -364,6 +472,15 @@
     },
     {
       "item_type": "movie",
+      "id": 777831,
+      "title": "9 Bullets",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=xw53i95xXZM",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "movie",
       "id": 799735,
       "title": "Cirque du Soleil - Volta",
       "youtube_theme_url": "https://www.youtube.com/watch?v=U4DYHzHLczU",
@@ -388,6 +505,15 @@
       "reason": "not_returned",
       "checked_on": "2026-12-18",
       "changed_on": "2026-12-18"
+    },
+    {
+      "item_type": "movie",
+      "id": 985617,
+      "title": "Reality",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=uxAMCvp6am8",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "movie",
@@ -442,6 +568,33 @@
       "reason": "not_returned",
       "checked_on": "2026-12-16",
       "changed_on": "2026-12-16"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 60572,
+      "title": "Pok\u00e9mon",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=rg6CiPI6h2g",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 62104,
+      "title": "The Seven Deadly Sins",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=sDcsB8g6ZUc",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
+    },
+    {
+      "item_type": "tv_show",
+      "id": 66502,
+      "title": "Mars Intelligence Agency",
+      "youtube_theme_url": "https://www.youtube.com/watch?v=v0aeiDm3fAk",
+      "reason": "not_returned",
+      "checked_on": "2026-12-19",
+      "changed_on": "2026-12-19"
     },
     {
       "item_type": "tv_show",

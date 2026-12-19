@@ -106,7 +106,7 @@
     "original_language": "en",
     "original_name": "Lazarus",
     "overview": "In 2052, a Nobel Prize-winning neuroscientist develops a drug called Hapna \u2014 a cure-all that has the unexpected side-effect of causing death three years later. In response to this threat, a special force of agents\u2014nicknamed \"Lazarus\"\u2014 is assembled to take on the malevolent Skinner.",
-    "popularity": 41.2076,
+    "popularity": 33.4129,
     "poster_path": "/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
     "production_companies": [
         {
@@ -165,6 +165,20 @@
     "vote_count": 148,
     "youtube_theme_added": 1792880753,
     "youtube_theme_added_by": "30657709",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "t2C4dlMfaho"
+    },
     "youtube_theme_edited": 1792880753,
     "youtube_theme_edited_by": "30657709",
     "youtube_theme_url": "https://www.youtube.com/watch?v=t2C4dlMfaho"

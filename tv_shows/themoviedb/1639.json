@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Heroes",
     "overview": "Common people discover that they have super powers. Their lives intertwine as a devastating event must be prevented.",
-    "popularity": 62.4719,
+    "popularity": 59.5168,
     "poster_path": "/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg",
     "production_companies": [
         {
@@ -160,6 +160,16 @@
     "vote_count": 2771,
     "youtube_theme_added": 1792796594,
     "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xLA6TSnLols"
+    },
     "youtube_theme_edited": 1792796594,
     "youtube_theme_edited_by": "196570696",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xLA6TSnLols"

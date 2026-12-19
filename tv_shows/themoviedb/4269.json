@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "The Transformers",
     "overview": "The Transformers is the first animated television series in the Transformers franchise. The series depicts a war among giant robots that can transform into vehicles and other objects.",
-    "popularity": 35.9869,
+    "popularity": 35.8025,
     "poster_path": "/h0BLnOet7BtgrDpkU5KSSmiqQTg.jpg",
     "production_companies": [
         {
@@ -169,6 +169,16 @@
     "vote_count": 464,
     "youtube_theme_added": 1791747441,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xDtgkukwl3o"
+    },
     "youtube_theme_edited": 1791747441,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xDtgkukwl3o"

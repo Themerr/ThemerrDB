@@ -23,7 +23,7 @@
     "original_language": "en",
     "original_title": "Apostle",
     "overview": "In 1905, a man travels to a remote island in search of his missing sister who has been kidnapped by a mysterious religious cult.",
-    "popularity": 4.0901,
+    "popularity": 3.9131,
     "poster_path": "/rd269f2Yftxxam3EOJPYVwrvjIJ.jpg",
     "production_companies": [
         {
@@ -75,10 +75,20 @@
     "tagline": "Your god can't help you.",
     "title": "Apostle",
     "video": false,
-    "vote_average": 6.162,
-    "vote_count": 1702,
+    "vote_average": 6.163,
+    "vote_count": 1703,
     "youtube_theme_added": 1719428750,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "w28odloAkck"
+    },
     "youtube_theme_edited": 1719428750,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=w28odloAkck"

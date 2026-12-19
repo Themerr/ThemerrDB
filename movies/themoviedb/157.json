@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "Star Trek III: The Search for Spock",
     "overview": "A surprise visit from Spock's father provides a startling revelation: McCoy is harboring Spock's living essence.",
-    "popularity": 3.4155,
+    "popularity": 2.9568,
     "poster_path": "/yqEj0oPfKBMCz7YcCARHDgH7VFm.jpg",
     "production_companies": [
         {
@@ -75,6 +75,16 @@
     "vote_count": 1643,
     "youtube_theme_added": 1701747507,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xccJAIf8ukg"
+    },
     "youtube_theme_edited": 1701747507,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xccJAIf8ukg"

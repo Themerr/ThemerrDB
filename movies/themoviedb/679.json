@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Aliens",
     "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
-    "popularity": 16.4549,
+    "popularity": 14.8097,
     "poster_path": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "This time it's war.",
     "title": "Aliens",
     "video": false,
-    "vote_average": 7.97,
-    "vote_count": 11514,
+    "vote_average": 8.0,
+    "vote_count": 11518,
     "youtube_theme_added": 1701624115,
     "youtube_theme_added_by": "37486202",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wnPJRJbVEIg"
+    },
     "youtube_theme_edited": 1701624115,
     "youtube_theme_edited_by": "37486202",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wnPJRJbVEIg"

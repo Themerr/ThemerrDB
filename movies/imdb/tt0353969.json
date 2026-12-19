@@ -26,7 +26,7 @@
     "original_language": "ko",
     "original_title": "\uc0b4\uc778\uc758 \ucd94\uc5b5",
     "overview": "A sadistic serial rapist and murderer of young women terrorizes a small province in 1980s South Korea. To prevent further crimes, three increasingly desperate detectives with conflicting methods race against time to unravel the violent mind of the killer in a futile effort to solve the case.",
-    "popularity": 14.1308,
+    "popularity": 13.1153,
     "poster_path": "/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg",
     "production_companies": [
         {
@@ -74,10 +74,20 @@
     "tagline": "The worst of them will stay with you... forever.",
     "title": "Memories of Murder",
     "video": false,
-    "vote_average": 8.068,
-    "vote_count": 5040,
+    "vote_average": 8.067,
+    "vote_count": 5044,
     "youtube_theme_added": 1694968715,
     "youtube_theme_added_by": "5408803",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "x1K_8BFw3_g"
+    },
     "youtube_theme_edited": 1694968715,
     "youtube_theme_edited_by": "5408803",
     "youtube_theme_url": "https://www.youtube.com/watch?v=x1K_8BFw3_g"

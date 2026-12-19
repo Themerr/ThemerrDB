@@ -57,7 +57,7 @@
     "original_language": "en",
     "original_name": "The Civil War",
     "overview": "A documentary on the American Civil War narrated by Ken Burns, covering the secession of the Confederacy to the assassination of Abraham Lincoln.",
-    "popularity": 11.4929,
+    "popularity": 10.5779,
     "poster_path": "/qs6J3T0mfAlmoOOUt0B2d4zd6je.jpg",
     "production_companies": [
         {
@@ -139,6 +139,20 @@
     "vote_count": 142,
     "youtube_theme_added": 1797042730,
     "youtube_theme_added_by": "49214838",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "uZmxZThb084"
+    },
     "youtube_theme_edited": 1797042730,
     "youtube_theme_edited_by": "49214838",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uZmxZThb084"

@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Paths of Glory",
     "overview": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
-    "popularity": 6.5572,
+    "popularity": 5.9642,
     "poster_path": "/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg",
     "production_companies": [
         {
@@ -76,9 +76,19 @@
     "title": "Paths of Glory",
     "video": false,
     "vote_average": 8.257,
-    "vote_count": 3483,
+    "vote_count": 3485,
     "youtube_theme_added": 1721851834,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uCTy8QXkDcs"
+    },
     "youtube_theme_edited": 1721851834,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uCTy8QXkDcs"

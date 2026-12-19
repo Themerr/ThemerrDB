@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Blindspot",
     "overview": "A vast international plot explodes when a beautiful Jane Doe is discovered naked in Times Square, completely covered in mysterious, intricate tattoos with no memory of who she is or how she got there. But there's one tattoo that is impossible to miss: the name of FBI agent Kurt Weller, emblazoned across her back. \"Jane,\" Agent Weller and the rest of the FBI quickly realize that each mark on her body is a crime to solve, leading them closer to the truth about her identity and the mysteries to be revealed.",
-    "popularity": 47.7737,
+    "popularity": 45.7128,
     "poster_path": "/4AeYzamQmd9Fa6hawDmYKbdvBSe.jpg",
     "production_companies": [
         {
@@ -162,6 +162,16 @@
     "vote_count": 2616,
     "youtube_theme_added": 1715468495,
     "youtube_theme_added_by": "64591663",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "u2hDqHtVfSA"
+    },
     "youtube_theme_edited": 1715468495,
     "youtube_theme_edited_by": "64591663",
     "youtube_theme_url": "https://www.youtube.com/watch?v=u2hDqHtVfSA"

@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Chaplin",
     "overview": "An aged Charlie Chaplin narrates his life to his autobiography's editor, including his rise to wealth and comedic fame from poverty, his turbulent personal life and his run-ins with the FBI.",
-    "popularity": 4.5652,
+    "popularity": 4.5629,
     "poster_path": "/Aeltt5tl02zrEj4GoMynHc94lWG.jpg",
     "production_companies": [
         {
@@ -87,6 +87,16 @@
     "vote_count": 1284,
     "youtube_theme_added": 1717509704,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zdgyUes-_ZI"
+    },
     "youtube_theme_edited": 1797241756,
     "youtube_theme_edited_by": "168332544",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zdgyUes-_ZI"

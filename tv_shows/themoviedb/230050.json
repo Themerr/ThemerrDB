@@ -92,7 +92,7 @@
     "original_language": "ja",
     "original_name": "\u5e30\u9084\u8005\u306e\u9b54\u6cd5\u306f\u7279\u5225\u3067\u3059",
     "overview": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle\u2026and fail. But there\u2019s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
-    "popularity": 13.8899,
+    "popularity": 13.6563,
     "poster_path": "/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
     "production_companies": [
         {
@@ -185,6 +185,21 @@
     "vote_count": 56,
     "youtube_theme_added": 1715472582,
     "youtube_theme_added_by": "122589832",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "JP",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "uMyoVZcVJzk"
+    },
     "youtube_theme_edited": 1715472582,
     "youtube_theme_edited_by": "122589832",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uMyoVZcVJzk"

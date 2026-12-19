@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Beast Games",
     "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-    "popularity": 35.4009,
+    "popularity": 35.1671,
     "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
     "production_companies": [
         {
@@ -156,13 +156,13 @@
             "overview": "",
             "poster_path": "/3itZlypnOcVcqI5xxyO6nvJ52yM.jpg",
             "season_number": 1,
-            "vote_average": 6.8
+            "vote_average": 6.7
         },
         {
             "air_date": "2026-01-07",
             "episode_count": 10,
             "id": 485761,
-            "name": "Season 2",
+            "name": "Strong vs. Smart",
             "overview": "After a record-shattering first season, Beast Games is back! With a life-changing $5,000,000 prize on the line, MrBeast brings together 100 of the strongest and 100 of the smartest players on the planet. Will it be superhuman strength or super genius that takes home the grand prize? Each game will test the limits of human strength, intelligence, and strategy. What WOULDN'T you do for $5,000,000?",
             "poster_path": "/6Zww0KyC518xni9m12dA3qB392D.jpg",
             "season_number": 2,
@@ -172,7 +172,7 @@
             "air_date": "2026-12-16",
             "episode_count": 10,
             "id": 558017,
-            "name": "Season 3",
+            "name": "World Champions",
             "overview": "In Season Three, MrBeast unites competitors from every corner of the planet, each representing their nation in the battle for $5,000,000. Challenges of strength, skill, and strategy push every player to their limit, while bribes, betrayals, and twists reveal just how far they'll go for a chance at life-changing money. Alliances cross borders. Rivalries divide continents. Only one will emerge victorious. Who will take home the glory for their nation and be crowned the Beast Games world champion?",
             "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
             "season_number": 3,
@@ -190,8 +190,8 @@
     "status": "Returning Series",
     "tagline": "1,000 players. 5 million dollars. 1 winner.",
     "type": "Reality",
-    "vote_average": 7.3,
-    "vote_count": 267,
+    "vote_average": 7.308,
+    "vote_count": 268,
     "youtube_theme_added": 1797031497,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

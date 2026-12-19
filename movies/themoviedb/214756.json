@@ -27,7 +27,7 @@
     "original_language": "en",
     "original_title": "Ted 2",
     "overview": "Newlywed couple Ted and Tami-Lynn want to have a baby, but in order to qualify to be a parent, Ted will have to prove he's a person in a court of law.",
-    "popularity": 11.0652,
+    "popularity": 11.3429,
     "poster_path": "/38C91I7Xft0gyY7BITm8i4yvuRb.jpg",
     "production_companies": [
         {
@@ -82,10 +82,20 @@
     "tagline": "Thunder buddies for life.",
     "title": "Ted 2",
     "video": false,
-    "vote_average": 6.328,
-    "vote_count": 8340,
+    "vote_average": 6.327,
+    "vote_count": 8344,
     "youtube_theme_added": 1675648591,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sc5jHRNeTco"
+    },
     "youtube_theme_edited": 1675648591,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sc5jHRNeTco"

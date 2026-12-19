@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Blues Brothers 2000",
     "overview": "Finally released from prison, Elwood Blues is once again enlisted by Sister Mary Stigmata in her latest crusade to raise funds for a children's hospital. Hitting the road to re-unite the band and win the big prize at the New Orleans Battle of the Bands, Elwood is pursued cross-country by the cops.",
-    "popularity": 3.436,
+    "popularity": 2.7785,
     "poster_path": "/m8UyxXAaD3aorRKAZxed0LUvTd2.jpg",
     "production_companies": [
         {
@@ -67,10 +67,20 @@
     "tagline": "The Blues are back.",
     "title": "Blues Brothers 2000",
     "video": false,
-    "vote_average": 5.284,
-    "vote_count": 783,
+    "vote_average": 5.279,
+    "vote_count": 784,
     "youtube_theme_added": 1701575928,
     "youtube_theme_added_by": "10240016",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sfcqazhllJ4"
+    },
     "youtube_theme_edited": 1701575928,
     "youtube_theme_edited_by": "10240016",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sfcqazhllJ4"

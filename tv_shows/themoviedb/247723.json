@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "The Hunting Party",
     "overview": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
-    "popularity": 19.6901,
+    "popularity": 19.0893,
     "poster_path": "/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
     "production_companies": [
         {
@@ -130,6 +130,16 @@
     "vote_count": 115,
     "youtube_theme_added": 1797037393,
     "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tGVgc2D5imQ"
+    },
     "youtube_theme_edited": 1797037393,
     "youtube_theme_edited_by": "220218854",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tGVgc2D5imQ"

@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "The Green Mile",
     "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
-    "popularity": 29.2024,
+    "popularity": 28.256,
     "poster_path": "/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "production_companies": [
         {
@@ -69,9 +69,19 @@
     "title": "The Green Mile",
     "video": false,
     "vote_average": 8.504,
-    "vote_count": 20318,
+    "vote_count": 20326,
     "youtube_theme_added": 1701991595,
     "youtube_theme_added_by": "88998541",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xt5dkP9NIok"
+    },
     "youtube_theme_edited": 1701991595,
     "youtube_theme_edited_by": "88998541",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xt5dkP9NIok"

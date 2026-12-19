@@ -22,7 +22,7 @@
     "original_language": "it",
     "original_title": "Suspiria",
     "overview": "An American newcomer to a prestigious German ballet academy comes to realize that the school is a front for something sinister amid a series of grisly murders.",
-    "popularity": 6.1943,
+    "popularity": 5.9505,
     "poster_path": "/f4EJQrq5bKCqJK6I5moST9kur2p.jpg",
     "production_companies": [
         {
@@ -74,9 +74,19 @@
     "title": "Suspiria",
     "video": false,
     "vote_average": 7.438,
-    "vote_count": 3363,
+    "vote_count": 3364,
     "youtube_theme_added": 1675691344,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "woR3r-ujMTU"
+    },
     "youtube_theme_edited": 1675691344,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=woR3r-ujMTU"

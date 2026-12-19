@@ -66,7 +66,7 @@
         "season_number": 1,
         "show_id": 204154,
         "still_path": "/lNGa4dOCPmsa5EA3mqJLyY3zQ5l.jpg",
-        "vote_average": 7.233,
+        "vote_average": 7.2,
         "vote_count": 15
     },
     "name": "Scavengers Reign",
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Scavengers Reign",
     "overview": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued.",
-    "popularity": 13.3015,
+    "popularity": 13.3043,
     "poster_path": "/bFlVZV8TQbs8hcIY7PVYonYFMgK.jpg",
     "production_companies": [
         {
@@ -136,6 +136,16 @@
     "vote_count": 494,
     "youtube_theme_added": 1795032939,
     "youtube_theme_added_by": "258504389",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "unlisted",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uv7ig40ATPo"
+    },
     "youtube_theme_edited": 1795032939,
     "youtube_theme_edited_by": "258504389",
     "youtube_theme_url": "https://www.youtube.com/watch?v=uv7ig40ATPo"

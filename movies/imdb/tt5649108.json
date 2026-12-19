@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Thoroughbreds",
     "overview": "Lily and Amanda, two high school students living in suburban Connecticut, rekindle their unlikely friendship after years of drifting apart. Together, they devise a plan to kill Lily's abusive stepfather by hiring a lowlife drug dealer.",
-    "popularity": 2.4928,
+    "popularity": 2.7216,
     "poster_path": "/dBhskn3zQZu1DKy1ZjjmJRxJUxm.jpg",
     "production_companies": [
         {
@@ -69,6 +69,20 @@
     "vote_count": 1319,
     "youtube_theme_added": 1675627586,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "IL"
+            ]
+        },
+        "status": "available",
+        "video_id": "w3TpDQ0vsB4"
+    },
     "youtube_theme_edited": 1675627586,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=w3TpDQ0vsB4"

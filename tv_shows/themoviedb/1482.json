@@ -41,7 +41,7 @@
         "id": 70498,
         "name": "Trip to Tomorrow",
         "overview": "A bolt of lightning breaks Spidey's web, causing him to fall into a boxcar at a rail yard. In the boxcar, Spidey meets a young runaway who plans to ride a freight train out of New York City and become \"the Caped Protector of Podunk\".",
-        "production_code": "",
+        "production_code": null,
         "runtime": 15,
         "season_number": 3,
         "show_id": 1482,
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Spider-Man",
     "overview": "The bite of a radioactive spider transforms a teen into a superhero.",
-    "popularity": 18.3111,
+    "popularity": 18.7336,
     "poster_path": "/y85QOYMhcZsEfHbrntBv5SZXH1w.jpg",
     "production_companies": [
         {
@@ -138,10 +138,20 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.875,
+    "vote_average": 7.9,
     "vote_count": 253,
     "youtube_theme_added": 1797052823,
     "youtube_theme_added_by": "7787007",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xsx3JCw62WQ"
+    },
     "youtube_theme_edited": 1797052823,
     "youtube_theme_edited_by": "7787007",
     "youtube_theme_url": "https://www.youtube.com/watch?v=xsx3JCw62WQ"

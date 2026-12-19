@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Prometheus",
     "overview": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race.",
-    "popularity": 12.2364,
+    "popularity": 10.9411,
     "poster_path": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg",
     "production_companies": [
         {
@@ -90,9 +90,23 @@
     "title": "Prometheus",
     "video": false,
     "vote_average": 6.617,
-    "vote_count": 13931,
+    "vote_count": 13934,
     "youtube_theme_added": 1675716765,
     "youtube_theme_added_by": "15357950",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "rzI3AdpA9e4"
+    },
     "youtube_theme_edited": 1675716765,
     "youtube_theme_edited_by": "15357950",
     "youtube_theme_url": "https://www.youtube.com/watch?v=rzI3AdpA9e4"

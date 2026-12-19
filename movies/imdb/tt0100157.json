@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Misery",
     "overview": "After an accident, acclaimed novelist Paul Sheldon is rescued by a nurse who claims to be his biggest fan.  Her obsession takes a dark turn when she holds him captive in her remote Colorado home and forces him to write back to life the popular literary character he killed off.",
-    "popularity": 8.2789,
+    "popularity": 7.7851,
     "poster_path": "/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg",
     "production_companies": [
         {
@@ -60,9 +60,19 @@
     "title": "Misery",
     "video": false,
     "vote_average": 7.754,
-    "vote_count": 5597,
+    "vote_count": 5599,
     "youtube_theme_added": 1706845871,
     "youtube_theme_added_by": "22507692",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wT_j3VZTDBY"
+    },
     "youtube_theme_edited": 1706845871,
     "youtube_theme_edited_by": "22507692",
     "youtube_theme_url": "https://www.youtube.com/watch?v=wT_j3VZTDBY"

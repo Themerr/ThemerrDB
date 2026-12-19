@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "The Penguin",
     "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
-    "popularity": 19.4964,
+    "popularity": 17.1716,
     "poster_path": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
     "production_companies": [
         {
@@ -152,6 +152,21 @@
     "vote_count": 1640,
     "youtube_theme_added": 1788429116,
     "youtube_theme_added_by": "192108971",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "tQEN_N-Nuhg"
+    },
     "youtube_theme_edited": 1788429116,
     "youtube_theme_edited_by": "192108971",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tQEN_N-Nuhg"

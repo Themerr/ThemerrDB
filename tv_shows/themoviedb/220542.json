@@ -28,19 +28,19 @@
     ],
     "last_air_date": "2026-12-11",
     "last_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 59,
-        "episode_type": "standard",
-        "id": 7810363,
-        "name": "The Banquet",
-        "overview": "Maomao and Lahan speak to the emissary from Shaoh. Many of the issues worrying Maomao seem to pile together.",
+        "air_date": "2026-12-18",
+        "episode_number": 60,
+        "episode_type": "mid_season",
+        "id": 7810366,
+        "name": "The Imperial Brother and the Princess of La",
+        "overview": "Maomao is reminded by Jinshi that she too is a candidate in his search for a wife.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 220542,
-        "still_path": "/sUFwfiSj5i2q3iXjOeI0iMaXhbL.jpg",
-        "vote_average": 7.8,
-        "vote_count": 4
+        "still_path": "/nZIK7XiE5Iz8YwSKOf5vTT75o96.jpg",
+        "vote_average": 8.0,
+        "vote_count": 2
     },
     "name": "The Apothecary Diaries",
     "networks": [
@@ -76,21 +76,21 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 60,
-        "episode_type": "mid_season",
-        "id": 7810366,
-        "name": "The Imperial Brother and the Princess of La",
+        "air_date": "2027-04-02",
+        "episode_number": 61,
+        "episode_type": "standard",
+        "id": 8293651,
+        "name": "Episode 61",
         "overview": "",
-        "production_code": null,
-        "runtime": 24,
+        "production_code": "",
+        "runtime": null,
         "season_number": 1,
         "show_id": 220542,
-        "still_path": "/nZIK7XiE5Iz8YwSKOf5vTT75o96.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 60,
+    "number_of_episodes": 72,
     "number_of_seasons": 1,
     "origin_country": [
         "JP"
@@ -98,7 +98,7 @@
     "original_language": "ja",
     "original_name": "\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068",
     "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
-    "popularity": 117.8216,
+    "popularity": 115.7321,
     "poster_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
     "production_companies": [
         {
@@ -169,7 +169,7 @@
         },
         {
             "air_date": "2023-10-22",
-            "episode_count": 60,
+            "episode_count": 72,
             "id": 329141,
             "name": "Season 1",
             "overview": "",
@@ -189,10 +189,20 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.678,
-    "vote_count": 734,
+    "vote_average": 8.68,
+    "vote_count": 735,
     "youtube_theme_added": 1706583416,
     "youtube_theme_added_by": "12708526",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "z9JZB08qy44"
+    },
     "youtube_theme_edited": 1706583416,
     "youtube_theme_edited_by": "12708526",
     "youtube_theme_url": "https://www.youtube.com/watch?v=z9JZB08qy44"

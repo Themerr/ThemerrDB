@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Adventures of Sonic the Hedgehog",
     "overview": "A comical, light-hearted and gag-driven adventure series based on the titular character, an arrogant and mischievous yet kind-hearted teenage hedgehog with the power to move at supersonic speeds. Sonic, with his idolizing young friend Tails, regularly oppose the wicked Dr. Ivo Robotnik, his robot henchmen Scratch, Grounder and Coconuts, and thwart their plans to conquer their home planet of Mobius.",
-    "popularity": 14.8394,
+    "popularity": 15.5678,
     "poster_path": "/z24YFviGeEGUgOw4TytKuC4izVM.jpg",
     "production_companies": [
         {
@@ -178,6 +178,16 @@
     "vote_count": 117,
     "youtube_theme_added": 1717128282,
     "youtube_theme_added_by": "3666446",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sLQRib_F7no"
+    },
     "youtube_theme_edited": 1717128282,
     "youtube_theme_edited_by": "3666446",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sLQRib_F7no"

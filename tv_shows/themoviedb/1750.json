@@ -74,7 +74,7 @@
     "original_language": "en",
     "original_name": "Doogie Howser, M.D.",
     "overview": "Doogie Howser is a doctor. He is also a 16-year-old genius who graduated college at age 10 and finished medical school at age 14. But he is still a teenager, with normal teenage friends and problems. But unlike a normal teenager, he is just learning to drive while also consulting on serious medical cases like heart transplants.",
-    "popularity": 25.6646,
+    "popularity": 25.1214,
     "poster_path": "/huXgSrmknIeZwH8NVxwI1JHkdmI.jpg",
     "production_companies": [
         {
@@ -163,6 +163,16 @@
     "vote_count": 139,
     "youtube_theme_added": 1797036343,
     "youtube_theme_added_by": "367127266",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "yP8ZhL3s-y4"
+    },
     "youtube_theme_edited": 1797036343,
     "youtube_theme_edited_by": "367127266",
     "youtube_theme_url": "https://www.youtube.com/watch?v=yP8ZhL3s-y4"

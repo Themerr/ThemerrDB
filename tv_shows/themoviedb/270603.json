@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
+    "backdrop_path": "/nEZcSckXC9zC8U3O0BkxksTOVPo.jpg",
     "created_by": [],
     "episode_run_time": [],
     "first_air_date": "2026-07-03",
@@ -24,21 +24,21 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-11",
+    "last_air_date": "2026-12-18",
     "last_episode_to_air": {
-        "air_date": "2026-12-11",
-        "episode_number": 24,
+        "air_date": "2026-12-18",
+        "episode_number": 25,
         "episode_type": "standard",
-        "id": 7445358,
-        "name": "Crystal of Evil Purpose",
-        "overview": "Elymas uses Dragonrage Deathgaze to destroy a Patchworque, and Kelt risks himself to save Ruche.",
+        "id": 7445359,
+        "name": "Nightmare",
+        "overview": "As the Dreamlord closes in, the party members share their stats with each other to maximize their strength.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 270603,
-        "still_path": "/4cOnoJdJJXSf1SvYOHKenkcJr0h.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "The Exiled Heavy Knight Knows How to Game the System",
     "networks": [
@@ -212,17 +212,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 25,
-        "episode_type": "standard",
-        "id": 7445359,
-        "name": "Nightmare",
-        "overview": "As the Dreamlord closes in, the party members share their stats with each other to maximize their strength.",
+        "air_date": "2026-12-25",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 7445361,
+        "name": "Elymas the Reincarnated Heavy Knight",
+        "overview": "",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 270603,
-        "still_path": "/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -234,7 +234,7 @@
     "original_language": "ja",
     "original_name": "\u8ffd\u653e\u3055\u308c\u305f\u8ee2\u751f\u91cd\u9a0e\u58eb\u306f\u30b2\u30fc\u30e0\u77e5\u8b58\u3067\u7121\u53cc\u3059\u308b",
     "overview": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life\u2014and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
-    "popularity": 20.7462,
+    "popularity": 21.1112,
     "poster_path": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
     "production_companies": [
         {
@@ -307,10 +307,24 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.767,
+    "vote_average": 7.8,
     "vote_count": 43,
     "youtube_theme_added": 1792870947,
     "youtube_theme_added_by": "183387396",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "sUMUBp8UbsA"
+    },
     "youtube_theme_edited": 1792870947,
     "youtube_theme_edited_by": "183387396",
     "youtube_theme_url": "https://www.youtube.com/watch?v=sUMUBp8UbsA"

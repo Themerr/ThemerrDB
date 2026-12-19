@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Boy",
     "overview": "Boy, an 11-year-old child and devout Michael Jackson fan who lives on the east coast of New Zealand in 1984, gets a chance to know his absentee criminal father, who has returned to find a bag of money he buried years ago.",
-    "popularity": 2.36,
+    "popularity": 2.4239,
     "poster_path": "/jOcwOnCwTbCvJm7jAbeSo4Jgv0H.jpg",
     "production_companies": [
         {
@@ -71,9 +71,19 @@
     "title": "Boy",
     "video": false,
     "vote_average": 7.279,
-    "vote_count": 528,
+    "vote_count": 529,
     "youtube_theme_added": 1717384033,
     "youtube_theme_added_by": "46075675",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tq2K8ak47nM"
+    },
     "youtube_theme_edited": 1717384033,
     "youtube_theme_edited_by": "46075675",
     "youtube_theme_url": "https://www.youtube.com/watch?v=tq2K8ak47nM"

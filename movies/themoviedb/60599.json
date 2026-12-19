@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Arbitrage",
     "overview": "A troubled hedge fund magnate, desperate to complete the sale of his trading empire, makes an error that forces him to turn to an unlikely person for help.",
-    "popularity": 3.474,
+    "popularity": 3.5846,
     "poster_path": "/oVJF2KTmNB8ZFkp0aUSay7d0Opf.jpg",
     "production_companies": [
         {
@@ -81,10 +81,20 @@
     "tagline": "Power is the best alibi.",
     "title": "Arbitrage",
     "video": false,
-    "vote_average": 6.322,
-    "vote_count": 1002,
+    "vote_average": 6.318,
+    "vote_count": 1003,
     "youtube_theme_added": 1696277303,
     "youtube_theme_added_by": "118304977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "v3Pva5Xvs0I"
+    },
     "youtube_theme_edited": 1696277303,
     "youtube_theme_edited_by": "118304977",
     "youtube_theme_url": "https://www.youtube.com/watch?v=v3Pva5Xvs0I"

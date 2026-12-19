@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Natural Born Killers",
     "overview": "Two victims of traumatized childhoods become lovers and serial murderers irresponsibly glorified by the mass media.",
-    "popularity": 7.4856,
+    "popularity": 6.8957,
     "poster_path": "/fEKZwT91gxvkAoyPgpNXo8W5fu0.jpg",
     "production_companies": [
         {
@@ -97,10 +97,20 @@
     "tagline": "The media made them superstars.",
     "title": "Natural Born Killers",
     "video": false,
-    "vote_average": 7.043,
-    "vote_count": 4040,
+    "vote_average": 7.042,
+    "vote_count": 4045,
     "youtube_theme_added": 1717127793,
     "youtube_theme_added_by": "170020039",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "skmSfXqPN3A"
+    },
     "youtube_theme_edited": 1717127793,
     "youtube_theme_edited_by": "170020039",
     "youtube_theme_url": "https://www.youtube.com/watch?v=skmSfXqPN3A"

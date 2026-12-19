@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Bewitched",
     "overview": "Thinking he can overshadow an unknown actress in the part, an egocentric actor unknowingly gets a witch cast in an upcoming television remake of the classic show \"Bewitched\".",
-    "popularity": 3.7781,
+    "popularity": 3.6158,
     "poster_path": "/8lx4EXmAZo8ogh4128UBZRQfCjI.jpg",
     "production_companies": [
         {
@@ -68,10 +68,20 @@
     "tagline": "Be warned. Be ready.",
     "title": "Bewitched",
     "video": false,
-    "vote_average": 5.093,
-    "vote_count": 1729,
+    "vote_average": 5.09,
+    "vote_count": 1732,
     "youtube_theme_added": 1697057157,
     "youtube_theme_added_by": "133672088",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zL1vcM3VSJs"
+    },
     "youtube_theme_edited": 1697057157,
     "youtube_theme_edited_by": "133672088",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zL1vcM3VSJs"

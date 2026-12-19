@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Charmed",
     "overview": "Set in the fictional college town of Hilltowne, Charmed follows the lives of three sisters, Macy, Mel and Maggie Vera who, after the tragic death of their mother, discover they are three of the most powerful witches of all time.",
-    "popularity": 28.3892,
+    "popularity": 27.5675,
     "poster_path": "/doXHjfOtEmX8kEq1tsMnNqq9YLZ.jpg",
     "production_companies": [
         {
@@ -178,6 +178,16 @@
     "vote_count": 501,
     "youtube_theme_added": 1722017281,
     "youtube_theme_added_by": "9526631",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-19",
+        "checked_on": "2026-12-19",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "zA3rqY4_kdc"
+    },
     "youtube_theme_edited": 1722017281,
     "youtube_theme_edited_by": "9526631",
     "youtube_theme_url": "https://www.youtube.com/watch?v=zA3rqY4_kdc"
