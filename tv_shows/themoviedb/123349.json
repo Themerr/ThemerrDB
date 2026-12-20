@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/ft9kPRULcAN7hgjvzpEfmtROiQR.jpg",
+    "created_by": [
+        {
+            "credit_id": "61faa5eeb6abc4001ccc668e",
+            "gender": 2,
+            "id": 3053046,
+            "name": "Ha Il-kwon",
+            "original_name": "\ud558\uc77c\uad8c",
+            "profile_path": "/bNwN0gVkE2RLPjBKVpXSn4D2mgi.jpg"
+        }
+    ],
+    "episode_run_time": [
+        69
+    ],
+    "first_air_date": "2022-05-06",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81016276",
+    "id": 123349,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2022-05-06",
+    "last_episode_to_air": {
+        "air_date": "2022-05-06",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 3622876,
+        "name": "The Last Performance",
+        "overview": "Through a longtime friend, Ah-yi and Il-deung learn of Ryu Min-hyuk's pained past. The magician disappears from the interrogation room.",
+        "production_code": "",
+        "runtime": 78,
+        "season_number": 1,
+        "show_id": 123349,
+        "still_path": "/54AI9YzrsO6cUj0oI6VkFEEAz0x.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
+    },
+    "name": "The Sound of Magic",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\uc548\ub098\ub77c\uc218\ub9c8\ub098\ub77c",
+    "overview": "An enigmatic magician living in an abandoned amusement park introduces magic into the life of a high schooler struggling with harsh realities.",
+    "popularity": 5.4854,
+    "poster_path": "/muaqMAPiEEYILOdDv72PC8sZ7HQ.jpg",
+    "production_companies": [
+        {
+            "id": 126468,
+            "logo_path": "/bPL10u0CNVqmSovalrbcZiwWvre.png",
+            "name": "Content Zium",
+            "origin_country": "KR"
+        },
+        {
+            "id": 164046,
+            "logo_path": "/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png",
+            "name": "SLL",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-05-06",
+            "episode_count": 6,
+            "id": 190636,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/s9JN8AcmnDjtFPHMH9r1LoFZHLQ.jpg",
+            "season_number": 1,
+            "vote_average": 8.2
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Do you believe in magic?",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 202,
+    "youtube_theme_added": 1797763958,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cjaO9Hf0UVg"
+    },
+    "youtube_theme_edited": 1797763958,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cjaO9Hf0UVg"
+}
