@@ -1,0 +1,70 @@
+{
+    "backdrop_path": "/3uwce3JKCqosGibw4IhNmWAQTQC.jpg",
+    "id": 1507701,
+    "name": "Apocalypse Z Collection",
+    "original_language": "es",
+    "original_name": "Apocalipsis Z - Colecci\u00f3n",
+    "overview": "The Apocalypse Z Collection features Spanish post-apocalyptic horror-action films based on the novels by Manel Loureiro. The plot revolves around survivors in a world where a rabies-like TSJ virus has turned humans into aggressive creatures.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/lTYGtgDRygku7iiFLWyiEc4wLzz.jpg",
+            "genre_ids": [
+                18,
+                28,
+                27
+            ],
+            "id": 1118031,
+            "media_type": "movie",
+            "original_language": "es",
+            "original_title": "Apocalipsis Z: el principio del fin",
+            "overview": "When a kind of rabies that transforms people into aggressive creatures spreads across the planet, Manel isolates himself at home with his cat, relying on his wits to survive; but soon they must go out in search of food, by land and by sea, dodging many dangers.",
+            "popularity": 8.068,
+            "poster_path": "/wIGJnIFQlESkC2rLpfA8EDHqk4g.jpg",
+            "release_date": "2024-10-04",
+            "softcore": false,
+            "title": "Apocalypse Z: The Beginning of the End",
+            "video": false,
+            "vote_average": 6.746,
+            "vote_count": 1401
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+            "genre_ids": [
+                28,
+                53,
+                27
+            ],
+            "id": 1507696,
+            "media_type": "movie",
+            "original_language": "es",
+            "original_title": "Apocalipsis Z: Nuevo mundo",
+            "overview": "The Canary Islands have become Europe\u2019s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+            "popularity": 15.5397,
+            "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+            "release_date": "2026-10-09",
+            "softcore": false,
+            "title": "Apocalypse Z: New World",
+            "video": false,
+            "vote_average": 6.152,
+            "vote_count": 299
+        }
+    ],
+    "poster_path": "/2pUaxggnRDxpStTZxnzrStvOCo1.jpg",
+    "youtube_theme_added": 1797765008,
+    "youtube_theme_added_by": "12687832",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "RQRbMxSk93c"
+    },
+    "youtube_theme_edited": 1797765008,
+    "youtube_theme_edited_by": "12687832",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=RQRbMxSk93c"
+}
