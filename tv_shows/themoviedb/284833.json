@@ -1,0 +1,292 @@
+{
+    "adult": false,
+    "backdrop_path": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+    "created_by": [
+        {
+            "credit_id": "67b75287bc84d56cbeba08c6",
+            "gender": 2,
+            "id": 1190517,
+            "name": "Michael Dante DiMartino",
+            "original_name": "Michael Dante DiMartino",
+            "profile_path": "/8ey06cRWYe5TlKl5tyYQf57kknw.jpg"
+        },
+        {
+            "credit_id": "67b7528f21d4708b60eaf35b",
+            "gender": 2,
+            "id": 1190518,
+            "name": "Bryan Konietzko",
+            "original_name": "Bryan Konietzko",
+            "profile_path": "/5lPnGvtATjmPakR96dqPW3v4u8q.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2026-10-09",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "https://www.paramountplus.com/shows/avatar-seven-havens",
+    "id": 284833,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-10-30",
+    "last_episode_to_air": {
+        "air_date": "2026-10-30",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7583961,
+        "name": "The Root Chakra",
+        "overview": "The fight for Ellora reaches its momentous conclusion, but powerful revelations from the past threaten to tear Pavi and Nisha apart.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 284833,
+        "still_path": "/ciHPwF8H49Cl01KW8LwlPOJFCtU.jpg",
+        "vote_average": 7.1,
+        "vote_count": 9
+    },
+    "name": "Avatar: Seven Havens",
+    "networks": [
+        {
+            "id": 4330,
+            "logo_path": "/fi83B1oztoS47xxcemFdPMhIzK.png",
+            "name": "Paramount+",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2027-05-21",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8124310,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 284833,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Avatar: Seven Havens",
+    "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
+    "popularity": 19.8949,
+    "poster_path": "/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
+    "production_companies": [
+        {
+            "id": 149943,
+            "logo_path": "/1xacI0DXJAe5YWPP0dTJV48B9na.png",
+            "name": "Avatar Studios",
+            "origin_country": "US"
+        },
+        {
+            "id": 4859,
+            "logo_path": "/wOF6aAYFE5BQryYyaMdQPqUWYwt.png",
+            "name": "Nickelodeon Animation Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-10-09",
+            "episode_count": 13,
+            "id": 443380,
+            "name": "Book One: Survival",
+            "overview": "",
+            "poster_path": "/efgXMFiHUQ0SjQqW1YJ0wEshevn.jpg",
+            "season_number": 1,
+            "vote_average": 6.4
+        },
+        {
+            "air_date": "2027-05-21",
+            "episode_count": 13,
+            "id": 557070,
+            "name": "Book Two: Discovery",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "New legends will rise.",
+    "type": "Scripted",
+    "vote_average": 8.796,
+    "vote_count": 226,
+    "youtube_theme_added": 1797763198,
+    "youtube_theme_added_by": "49214838",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "6MkXutFpOJg"
+    },
+    "youtube_theme_edited": 1797763198,
+    "youtube_theme_edited_by": "49214838",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=6MkXutFpOJg"
+}
