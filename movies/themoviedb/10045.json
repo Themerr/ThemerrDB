@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/dSbXXdDcnQFimUf1mhkPk5dkQU3.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/dSbXXdDcnQFimUf1mhkPk5dkQU3.jpg",
+        "id": 85946,
+        "name": "District 13 Collection",
+        "poster_path": "/f8duPjfo6wzbd7xLKwhbQYv986B.jpg"
+    },
+    "budget": 12000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "http://www.banlieue13-lefilm.com/",
+    "id": 10045,
+    "imdb_id": "tt0414852",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Banlieue 13",
+    "overview": "Set in the ghettos of Paris in 2010, an undercover cop and ex-thug try to infiltrate a gang in order to defuse a neutron bomb.",
+    "popularity": 3.4279,
+    "poster_path": "/uYIDJ15RLBsFFBSAkqjIirZCgVi.jpg",
+    "production_companies": [
+        {
+            "id": 6896,
+            "logo_path": "/2Q89KvzxTKB5BAv9RqFIPI1qb7E.png",
+            "name": "EuropaCorp",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2004-11-09",
+    "revenue": 11169386,
+    "runtime": 84,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Welcome to District B13. Welcome to the future",
+    "title": "District B13",
+    "video": false,
+    "vote_average": 6.822,
+    "vote_count": 2112,
+    "youtube_theme_added": 1797762575,
+    "youtube_theme_added_by": "50837748",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XM51W2scHk0"
+    },
+    "youtube_theme_edited": 1797762575,
+    "youtube_theme_edited_by": "50837748",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=XM51W2scHk0"
+}
