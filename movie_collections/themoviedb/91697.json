@@ -1,0 +1,94 @@
+{
+    "backdrop_path": "/fzHofvAjG9bLdgsblvz12Mv8UbX.jpg",
+    "id": 91697,
+    "name": "Battlestar Galactica (Reboot) Collection",
+    "original_language": "en",
+    "original_name": "Battlestar Galactica (Reboot) Collection",
+    "overview": "Follows the trials of the Colonial Fleet vessel Battlestar Galactica as it leads the last remaining humans on a search for Earth.  It's been 40 years since the 12 colonies of mankind have heard from their progeny, the Cylons -- robotic creatures who rose up and declared war on their masters, then disappeared. In a sudden, devastating strike, the Cylons return and lay waste to the colonies, aided by human-looking Cylon variants and an unwitting fifth columnist. The attack forces Commander William Adama to call into action his museum-piece warship, the Battlestar Galactica, and soon its company of hotshot fighter pilots is blasting away at the invaders. But their best efforts can't prevent the colonies' obliteration. Fleeing the Cylon genocide, the Galactica leads a rag-tag fleet of survivors on a lonely quest to find humanity's fabled 13th colony -- a planet known as Earth",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/eij2EOXCmX8wqmwH7ppd5nCzErz.jpg",
+            "genre_ids": [
+                878,
+                28,
+                18,
+                53,
+                10770
+            ],
+            "id": 69315,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Battlestar Galactica: Razor",
+            "overview": "The history and adventures of the Battlestar Pegasus, from shortly before the Cylon invasion to shortly after Lee Adama is made commander. The story is told through the eyes of and largely focuses on one particular member of Pegasus's crew, Kendra Shaw.",
+            "popularity": 2.1922,
+            "poster_path": "/pULPd1XzjoVAzHY8wK7AZVmJ3TV.jpg",
+            "release_date": "2007-11-12",
+            "softcore": false,
+            "title": "Battlestar Galactica: Razor",
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 484
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/snSFUEA5ftPfrXVb0xphitD2VrP.jpg",
+            "genre_ids": [
+                878,
+                28,
+                18
+            ],
+            "id": 105077,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Battlestar Galactica: The Plan",
+            "overview": "When the initial Cylon attack against the Twelve Colonies fails to achieve complete extermination of human life as planned, twin Number Ones (Cavils) embedded on Galactica and Caprica must improvise to destroy the human survivors.",
+            "popularity": 2.5293,
+            "poster_path": "/vwtHIRwwASCiX0Ku487DY7YZrag.jpg",
+            "release_date": "2009-10-27",
+            "softcore": false,
+            "title": "Battlestar Galactica: The Plan",
+            "video": false,
+            "vote_average": 6.723,
+            "vote_count": 515
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n9R9QqshUPVVHacPQyqe3Pt40ta.jpg",
+            "genre_ids": [
+                878,
+                10770,
+                28
+            ],
+            "id": 257368,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Battlestar Galactica: Blood & Chrome",
+            "overview": "The first Cylon war has been raging for 10 years and a young Ensign William Adama joins the fleet. Disappointed not to be assigned to a fighter but to a freighter, his co-pilot also isn't too keen on having a rookie flying his aircraft as he has only a short time before he again becomes a civilian. Their cargo is a civilian scientist, but they no sooner leave than she has new orders for them and a new destination. Although she\u2019s less than forthcoming about the details, Adama is keen\u2014particularly as it involves going into Cylon controlled space. However, nothing is as it seems.",
+            "popularity": 1.9182,
+            "poster_path": "/fuHuvxnfcPXZauX1Pm7qwmc9k5L.jpg",
+            "release_date": "2012-12-09",
+            "softcore": false,
+            "title": "Battlestar Galactica: Blood & Chrome",
+            "video": false,
+            "vote_average": 6.783,
+            "vote_count": 182
+        }
+    ],
+    "poster_path": "/ftyqh0sAnCIIu87hyuqd5jd7IAG.jpg",
+    "youtube_theme_added": 1797763410,
+    "youtube_theme_added_by": "49214838",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "XQowmzzdRr8"
+    },
+    "youtube_theme_edited": 1797763410,
+    "youtube_theme_edited_by": "49214838",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=XQowmzzdRr8"
+}
