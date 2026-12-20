@@ -1,0 +1,106 @@
+{
+    "adult": false,
+    "backdrop_path": "/sS8kgDkLWAi0Mx57DauMI5ZIZuu.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/6X8pUsAqgn3sJnBlMW6THviqfEM.jpg",
+        "id": 713969,
+        "name": "Gintama Collection",
+        "poster_path": "/fgEl1ELxd37gnj9Wy3t9sRyk5wU.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 1530941,
+    "imdb_id": "tt37931873",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u65b0\u5287\u5834\u7248 \u9280\u9b42 -\u5409\u539f\u5927\u708e\u4e0a-",
+    "overview": "Upon meeting a young boy named Seita who makes a living as a pickpocket, Gintoki discovers that he is pickpocketing out of a desire to meet his long-lost mother, Hinowa, Yoshiwara's number one courtesan. Gintoki and his friends venture to Yoshiwara to fulfill Seita's wish, but standing in their way is Housen, the Night King who rules Yoshiwara.",
+    "popularity": 3.4011,
+    "poster_path": "/ih3mFlEZzsN9uQT7P4Zvaq4GkSm.jpg",
+    "production_companies": [
+        {
+            "id": 3627,
+            "logo_path": "/pBfPYpzg5o3EoBPfrFKzTRi8MGr.png",
+            "name": "Warner Bros. Japan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 74440,
+            "logo_path": "/mf1nS1bfySc1XM5EmPZp4qsAOoy.png",
+            "name": "BN Pictures",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2026-02-13",
+    "revenue": 0,
+    "runtime": 124,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Gintama the Movie 2026: Yoshiwara in Flames",
+    "video": false,
+    "vote_average": 8.7,
+    "vote_count": 28,
+    "youtube_theme_added": 1797763156,
+    "youtube_theme_added_by": "111563000",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "EIzr-Mbl8G4"
+    },
+    "youtube_theme_edited": 1797763156,
+    "youtube_theme_edited_by": "111563000",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=EIzr-Mbl8G4"
+}
