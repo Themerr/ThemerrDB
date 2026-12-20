@@ -1,0 +1,168 @@
+{
+    "adult": false,
+    "backdrop_path": "/bEAzwrpau8d4dtAMGXQvSD0OKfg.jpg",
+    "created_by": [
+        {
+            "credit_id": "568ceafcc3a36828f50283ed",
+            "gender": 0,
+            "id": 1557637,
+            "name": "Marco Beretta",
+            "original_name": "Marco Beretta",
+            "profile_path": null
+        },
+        {
+            "credit_id": "568ceb0b9251417c06009cd4",
+            "gender": 0,
+            "id": 1558835,
+            "name": "Giorgio Welter",
+            "original_name": "Giorgio Welter",
+            "profile_path": null
+        },
+        {
+            "credit_id": "568ceb0392514132db02f771",
+            "gender": 1,
+            "id": 1558838,
+            "name": "Monica Rattazzi",
+            "original_name": "Monica Rattazzi",
+            "profile_path": null
+        },
+        {
+            "credit_id": "568ceaf292514132db02f76d",
+            "gender": 2,
+            "id": 1558836,
+            "name": "Philippe Alessandri",
+            "original_name": "Philippe Alessandri",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        26
+    ],
+    "first_air_date": "2014-04-19",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        }
+    ],
+    "homepage": "http://www.france3.fr/emissions/foot2rue-extreme",
+    "id": 64418,
+    "in_production": false,
+    "languages": [
+        "it",
+        "fr"
+    ],
+    "last_air_date": "2015-04-08",
+    "last_episode_to_air": {
+        "air_date": "2015-04-08",
+        "episode_number": 39,
+        "episode_type": "finale",
+        "id": 2061056,
+        "name": "Episode 39",
+        "overview": "",
+        "production_code": "",
+        "runtime": 26,
+        "season_number": 1,
+        "show_id": 64418,
+        "still_path": "/mYhFg8aH5rltJ6MBa9mrbOmnZdZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Extreme Football",
+    "networks": [
+        {
+            "id": 249,
+            "logo_path": "/1ePfTUHHvBlVQxa0Fltx5kWhIs5.png",
+            "name": "France 3",
+            "origin_country": "FR"
+        },
+        {
+            "id": 682,
+            "logo_path": "/uMMKGhrUmfXtE5SXLCyNtH6gJsV.png",
+            "name": "Canal J",
+            "origin_country": "FR"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 39,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "it",
+    "original_name": "Extreme Football",
+    "overview": "Every weekend, Samy and his friends meet up at a mall under construction that became their private street football arena, hidden from the eyes of the townspeople, A new and spectacular game has emerged, incorporating other urban sports such as komball, free-running, rollerblading, dance, acrobatics and gymnastics : Extreme Street Football. The game is on!",
+    "popularity": 6.8074,
+    "poster_path": "/onh6N4vvvPbyAn8gV4DnjDjilzo.jpg",
+    "production_companies": [
+        {
+            "id": 71692,
+            "logo_path": null,
+            "name": "Maga Animation Studio",
+            "origin_country": "IT"
+        },
+        {
+            "id": 59454,
+            "logo_path": "/rlWLaSgklwsoLEcwm3Zrc8ZVUcf.png",
+            "name": "T\u00e9l\u00e9 Images Productions",
+            "origin_country": "FR"
+        },
+        {
+            "id": 7131,
+            "logo_path": "/qpFsGoa96SytbWkhtkkpllu5Cch.png",
+            "name": "France T\u00e9l\u00e9visions",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2014-04-19",
+            "episode_count": 39,
+            "id": 71962,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/i8rbte8JqLvZBKmcsHDjSmWckzy.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 5.2,
+    "vote_count": 4,
+    "youtube_theme_added": 1797762625,
+    "youtube_theme_added_by": "91066652",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "tw5M3CKSgCU"
+    },
+    "youtube_theme_edited": 1797762625,
+    "youtube_theme_edited_by": "91066652",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=tw5M3CKSgCU"
+}
