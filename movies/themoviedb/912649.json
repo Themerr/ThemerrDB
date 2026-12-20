@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Venom: The Last Dance",
     "overview": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
-    "popularity": 16.3515,
+    "popularity": 14.7119,
     "poster_path": "/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg",
     "production_companies": [
         {
@@ -63,6 +63,12 @@
             "logo_path": "/1OzdKDnA4eyBmkf0LJ54dea4hat.png",
             "name": "Arad Productions",
             "origin_country": "US"
+        },
+        {
+            "id": 22213,
+            "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+            "name": "TSG Entertainment",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -91,7 +97,7 @@
     "tagline": "'Til death do they part.",
     "title": "Venom: The Last Dance",
     "video": false,
-    "vote_average": 6.655,
+    "vote_average": 6.7,
     "vote_count": 4755,
     "youtube_theme_added": 1790704198,
     "youtube_theme_added_by": "93882479",

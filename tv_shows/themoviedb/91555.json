@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/veIrzS2AkYm0UaYYcVw9ziWkJoB.jpg",
+    "backdrop_path": "/6Jzs7CghAsMRH05u4sOQG6eBM2M.jpg",
     "created_by": [],
     "episode_run_time": [
         86
@@ -22,7 +22,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-18",
+    "last_air_date": "2026-12-16",
     "last_episode_to_air": {
         "air_date": "2026-12-16",
         "episode_number": 50,
@@ -35,8 +35,8 @@
         "season_number": 8,
         "show_id": 91555,
         "still_path": "/ceIvnjqPEwMsZyUk6A8JXxtf5gm.jpg",
-        "vote_average": 9.0,
-        "vote_count": 1
+        "vote_average": 8.0,
+        "vote_count": 2
     },
     "name": "All Elite Wrestling: Dynamite",
     "networks": [
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 109.2849,
+    "popularity": 122.3504,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {
@@ -205,7 +205,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.823,
+    "vote_average": 7.8,
     "vote_count": 93,
     "youtube_theme_added": 1795463152,
     "youtube_theme_added_by": "246855873",

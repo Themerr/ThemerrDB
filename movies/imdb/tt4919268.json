@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Bad Boys: Ride or Die",
     "overview": "After their late former Captain is framed, Lowrey and Burnett try to clear his name, only to end up on the run themselves.",
-    "popularity": 9.983,
+    "popularity": 10.1525,
     "poster_path": "/oGythE98MYleE6mZlGs5oBGkux1.jpg",
     "production_companies": [
         {
@@ -56,6 +56,12 @@
             "id": 84792,
             "logo_path": "/7Rfr3Zu6QnHpXW2VdSEzUminAQd.png",
             "name": "2.0 Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 22213,
+            "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+            "name": "TSG Entertainment",
             "origin_country": "US"
         }
     ],
@@ -85,8 +91,8 @@
     "tagline": "Miami's finest are now its most wanted.",
     "title": "Bad Boys: Ride or Die",
     "video": false,
-    "vote_average": 7.301,
-    "vote_count": 3597,
+    "vote_average": 7.3,
+    "vote_count": 3598,
     "youtube_theme_added": 1721841351,
     "youtube_theme_added_by": "9526631",
     "youtube_theme_availability": {

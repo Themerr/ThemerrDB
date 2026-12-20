@@ -30,13 +30,13 @@
     ],
     "last_air_date": "2026-12-05",
     "last_episode_to_air": {
-        "air_date": "2026-12-12",
-        "episode_number": 3,
+        "air_date": "2026-12-19",
+        "episode_number": 4,
         "episode_type": "standard",
-        "id": 8229717,
-        "name": "Making the Pole Work for You",
-        "overview": "In the heart of Los Angeles, a goth band forms; Kenny's car trouble pairs him with an ally.",
-        "production_code": null,
+        "id": 8254730,
+        "name": "Bid Loudly and Carry a Big Stick",
+        "overview": "The buyers head back to Riverside, where Dusty and Lupe's locker overflows with merchandise.",
+        "production_code": "",
         "runtime": 42,
         "season_number": 19,
         "show_id": 34971,
@@ -53,21 +53,7 @@
             "origin_country": "US"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-19",
-        "episode_number": 4,
-        "episode_type": "standard",
-        "id": 8254730,
-        "name": "Bid Loudly and Carry a Big Stick",
-        "overview": "The buyers head back to Riverside, where Dusty and Lupe's locker overflows with merchandise.",
-        "production_code": "",
-        "runtime": 42,
-        "season_number": 19,
-        "show_id": 34971,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 371,
     "number_of_seasons": 19,
     "origin_country": [
@@ -76,7 +62,7 @@
     "original_language": "en",
     "original_name": "Storage Wars",
     "overview": "When rent is not paid on a storage locker for three months in California, the contents can be sold by an auctioneer as a single lot of items in the form of a cash-only auction. The show follows professional buyers who purchase the contents based only on a five-minute inspection of what they can see from the door when it is open. The goal is to turn a profit on the merchandise.",
-    "popularity": 23.7451,
+    "popularity": 24.2077,
     "poster_path": "/aI4HWTpEnps1lDyxy5vScazpxDy.jpg",
     "production_companies": [
         {

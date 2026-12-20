@@ -39,7 +39,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-11",
+    "last_air_date": "2026-12-18",
     "last_episode_to_air": {
         "air_date": "2026-12-18",
         "episode_number": 10,
@@ -48,12 +48,12 @@
         "name": "Who You Are",
         "overview": "Without their most important piece of evidence, time is running out for Rudy, Bruiser, and Deck. While Victor fears for his future, Sarah is pressured to make a deal that jeopardizes Rudy's case. Ultimately, Rudy has to go all in on a risky move.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 43,
         "season_number": 2,
         "show_id": 256711,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/p1iRuG8KriM3t4Gw4X5nKoY82St.jpg",
+        "vote_average": 8.0,
+        "vote_count": 1
     },
     "name": "The Rainmaker",
     "networks": [
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "The Rainmaker",
     "overview": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
-    "popularity": 34.8014,
+    "popularity": 43.4022,
     "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
     "production_companies": [
         {

@@ -69,7 +69,7 @@
     "original_language": "en",
     "original_name": "Dexter's Laboratory",
     "overview": "Dexter, a boy-genius with a secret laboratory, constantly battles his sister Dee Dee, who always gains access despite his best efforts to keep her out, as well as his arch-rival and neighbor, Mandark.",
-    "popularity": 65.5827,
+    "popularity": 65.5349,
     "poster_path": "/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
     "production_companies": [
         {
@@ -110,7 +110,7 @@
             "overview": "",
             "poster_path": "/6BVGCIQhXzx53BV31AeKYIeHsbL.jpg",
             "season_number": 1,
-            "vote_average": 6.7
+            "vote_average": 7.0
         },
         {
             "air_date": "1997-07-16",
@@ -120,7 +120,7 @@
             "overview": "",
             "poster_path": "/tfNnZswXlGdKZWwn8bzZQpqcsvV.jpg",
             "season_number": 2,
-            "vote_average": 7.0
+            "vote_average": 7.2
         },
         {
             "air_date": "2001-11-16",
@@ -130,7 +130,7 @@
             "overview": "",
             "poster_path": "/vxglO728J5SxXRQKaD0SErV4bXq.jpg",
             "season_number": 3,
-            "vote_average": 7.0
+            "vote_average": 7.2
         },
         {
             "air_date": "2002-11-22",
@@ -140,7 +140,7 @@
             "overview": "",
             "poster_path": "/ncc6NAZxRSLjEBduwiCMlcxoX3j.jpg",
             "season_number": 4,
-            "vote_average": 7.0
+            "vote_average": 7.2
         }
     ],
     "softcore": false,
@@ -154,8 +154,8 @@
     "status": "Ended",
     "tagline": "He skips grades. She just skips",
     "type": "Scripted",
-    "vote_average": 7.661,
-    "vote_count": 948,
+    "vote_average": 7.662,
+    "vote_count": 949,
     "youtube_theme_added": 1790300459,
     "youtube_theme_added_by": "297234381",
     "youtube_theme_availability": {

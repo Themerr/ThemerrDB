@@ -1,7 +1,16 @@
 {
     "adult": false,
     "backdrop_path": "/lL0rMeVqiOyVwmft6oPKQKbDYr6.jpg",
-    "created_by": [],
+    "created_by": [
+        {
+            "credit_id": "6b27cefd9a43941c976bbabb",
+            "gender": 2,
+            "id": 1090126,
+            "name": "Yukito Ayatsuji",
+            "original_name": "\u7dbe\u8fbb\u884c\u4eba",
+            "profile_path": "/3v5Xi9sshLH3WagVYW7iaDBUfwQ.jpg"
+        }
+    ],
     "episode_run_time": [
         20
     ],
@@ -60,7 +69,7 @@
     "original_language": "ja",
     "original_name": "Another",
     "overview": "When Kouichi arrives at his new school, he immediately senses something frightening in the atmosphere of his new class, something that no student wants to talk about and that seems to be related to a mysterious and silent girl.",
-    "popularity": 14.4226,
+    "popularity": 13.1727,
     "poster_path": "/h3YyESKtOy7Rrv7zymyF9kfpz7T.jpg",
     "production_companies": [
         {

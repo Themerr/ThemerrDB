@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 295509,
         "still_path": "/12oli2YqdwJ1FuTgxGbm4vLLrIg.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "The Legend of Kitchen Soldier",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "ko",
     "original_name": "\ucde8\uc0ac\ubcd1 \uc804\uc124\uc774 \ub418\ub2e4",
     "overview": "A plastic-spoon man is on his way to becoming a legendary army cook\u2014uncovering dark secrets within the base through his cooking skills.",
-    "popularity": 7.9432,
+    "popularity": 7.5877,
     "poster_path": "/nmYgPJiZebWUtL6D72D0Qp9ce0H.jpg",
     "production_companies": [
         {
@@ -98,7 +98,7 @@
             "overview": "Equipped with only an apron and a ladle, Kang Seong-jae becomes a legendary cook in the army.",
             "poster_path": "/p2pRVGvSeh6VTlJnoV6SJyGDps8.jpg",
             "season_number": 1,
-            "vote_average": 5.0
+            "vote_average": 6.8
         }
     ],
     "softcore": false,

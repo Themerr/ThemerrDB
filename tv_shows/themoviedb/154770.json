@@ -18,19 +18,19 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-10-24",
+    "last_air_date": "2026-12-12",
     "last_episode_to_air": {
-        "air_date": "2026-12-12",
-        "episode_number": 48,
+        "air_date": "2026-12-19",
+        "episode_number": 49,
         "episode_type": "standard",
-        "id": 8129056,
-        "name": "Episode 48",
+        "id": 8219660,
+        "name": "Episode 49",
         "overview": "",
         "production_code": null,
         "runtime": 90,
         "season_number": 5,
         "show_id": 154770,
-        "still_path": "/quJvGIYRiVAAGIC4vrqLr7WtZNr.jpg",
+        "still_path": "/kbi829qj6GEWADjznVi8nclWTiV.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -50,29 +50,29 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-19",
-        "episode_number": 49,
+        "air_date": "2026-12-26",
+        "episode_number": 50,
         "episode_type": "standard",
-        "id": 8219660,
-        "name": "Episode 49",
+        "id": 8297995,
+        "name": "Episode 50",
         "overview": "",
-        "production_code": null,
-        "runtime": 90,
+        "production_code": "",
+        "runtime": null,
         "season_number": 5,
         "show_id": 154770,
-        "still_path": "/kbi829qj6GEWADjznVi8nclWTiV.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 243,
-    "number_of_seasons": 5,
+    "number_of_episodes": 246,
+    "number_of_seasons": 6,
     "origin_country": [
         "CN"
     ],
     "original_language": "zh",
     "original_name": "\u4f60\u597d\uff0c\u661f\u671f\u516d",
     "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
-    "popularity": 158.1705,
+    "popularity": 142.4962,
     "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
     "production_companies": [
         {
@@ -91,7 +91,7 @@
     "seasons": [
         {
             "air_date": "2022-08-14",
-            "episode_count": 338,
+            "episode_count": 346,
             "id": 352717,
             "name": "Specials",
             "overview": "",
@@ -148,6 +148,16 @@
             "poster_path": "/re1pxa1ZeHRkhBeCToHg5XP502f.jpg",
             "season_number": 5,
             "vote_average": 0.0
+        },
+        {
+            "air_date": "2027-01-02",
+            "episode_count": 3,
+            "id": 565640,
+            "name": "Season 6",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 6,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -161,7 +171,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Reality",
-    "vote_average": 6.25,
+    "vote_average": 6.2,
     "vote_count": 12,
     "youtube_theme_added": 1711126207,
     "youtube_theme_added_by": "112841659",

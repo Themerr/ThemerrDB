@@ -1,6 +1,6 @@
 {
-  "videos_checked": 7984,
-  "videos_total": 7984,
+  "videos_checked": 8028,
+  "videos_total": 8028,
   "items": [
     {
       "item_type": "movie",
@@ -109,15 +109,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 9614,
-      "title": "Happy Gilmore",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=ZoTIL99TTOY",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "movie",

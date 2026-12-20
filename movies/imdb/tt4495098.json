@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "Gran Turismo",
     "overview": "The ultimate wish-fulfillment tale of a teenage Gran Turismo player whose gaming skills won him a series of Nissan competitions to become an actual professional racecar driver.",
-    "popularity": 11.6347,
+    "popularity": 10.5108,
     "poster_path": "/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg",
     "production_companies": [
         {
@@ -37,6 +37,12 @@
             "id": 5,
             "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
             "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 22213,
+            "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+            "name": "TSG Entertainment",
             "origin_country": "US"
         }
     ],
@@ -66,8 +72,8 @@
     "tagline": "From gamer to racer.",
     "title": "Gran Turismo",
     "video": false,
-    "vote_average": 7.676,
-    "vote_count": 3726,
+    "vote_average": 7.7,
+    "vote_count": 3730,
     "youtube_theme_added": 1696452785,
     "youtube_theme_added_by": "5408803",
     "youtube_theme_availability": {

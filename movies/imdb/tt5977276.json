@@ -21,13 +21,12 @@
     "id": 433502,
     "imdb_id": "tt5977276",
     "origin_country": [
-        "US",
         "GB"
     ],
     "original_language": "en",
     "original_title": "The Aftermath",
     "overview": "In the aftermath of World War II, a British colonel and his wife are assigned to live in Hamburg during the post-war reconstruction, but tensions arise with the German widower who lives with them.",
-    "popularity": 3.7133,
+    "popularity": 3.7638,
     "poster_path": "/sElLJXWwUmc3mgIqtMTDbYeeaZL.jpg",
     "production_companies": [
         {
@@ -41,19 +40,9 @@
             "logo_path": "/ujmuIln4o5ZK08NvI7GmSuV0jj6.png",
             "name": "Amusement Park Films",
             "origin_country": "DE"
-        },
-        {
-            "id": 43,
-            "logo_path": "/4RgIPr55kBakgupWkzdDxqXJEqr.png",
-            "name": "Fox Searchlight Pictures",
-            "origin_country": "US"
         }
     ],
     "production_countries": [
-        {
-            "iso_3166_1": "US",
-            "name": "United States"
-        },
         {
             "iso_3166_1": "GB",
             "name": "United Kingdom"
@@ -83,8 +72,8 @@
     "tagline": "",
     "title": "The Aftermath",
     "video": false,
-    "vote_average": 6.441,
-    "vote_count": 754,
+    "vote_average": 6.437,
+    "vote_count": 756,
     "youtube_theme_added": 1696209800,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

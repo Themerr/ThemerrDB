@@ -26,19 +26,19 @@
     ],
     "last_air_date": "2026-12-12",
     "last_episode_to_air": {
-        "air_date": "2026-12-12",
-        "episode_number": 11,
+        "air_date": "2026-12-19",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 7904346,
-        "name": "Canopus",
-        "overview": "Rumor spreads on the island that Fia is the Great Saint.",
+        "id": 7904347,
+        "name": "Fia Makes the Remote Islanders Her Subjects",
+        "overview": "Fia, with Saliera's help, treats the residents affected by yellow-speckle fever.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 285899,
-        "still_path": "/cQwtR2MX8YgFB16BZ4ZNWLaoXEn.jpg",
-        "vote_average": 6.5,
-        "vote_count": 1
+        "still_path": "/pGUL9ZRUoV5M2zLba9Me9z6rboa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "A Tale of the Secret Saint",
     "networks": [
@@ -56,17 +56,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-19",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 7904347,
-        "name": "Fia Makes the Remote Islanders Her Subjects",
-        "overview": "Fia, with Saliera's help, treats the residents affected by yellow-speckle fever.",
+        "air_date": "2026-12-20",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7904348,
+        "name": "The Great Saint of Dawn",
+        "overview": "An accident during the annual ceremony brings back memories of the past that will shape a new tomorrow.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 285899,
-        "still_path": "/pGUL9ZRUoV5M2zLba9Me9z6rboa.jpg",
+        "still_path": "/5tsRd2P7biVMwVVAuSLYeQBwLIL.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -78,7 +78,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u5927\u8056\u5973\u306f\u3001\u8056\u5973\u3067\u3042\u308b\u3053\u3068\u3092\u3072\u305f\u96a0\u3059",
     "overview": "Fia always dreamed of being a great knight, despite her lack of talent as a swordswoman. Then, a brush with death in battle awakens memories of her past life as the legendary Saint who defeated the Demon King. Her powers return, but so do the enemies who killed her once before. Fia vows to conceal her true identity to survive. But how can a knight resist using her powers to help those in need?",
-    "popularity": 6.4935,
+    "popularity": 8.4965,
     "poster_path": "/1ETsQwBbwtaPN9SeczbQzg2mo0n.jpg",
     "production_companies": [
         {
@@ -177,8 +177,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.7,
-    "vote_count": 5,
+    "vote_average": 7.25,
+    "vote_count": 6,
     "youtube_theme_added": 1792881370,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {
