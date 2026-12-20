@@ -1,0 +1,168 @@
+{
+    "adult": false,
+    "backdrop_path": "/fcIlUK2WJYyqI9AvDWDyYeElZyV.jpg",
+    "created_by": [
+        {
+            "credit_id": "545f54ec0e0a26042c008a23",
+            "gender": 2,
+            "id": 1321014,
+            "name": "Kyan Khojandi",
+            "original_name": "Kyan Khojandi",
+            "profile_path": "/e2XcdnMz6hCVz4skEZXjsEr9A72.jpg"
+        },
+        {
+            "credit_id": "64514825e194b000e2fe0499",
+            "gender": 2,
+            "id": 1383446,
+            "name": "Bruno Muschio",
+            "original_name": "Bruno Muschio",
+            "profile_path": "/m0kNhgkuKvRsTxjawoKZgiucRIt.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2011-08-29",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/fr-fr/browse/entity-b329134e-b113-49d6-827e-dd4e0616457f",
+    "id": 60715,
+    "in_production": false,
+    "languages": [
+        "fr"
+    ],
+    "last_air_date": "2025-02-14",
+    "last_episode_to_air": {
+        "air_date": "2025-02-14",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 5954303,
+        "name": "Bref. Is It Serious?",
+        "overview": "The next morning, a simple question: does what just happened matter?",
+        "production_code": "",
+        "runtime": 40,
+        "season_number": 2,
+        "show_id": 60715,
+        "still_path": "/w8nFtQd6v9oruMl3bpuQ8aY4ylu.jpg",
+        "vote_average": 9.5,
+        "vote_count": 6
+    },
+    "name": "Bref",
+    "networks": [
+        {
+            "id": 285,
+            "logo_path": "/9aotxauvc9685tq9pTcRJszuT06.png",
+            "name": "Canal+",
+            "origin_country": "FR"
+        },
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 88,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_name": "Bref",
+    "overview": "A lost thirty-something shares his struggles, from failed relationships to boring jobs and pointless nights out. Stuck in his routine at first, he slowly evolves, searching for meaning in his life. In short, he's just trying to live.",
+    "popularity": 15.9892,
+    "poster_path": "/ddCxr3JOEh8tTebrHlXv31wY37r.jpg",
+    "production_companies": [
+        {
+            "id": 104,
+            "logo_path": "/9aotxauvc9685tq9pTcRJszuT06.png",
+            "name": "Canal+",
+            "origin_country": "FR"
+        },
+        {
+            "id": 144048,
+            "logo_path": "/hTlv2U972uESfOjhriS14vTiT9E.png",
+            "name": "FKLG",
+            "origin_country": "FR"
+        },
+        {
+            "id": 202069,
+            "logo_path": "/iHONI5aqSYqErXdl1jkIH8u73lJ.png",
+            "name": "My Box",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2011-08-28",
+            "episode_count": 21,
+            "id": 84079,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/4786xVwt5fT5aaixdOiI91PMO7K.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2011-08-29",
+            "episode_count": 82,
+            "id": 60425,
+            "name": "Bref.",
+            "overview": "",
+            "poster_path": "/r0mOkdnz36xaF7FuSt9MGHfVp4M.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        },
+        {
+            "air_date": "2025-02-14",
+            "episode_count": 6,
+            "id": 440627,
+            "name": "bref.2",
+            "overview": "",
+            "poster_path": "/fqWhY44TEPAnNhlL7aur59x62ew.jpg",
+            "season_number": 2,
+            "vote_average": 9.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Life. In the beginning you are born, at the end you die. Between those, things happen. In short. This is the story of a guy, between those.",
+    "type": "Miniseries",
+    "vote_average": 8.173,
+    "vote_count": 200,
+    "youtube_theme_added": 1797763779,
+    "youtube_theme_added_by": "163308422",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "_a3Td1uuVLM"
+    },
+    "youtube_theme_edited": 1797763779,
+    "youtube_theme_edited_by": "163308422",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=_a3Td1uuVLM"
+}
