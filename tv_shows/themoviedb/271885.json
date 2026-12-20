@@ -1,0 +1,140 @@
+{
+    "adult": false,
+    "backdrop_path": "/7uVNWsjnmkvqpeqWHq5qpLBv3wd.jpg",
+    "created_by": [
+        {
+            "credit_id": "673b76d04b8ea061f53ab42c",
+            "gender": 1,
+            "id": 3722125,
+            "name": "Lee Jeong-lim",
+            "original_name": "\uc774\uc815\ub9bc",
+            "profile_path": "/vECGxw0lUSviNUqEiiuNHIhg3rZ.jpg"
+        }
+    ],
+    "episode_run_time": [
+        62
+    ],
+    "first_air_date": "2025-11-07",
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81900129",
+    "id": 271885,
+    "in_production": false,
+    "languages": [
+        "ko"
+    ],
+    "last_air_date": "2025-11-07",
+    "last_episode_to_air": {
+        "air_date": "2025-11-07",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 6506961,
+        "name": "Eun-su, Hui-su and Us",
+        "overview": "Pressured by Jin-young, Hui-su does the unthinkable. Can Eun-su find a way out of their hellish situation and finally break the cycle?",
+        "production_code": "",
+        "runtime": 58,
+        "season_number": 1,
+        "show_id": 271885,
+        "still_path": "/qtXMyeS4IOrwfKvoSakV69tBZ01.jpg",
+        "vote_average": 7.4,
+        "vote_count": 5
+    },
+    "name": "As You Stood By",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 8,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "KR"
+    ],
+    "original_language": "ko",
+    "original_name": "\ub2f9\uc2e0\uc774 \uc8fd\uc600\ub2e4",
+    "overview": "When two women plot to end an abusive marriage through murder, an unexpected visitor arrives \u2014 threatening to shatter everything they've carefully planned.",
+    "popularity": 4.9459,
+    "poster_path": "/3ciqsMz21p8xp5udriFjRGM5OYs.jpg",
+    "production_companies": [
+        {
+            "id": 83914,
+            "logo_path": "/nFcR2kd7vl5O3TITQs6x39BNo6Y.png",
+            "name": "Studio S",
+            "origin_country": "KR"
+        },
+        {
+            "id": 192587,
+            "logo_path": null,
+            "name": "Mizi Film",
+            "origin_country": "KR"
+        },
+        {
+            "id": 239477,
+            "logo_path": null,
+            "name": "Ghost Studio",
+            "origin_country": "KR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "KR",
+            "name": "South Korea"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-11-06",
+            "episode_count": 8,
+            "id": 419238,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/6ZX3RxTbC8LrAq4sTSzOe4RLLxv.jpg",
+            "season_number": 1,
+            "vote_average": 7.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Korean",
+            "iso_639_1": "ko",
+            "name": "\ud55c\uad6d\uc5b4"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Two desperate souls. One desperate choice.",
+    "type": "Miniseries",
+    "vote_average": 8.3,
+    "vote_count": 113,
+    "youtube_theme_added": 1797764629,
+    "youtube_theme_added_by": "220218854",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Jmk34tw4hJ8"
+    },
+    "youtube_theme_edited": 1797764629,
+    "youtube_theme_edited_by": "220218854",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Jmk34tw4hJ8"
+}
