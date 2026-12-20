@@ -1,0 +1,125 @@
+{
+    "adult": false,
+    "backdrop_path": "/h59F8NcFSlucTK7fUcndD9TB9jg.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 11222,
+    "imdb_id": "tt0075675",
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_title": "Der amerikanische Freund",
+    "overview": "Tom Ripley, an American who deals in forged art, is slighted at an auction in Hamburg by picture framer Jonathan Zimmerman. When Ripley is asked by gangster Raoul Minot to kill a rival, he suggests Zimmerman, and the two, exploiting Zimmerman's terminal illness, coerce him into being a hitman.",
+    "popularity": 2.0578,
+    "poster_path": "/pBi7QjQJbyEKK7Y5B1vHaEaO3BS.jpg",
+    "production_companies": [
+        {
+            "id": 45,
+            "logo_path": "/tUkNOAjyTt9D56DUeQfmmAFvwYQ.png",
+            "name": "Road Movies",
+            "origin_country": "DE"
+        },
+        {
+            "id": 27992,
+            "logo_path": null,
+            "name": "Wim Wenders Productions",
+            "origin_country": "DE"
+        },
+        {
+            "id": 223,
+            "logo_path": "/pdthRbCuXNlrGNwnmLFRxv5Zy3t.png",
+            "name": "Les Films du Losange",
+            "origin_country": "FR"
+        },
+        {
+            "id": 46,
+            "logo_path": "/3xFdKHLXPGHEbrAkmsepGE8974Y.png",
+            "name": "WDR",
+            "origin_country": "DE"
+        },
+        {
+            "id": 35378,
+            "logo_path": null,
+            "name": "Moli Films",
+            "origin_country": ""
+        },
+        {
+            "id": 10869,
+            "logo_path": null,
+            "name": "Filmverlag der Autoren",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1977-06-24",
+    "revenue": 0,
+    "runtime": 125,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The American Friend",
+    "video": false,
+    "vote_average": 7.102,
+    "vote_count": 481,
+    "youtube_theme_added": 1797763036,
+    "youtube_theme_added_by": "47943558",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-20",
+        "checked_on": "2026-12-20",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "gGcpTtP0CY0"
+    },
+    "youtube_theme_edited": 1797763036,
+    "youtube_theme_edited_by": "47943558",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=gGcpTtP0CY0"
+}
