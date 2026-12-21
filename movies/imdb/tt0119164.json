@@ -18,7 +18,7 @@
     "original_language": "en",
     "original_title": "The Full Monty",
     "overview": "Sheffield, England. Gaz, a jobless steelworker in need of quick cash persuades his mates to bare it all in a one-night-only strip show.",
-    "popularity": 3.8846,
+    "popularity": 4.2425,
     "poster_path": "/fjg4EvzoLZVcZli4BwJIytJ6yjn.jpg",
     "production_companies": [
         {
@@ -56,17 +56,20 @@
     "title": "The Full Monty",
     "video": false,
     "vote_average": 7.003,
-    "vote_count": 1904,
+    "vote_count": 1905,
     "youtube_theme_added": 1717122067,
     "youtube_theme_added_by": "64153223",
     "youtube_theme_availability": {
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "SMu9yjlSWBw"
+        "age_restricted": false,
+        "changed_on": "2026-12-21",
+        "checked_on": "2026-12-21",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "YqXFRmFl6lc"
     },
-    "youtube_theme_edited": 1717122067,
-    "youtube_theme_edited_by": "64153223",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=SMu9yjlSWBw"
+    "youtube_theme_edited": 1797841033,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=YqXFRmFl6lc"
 }
