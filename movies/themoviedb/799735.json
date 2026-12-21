@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Cirque du Soleil - Volta",
     "overview": "Cirque du Soleil presents VOLTA \u2013 an inspiring story about the freedom to choose and the thrill of blazing your own trail.",
-    "popularity": 0.6279,
+    "popularity": 0.5302,
     "poster_path": "/jTVpcyvOmJRVxrC21VLypwxcLR2.jpg",
     "production_companies": [],
     "production_countries": [],
@@ -46,13 +46,16 @@
     "youtube_theme_added": 1722965019,
     "youtube_theme_added_by": "65458960",
     "youtube_theme_availability": {
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "U4DYHzHLczU"
+        "age_restricted": false,
+        "changed_on": "2026-12-21",
+        "checked_on": "2026-12-21",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "wIo7oeeM7IQ"
     },
-    "youtube_theme_edited": 1722965019,
-    "youtube_theme_edited_by": "65458960",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=U4DYHzHLczU"
+    "youtube_theme_edited": 1797841643,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=wIo7oeeM7IQ"
 }
