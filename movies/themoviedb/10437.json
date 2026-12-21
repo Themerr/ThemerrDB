@@ -34,7 +34,7 @@
     "original_language": "en",
     "original_title": "The Muppet Christmas Carol",
     "overview": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
-    "popularity": 15.0595,
+    "popularity": 16.2053,
     "poster_path": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
     "production_companies": [
         {
@@ -54,6 +54,10 @@
         {
             "iso_3166_1": "US",
             "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
         }
     ],
     "release_date": "1992-12-11",
@@ -72,7 +76,7 @@
     "title": "The Muppet Christmas Carol",
     "video": false,
     "vote_average": 7.5,
-    "vote_count": 1276,
+    "vote_count": 1277,
     "youtube_theme_added": 1704393141,
     "youtube_theme_added_by": "154548452",
     "youtube_theme_availability": {

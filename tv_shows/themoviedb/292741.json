@@ -33,7 +33,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-10",
+    "last_air_date": "2026-12-17",
     "last_episode_to_air": {
         "air_date": "2026-12-17",
         "episode_number": 9,
@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
-        "vote_average": 8.5,
-        "vote_count": 11
+        "vote_average": 8.731,
+        "vote_count": 13
     },
     "name": "Nocturne",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 66.4448,
+    "popularity": 61.9584,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -144,8 +144,8 @@
     "status": "Returning Series",
     "tagline": "Outthink the killer. Outrun the lies.",
     "type": "Scripted",
-    "vote_average": 7.616,
-    "vote_count": 95,
+    "vote_average": 7.6,
+    "vote_count": 96,
     "youtube_theme_added": 1797028564,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

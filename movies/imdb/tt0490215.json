@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Silence",
     "overview": "In the 17th century, two Portuguese Jesuit priests travel to Japan in an attempt to locate their mentor, who is rumored to have committed apostasy, and to propagate Catholicism.",
-    "popularity": 5.5159,
+    "popularity": 5.5104,
     "poster_path": "/x5T0cQDYws0xRBVG4Q3wpcrcmax.jpg",
     "production_companies": [
         {
@@ -30,12 +30,6 @@
             "logo_path": "/buyfiDYTfPVTHxvYZ4yHu69zFPs.png",
             "name": "Waypoint Entertainment",
             "origin_country": "US"
-        },
-        {
-            "id": 23033,
-            "logo_path": null,
-            "name": "Cappa Defina Productions",
-            "origin_country": ""
         },
         {
             "id": 8870,
@@ -66,6 +60,30 @@
             "logo_path": "/ne0JUQ5s3GDi47Lwk0AVqUeQ2eV.png",
             "name": "EFO Films",
             "origin_country": "US"
+        },
+        {
+            "id": 51860,
+            "logo_path": "/74RVWMcfeT36lnZGY8NdI7OhGmr.png",
+            "name": "AI Film",
+            "origin_country": "GB"
+        },
+        {
+            "id": 37765,
+            "logo_path": "/qzSgwjZkVmruPVT6oUTocut4znA.png",
+            "name": "Verdi Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 211318,
+            "logo_path": "/caz3eGyRd4OW7oR31Aij5ZwjOXD.png",
+            "name": "Cecchi Gori USA",
+            "origin_country": "US"
+        },
+        {
+            "id": 36109,
+            "logo_path": "/wca0Jcidf2N1KAPicYMjGoKOmYu.png",
+            "name": "The Fyzz",
+            "origin_country": "GB"
         }
     ],
     "production_countries": [
@@ -80,6 +98,10 @@
         {
             "iso_3166_1": "US",
             "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
         }
     ],
     "release_date": "2016-12-23",
@@ -102,8 +124,8 @@
     "tagline": "Sometimes silence is the deadliest sound.",
     "title": "Silence",
     "video": false,
-    "vote_average": 7.121,
-    "vote_count": 3475,
+    "vote_average": 7.1,
+    "vote_count": 3477,
     "youtube_theme_added": 1722973141,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

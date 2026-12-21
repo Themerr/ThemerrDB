@@ -28,17 +28,17 @@
     ],
     "last_air_date": "2026-12-13",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7903861,
-        "name": "Conflict",
-        "overview": "Linka is consumed by rage in her rematch against the Quad Skeleton.",
+        "air_date": "2026-12-20",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7903862,
+        "name": "Trust",
+        "overview": "Misa attempts to seduce Lent to save her own skin. Linka becomes concerned and goes looking for him.",
         "production_code": null,
         "runtime": 23,
         "season_number": 1,
         "show_id": 333622,
-        "still_path": "/1pv4ClZkvwcy0UV5MLjMLunv7fv.jpg",
+        "still_path": "/iSYuYdaSN2YetrPOK5ewHW4dyfo.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -183,21 +183,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7903862,
-        "name": "Trust",
-        "overview": "Misa attempts to seduce Lent to save her own skin. Linka becomes concerned and goes looking for him.",
-        "production_code": null,
-        "runtime": 23,
-        "season_number": 1,
-        "show_id": 333622,
-        "still_path": "/iSYuYdaSN2YetrPOK5ewHW4dyfo.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -206,7 +192,7 @@
     "original_language": "ja",
     "original_name": "\u8cb8\u3057\u305f\u9b54\u529b\u306f\u3010\u30ea\u30dc\u6255\u3044\u3011\u3067\u5f37\u5236\u5fb4\u53ce",
     "overview": "In a world where magical Gifts determine your destiny, Lent\u2019s rare ability lets him lend his magic points to others. He forms an adventuring party called the Skypiercers with his friends, helping them become powerful heroes, only to be later cast aside as dead weight. Furious, Lent awakens the true power of his Gift: Forced Collection, the power to repossess magic. His revenge starts now.",
-    "popularity": 10.1701,
+    "popularity": 11.7184,
     "poster_path": "/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
     "production_companies": [
         {
@@ -279,7 +265,7 @@
             "overview": "",
             "poster_path": "/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
             "season_number": 1,
-            "vote_average": 6.8
+            "vote_average": 6.5
         }
     ],
     "softcore": false,
@@ -293,8 +279,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.389,
-    "vote_count": 9,
+    "vote_average": 6.955,
+    "vote_count": 11,
     "youtube_theme_added": 1792885350,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {

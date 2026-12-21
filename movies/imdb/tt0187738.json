@@ -10,20 +10,12 @@
     "budget": 54000000,
     "genres": [
         {
-            "id": 14,
-            "name": "Fantasy"
-        },
-        {
             "id": 27,
             "name": "Horror"
         },
         {
             "id": 28,
             "name": "Action"
-        },
-        {
-            "id": 53,
-            "name": "Thriller"
         }
     ],
     "homepage": "https://www.warnerbros.com/movies/blade-ii",
@@ -35,7 +27,7 @@
     "original_language": "en",
     "original_title": "Blade II",
     "overview": "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
-    "popularity": 8.1071,
+    "popularity": 8.773,
     "poster_path": "/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg",
     "production_companies": [
         {

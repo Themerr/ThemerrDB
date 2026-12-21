@@ -24,21 +24,21 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 10,
+        "air_date": "2026-12-20",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7890521,
-        "name": "Gold 'F'",
-        "overview": "Thanks to his training, Goku transforms into \"Super Saiyan God Super Saiyan.\" However, even when facing the power of a god, Frieza's eerie smile never fades as he transforms into his further evolved, ultimate form!",
+        "id": 7890527,
+        "name": "Climax 'F'",
+        "overview": "As the battle with Frieza continues, Vegeta takes over when Goku is caught off guard! Already drained, Frieza is driven back by Vegeta's attacks. Cornered and desperate, Frieza unleashes an atrocity that hurls the warriors of Earth into despair...!",
         "production_code": "",
         "runtime": 24,
         "season_number": 1,
         "show_id": 312359,
-        "still_path": "/iaXyuQLBqht9yo6io77jGW4qOSe.jpg",
-        "vote_average": 8.714,
-        "vote_count": 7
+        "still_path": "/2jpTtX2bUtYHkwW3K6x5GOs8rYx.jpg",
+        "vote_average": 8.3,
+        "vote_count": 3
     },
     "name": "Dragon Ball Super: Beerus",
     "networks": [
@@ -212,13 +212,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 11,
+        "air_date": "2026-12-27",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 7890527,
-        "name": "Climax 'F'",
+        "id": 7890528,
+        "name": "Universe 6's God of Destruction",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 1,
         "show_id": 312359,
@@ -234,8 +234,8 @@
     "original_language": "ja",
     "original_name": "\u30c9\u30e9\u30b4\u30f3\u30dc\u30fc\u30eb\u8d85 \u30d3\u30eb\u30b9",
     "overview": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
-    "popularity": 22.9306,
-    "poster_path": "/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
+    "popularity": 29.0454,
+    "poster_path": "/3brrJ6mSESdGh1uo2YON9tDVXXB.jpg",
     "production_companies": [
         {
             "id": 5542,
@@ -259,7 +259,7 @@
             "overview": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep. Even King Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear\u2026 Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza and suddenly appears before Goku. Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his allies a conflict that will shake the entire universe.",
             "poster_path": "/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
             "season_number": 1,
-            "vote_average": 8.6
+            "vote_average": 8.5
         }
     ],
     "softcore": false,

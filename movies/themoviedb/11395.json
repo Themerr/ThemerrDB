@@ -1,11 +1,11 @@
 {
     "adult": false,
-    "backdrop_path": "/p89QeYRc2u0rX0eKKU4TLJStwHO.jpg",
+    "backdrop_path": "/eXV8aqu3KWM0KbDUeTAdb4Ua4NX.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/oE29RMXjXApDsQkqhdewM9nb4zx.jpg",
         "id": 53159,
         "name": "The Santa Clause Collection",
-        "poster_path": "/kYg7IK8So0S77g9gqWeC8FqsyUa.jpg"
+        "poster_path": "/ce3ZgpfqA7M9ohEBnTuDkTF5hL9.jpg"
     },
     "budget": 22000000,
     "genres": [
@@ -35,7 +35,7 @@
     "original_language": "en",
     "original_title": "The Santa Clause",
     "overview": "On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself.",
-    "popularity": 14.0047,
+    "popularity": 15.5382,
     "poster_path": "/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg",
     "production_companies": [
         {
@@ -78,8 +78,8 @@
     "tagline": "This Christmas, the snow hits the fan.",
     "title": "The Santa Clause",
     "video": false,
-    "vote_average": 6.543,
-    "vote_count": 2450,
+    "vote_average": 6.5,
+    "vote_count": 2451,
     "youtube_theme_added": 1695233447,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

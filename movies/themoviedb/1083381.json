@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Backrooms",
     "overview": "A strange doorway appears in the basement of a furniture showroom.",
-    "popularity": 29.3349,
+    "popularity": 31.4028,
     "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
     "production_companies": [
         {
@@ -81,14 +81,24 @@
             "name": "English"
         },
         {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        },
+        {
+            "english_name": "Turkish",
+            "iso_639_1": "tr",
+            "name": "T\u00fcrk\u00e7e"
+        },
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
             "english_name": "Japanese",
             "iso_639_1": "ja",
             "name": "\u65e5\u672c\u8a9e"
-        },
-        {
-            "english_name": "Polish",
-            "iso_639_1": "pl",
-            "name": "polski"
         }
     ],
     "status": "Released",
@@ -96,7 +106,7 @@
     "title": "Backrooms",
     "video": false,
     "vote_average": 7.0,
-    "vote_count": 4355,
+    "vote_count": 4368,
     "youtube_theme_added": 1790209629,
     "youtube_theme_added_by": "273565834",
     "youtube_theme_availability": {

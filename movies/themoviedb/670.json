@@ -22,7 +22,7 @@
     "original_language": "ko",
     "original_title": "\uc62c\ub4dc\ubcf4\uc774",
     "overview": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
-    "popularity": 18.0252,
+    "popularity": 18.6706,
     "poster_path": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
     "production_companies": [
         {
@@ -59,14 +59,49 @@
             "english_name": "Korean",
             "iso_639_1": "ko",
             "name": "\ud55c\uad6d\uc5b4"
+        },
+        {
+            "english_name": "Kinyarwanda",
+            "iso_639_1": "rw",
+            "name": "Ikinyarwanda"
+        },
+        {
+            "english_name": "Malagasy",
+            "iso_639_1": "mg",
+            "name": ""
+        },
+        {
+            "english_name": "Hindi",
+            "iso_639_1": "hi",
+            "name": "\u0939\u093f\u0902\u0926\u0940"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Bengali",
+            "iso_639_1": "bn",
+            "name": "\u09ac\u09be\u0982\u09b2\u09be"
+        },
+        {
+            "english_name": "Afar",
+            "iso_639_1": "aa",
+            "name": "Qafar af"
+        },
+        {
+            "english_name": "Amharic",
+            "iso_639_1": "am",
+            "name": ""
         }
     ],
     "status": "Released",
     "tagline": "15 years of imprisonment, five days of vengeance.",
     "title": "Oldboy",
     "video": false,
-    "vote_average": 8.234,
-    "vote_count": 10562,
+    "vote_average": 8.233,
+    "vote_count": 10564,
     "youtube_theme_added": 1721854908,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

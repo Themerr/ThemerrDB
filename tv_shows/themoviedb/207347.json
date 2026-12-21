@@ -24,18 +24,18 @@
     ],
     "last_air_date": "2026-12-13",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 35,
+        "air_date": "2026-12-20",
+        "episode_number": 36,
         "episode_type": "standard",
-        "id": 7906182,
-        "name": "Just the Two of Us",
-        "overview": "Friends and classmates shower Taiki with birthday wishes, but it's Chinatsu's surprise that he can't stop thinking about. What does she have planned?",
+        "id": 7906184,
+        "name": "As Time Goes By",
+        "overview": "Hina puts on a brave face, but Taiki's latest news cuts deep. Kyo offers some wisdom from experience, while Taiki gears up for a tournament.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 207347,
-        "still_path": "/6PG68NFlMh0Aar65ZhnLWAKLAlF.jpg",
-        "vote_average": 9.0,
+        "still_path": "/rPACJVBhjh1B39ytzi7qXCqszpk.jpg",
+        "vote_average": 8.0,
         "vote_count": 1
     },
     "name": "Blue Box",
@@ -210,17 +210,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 36,
-        "episode_type": "standard",
-        "id": 7906184,
-        "name": "As Time Goes By",
-        "overview": "Hina puts on a brave face, but Taiki's latest news cuts deep. Kyo offers some wisdom from experience, while Taiki gears up for a tournament.",
+        "air_date": "2026-12-27",
+        "episode_number": 37,
+        "episode_type": "finale",
+        "id": 7906187,
+        "name": "Episode 37",
+        "overview": "",
         "production_code": null,
-        "runtime": 24,
+        "runtime": null,
         "season_number": 1,
         "show_id": 207347,
-        "still_path": "/rPACJVBhjh1B39ytzi7qXCqszpk.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -232,7 +232,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30aa\u306e\u30cf\u30b3",
     "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls\u2019 basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-    "popularity": 31.8598,
+    "popularity": 33.9956,
     "poster_path": "/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
     "production_companies": [
         {
@@ -293,7 +293,7 @@
             "overview": "",
             "poster_path": "/hBwmRpHriNX8wOOTwg8HZg9cRwf.jpg",
             "season_number": 1,
-            "vote_average": 7.3
+            "vote_average": 7.4
         }
     ],
     "softcore": false,

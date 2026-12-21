@@ -11,7 +11,9 @@
             "profile_path": "/7r5nEzNanuEhmxtpsKE1uCBU5Jd.jpg"
         }
     ],
-    "episode_run_time": [],
+    "episode_run_time": [
+        180
+    ],
     "first_air_date": "1995-05-14",
     "genres": [
         {
@@ -37,7 +39,7 @@
         "id": 562688,
         "name": "Part 2",
         "overview": "As the survivors get inside the airport terminal, they discover an odd environment. Sound does not reverberate, there is no electricity, and gadgets with batteries...",
-        "production_code": "",
+        "production_code": null,
         "runtime": 90,
         "season_number": 1,
         "show_id": 18197,
@@ -63,7 +65,7 @@
     "original_language": "en",
     "original_name": "The Langoliers",
     "overview": "A jet leaves on a red-eye flight from Los Angeles to Boston. But early in the flight, ten passengers awaken to a startling realization: All of the other passengers have vanished.",
-    "popularity": 8.6848,
+    "popularity": 9.4161,
     "poster_path": "/xcySnh6hHc98G94dF8sXNJuD0Rp.jpg",
     "production_companies": [
         {
@@ -114,7 +116,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Miniseries",
-    "vote_average": 6.392,
+    "vote_average": 6.4,
     "vote_count": 637,
     "youtube_theme_added": 1791243860,
     "youtube_theme_added_by": "34431195",

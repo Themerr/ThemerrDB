@@ -26,19 +26,19 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 11,
+        "air_date": "2026-12-20",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 7903948,
-        "name": "Attack",
-        "overview": "Hiro escorts a convoy to the Dexar system when a fleet suddenly blocks their path.",
+        "id": 7903949,
+        "name": "What Happens Twice Happens Thrice",
+        "overview": "Hiro escorts Count Dalenwald back to his territory, and they're ambushed by enemies as soon as they warp out.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 283692,
-        "still_path": "/phG0KYjJwy1O6elYWPBLuoawR4x.jpg",
+        "still_path": "/cCYKFRZms3yNlyc7BX8TSNTvEI4.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -52,17 +52,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 7903949,
-        "name": "What Happens Twice Happens Thrice",
+        "air_date": "2026-12-27",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7903950,
+        "name": "Conclusion",
         "overview": "",
         "production_code": null,
         "runtime": null,
         "season_number": 1,
         "show_id": 283692,
-        "still_path": "/cCYKFRZms3yNlyc7BX8TSNTvEI4.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -74,7 +74,7 @@
     "original_language": "ja",
     "original_name": "\u76ee\u899a\u3081\u305f\u3089\u6700\u5f37\u88c5\u5099\u3068\u5b87\u5b99\u8239\u6301\u3061\u305f\u3099\u3063\u305f\u306e\u3066\u3099\u3001\u4e00\u6238\u5efa\u3066\u76ee\u6307\u3057\u3066\u50ad\u5175\u3068\u3057\u3066\u81ea\u7531\u306b\u751f\u304d\u305f\u3044",
     "overview": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship. He takes to the stars as Hiro the mercenary, battling enemies and gathering allies along the way. But he soon faces a big problem: he has no home and, more importantly, no carbonated drinks! There's only one thing to do\u2026buy himself a house on a planet!",
-    "popularity": 7.0755,
+    "popularity": 8.9639,
     "poster_path": "/u7ZpGNdkpqvCiMKjMiK3ghBiJxG.jpg",
     "production_companies": [
         {
@@ -159,7 +159,7 @@
             "overview": "",
             "poster_path": "/uF5ls69ae5oskSCGcEGtXgwHy6N.jpg",
             "season_number": 1,
-            "vote_average": 0.0
+            "vote_average": 7.0
         }
     ],
     "softcore": false,

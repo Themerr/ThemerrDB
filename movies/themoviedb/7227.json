@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/flYEmZuMyDJKomYbprKzkbltXRw.jpg",
+    "backdrop_path": "/5p8XX0Pas0ljDH1dk7pMRe2vt54.jpg",
     "belongs_to_collection": {
         "backdrop_path": "/aahejNK1UOMWT2FNGOjgQDvczE.jpg",
         "id": 33938,
@@ -31,8 +31,8 @@
     "original_language": "en",
     "original_title": "Airport '77",
     "overview": "Flight 23 has crashed in the Bermuda Triangle after a hijacking gone wrong. Now the surviving passengers must brave panic, slow leaks, oxygen depletion, and more while attempting a daring plan, all while 200 feet underwater.",
-    "popularity": 2.8186,
-    "poster_path": "/m9b3frZR0Wu8I3ayN3QPrxfZMvC.jpg",
+    "popularity": 2.8991,
+    "poster_path": "/qrTnzY8wpYY6oVweyn3fXo4quby.jpg",
     "production_companies": [
         {
             "id": 33,
@@ -55,7 +55,7 @@
     ],
     "release_date": "1977-03-11",
     "revenue": 91100000,
-    "runtime": 114,
+    "runtime": 113,
     "softcore": false,
     "spoken_languages": [
         {
@@ -73,7 +73,7 @@
     "tagline": "Flight 23 has crashed in the Bermuda Triangle... passengers still alive, trapped underwater...",
     "title": "Airport '77",
     "video": false,
-    "vote_average": 5.603,
+    "vote_average": 5.6,
     "vote_count": 351,
     "youtube_theme_added": 1797546120,
     "youtube_theme_added_by": "291252574",

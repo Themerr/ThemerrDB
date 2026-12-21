@@ -25,12 +25,13 @@
     "id": 1403676,
     "imdb_id": "tt30850718",
     "origin_country": [
-        "RO"
+        "RO",
+        "US"
     ],
     "original_language": "en",
     "original_title": "April X",
     "overview": "When his twin sister April goes missing, Bax searches every corner of their futuristic, post-Soviet cityscape to find her, ultimately descending into madness.",
-    "popularity": 5.411,
+    "popularity": 4.6159,
     "poster_path": "/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
     "production_companies": [
         {
@@ -44,12 +45,6 @@
             "logo_path": null,
             "name": "Redflyingfox",
             "origin_country": "US"
-        },
-        {
-            "id": 311023,
-            "logo_path": null,
-            "name": "Ahoy Associates Entertainment (US)",
-            "origin_country": ""
         }
     ],
     "production_countries": [
@@ -77,7 +72,7 @@
     "tagline": "Find her. Find the truth.",
     "title": "April X",
     "video": false,
-    "vote_average": 5.15,
+    "vote_average": 5.2,
     "vote_count": 10,
     "youtube_theme_added": 1797241684,
     "youtube_theme_added_by": "257997264",

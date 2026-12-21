@@ -18,19 +18,19 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7424794,
-        "name": "An Egoist's Prospects",
-        "overview": "Fukuda's instructions leave Ashito and the others confused. Will Kiriki stop his selfish play?",
+        "air_date": "2026-12-20",
+        "episode_number": 12,
+        "episode_type": "mid_season",
+        "id": 7424795,
+        "name": "Premonition of Complete",
+        "overview": "Otomo subs in with a mission from Fukuda. Meanwhile, Ashito starts using his field vision on defense.",
         "production_code": null,
         "runtime": 25,
         "season_number": 2,
         "show_id": 126437,
-        "still_path": "/zAaBgjgHkdEfY6UzvBO8182b0aH.jpg",
+        "still_path": "/wU6QWnHWrkirr5JoimVBOlR7xo4.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -43,21 +43,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 12,
-        "episode_type": "mid_season",
-        "id": 7424795,
-        "name": "Premonition of Complete",
-        "overview": "",
-        "production_code": null,
-        "runtime": 25,
-        "season_number": 2,
-        "show_id": 126437,
-        "still_path": "/wU6QWnHWrkirr5JoimVBOlR7xo4.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 48,
     "number_of_seasons": 2,
     "origin_country": [
@@ -66,7 +52,7 @@
     "original_language": "ja",
     "original_name": "\u30a2\u30aa\u30a2\u30b7",
     "overview": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-    "popularity": 35.6231,
+    "popularity": 37.6136,
     "poster_path": "/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
     "production_companies": [
         {

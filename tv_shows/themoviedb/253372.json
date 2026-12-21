@@ -31,21 +31,21 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 6,
-        "episode_type": "standard",
-        "id": 7888767,
-        "name": "Hinge",
-        "overview": "Luke and Kalisha enlist an unlikely ally in their race against the clock. Tim and George scramble to reach their friends before it's too late.",
+        "air_date": "2026-12-20",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 7888770,
+        "name": "The Other Side",
+        "overview": "The final confrontation. Will our crew at last succeed in revealing the Institute's secrets or will Nolan and the Director once again manage to sweep their crimes under the rug?",
         "production_code": null,
-        "runtime": 46,
+        "runtime": 53,
         "season_number": 2,
         "show_id": 253372,
-        "still_path": "/9qTkVBraiaW0knHA4rn8klVJpm1.jpg",
-        "vote_average": 7.8,
-        "vote_count": 7
+        "still_path": "/l661E7OP2ZVRj8PReMJR4qCCOGi.jpg",
+        "vote_average": 8.7,
+        "vote_count": 5
     },
     "name": "The Institute",
     "networks": [
@@ -56,21 +56,7 @@
             "origin_country": "US"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 7,
-        "episode_type": "standard",
-        "id": 7888768,
-        "name": "Break On Through",
-        "overview": "Our heroes head back into the lion\u2019s den. Luke, Tim, and the crew grapple with an impossible decision.",
-        "production_code": null,
-        "runtime": 48,
-        "season_number": 2,
-        "show_id": 253372,
-        "still_path": "/i7zPI1Tf7ORfOKG2XX9ch97EYwO.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 16,
     "number_of_seasons": 2,
     "origin_country": [
@@ -79,7 +65,7 @@
     "original_language": "en",
     "original_name": "The Institute",
     "overview": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won\u2019t last, as his story and Luke\u2019s are destined to collide.",
-    "popularity": 18.5196,
+    "popularity": 27.9714,
     "poster_path": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
     "production_companies": [
         {
@@ -132,7 +118,7 @@
             "overview": "",
             "poster_path": "/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
             "season_number": 2,
-            "vote_average": 7.9
+            "vote_average": 8.3
         }
     ],
     "softcore": false,
@@ -146,7 +132,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.49,
+    "vote_average": 7.5,
     "vote_count": 241,
     "youtube_theme_added": 1797038111,
     "youtube_theme_added_by": "169986222",

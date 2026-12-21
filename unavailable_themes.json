@@ -1,6 +1,6 @@
 {
-  "videos_checked": 8028,
-  "videos_total": 8028,
+  "videos_checked": 8035,
+  "videos_total": 8035,
   "items": [
     {
       "item_type": "movie",
@@ -19,15 +19,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-18",
       "changed_on": "2026-12-18"
-    },
-    {
-      "item_type": "movie",
-      "id": 644,
-      "title": "A.I. Artificial Intelligence",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=YOGGP4TJrzg",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "movie",
@@ -85,15 +76,6 @@
     },
     {
       "item_type": "movie",
-      "id": 9427,
-      "title": "The Full Monty",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=SMu9yjlSWBw",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
       "id": 9530,
       "title": "RV",
       "youtube_theme_url": "https://www.youtube.com/watch?v=sjzR6375QME",
@@ -103,30 +85,12 @@
     },
     {
       "item_type": "movie",
-      "id": 9612,
-      "title": "Coneheads",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=aeyDtTcRvIs",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
       "id": 9644,
       "title": "National Lampoon's Loaded Weapon 1",
       "youtube_theme_url": "https://www.youtube.com/watch?v=rgZpHiwTzi0",
       "reason": "not_returned",
       "checked_on": "2026-12-19",
       "changed_on": "2026-12-19"
-    },
-    {
-      "item_type": "movie",
-      "id": 9890,
-      "title": "The Stepford Wives",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=c8yygOkG7qM",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
     },
     {
       "item_type": "movie",
@@ -157,54 +121,9 @@
     },
     {
       "item_type": "movie",
-      "id": 11619,
-      "title": "Flushed Away",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=eri0fFbXtPI",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 11870,
-      "title": "Big Fat Liar",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=SebB8tcu2yg",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
       "id": 12699,
       "title": "Hellraiser: Hellworld",
       "youtube_theme_url": "https://www.youtube.com/watch?v=femci_xt_2U",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 13485,
-      "title": "Holiday Inn",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=RmKZpfTzjeQ",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
-      "id": 15263,
-      "title": "McLintock!",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=bASQvwQBGQ8",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 15300,
-      "title": "Newsies",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=fHk9AG6X6sQ",
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
@@ -229,30 +148,12 @@
     },
     {
       "item_type": "movie",
-      "id": 17609,
-      "title": "Antichrist",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=_bv45yjPRAE",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
       "id": 20312,
       "title": "Interstate 60",
       "youtube_theme_url": "https://www.youtube.com/watch?v=oE5QYFxZvJ8",
       "reason": "not_returned",
       "checked_on": "2026-12-18",
       "changed_on": "2026-12-18"
-    },
-    {
-      "item_type": "movie",
-      "id": 22832,
-      "title": "Ninja Assassin",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=eQOljfklhTs",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
     },
     {
       "item_type": "movie",
@@ -310,15 +211,6 @@
     },
     {
       "item_type": "movie",
-      "id": 256040,
-      "title": "B\u0101hubali: The Beginning",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=Y6toKadvJlY",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
       "id": 261410,
       "title": "VeggieTales: God Wants Me to Forgive Them!?!",
       "youtube_theme_url": "https://www.youtube.com/watch?v=uYQtl9RCWag",
@@ -364,15 +256,6 @@
     },
     {
       "item_type": "movie",
-      "id": 397243,
-      "title": "The Autopsy of Jane Doe",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=Vc94ON-289E",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
       "id": 457799,
       "title": "Extremely Wicked, Shockingly Evil and Vile",
       "youtube_theme_url": "https://www.youtube.com/watch?v=wI8y4VdsMGk",
@@ -397,15 +280,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-17",
       "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 484641,
-      "title": "Anna",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=UPVduXszOnY",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "movie",
@@ -436,24 +310,6 @@
     },
     {
       "item_type": "movie",
-      "id": 744276,
-      "title": "After Ever Happy",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=eFI0DBIlt_U",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
-    },
-    {
-      "item_type": "movie",
-      "id": 755045,
-      "title": "Cirkus",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=X9lt-gS8QPk",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "movie",
       "id": 767401,
       "title": "1UP",
       "youtube_theme_url": "https://www.youtube.com/watch?v=Dbvo1mD-Of8",
@@ -469,15 +325,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-19",
       "changed_on": "2026-12-19"
-    },
-    {
-      "item_type": "movie",
-      "id": 799735,
-      "title": "Cirque du Soleil - Volta",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=U4DYHzHLczU",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "movie",
@@ -526,15 +373,6 @@
     },
     {
       "item_type": "tv_show",
-      "id": 3796,
-      "title": "Trailer Park Boys",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=1bhC0cbmre4",
-      "reason": "not_returned",
-      "checked_on": "2026-12-14",
-      "changed_on": "2026-12-14"
-    },
-    {
-      "item_type": "tv_show",
       "id": 8607,
       "title": "Defying Gravity",
       "youtube_theme_url": "https://www.youtube.com/watch?v=qfxjIeEk3oU",
@@ -550,15 +388,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-18",
       "changed_on": "2026-12-18"
-    },
-    {
-      "item_type": "tv_show",
-      "id": 31911,
-      "title": "Fullmetal Alchemist: Brotherhood",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=XCsppc963NI",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "tv_show",
@@ -586,15 +415,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-19",
       "changed_on": "2026-12-19"
-    },
-    {
-      "item_type": "tv_show",
-      "id": 79788,
-      "title": "Watchmen",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=dNtEgqomlwg",
-      "reason": "not_returned",
-      "checked_on": "2026-12-17",
-      "changed_on": "2026-12-17"
     },
     {
       "item_type": "tv_show",
@@ -643,15 +463,6 @@
     },
     {
       "item_type": "tv_show",
-      "id": 214649,
-      "title": "BULLBUSTER",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=XFJASIQA5Yo",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "tv_show",
       "id": 219543,
       "title": "Creature Commandos",
       "youtube_theme_url": "https://www.youtube.com/watch?v=nNPwzpinSIs",
@@ -694,33 +505,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-18",
       "changed_on": "2026-12-18"
-    },
-    {
-      "item_type": "tv_show",
-      "id": 248951,
-      "title": "The Strongest Magician in the Demon Lord's Army Was a Human",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=UUQne8gYFUk",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "tv_show",
-      "id": 284445,
-      "title": "Takopi's Original Sin",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=WiDaCVWxET4",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
-    },
-    {
-      "item_type": "tv_show",
-      "id": 293697,
-      "title": "I Want to End This Love Game",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=_1udbLh_96Q",
-      "reason": "not_returned",
-      "checked_on": "2026-12-16",
-      "changed_on": "2026-12-16"
     },
     {
       "item_type": "tv_show",

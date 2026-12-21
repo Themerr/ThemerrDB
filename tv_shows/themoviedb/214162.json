@@ -43,19 +43,19 @@
     ],
     "last_air_date": "2026-11-29",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 10,
+        "air_date": "2026-12-20",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7964307,
-        "name": "Scarecrows and Creepy Crawlers",
-        "overview": "Frank sets his eyes on getting a siren on his truck. Shred tries to make peace with a vengeful crow.",
+        "id": 7964309,
+        "name": "Runaway Dogs and Bullwhips",
+        "overview": "Emily's first event back in charge is overshadowed by a Pax Romana rooftop party. Meanwhile, Frank and Victoria navigate their respective dates.",
         "production_code": null,
         "runtime": 22,
         "season_number": 5,
         "show_id": 214162,
-        "still_path": "/bC62mSXcOs5m1X7csy5XiEmQ0L8.jpg",
-        "vote_average": 8.25,
-        "vote_count": 2
+        "still_path": "/dQJlXCpKW3Zc8eCIjFZRPD2V0Ve.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Animal Control",
     "networks": [
@@ -67,17 +67,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7964309,
-        "name": "Runaway Dogs and Bullwhips",
-        "overview": "Emily's first event back in charge is overshadowed by a Pax Romana rooftop party. Meanwhile, Frank and Victoria navigate their respective dates.",
+        "air_date": "2026-12-27",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7964310,
+        "name": "Coyotes and Chicken Bones",
+        "overview": "With the city council meeting approaching, the team goes to extreme lengths to secure its position as the primary animal control unit over Pax Romana. Meanwhile, Frank and Victoria deal with the aftermath of their kiss, while Shred prepares to take a big step forward in his relationship with Emily.",
         "production_code": null,
         "runtime": null,
         "season_number": 5,
         "show_id": 214162,
-        "still_path": "/dQJlXCpKW3Zc8eCIjFZRPD2V0Ve.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Animal Control",
     "overview": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as\u00a0a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-    "popularity": 19.6985,
+    "popularity": 18.6665,
     "poster_path": "/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
     "production_companies": [
         {
@@ -186,8 +186,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.27,
-    "vote_count": 89,
+    "vote_average": 6.198,
+    "vote_count": 91,
     "youtube_theme_added": 1717354060,
     "youtube_theme_added_by": "20963352",
     "youtube_theme_availability": {

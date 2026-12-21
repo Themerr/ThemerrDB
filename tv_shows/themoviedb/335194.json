@@ -28,17 +28,17 @@
     ],
     "last_air_date": "2026-12-13",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 11,
+        "air_date": "2026-12-20",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 7903848,
-        "name": "Shape of Feelings",
-        "overview": "Ludie wants to help Kousuke, so she invites him to the \"Abyss of the Emerald Sea,\" but then suddenly, pirates!",
+        "id": 7903849,
+        "name": "Tsukuyomi Academy Dungeon",
+        "overview": "The seven days of academy exams are here. Kousuke tries the ridiculous 40-floor solo clear challenge.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 335194,
-        "still_path": "/uL53LvXCFkI6pQvtgUmto4sELf6.jpg",
+        "still_path": "/4rySlJAYlVHQ9g1CoMCAkXH2VzA.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -70,17 +70,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 7903849,
-        "name": "Tsukuyomi Academy Dungeon",
-        "overview": "The seven days of academy exams are here. Kousuke tries the ridiculous 40-floor solo clear challenge.",
+        "air_date": "2026-12-27",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 7903850,
+        "name": "The Man Who'll Become the Strongest",
+        "overview": "Icarus is a hidden, powerful boss who gives even Kousuke a hard time. Even after landing, he's too strong!",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 335194,
-        "still_path": "/4rySlJAYlVHQ9g1CoMCAkXH2VzA.jpg",
+        "still_path": "/7yWpQtxXL0fXj70O9UK8aRsoZkB.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -92,7 +92,7 @@
     "original_language": "ja",
     "original_name": "\u30de\u30b8\u30ab\u30eb\u2605\u30a8\u30af\u30b9\u30d7\u30ed\u30fc\u30e9\u30fc",
     "overview": "Reborn in his favorite bishojo game, Kousuke gets the worst role possible: the forgettable sidekick. But armed with his knowledge of the game and this world\u2019s largest mana pool, he might even surpass the hero! Now Kousuke must rewrite his fate and battle his way toward the heroines\u2019 happy endings!",
-    "popularity": 13.0637,
+    "popularity": 12.9452,
     "poster_path": "/jQ90m50ZKL3m6bdt5V3xbIV4YL6.jpg",
     "production_companies": [
         {
@@ -165,7 +165,7 @@
             "overview": "",
             "poster_path": "/1mcErCeGi77UmV50E81fwvftdp2.jpg",
             "season_number": 1,
-            "vote_average": 6.5
+            "vote_average": 6.3
         }
     ],
     "softcore": false,
@@ -179,8 +179,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 9.4,
-    "vote_count": 8,
+    "vote_average": 9.111,
+    "vote_count": 9,
     "youtube_theme_added": 1792885391,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {
