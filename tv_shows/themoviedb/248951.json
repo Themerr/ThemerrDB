@@ -56,7 +56,7 @@
     "original_language": "ja",
     "original_name": "\u9b54\u738b\u8ecd\u6700\u5f37\u306e\u9b54\u8853\u5e2b\u306f\u4eba\u9593\u3060\u3063\u305f",
     "overview": "Ike is a powerful magician and the leader of the Immortal Brigade, part of the Seventh Corps of the Demon Lord\u2019s Army. He single-handedly conquers fortresses and pushes back the armies of humanity. Neither Dairokuten, the Demon Lord, nor Ike\u2019s loyal soldiers know his darkest secret\u2014he is a human in hiding! But can he keep his secret safe and bring peaceful coexistence to demons and humans?",
-    "popularity": 6.3253,
+    "popularity": 5.8445,
     "poster_path": "/z0udnWYj8tXjzqYzT6MSBbZ1sMf.jpg",
     "production_companies": [
         {
@@ -142,13 +142,16 @@
     "youtube_theme_added": 1721359154,
     "youtube_theme_added_by": "175335713",
     "youtube_theme_availability": {
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "UUQne8gYFUk"
+        "age_restricted": false,
+        "changed_on": "2026-12-21",
+        "checked_on": "2026-12-21",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aOnEHhNYLqk"
     },
-    "youtube_theme_edited": 1721359154,
-    "youtube_theme_edited_by": "175335713",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=UUQne8gYFUk"
+    "youtube_theme_edited": 1797841380,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=aOnEHhNYLqk"
 }
