@@ -156,7 +156,7 @@
             "overview": "",
             "poster_path": "/3itZlypnOcVcqI5xxyO6nvJ52yM.jpg",
             "season_number": 1,
-            "vote_average": 6.7
+            "vote_average": 6.8
         },
         {
             "air_date": "2026-01-07",
@@ -166,7 +166,7 @@
             "overview": "After a record-shattering first season, Beast Games is back! With a life-changing $5,000,000 prize on the line, MrBeast brings together 100 of the strongest and 100 of the smartest players on the planet. Will it be superhuman strength or super genius that takes home the grand prize? Each game will test the limits of human strength, intelligence, and strategy. What WOULDN'T you do for $5,000,000?",
             "poster_path": "/6Zww0KyC518xni9m12dA3qB392D.jpg",
             "season_number": 2,
-            "vote_average": 6.1
+            "vote_average": 6.2
         },
         {
             "air_date": "2026-12-16",
@@ -197,7 +197,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

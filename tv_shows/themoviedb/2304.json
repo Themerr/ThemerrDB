@@ -74,6 +74,24 @@
             "origin_country": "GB"
         },
         {
+            "id": 13,
+            "logo_path": "/aYkLXz4dxHgOrFNH7Jv7Cpy56Ms.png",
+            "name": "Nickelodeon",
+            "origin_country": "US"
+        },
+        {
+            "id": 14,
+            "logo_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png",
+            "name": "PBS",
+            "origin_country": "US"
+        },
+        {
+            "id": 35,
+            "logo_path": "/o4uC6wQQeyPes8Jg8afsV2CHmLo.png",
+            "name": "Nick Jr.",
+            "origin_country": "US"
+        },
+        {
             "id": 99,
             "logo_path": "/tAOMutfVve2or2LTYQfIa42sc33.png",
             "name": "5",
@@ -84,6 +102,12 @@
             "logo_path": "/rwuEsuBDb200skfrDTvBiJihMLd.png",
             "name": "CITV",
             "origin_country": "GB"
+        },
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
         },
         {
             "id": 217,
@@ -98,10 +122,22 @@
             "origin_country": "GB"
         },
         {
+            "id": 2133,
+            "logo_path": "/tJXKg1qpdSUXZOZgoex8YZ4EUey.png",
+            "name": "Universal Kids",
+            "origin_country": "US"
+        },
+        {
             "id": 2315,
             "logo_path": "/zmXCDvQt7AUf5ci1ldjFfccsmJc.png",
             "name": "Nick Jr.",
             "origin_country": "GB"
+        },
+        {
+            "id": 8486,
+            "logo_path": "/vWGbI1EzoEDQXSI9dYFJXgOuJN8.png",
+            "name": "Fox Family",
+            "origin_country": "US"
         }
     ],
     "next_episode_to_air": null,
@@ -454,7 +490,7 @@
     "status": "Ended",
     "tagline": "Making Tracks to Great Destinations",
     "type": "Scripted",
-    "vote_average": 6.768,
+    "vote_average": 6.8,
     "vote_count": 168,
     "youtube_theme_added": 1791747340,
     "youtube_theme_added_by": "7787007",

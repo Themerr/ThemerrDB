@@ -104,7 +104,7 @@
             "overview": "",
             "poster_path": "/iDVhk02BfhlckhsZzzE0AZsnqRj.jpg",
             "season_number": 2,
-            "vote_average": 0.0
+            "vote_average": 9.0
         }
     ],
     "softcore": false,
@@ -125,7 +125,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

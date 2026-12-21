@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "American Pie",
             "video": false,
-            "vote_average": 6.691,
-            "vote_count": 8961
+            "vote_average": 6.692,
+            "vote_count": 8962
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "American Pie 2",
             "video": false,
             "vote_average": 6.389,
-            "vote_count": 5788
+            "vote_count": 5789
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "American Wedding",
             "video": false,
-            "vote_average": 6.228,
-            "vote_count": 4609
+            "vote_average": 6.229,
+            "vote_count": 4610
         },
         {
             "adult": false,
@@ -87,7 +87,7 @@
             "title": "American Reunion",
             "video": false,
             "vote_average": 6.418,
-            "vote_count": 5103
+            "vote_count": 5104
         }
     ],
     "poster_path": "/twY1eM88fu8CCGVtem5ItlrgeDA.jpg",
@@ -96,7 +96,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

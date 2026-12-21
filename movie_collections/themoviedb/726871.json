@@ -25,7 +25,7 @@
             "title": "Dune",
             "video": false,
             "vote_average": 7.79,
-            "vote_count": 16371
+            "vote_count": 16376
         },
         {
             "adult": false,
@@ -46,14 +46,15 @@
             "title": "Dune: Part Two",
             "video": false,
             "vote_average": 8.144,
-            "vote_count": 9376
+            "vote_count": 9384
         },
         {
             "adult": false,
             "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
             "genre_ids": [
                 878,
-                18
+                18,
+                28
             ],
             "id": 1170608,
             "media_type": "movie",
@@ -66,8 +67,8 @@
             "softcore": false,
             "title": "Dune: Part Three",
             "video": false,
-            "vote_average": 7.429,
-            "vote_count": 487
+            "vote_average": 7.4,
+            "vote_count": 502
         }
     ],
     "poster_path": "/lxIGYkpvYjLtYtZH684AQft0FhD.jpg",

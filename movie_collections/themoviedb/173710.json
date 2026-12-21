@@ -27,7 +27,7 @@
             "title": "Rise of the Planet of the Apes",
             "video": false,
             "vote_average": 7.357,
-            "vote_count": 13357
+            "vote_count": 13359
         },
         {
             "adult": false,
@@ -50,7 +50,7 @@
             "title": "Dawn of the Planet of the Apes",
             "video": false,
             "vote_average": 7.344,
-            "vote_count": 12755
+            "vote_count": 12756
         },
         {
             "adult": false,
@@ -72,7 +72,7 @@
             "title": "War for the Planet of the Apes",
             "video": false,
             "vote_average": 7.227,
-            "vote_count": 10185
+            "vote_count": 10186
         },
         {
             "adult": false,
@@ -103,7 +103,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

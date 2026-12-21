@@ -23,7 +23,7 @@
     ],
     "homepage": "https://www.mrsbrownsboys.com/",
     "id": 34965,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "en"
     ],
@@ -187,10 +187,10 @@
             "name": "English"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.326,
+    "vote_average": 7.3,
     "vote_count": 112,
     "youtube_theme_added": 1791733494,
     "youtube_theme_added_by": "276664493",

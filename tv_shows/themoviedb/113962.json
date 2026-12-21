@@ -42,8 +42,8 @@
         "season_number": 3,
         "show_id": 113962,
         "still_path": "/eO32l475SEA7QU5r7mYnqOkCDep.jpg",
-        "vote_average": 8.8,
-        "vote_count": 34
+        "vote_average": 8.786,
+        "vote_count": 35
     },
     "name": "Lioness",
     "networks": [
@@ -153,13 +153,13 @@
     "tagline": "This wasn't the mission.",
     "type": "Scripted",
     "vote_average": 8.271,
-    "vote_count": 1794,
+    "vote_count": 1796,
     "youtube_theme_added": 1790014228,
     "youtube_theme_added_by": "146159240",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

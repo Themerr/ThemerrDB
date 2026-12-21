@@ -60,15 +60,21 @@
             "origin_country": "BE"
         },
         {
-            "id": 119267,
-            "logo_path": "/b9Gw1Oz0d7rdxmpbJPQC0zQpmxw.png",
-            "name": "VOO & Be tv",
-            "origin_country": "BE"
-        },
-        {
             "id": 95061,
             "logo_path": "/gAt0ztKNX5gKyzNmIdaVxI5aoHv.png",
             "name": "Shelter Prod",
+            "origin_country": "BE"
+        },
+        {
+            "id": 11797,
+            "logo_path": "/oeBCBsLLlIj2UNQBZZkhlPdDOJG.png",
+            "name": "VOO",
+            "origin_country": "BE"
+        },
+        {
+            "id": 24430,
+            "logo_path": "/7ZIwXTA5QVD6feybiITOL6OYJPJ.png",
+            "name": "BeTV",
             "origin_country": "BE"
         }
     ],

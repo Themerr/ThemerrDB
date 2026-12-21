@@ -33,14 +33,14 @@
     "languages": [
         "ko"
     ],
-    "last_air_date": "2026-12-14",
+    "last_air_date": "2026-12-15",
     "last_episode_to_air": {
         "air_date": "2026-12-15",
         "episode_number": 10,
         "episode_type": "standard",
         "id": 7751992,
         "name": "Episode 10",
-        "overview": "The TCI investigates whether a hit-and-run was an intentional murder. As they dig deeper, a shocking truth comes to light.",
+        "overview": "TCI investigates the possibility that a hit-and-run incident was actually an intentional murder\u2014and in the process, a shocking truth comes to light.",
         "production_code": null,
         "runtime": 59,
         "season_number": 2,
@@ -64,12 +64,12 @@
         "episode_type": "standard",
         "id": 7751993,
         "name": "Episode 11",
-        "overview": "",
+        "overview": "TCI uncovers a connection between the Lee Yun-hee case and Officer Park Hae-ok\u2019s case. As they pursue the truth behind the incidents, a chain-reaction collision occurs in Mabu Tunnel.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 59,
         "season_number": 2,
         "show_id": 226102,
-        "still_path": null,
+        "still_path": "/uFP2XBpHCg64U7pvq5MnwItYXBa.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },

@@ -25,7 +25,7 @@
             "title": "Jurassic Park",
             "video": false,
             "vote_average": 7.979,
-            "vote_count": 18805
+            "vote_count": 18806
         },
         {
             "adult": false,
@@ -137,7 +137,7 @@
             "title": "Jurassic World Dominion",
             "video": false,
             "vote_average": 6.566,
-            "vote_count": 7488
+            "vote_count": 7489
         },
         {
             "adult": false,
@@ -158,8 +158,8 @@
             "softcore": false,
             "title": "Jurassic World Rebirth",
             "video": false,
-            "vote_average": 6.233,
-            "vote_count": 4036
+            "vote_average": 6.232,
+            "vote_count": 4038
         },
         {
             "adult": false,
@@ -189,7 +189,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "unlisted",
         "region_restriction": {},

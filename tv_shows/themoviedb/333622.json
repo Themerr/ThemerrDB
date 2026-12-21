@@ -26,7 +26,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-20",
     "last_episode_to_air": {
         "air_date": "2026-12-20",
         "episode_number": 12,
@@ -265,7 +265,7 @@
             "overview": "",
             "poster_path": "/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
             "season_number": 1,
-            "vote_average": 6.5
+            "vote_average": 6.6
         }
     ],
     "softcore": false,
@@ -279,7 +279,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.955,
+    "vote_average": 7.0,
     "vote_count": 11,
     "youtube_theme_added": 1792885350,
     "youtube_theme_added_by": "30657709",

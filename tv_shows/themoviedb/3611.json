@@ -39,11 +39,11 @@
     "last_episode_to_air": {
         "air_date": "1999-08-13",
         "episode_number": 39,
-        "episode_type": "standard",
+        "episode_type": "finale",
         "id": 5892326,
         "name": "I Are Good Salesmans",
         "overview": "Baboon's selling wild fire door-to-door, and Weasel must stop him!",
-        "production_code": "",
+        "production_code": null,
         "runtime": 7,
         "season_number": 4,
         "show_id": 3611,
@@ -157,7 +157,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-21",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

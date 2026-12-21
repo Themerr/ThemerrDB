@@ -54,8 +54,8 @@
         "season_number": 1,
         "show_id": 90228,
         "still_path": "/fwHiXMFdPU448Sy0mwckqurYXgz.jpg",
-        "vote_average": 6.9,
-        "vote_count": 42
+        "vote_average": 6.852,
+        "vote_count": 44
     },
     "name": "Dune: Prophecy",
     "networks": [
@@ -134,7 +134,7 @@
             "overview": "",
             "poster_path": "/pgrv9C8qLjLll58CGosCwBa7VoH.jpg",
             "season_number": 1,
-            "vote_average": 6.8
+            "vote_average": 6.7
         },
         {
             "air_date": null,
@@ -158,8 +158,8 @@
     "status": "Returning Series",
     "tagline": "True power begins with control.",
     "type": "Scripted",
-    "vote_average": 7.2,
-    "vote_count": 715,
+    "vote_average": 7.224,
+    "vote_count": 718,
     "youtube_theme_added": 1795453528,
     "youtube_theme_added_by": "79805213",
     "youtube_theme_availability": {
