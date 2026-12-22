@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/zJkIRlBTWKg43KZh54JUQkza71l.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/vdHRY8v847UmBlsQAOuc8k5maKd.jpg",
+        "id": 11118,
+        "name": "The Olsen Gang Collection",
+        "poster_path": "/ylEImURFfwPg5iCAHiZNxBMwpxs.jpg"
+    },
+    "budget": 145076,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 11389,
+    "imdb_id": "tt0063386",
+    "origin_country": [
+        "DK"
+    ],
+    "original_language": "da",
+    "original_title": "Olsen-banden",
+    "overview": "The first of 14 Olsen Gang films presents us with Egon Olsen, head of the gang, and his friends Benny and Kjeld, who want to become the best known gang in Denmark and eventually Europe by stealing a famous Bavarian work of art currently displayed in a Copenhagen museum. Although Egon's plan works out fine, there is only trouble ahead for the little gang.",
+    "popularity": 0.9634,
+    "poster_path": "/AacndEk3B1wBVhhu9jJD8aEohZ5.jpg",
+    "production_companies": [
+        {
+            "id": 235,
+            "logo_path": "/obOynoztBEhDNfHsDXBqOuQLAZk.png",
+            "name": "Nordisk Film Denmark",
+            "origin_country": "DK"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DK",
+            "name": "Denmark"
+        }
+    ],
+    "release_date": "1968-10-11",
+    "revenue": 0,
+    "runtime": 80,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Danish",
+            "iso_639_1": "da",
+            "name": "dansk"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Olsen Gang",
+    "video": false,
+    "vote_average": 6.948,
+    "vote_count": 67,
+    "youtube_theme_added": 1797928075,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-22",
+        "checked_on": "2026-12-22",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8z1wGg39fXA"
+    },
+    "youtube_theme_edited": 1797928075,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8z1wGg39fXA"
+}
