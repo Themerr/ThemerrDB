@@ -5,16 +5,18 @@ baseurl: /ThemerrDB
 theme: jekyll-theme-jackal
 permalink: /:year-:month-:day-:title/
 
-
 jackal:
   copyright: LizardByte
+  styles:
+    - /assets/jackal/components.css
+    - /assets/css/jackal-site.css
   product:
     logo: /assets/img/navbar-avatar.png
     container: wide
-    brand_styles: /assets/css/jackal-site.css
+    default_theme: dark
   nav:
-    - label: LizardByte
-      url: https://app.lizardbyte.dev/
+    - label: Themerr
+      url: https://themerr.lizardbyte.dev/
     - label: Blog
       url: https://app.lizardbyte.dev/blog/
     - label: Support
