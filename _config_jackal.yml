@@ -11,6 +11,7 @@ jackal:
     - /assets/jackal/components.css
     - /assets/css/jackal-site.css
   product:
+    palette: coral
     logo: /assets/img/navbar-avatar.png
     container: wide
     default_theme: dark
@@ -23,14 +24,3 @@ jackal:
       url: https://app.lizardbyte.dev/support/
     - label: GitHub
       url: https://github.com/Themerr/ThemerrDB
-  footer:
-    - label: Explore projects
-      url: https://app.lizardbyte.dev/
-    - label: Get support
-      url: https://app.lizardbyte.dev/support/
-    - label: Privacy
-      url: https://app.lizardbyte.dev/privacy/
-    - label: Terms
-      url: https://app.lizardbyte.dev/terms/
-    - label: Licenses
-      url: https://app.lizardbyte.dev/licenses/

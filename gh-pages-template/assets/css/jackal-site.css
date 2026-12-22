@@ -1,17 +1,3 @@
-:root {
-  --jackal-paper: light-dark(#fff8f5, #100d13);
-  --jackal-surface: light-dark(#fffdfb, #19141e);
-  --jackal-muted-surface: light-dark(#f8eeed, #211b28);
-  --jackal-raised-surface: light-dark(#f1e1e4, #2c2231);
-  --jackal-ink: light-dark(#281b2a, #fff7f3);
-  --jackal-muted: light-dark(#564650, #c4b8c6);
-  --jackal-accent: light-dark(#a92742, #ff8879);
-  --jackal-accent-soft: light-dark(#fae0e2, #3b202c);
-  --jackal-border: light-dark(#dfcbd4, #3b303f);
-  --jackal-button-hover: light-dark(#4b3b48, #e2d8dd);
-  --jackal-hero-glow: light-dark(#f4bacd60, #6025375c);
-}
-
 #searchForm { margin-block: 1.5rem 1rem; }
 #searchForm select { flex: 0 1 15rem; }
 #search-container > button { margin-bottom: 1rem; }
@@ -58,7 +44,6 @@
   margin-top: 1.25rem;
 }
 .theme-actions a:last-child { margin-inline-start: auto; }
-.theme-actions img { width: 2.75rem; height: 2.75rem; object-fit: contain; margin: 0; }
 .play-theme::before {
   content: "";
   display: inline-block;

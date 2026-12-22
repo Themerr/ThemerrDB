@@ -1,7 +1,6 @@
 ---
 title: ThemerrDB
-layout: page
-full-width: true
+layout: catalog
 after-content:
   - player-navbar.html
 
@@ -38,7 +37,7 @@ globalThis.THEMERRDB_CONFIG = {
     <label class="visually-hidden" for="search_type">Search type</label>
     <select id="search_type">
       {% for type in page.theme_types %}
-        <option value="{{ forloop.index0 }}"{% if type.title == 'Movies' %} selected{% endif %}>{{ type.title }}</option>
+        <option value="{{ type.title | downcase | replace: ' ', '_' }}"{% if type.title == 'Movies' %} selected{% endif %}>{{ type.title }}</option>
       {% endfor %}
     </select>
     <input type="search" placeholder="Search by title…" id="search_term" aria-label="Search by title">

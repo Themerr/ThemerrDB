@@ -149,7 +149,6 @@ let request_json = function (options) {
  *   base_url: string,
  *   container: HTMLElement,
  *   database: string,
- *   database-logo: string,
  *   initialized: boolean,
  *   section_id: string,
  *   title: string
@@ -579,10 +578,11 @@ let populate_results = function (type, result, item_type_container) {
                 database.href = database_link_src
                 database.target = "_blank"
                 database.rel = "noopener"
-                const logo = document.createElement("img")
-                logo.src = types_dict[type]['database-logo']
-                logo.alt = types_dict[type].database.toUpperCase()
-                database.appendChild(logo)
+                database.className = "btn"
+                const movie_database = types_dict[type].database === "themoviedb"
+                database.textContent = movie_database ? "TMDB" : "IGDB"
+                database.setAttribute("aria-label", movie_database
+                    ? "TMDB (The Movie Database)" : "IGDB (Internet Game Database)")
                 actions.appendChild(database)
 
                 const video = new URL(themerr_data.youtube_theme_url)
@@ -733,7 +733,7 @@ let run_search = function () {
     let data = get_search_form_data()
 
     // extract the search values from the data object
-    let search_type = data.get("search_type")
+    const type = data.get("search_type")
     let search_term = data.get("search_term")
 
     if (search_term.trim() === "") {
@@ -745,9 +745,6 @@ let run_search = function () {
     // hide the existing content
     set_theme_type_picker_hidden(true)
     set_content_sections_hidden(true)
-
-    // get the item type
-    let type = Object.keys(types_dict)[search_type]
 
     load_search_items(type)
     let result = get_search_results(type, search_term)

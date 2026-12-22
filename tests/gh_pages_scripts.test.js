@@ -28,12 +28,12 @@ function buildItemLoaderDocument() {
   document.body.innerHTML = `
     <form id="searchForm">
       <select id="search_type">
-        <option value="0">Games</option>
-        <option value="1">Game Collections</option>
-        <option value="2">Game Franchises</option>
-        <option selected value="3">Movies</option>
-        <option value="4">Movie Collections</option>
-        <option value="5">TV Shows</option>
+        <option value="games">Games</option>
+        <option value="game_collections">Game Collections</option>
+        <option value="game_franchises">Game Franchises</option>
+        <option selected value="movies">Movies</option>
+        <option value="movie_collections">Movie Collections</option>
+        <option value="tv_shows">TV Shows</option>
       </select>
       <input id="search_term" value="goldeneye">
       <input id="include_missing" type="checkbox" checked>
@@ -404,6 +404,8 @@ describe('gh-pages item loader', () => {
       block: 'start'
     })
     expect(document.getElementById('movies-container').textContent).toContain('GoldenEye (1995)')
+    expect(document.querySelector('#movies-container .theme-actions a').textContent).toBe('TMDB')
+    expect(document.querySelector('#games-container .theme-actions a').textContent).toBe('IGDB')
 
     globalThis.themerrItemLoader.show_theme_type('movie_collections')
 
@@ -422,8 +424,7 @@ describe('gh-pages item loader', () => {
       all_search_items: [],
       base_url: 'https://themerr.lizardbyte.dev/ThemerrDB/unknown/',
       container: fallbackContainer,
-      database: 'igdb',
-      'database-logo': 'https://example.invalid/logo.png'
+      database: 'igdb'
     }
     globalThis.themerrItemLoader.populate_results('unknown', [{id: 404, title: 'Unknown'}], fallbackContainer)
 
@@ -443,6 +444,7 @@ describe('gh-pages item loader', () => {
     globalThis.run_search()
 
     const formData = globalThis.themerrItemLoader.get_search_form_data()
+    expect(formData.get('search_type')).toBe('movies')
     expect(formData.get('include_missing')).toBe('true')
     expect(formData.get('checked_radio')).toBe('checked')
     expect(formData.get('unchecked_radio')).toBeNull()
