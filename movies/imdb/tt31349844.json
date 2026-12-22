@@ -1,0 +1,148 @@
+{
+    "adult": false,
+    "backdrop_path": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+    "belongs_to_collection": null,
+    "budget": 45000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.angel.com/movies/runner",
+    "id": 1377237,
+    "imdb_id": "tt31349844",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Runner",
+    "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+    "popularity": 31.8994,
+    "poster_path": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+    "production_companies": [
+        {
+            "id": 8000,
+            "logo_path": "/f8NwLg72BByt3eav7lX1lcJfe60.png",
+            "name": "Broken Road Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 72954,
+            "logo_path": null,
+            "name": "AllyCat Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 110723,
+            "logo_path": "/27Od860h9Xc7gDS3Pph6yRlUyBI.png",
+            "name": "Nickel City Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 221397,
+            "logo_path": "/aj3EiCWM5jKxDJGZh34KV6L9HcE.png",
+            "name": "A Higher Standard",
+            "origin_country": "US"
+        },
+        {
+            "id": 219277,
+            "logo_path": null,
+            "name": "G2 Dispatch",
+            "origin_country": "AU"
+        },
+        {
+            "id": 309655,
+            "logo_path": "/9IYQkwgJlOzBiWANI6krDsE3QvR.png",
+            "name": "International Media Funds Management",
+            "origin_country": "AU"
+        },
+        {
+            "id": 209819,
+            "logo_path": "/lvqsgXsWHX4r5jBOuvbNCpZCnBf.png",
+            "name": "Bright White Light",
+            "origin_country": "GB"
+        },
+        {
+            "id": 223271,
+            "logo_path": "/2Rc6Dvg3tpIfDzgQE6ycWxNj0kT.png",
+            "name": "2521 Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 165435,
+            "logo_path": "/pDh2WDdOajWST9jlkFo6TOvETnB.png",
+            "name": "Angel Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "2026-09-07",
+    "revenue": 18869463,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Next-day delivery isn't an option.",
+    "title": "Runner",
+    "video": false,
+    "vote_average": 8.053,
+    "vote_count": 987,
+    "youtube_theme_added": 1797926986,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-22",
+        "checked_on": "2026-12-22",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "xjwFfpxbcFY"
+    },
+    "youtube_theme_edited": 1797926986,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=xjwFfpxbcFY"
+}
