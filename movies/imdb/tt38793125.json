@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 1571955,
+    "imdb_id": "tt38793125",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "Colisi\u00f3n",
+    "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
+    "popularity": 6.3074,
+    "poster_path": "/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
+    "production_companies": [
+        {
+            "id": 27628,
+            "logo_path": "/bh3pBLmTPkgrD41WqFzJ2hQgvaF.png",
+            "name": "Bamb\u00fa Producciones",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2026-10-30",
+    "revenue": 0,
+    "runtime": 122,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        },
+        {
+            "english_name": "Portuguese",
+            "iso_639_1": "pt",
+            "name": "Portugu\u00eas"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Collision Course",
+    "video": false,
+    "vote_average": 6.146,
+    "vote_count": 157,
+    "youtube_theme_added": 1797928353,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-22",
+        "checked_on": "2026-12-22",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-qYzP5m6lLU"
+    },
+    "youtube_theme_edited": 1797928353,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-qYzP5m6lLU"
+}
