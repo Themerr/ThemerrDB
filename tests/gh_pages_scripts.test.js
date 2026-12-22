@@ -120,7 +120,6 @@ function getItemDetails(url) {
       cover: {url: '//images.igdb.com/igdb/image/upload/t_thumb/co2.jpg'},
       id: 42,
       name: 'Second Game',
-      release_dates: [{y: 2000}],
       summary: 'Another game summary.',
       url: 'https://www.igdb.com/games/second-game',
       youtube_theme_url: 'https://www.youtube.com/watch?v=second'
@@ -139,7 +138,7 @@ function getItemDetails(url) {
       cover: {url: '//images.igdb.com/igdb/image/upload/t_thumb/co1.jpg'},
       id: 1638,
       name: 'GoldenEye 007',
-      release_dates: [{y: 1997}, {y: 1995}, {y: 1996}],
+      release_dates: [{y: 1997}, {}, {y: 1995}, {y: 1996}],
       summary: 'A game summary.',
       url: 'https://www.igdb.com/games/goldeneye-007',
       youtube_theme_url: 'https://www.youtube.com/watch?v=game&list=example'
@@ -429,6 +428,8 @@ describe('gh-pages item loader', () => {
     globalThis.themerrItemLoader.populate_results('unknown', [{id: 404, title: 'Unknown'}], fallbackContainer)
 
     expect(fallbackContainer.textContent).toContain('Unknown')
+    globalThis.themerrItemLoader.populate_results('games', [{id: 42}], fallbackContainer)
+    expect(fallbackContainer.querySelector('.theme-result:last-child h3').textContent).toBe('Second Game')
   })
 
   test('serializes form data, searches cached items, and clears results', () => {

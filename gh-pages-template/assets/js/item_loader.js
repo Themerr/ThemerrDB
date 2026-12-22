@@ -473,6 +473,23 @@ let initialize_theme_type_cards = function () {
 
 
 /**
+ * Return the earliest available release year across all platforms.
+ *
+ * @param {Object[]} dates Game release records.
+ * @returns {number|null} Earliest release year, if known.
+ */
+function first_release_year(dates) {
+    let year = null
+    for (const release of dates) {
+        if (release.y && (year === null || release.y < year)) {
+            year = release.y
+        }
+    }
+    return year
+}
+
+
+/**
  * Render item cards into a category container.
  *
  * @param {string} type Database category key from `types_dict`.
@@ -500,12 +517,7 @@ let populate_results = function (type, result, item_type_container) {
                 let edit_link = null
 
                 if (type === "games") {
-                    // get the lowest year from release dates
-                    for (let release in themerr_data['release_dates']) {
-                        if (year == null || themerr_data['release_dates'][release]['y'] < year) {
-                            year = themerr_data['release_dates'][release]['y']
-                        }
-                    }
+                    year = first_release_year(themerr_data.release_dates || [])
                     poster_src = themerr_data.cover?.url.replace('/t_thumb/', '/t_cover_big/')
                     title = themerr_data['name']
                     summary = themerr_data['summary']

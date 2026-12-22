@@ -35,7 +35,8 @@ globalThis.THEMERRDB_CONFIG = {
 
 <section id="Search">
   <form id="searchForm" class="input-group" role="search">
-    <select aria-label="Search type" id="search_type">
+    <label class="visually-hidden" for="search_type">Search type</label>
+    <select id="search_type">
       {% for type in page.theme_types %}
         <option value="{{ forloop.index0 }}"{% if type.title == 'Movies' %} selected{% endif %}>{{ type.title }}</option>
       {% endfor %}
