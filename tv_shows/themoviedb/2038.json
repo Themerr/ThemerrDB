@@ -40,8 +40,8 @@
         "season_number": 4,
         "show_id": 2038,
         "still_path": "/yrVtuWJIndQDvt3HOUrjSx1ymHh.jpg",
-        "vote_average": 7.0,
-        "vote_count": 2
+        "vote_average": 8.0,
+        "vote_count": 3
     },
     "name": "Drake & Josh",
     "networks": [
@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "Drake & Josh",
     "overview": "Fifteen-year-old Drake and Josh are schoolmates, but not close friends. Drake views Josh as weird and a bit of a goof. So, imagine Drake's shock when he finds out that this \"goof\" is about to become his new step-brother and roommate when his mother marries Josh's father. A spin off of The Amanda Show.",
-    "popularity": 25.7137,
+    "popularity": 23.5333,
     "poster_path": "/udCvGctktHvvf8w51XyTPfcmzDa.jpg",
     "production_companies": [
         {
@@ -92,7 +92,7 @@
             "overview": "",
             "poster_path": "/vBYAGdP2Dq7QRe01cAvieVN0ylR.jpg",
             "season_number": 1,
-            "vote_average": 7.2
+            "vote_average": 7.6
         },
         {
             "air_date": "2004-03-14",
@@ -102,7 +102,7 @@
             "overview": "",
             "poster_path": "/aPZhebeXX7NK949GRjl1xuEahjh.jpg",
             "season_number": 2,
-            "vote_average": 7.4
+            "vote_average": 7.9
         },
         {
             "air_date": "2005-04-02",
@@ -112,7 +112,7 @@
             "overview": "",
             "poster_path": "/AcVPR6PmwJgWVi3oOSW1Fg7t3Uz.jpg",
             "season_number": 3,
-            "vote_average": 7.2
+            "vote_average": 7.8
         },
         {
             "air_date": "2006-09-24",
@@ -122,7 +122,7 @@
             "overview": "",
             "poster_path": "/udCvGctktHvvf8w51XyTPfcmzDa.jpg",
             "season_number": 4,
-            "vote_average": 7.0
+            "vote_average": 7.9
         }
     ],
     "softcore": false,

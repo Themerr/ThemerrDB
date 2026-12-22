@@ -42,8 +42,8 @@
         "season_number": 1,
         "show_id": 292742,
         "still_path": "/YQEJoA1G80cTtkCPTybtUBHk0F.jpg",
-        "vote_average": 5.333,
-        "vote_count": 9
+        "vote_average": 5.7,
+        "vote_count": 10
     },
     "name": "S.W.A.T. Exiles",
     "networks": [
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "S.W.A.T. Exiles",
     "overview": "After a high-profile mission goes sideways, Daniel 'Hondo' Harrelson is pulled out of forced retirement to lead a last-chance experimental SWAT unit made up of untested, unpredictable young recruits. Hondo must bridge a generational divide, navigate clashing personalities, and turn a squad of outsiders into a team capable of protecting the city and saving the program that made him who he is.",
-    "popularity": 10.733,
+    "popularity": 9.5565,
     "poster_path": "/pPiEujhVa2MBSowmvnNWqEzxH0x.jpg",
     "production_companies": [
         {
@@ -100,7 +100,7 @@
             "overview": "",
             "poster_path": "/m5jLj4XlzseaN0HfF2xKM6rfJVm.jpg",
             "season_number": 1,
-            "vote_average": 5.3
+            "vote_average": 5.4
         }
     ],
     "softcore": false,
@@ -121,7 +121,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-22",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

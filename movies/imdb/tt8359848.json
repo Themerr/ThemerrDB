@@ -26,7 +26,7 @@
     "original_language": "fr",
     "original_title": "Climax",
     "overview": "When a dance troupe is lured to an empty school, a bowl of drug-laced sangria causes their jubilant rehearsal to descend into a dark and explosive nightmare as they try to survive the night\u2014and find who's responsible\u2014before it's too late.",
-    "popularity": 4.6167,
+    "popularity": 3.9525,
     "poster_path": "/47IXH2iEWwX0F7vIyGXaKQ0psBG.jpg",
     "production_companies": [
         {
@@ -72,12 +72,6 @@
             "origin_country": "BE"
         },
         {
-            "id": 119267,
-            "logo_path": "/b9Gw1Oz0d7rdxmpbJPQC0zQpmxw.png",
-            "name": "VOO & Be tv",
-            "origin_country": "BE"
-        },
-        {
             "id": 95061,
             "logo_path": "/gAt0ztKNX5gKyzNmIdaVxI5aoHv.png",
             "name": "Shelter Prod",
@@ -88,6 +82,18 @@
             "logo_path": "/3pvLAa2Q3bWiRLPgBGokWSRSvWe.png",
             "name": "Vice Studios",
             "origin_country": "US"
+        },
+        {
+            "id": 11797,
+            "logo_path": "/oeBCBsLLlIj2UNQBZZkhlPdDOJG.png",
+            "name": "VOO",
+            "origin_country": "BE"
+        },
+        {
+            "id": 24430,
+            "logo_path": "/7ZIwXTA5QVD6feybiITOL6OYJPJ.png",
+            "name": "BeTV",
+            "origin_country": "BE"
         }
     ],
     "production_countries": [
@@ -124,8 +130,8 @@
     "tagline": "Birth and death are extraordinary experiences. Life is a fleeting pleasure.",
     "title": "Climax",
     "video": false,
-    "vote_average": 7.0,
-    "vote_count": 2476,
+    "vote_average": 7.015,
+    "vote_count": 2478,
     "youtube_theme_added": 1711226248,
     "youtube_theme_added_by": "95215142",
     "youtube_theme_availability": {

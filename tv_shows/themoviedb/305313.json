@@ -26,17 +26,17 @@
     ],
     "last_air_date": "2026-12-14",
     "last_episode_to_air": {
-        "air_date": "2026-12-14",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7903701,
-        "name": "Flames of War",
-        "overview": "As Romelia begins to build her new port, the battle at the northern front intensifies.",
+        "air_date": "2026-12-21",
+        "episode_number": 12,
+        "episode_type": "mid_season",
+        "id": 7903702,
+        "name": "The Saints' Vow",
+        "overview": "The prince is badly wounded fighting the Demon King's army, and Elisabeth realizes how alone she is.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 305313,
-        "still_path": "/crpOKyB95ApEgrr884ahK1wyoP.jpg",
+        "still_path": "/jCM9Hv73oqshswHog3Q2c4sRqEd.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -61,21 +61,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-21",
-        "episode_number": 12,
-        "episode_type": "mid_season",
-        "id": 7903702,
-        "name": "The Saints' Vow",
-        "overview": "The prince is badly wounded fighting the Demon King's army, and Elisabeth realizes how alone she is.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 1,
-        "show_id": 305313,
-        "still_path": "/jCM9Hv73oqshswHog3Q2c4sRqEd.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 24,
     "number_of_seasons": 1,
     "origin_country": [
@@ -84,7 +70,7 @@
     "original_language": "ja",
     "original_name": "\u30ed\u30e1\u30ea\u30a2\u6226\u8a18",
     "overview": "Victory over the Demon King should have been Romelia\u2019s triumph. Instead, her fiance, Prince Henri, breaks off their engagement and sends her home in disgrace to a province in ruins. With no aid in sight, Romelia vows to raise an army, rebuild the ruined towns, and restore a struggling kingdom as new conflicts arise. The war may be over, but her story\u2019s just begun.",
-    "popularity": 11.3057,
+    "popularity": 10.5772,
     "poster_path": "/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
     "production_companies": [
         {
@@ -165,8 +151,8 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.222,
-    "vote_count": 9,
+    "vote_average": 7.8,
+    "vote_count": 10,
     "youtube_theme_added": 1792883016,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {

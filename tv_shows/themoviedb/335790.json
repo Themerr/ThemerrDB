@@ -28,17 +28,17 @@
     ],
     "last_air_date": "2026-12-14",
     "last_episode_to_air": {
-        "air_date": "2026-12-14",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7905982,
-        "name": "The Dark Summoner and the Ancient Sacred Treasure",
-        "overview": "The merchant insists he wants the family treasure. Haru's mother insists he wants something else.",
+        "air_date": "2026-12-21",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7905983,
+        "name": "I'm Dating a Dark Summoner",
+        "overview": "Summoning a succubus was a bad idea.",
         "production_code": null,
         "runtime": 12,
         "season_number": 1,
         "show_id": 335790,
-        "still_path": "/qoTPYXxWQWxsaXp1Q5I05FjyuOz.jpg",
+        "still_path": "/cjqgJFx8iLLmGbkaI8a0jVGaNxl.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -57,21 +57,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-21",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7905983,
-        "name": "I'm Dating a Dark Summoner",
-        "overview": "Summoning a succubus was a bad idea.",
-        "production_code": null,
-        "runtime": 12,
-        "season_number": 1,
-        "show_id": 335790,
-        "still_path": "/cjqgJFx8iLLmGbkaI8a0jVGaNxl.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -80,7 +66,7 @@
     "original_language": "ja",
     "original_name": "\u30c0\u30fc\u30af\u30b5\u30e2\u30ca\u30fc\u3068\u30c7\u30ad\u3066\u3044\u308b",
     "overview": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
-    "popularity": 18.5877,
+    "popularity": 19.8242,
     "poster_path": "/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
     "production_companies": [
         {

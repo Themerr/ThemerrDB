@@ -26,19 +26,19 @@
     ],
     "last_air_date": "2026-12-14",
     "last_episode_to_air": {
-        "air_date": "2026-12-14",
-        "episode_number": 8,
+        "air_date": "2026-12-21",
+        "episode_number": 9,
         "episode_type": "standard",
-        "id": 7904389,
-        "name": "Legacy News",
-        "overview": "Ageha learns how to control his PSI while living at Elmore Wood. Amidst this, a new summons arrives from Nemesis Q. Ageha and his friends are transported to new city ruins in the future, only to find that Kabuto isn't there. He seemingly headed to his uncle's mountain villa on his own, so Ageha and the others set out after him.",
+        "id": 7904390,
+        "name": "Dolkey",
+        "overview": "WISE Commander Dolkey finds Ageha and his friends after they learn WISE destroyed the world.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 297903,
-        "still_path": "/2mATfGAiskI8bf1fw6jYED8zacA.jpg",
-        "vote_average": 7.0,
-        "vote_count": 1
+        "still_path": "/nYOErTV2SsIJxB1V4nrLJukh4zZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "PSYREN",
     "networks": [
@@ -56,17 +56,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-21",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 7904390,
-        "name": "Dolkey",
+        "air_date": "2026-12-28",
+        "episode_number": 10,
+        "episode_type": "mid_season",
+        "id": 7904391,
+        "name": "Explosure",
         "overview": "",
         "production_code": null,
         "runtime": null,
         "season_number": 1,
         "show_id": 297903,
-        "still_path": "/nYOErTV2SsIJxB1V4nrLJukh4zZ.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -78,7 +78,7 @@
     "original_language": "ja",
     "original_name": "PSYREN -\u30b5\u30a4\u30ec\u30f3-",
     "overview": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins.",
-    "popularity": 7.4205,
+    "popularity": 9.0763,
     "poster_path": "/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
     "production_companies": [
         {

@@ -66,14 +66,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 40,
-    "number_of_seasons": 4,
+    "number_of_seasons": 5,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "FROM",
     "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest \u2013 including the terrifying creatures that come out when the sun goes down.",
-    "popularity": 155.5436,
+    "popularity": 153.5745,
     "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "production_companies": [
         {
@@ -153,6 +153,16 @@
             "poster_path": "/ltlz5IHLpaXQStXGmMbehfnIskZ.jpg",
             "season_number": 4,
             "vote_average": 6.1
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 566211,
+            "name": "Season 5",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 5,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -166,14 +176,14 @@
     "status": "Returning Series",
     "tagline": "Every road leads here. No road leads out.",
     "type": "Scripted",
-    "vote_average": 8.482,
-    "vote_count": 4555,
+    "vote_average": 8.5,
+    "vote_count": 4556,
     "youtube_theme_added": 1715471237,
     "youtube_theme_added_by": "1350430",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-22",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

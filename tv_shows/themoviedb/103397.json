@@ -26,7 +26,7 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-11-20",
+    "last_air_date": "2026-12-18",
     "last_episode_to_air": {
         "air_date": "2026-12-18",
         "episode_number": 5,
@@ -67,14 +67,14 @@
         "vote_count": 0
     },
     "number_of_episodes": 80,
-    "number_of_seasons": 8,
+    "number_of_seasons": 9,
     "origin_country": [
         "CN"
     ],
     "original_language": "zh",
     "original_name": "\u5b88\u62a4\u89e3\u653e\u897f",
     "overview": "",
-    "popularity": 3.5628,
+    "popularity": 3.7765,
     "poster_path": "/3gIc5PjBV3LmMODWKkAaY5CnGy1.jpg",
     "production_companies": [
         {
@@ -186,6 +186,16 @@
             "poster_path": "/3DtIGoEC4UWsW0JftwxhUPYORl3.jpg",
             "season_number": 8,
             "vote_average": 0.0
+        },
+        {
+            "air_date": "2026-12-27",
+            "episode_count": 1,
+            "id": 566261,
+            "name": "Season 9",
+            "overview": "",
+            "poster_path": "/a0HjwUV2aR0vpdjy3nESW5hyax5.jpg",
+            "season_number": 9,
+            "vote_average": 0.0
         }
     ],
     "softcore": false,
@@ -206,7 +216,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-22",
         "embeddable": true,
         "privacy_status": "unlisted",
         "region_restriction": {

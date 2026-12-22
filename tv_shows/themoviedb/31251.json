@@ -44,8 +44,8 @@
         "season_number": 4,
         "show_id": 31251,
         "still_path": "/k5Uo1NofqmEowSCH4NEq7JYTK4R.jpg",
-        "vote_average": 9.2,
-        "vote_count": 4
+        "vote_average": 9.4,
+        "vote_count": 5
     },
     "name": "Victorious",
     "networks": [
@@ -65,7 +65,7 @@
     "original_language": "en",
     "original_name": "Victorious",
     "overview": "Aspiring singer Tori Vega navigates life while attending a performing arts high school called Hollywood Arts.",
-    "popularity": 32.1955,
+    "popularity": 31.8705,
     "poster_path": "/2Jc4L48qEwN9HyzqsdaSX1BCGMJ.jpg",
     "production_companies": [
         {
@@ -112,7 +112,7 @@
             "overview": "",
             "poster_path": "/jFj4kSJMd24twLr89Q9f1e1nZzE.jpg",
             "season_number": 1,
-            "vote_average": 7.4
+            "vote_average": 7.9
         },
         {
             "air_date": "2011-04-01",
@@ -122,7 +122,7 @@
             "overview": "",
             "poster_path": "/ulzaIIXNpeMUdhzuooQoOb5cXLD.jpg",
             "season_number": 2,
-            "vote_average": 8.8
+            "vote_average": 9.2
         },
         {
             "air_date": "2012-01-27",
@@ -132,7 +132,7 @@
             "overview": "",
             "poster_path": "/2ExjyvEcay5VgzqHjjXsVDHm4of.jpg",
             "season_number": 3,
-            "vote_average": 8.5
+            "vote_average": 9.0
         },
         {
             "air_date": "2012-09-21",
@@ -142,7 +142,7 @@
             "overview": "",
             "poster_path": "/2Jc4L48qEwN9HyzqsdaSX1BCGMJ.jpg",
             "season_number": 4,
-            "vote_average": 8.4
+            "vote_average": 8.9
         }
     ],
     "softcore": false,
