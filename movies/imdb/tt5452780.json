@@ -1,0 +1,85 @@
+{
+    "adult": false,
+    "backdrop_path": "/64Rw7FFXTzx59qlugqxPB6YctFD.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 460793,
+    "imdb_id": "tt5452780",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Olaf's Frozen Adventure",
+    "overview": "Olaf is on a mission to harness the best holiday traditions for Anna, Elsa, and Kristoff.",
+    "popularity": 5.0233,
+    "poster_path": "/As8WTtxXs9e3cBit3ztTf7zoRmm.jpg",
+    "production_companies": [
+        {
+            "id": 6125,
+            "logo_path": "/tzsMJBJZINu7GHzrpYzpReWhh66.png",
+            "name": "Walt Disney Animation Studios",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2017-10-27",
+    "revenue": 0,
+    "runtime": 22,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Olaf's Frozen Adventure",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 1537,
+    "youtube_theme_added": 1797927484,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-22",
+        "checked_on": "2026-12-22",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oiMzZX1x6fA"
+    },
+    "youtube_theme_edited": 1797927484,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=oiMzZX1x6fA"
+}
