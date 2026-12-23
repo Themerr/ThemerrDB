@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/xaovXIBilg8FAJSkJD44uN03jMT.jpg",
+    "belongs_to_collection": null,
+    "budget": 18000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.sonypictures.com/movies/seenoevilhearnoevil",
+    "id": 11185,
+    "imdb_id": "tt0098282",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "See No Evil, Hear No Evil",
+    "overview": "A murder takes place in the shop of David Lyons, a deaf man who fails to hear the gunshot being fired. Outside, blind man Wally Karue hears the shot, but cannot see the perpetrator. Both are arrested, but escape to form an unlikely partnership. Being chased by both the law AND the original killers, can the pair work together to outwit them all?",
+    "popularity": 3.9782,
+    "poster_path": "/e9JrnUotqhKTUQEgg2UzDQ7nME2.jpg",
+    "production_companies": [
+        {
+            "id": 559,
+            "logo_path": "/eC0bWHVjnjUducyA6YFoEFqnPMC.png",
+            "name": "TriStar Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1989-05-12",
+    "revenue": 46900000,
+    "runtime": 102,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "MURDER! The blind guy couldn't see it. The deaf guy couldn't hear it. Now they're both wanted for it.",
+    "title": "See No Evil, Hear No Evil",
+    "video": false,
+    "vote_average": 6.771,
+    "vote_count": 1153,
+    "youtube_theme_added": 1798012942,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ehsz7CxNg90"
+    },
+    "youtube_theme_edited": 1798012942,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ehsz7CxNg90"
+}
