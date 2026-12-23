@@ -54,8 +54,8 @@
         "season_number": 5,
         "show_id": 214162,
         "still_path": "/dQJlXCpKW3Zc8eCIjFZRPD2V0Ve.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 6.0,
+        "vote_count": 1
     },
     "name": "Animal Control",
     "networks": [
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Animal Control",
     "overview": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as\u00a0a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-    "popularity": 18.159,
+    "popularity": 16.6111,
     "poster_path": "/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
     "production_companies": [
         {
@@ -172,7 +172,7 @@
             "overview": "",
             "poster_path": "/shMeXvl5JmQSjTVDEVuUpLPWrnJ.jpg",
             "season_number": 5,
-            "vote_average": 7.5
+            "vote_average": 7.3
         }
     ],
     "softcore": false,
@@ -191,13 +191,16 @@
     "youtube_theme_added": 1717354060,
     "youtube_theme_added_by": "20963352",
     "youtube_theme_availability": {
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
-        "reason": "not_returned",
-        "status": "unavailable",
-        "video_id": "M6yYq-vtuAU"
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "k2ezEKulhMM"
     },
-    "youtube_theme_edited": 1717354060,
-    "youtube_theme_edited_by": "20963352",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=M6yYq-vtuAU"
+    "youtube_theme_edited": 1798012827,
+    "youtube_theme_edited_by": "42013603",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=k2ezEKulhMM"
 }
