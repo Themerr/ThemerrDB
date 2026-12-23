@@ -404,8 +404,14 @@ describe('gh-pages item loader', () => {
       block: 'start'
     })
     expect(document.getElementById('movies-container').textContent).toContain('GoldenEye (1995)')
-    expect(document.querySelector('#movies-container .theme-actions a').textContent).toBe('TMDB')
-    expect(document.querySelector('#games-container .theme-actions a').textContent).toBe('IGDB')
+    for (const [type, label, asset] of [['movies', 'TMDB', 'tmdb.svg'], ['games', 'IGDB', 'igdb.jpg']]) {
+      const provider = document.querySelector(`#${type}-container .theme-actions .provider-link`)
+      const logo = provider.querySelector('img')
+      expect(logo.getAttribute('src')).toBe(`/ThemerrDB/assets/img/${asset}`)
+      expect(logo.alt).toBe(label)
+      logo.dispatchEvent(new Event('error'))
+      expect(provider.textContent).toBe(label)
+    }
 
     globalThis.themerrItemLoader.show_theme_type('movie_collections')
 
@@ -455,13 +461,16 @@ describe('gh-pages item loader', () => {
     expect(globalThis.levenshteinDistance).toHaveBeenCalledWith('goldeneye', 'unrelated movie')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(true)
     expect(document.getElementById('Movies').classList.contains('d-none')).toBe(true)
-    expect(document.getElementById('search-container').textContent).toContain('Clear Results')
     expect(document.getElementById('search-container').textContent).toContain('GoldenEye (1995)')
     expect(document.getElementById('search-container').textContent).not.toContain('Unrelated Movie')
     expect(findRequest(requests, '/ThemerrDB/movies/all_page_1.json')).toBeDefined()
 
     globalThis.themerrItemLoader.load_search_items('movies')
-    document.querySelector('#search-container button').click()
+    const field = document.getElementById('search_term')
+    field.dispatchEvent(new Event('input'))
+    expect(document.getElementById('search-container').textContent).toContain('GoldenEye (1995)')
+    field.value = ''
+    field.dispatchEvent(new Event('input'))
 
     expect(document.getElementById('search-container').textContent).toBe('')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(false)

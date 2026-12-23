@@ -1,6 +1,5 @@
 #searchForm { margin-block: 1.5rem 1rem; }
 #searchForm select { flex: 0 1 15rem; }
-#search-container > button { margin-bottom: 1rem; }
 #theme-types-container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -43,6 +42,10 @@
   flex-wrap: wrap;
   margin-top: 1.25rem;
 }
+.theme-actions a.provider-link { display: inline-flex; align-items: center; padding: .4rem .65rem; }
+.theme-actions .provider-link img, #credits img { width: auto; height: 2rem; }
+#credits p { display: flex; align-items: center; gap: 1rem; }
+#credits a { flex: none; }
 .theme-actions a:last-child { margin-inline-start: auto; }
 .play-theme::before {
   content: "";

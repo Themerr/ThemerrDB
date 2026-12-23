@@ -160,7 +160,6 @@ let types_dict = {
         "base_url": `${base_url}/games/`,
         "container": document.getElementById("games-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Games",
         "title": "Games",
@@ -170,7 +169,6 @@ let types_dict = {
         "base_url": `${base_url}/game_collections/`,
         "container": document.getElementById("game-collections-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Game Collections",
         "title": "Game Collections",
@@ -180,7 +178,6 @@ let types_dict = {
         "base_url": `${base_url}/game_franchises/`,
         "container": document.getElementById("game-franchises-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Game Franchises",
         "title": "Game Franchises",
@@ -190,7 +187,6 @@ let types_dict = {
         "base_url": `${base_url}/movies/`,
         "container": document.getElementById("movies-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "Movies",
         "title": "Movies",
@@ -200,7 +196,6 @@ let types_dict = {
         "base_url": `${base_url}/movie_collections/`,
         "container": document.getElementById("movie-collections-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "Movie Collections",
         "title": "Movie Collections",
@@ -210,7 +205,6 @@ let types_dict = {
         "base_url": `${base_url}/tv_shows/`,
         "container": document.getElementById("tv-shows-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "TV Shows",
         "title": "TV Shows",
@@ -578,9 +572,13 @@ let populate_results = function (type, result, item_type_container) {
                 database.href = database_link_src
                 database.target = "_blank"
                 database.rel = "noopener"
-                database.className = "btn"
+                database.className = "btn provider-link"
                 const movie_database = types_dict[type].database === "themoviedb"
-                database.textContent = movie_database ? "TMDB" : "IGDB"
+                const logo = document.createElement("img")
+                logo.alt = movie_database ? "TMDB" : "IGDB"
+                logo.addEventListener("error", () => logo.replaceWith(logo.alt), {once: true})
+                logo.src = base_path + (movie_database ? "/assets/img/tmdb.svg" : "/assets/img/igdb.jpg")
+                database.appendChild(logo)
                 database.setAttribute("aria-label", movie_database
                     ? "TMDB (The Movie Database)" : "IGDB (Internet Game Database)")
                 actions.appendChild(database)
@@ -702,25 +700,6 @@ let get_search_results = function (type, search_term) {
 
 
 /**
- * Add the clear-results button and restore normal content when it is clicked.
- *
- * @param {HTMLElement} search_container Search results container.
- * @returns {void}
- */
-let add_clear_results_button = function (search_container) {
-    let clear_results_button = document.createElement("button")
-    clear_results_button.className = "btn btn-danger rounded-0 mb-5"
-    clear_results_button.textContent = "Clear Results"
-    search_container.appendChild(clear_results_button)
-    clear_results_button.onclick = function () {
-        search_container.innerHTML = ""
-        set_theme_type_picker_hidden(false)
-        set_content_sections_hidden(false)
-    }
-}
-
-
-/**
  * Run the search form and render matching item cards.
  *
  * @returns {void}
@@ -749,9 +728,6 @@ let run_search = function () {
     load_search_items(type)
     let result = get_search_results(type, search_term)
 
-    // add a clear results button
-    add_clear_results_button(search_container)
-
     let item_type_container = document.createElement("div")
     search_container.appendChild(item_type_container)
 
@@ -762,7 +738,6 @@ let run_search = function () {
 
 globalThis.run_search = run_search
 globalThis.themerrItemLoader = {
-    add_clear_results_button,
     append_load_more_controls,
     append_search_field,
     content_section_ids,
@@ -798,6 +773,9 @@ globalThis.themerrItemLoader = {
 on_document_ready(function() {
     initialize_theme_type_cards()
 
+    document.getElementById("search_term").addEventListener("input", event => {
+        if (!event.target.value) run_search()
+    })
     document.getElementById("searchForm").addEventListener("submit", function (event) {
         event.preventDefault()
         run_search()
