@@ -41,8 +41,8 @@
     "id": 80335,
     "in_production": false,
     "languages": [
-        "es",
-        "en"
+        "en",
+        "es"
     ],
     "last_air_date": "2020-05-22",
     "last_episode_to_air": {
@@ -78,7 +78,7 @@
     "original_language": "en",
     "original_name": "Homecoming",
     "overview": "Heidi Bergman is a caseworker at Homecoming, a Geist Group facility helping soldiers transition to civilian life. Years later she has started a new life, living with her mother and working as a waitress, when a Department of Defense auditor questions why she left the Homecoming facility. Heidi quickly realizes that there's a whole other story behind the story she's been telling herself.",
-    "popularity": 9.9372,
+    "popularity": 9.3958,
     "poster_path": "/6GTzd7ZeivgBOrIn45720nsq0TU.jpg",
     "production_companies": [
         {
@@ -149,21 +149,21 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Spanish",
-            "iso_639_1": "es",
-            "name": "Espa\u00f1ol"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
         }
     ],
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 6.939,
-    "vote_count": 376,
+    "vote_count": 377,
     "youtube_theme_added": 1797029959,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

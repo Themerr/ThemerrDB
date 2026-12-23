@@ -60,7 +60,7 @@
     ],
     "homepage": "http://www.cartoonnetwork.com/tv_shows/generatorrex/index.html",
     "id": 32118,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en"
     ],
@@ -98,7 +98,7 @@
     "original_language": "en",
     "original_name": "Generator Rex",
     "overview": "In a future where humans are infected by untested, microscopic robots, Generator Rex, an average teenager with the ability to turn his body into amazing machines, helps the secret organization Providence save the world from the nanite threat and dangerous EVO monsters.",
-    "popularity": 15.5349,
+    "popularity": 14.1866,
     "poster_path": "/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
     "production_companies": [
         {
@@ -160,10 +160,10 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.52,
+    "vote_average": 8.5,
     "vote_count": 429,
     "youtube_theme_added": 1797042574,
     "youtube_theme_added_by": "91444298",

@@ -1,7 +1,12 @@
 {
     "adult": false,
     "backdrop_path": "/nVodCGKYLpqNC8YwQAbivKlWCgZ.jpg",
-    "belongs_to_collection": null,
+    "belongs_to_collection": {
+        "backdrop_path": null,
+        "id": 1767969,
+        "name": "Monsterverse Collection",
+        "poster_path": null
+    },
     "budget": 185000000,
     "genres": [
         {
@@ -26,7 +31,7 @@
     "original_language": "en",
     "original_title": "Kong: Skull Island",
     "overview": "Explore the mysterious and dangerous home of the king of the apes as a team of explorers ventures deep inside the treacherous, primordial island.",
-    "popularity": 12.9452,
+    "popularity": 12.2865,
     "poster_path": "/r2517Vz9EhDhj88qwbDVj8DCRZN.jpg",
     "production_companies": [
         {
@@ -72,8 +77,8 @@
     "tagline": "All hail the king.",
     "title": "Kong: Skull Island",
     "video": false,
-    "vote_average": 6.558,
-    "vote_count": 11586,
+    "vote_average": 6.6,
+    "vote_count": 11589,
     "youtube_theme_added": 1701991639,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {

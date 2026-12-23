@@ -31,30 +31,6 @@
     ],
     "last_air_date": "2026-12-15",
     "last_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 8,
-        "episode_type": "standard",
-        "id": 7705053,
-        "name": "Fast Greens Do Not Hold",
-        "overview": "Pryce digs deep into his childhood memories, hoping to unpack what's been holding him back.",
-        "production_code": null,
-        "runtime": 34,
-        "season_number": 2,
-        "show_id": 248830,
-        "still_path": "/64yNqnjtxUdloxqv6hTFmTjd2dl.jpg",
-        "vote_average": 8.9,
-        "vote_count": 7
-    },
-    "name": "Stick",
-    "networks": [
-        {
-            "id": 2552,
-            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
-            "name": "Apple TV",
-            "origin_country": ""
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-22",
         "episode_number": 9,
         "episode_type": "standard",
@@ -66,6 +42,30 @@
         "season_number": 2,
         "show_id": 248830,
         "still_path": "/stsG2MAzPu2TCPdb3kVx6d570ss.jpg",
+        "vote_average": 10.0,
+        "vote_count": 4
+    },
+    "name": "Stick",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2026-12-29",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 7705063,
+        "name": "Like Nobody\u2019s Watching",
+        "overview": "Paired together in the final round with millions at stake, Santi and Pryce put on a show.",
+        "production_code": null,
+        "runtime": 30,
+        "season_number": 2,
+        "show_id": 248830,
+        "still_path": "/21kl5lhZfYFHy0Tq31ooycCskln.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -77,7 +77,7 @@
     "original_language": "en",
     "original_name": "Stick",
     "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi\u2014a teenage phenom with immense potential\u2014and maybe save himself.",
-    "popularity": 40.3658,
+    "popularity": 38.4222,
     "poster_path": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
     "production_companies": [
         {
@@ -130,7 +130,7 @@
             "overview": "In season two, Santi takes the next step in his pursuit of professional golf, only to discover how quickly the game changes when talent becomes expectation. As Santi chases his dream, Pryce finds himself wondering what might still be possible for him. Urged on by his former rival Clark Ross, Pryce does something nobody expects: he bets on himself, launching an improbable comeback in hopes of becoming the oldest golfer ever to win a major. But the road back proves far harder than he imagined. And the closer Pryce gets to the golfer he once was, the more he is forced to confront why he never fulfilled the promise everyone once saw in him. With brilliant new coach Amanda and trusted caddie Mitts in his corner, Pryce sets out to prove - to the golf world and, more importantly, to himself - that maybe he really was as good as everyone always said he was.",
             "poster_path": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
             "season_number": 2,
-            "vote_average": 9.0
+            "vote_average": 9.1
         }
     ],
     "softcore": false,
@@ -144,8 +144,8 @@
     "status": "Returning Series",
     "tagline": "Take another swing.",
     "type": "Scripted",
-    "vote_average": 7.3,
-    "vote_count": 163,
+    "vote_average": 7.345,
+    "vote_count": 164,
     "youtube_theme_added": 1795745336,
     "youtube_theme_added_by": "257256710",
     "youtube_theme_availability": {

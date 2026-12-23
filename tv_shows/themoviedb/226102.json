@@ -29,23 +29,23 @@
     ],
     "homepage": "https://ktena.co.kr/bbs/board.php?bo_table=drama&wr_id=52",
     "id": 226102,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ko"
     ],
-    "last_air_date": "2026-12-15",
+    "last_air_date": "2026-12-21",
     "last_episode_to_air": {
-        "air_date": "2026-12-21",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7751993,
-        "name": "Episode 11",
-        "overview": "TCI uncovers a connection between the Lee Yun-hee and Officer Park Hae-ok investigations. As they pursue the truth, a chain-reaction collision occurs in Mabu Tunnel.",
+        "air_date": "2026-12-22",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7751994,
+        "name": "Episode 12",
+        "overview": "After discovering a vehicle disruption device at a tunnel pileup, the TCI uncovers a link between insurance fraud and road construction corruption.",
         "production_code": null,
         "runtime": 59,
         "season_number": 2,
         "show_id": 226102,
-        "still_path": "/uFP2XBpHCg64U7pvq5MnwItYXBa.jpg",
+        "still_path": "/gKyn5dsOFMPQOebmvzCdEWRXgCw.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -58,21 +58,7 @@
             "origin_country": "KR"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7751994,
-        "name": "Episode 12",
-        "overview": "",
-        "production_code": null,
-        "runtime": 60,
-        "season_number": 2,
-        "show_id": 226102,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 24,
     "number_of_seasons": 2,
     "origin_country": [
@@ -81,7 +67,7 @@
     "original_language": "ko",
     "original_name": "\ud06c\ub798\uc2dc",
     "overview": "A drama about Cha Yeon-ho, a reasonable individualist from KAIST, and Min So-hee, a traffic investigation ace with cool judgment and warm sensitivity at the Traffic Crime Investigation (TCI).",
-    "popularity": 12.2898,
+    "popularity": 13.9962,
     "poster_path": "/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg",
     "production_companies": [
         {
@@ -133,7 +119,7 @@
             "name": "\ud55c\uad6d\uc5b4"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "Traffic crime? Not on our watch!",
     "type": "Scripted",
     "vote_average": 8.6,

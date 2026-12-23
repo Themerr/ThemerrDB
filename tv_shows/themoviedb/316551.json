@@ -28,21 +28,21 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-01",
+    "last_air_date": "2026-12-15",
     "last_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 10,
+        "air_date": "2026-12-22",
+        "episode_number": 11,
         "episode_type": "standard",
-        "id": 7904499,
-        "name": "Now, Voyager",
-        "overview": "Ku's attempts to follow Zetsu are met with rejection, resulting in a duel with Sakamoto to prove his resolve.",
+        "id": 7904500,
+        "name": "Before the Revolution",
+        "overview": "As the Sat-Cho alliance threatens the shogun, Ku and Zetsu try to convince Sakamoto to intervene.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 316551,
-        "still_path": "/kBi3MGsFINsWHc61MsippPYJ9OC.jpg",
-        "vote_average": 6.0,
-        "vote_count": 1
+        "still_path": "/3AIkKfzHOBUrcUl8QARHdYWohWW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Battle Spirits [Re] ZEKKAI NO KU",
     "networks": [
@@ -54,11 +54,11 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7904500,
-        "name": "Before the Revolution",
+        "air_date": "2026-12-29",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7904501,
+        "name": "Episode 12",
         "overview": "",
         "production_code": null,
         "runtime": null,
@@ -76,7 +76,7 @@
     "original_language": "ja",
     "original_name": "Battle Spirits [Re] \u7d76\u754c\u306e\u7a7a",
     "overview": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey\u2014and sets history in motion.",
-    "popularity": 6.5284,
+    "popularity": 6.4075,
     "poster_path": "/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
     "production_companies": [
         {

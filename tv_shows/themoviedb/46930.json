@@ -33,8 +33,8 @@
     "id": 46930,
     "in_production": false,
     "languages": [
-        "en",
-        "zh"
+        "zh",
+        "en"
     ],
     "last_air_date": "2016-10-12",
     "last_episode_to_air": {
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "Ripper Street",
     "overview": "A drama set in the East End of London in 1889, during the aftermath of the \"Ripper\" murders. The action centres around the notorious H Division \u2013 the police precinct from hell \u2013 which is charged with keeping order in the chaotic streets of Whitechapel. Ripper Street explores the lives of characters trying to recover from the Ripper's legacy, from crimes that have not only irretrievably altered their lives, but the very fabric of their city. At the drama's heart our detectives try to bring a little light into the dark world they inhabit.",
-    "popularity": 15.6812,
+    "popularity": 15.0662,
     "poster_path": "/6w8yKYsA7RkuyauW224kBZQebFt.jpg",
     "production_companies": [
         {
@@ -173,27 +173,27 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "English",
-            "iso_639_1": "en",
-            "name": "English"
-        },
-        {
             "english_name": "Chinese",
             "iso_639_1": "zh",
             "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
         }
     ],
     "status": "Ended",
     "tagline": "The law for the lawless.",
     "type": "Scripted",
-    "vote_average": 7.406,
+    "vote_average": 7.4,
     "vote_count": 208,
     "youtube_theme_added": 1797070379,
     "youtube_theme_added_by": "196570696",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-23",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

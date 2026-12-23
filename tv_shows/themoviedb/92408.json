@@ -37,17 +37,17 @@
     ],
     "last_air_date": "2026-11-24",
     "last_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 9,
+        "air_date": "2026-12-22",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 8079445,
-        "name": "Potato Salad Croquettes",
-        "overview": "Diner regular Ooki is asked by Mika to walk her down the aisle. Her late father was Ooki's benefactor, and they shared a love of potato salad croquettes.",
+        "id": 8079446,
+        "name": "New Year's Eve Soba",
+        "overview": "",
         "production_code": null,
-        "runtime": 23,
+        "runtime": null,
         "season_number": 3,
         "show_id": 92408,
-        "still_path": "/4K2Dt77k0KI0EImtKK1LKWhtq5.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -72,21 +72,7 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 10,
-        "episode_type": "standard",
-        "id": 8079446,
-        "name": "New Year's Eve Soba",
-        "overview": "",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 3,
-        "show_id": 92408,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 30,
     "number_of_seasons": 3,
     "origin_country": [
@@ -95,7 +81,7 @@
     "original_language": "ja",
     "original_name": "\u6df1\u591c\u98df\u5802: Tokyo Stories",
     "overview": "In an otherwise mundane diner open from midnight to 7 a.m., there is no menu \u2013 but the chef cooks anything his customers want. Each episode is about different a different customer, as they find simple yet profound connections with one another based on their shared love of a particular dish.",
-    "popularity": 10.6761,
+    "popularity": 9.4161,
     "poster_path": "/ww6hnnEnV6qM0LWkopDE7rMKAYr.jpg",
     "production_companies": [
         {

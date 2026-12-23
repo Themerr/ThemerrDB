@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Mentalist",
     "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
-    "popularity": 223.7086,
+    "popularity": 205.6514,
     "poster_path": "/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
     "production_companies": [
         {
@@ -92,7 +92,7 @@
     "seasons": [
         {
             "air_date": "2009-08-20",
-            "episode_count": 2,
+            "episode_count": 13,
             "id": 15976,
             "name": "Specials",
             "overview": "",
@@ -189,7 +189,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-23",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

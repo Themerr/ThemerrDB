@@ -21,6 +21,10 @@
         {
             "id": 80,
             "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
         }
     ],
     "homepage": "https://www.paramountplus.com/shows/dexter-new-blood",
@@ -63,7 +67,7 @@
     "original_language": "en",
     "original_name": "Dexter: New Blood",
     "overview": "10 years after Dexter went missing in the eye of Hurricane Laura, we find him living under an assumed name in the small town of Iron Lake, New York.  Dexter may be embracing his new life, but in the wake of unexpected events in this close-knit community, his Dark Passenger beckons.",
-    "popularity": 16.6954,
+    "popularity": 17.1395,
     "poster_path": "/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
     "production_companies": [
         {
@@ -128,10 +132,10 @@
         }
     ],
     "status": "Ended",
-    "tagline": "You can hide from your past, but you can't run away.",
+    "tagline": "Long time no spree.",
     "type": "Miniseries",
-    "vote_average": 7.9,
-    "vote_count": 1794,
+    "vote_average": 7.901,
+    "vote_count": 1797,
     "youtube_theme_added": 1717178737,
     "youtube_theme_added_by": "64153223",
     "youtube_theme_availability": {

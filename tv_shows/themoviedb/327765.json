@@ -22,17 +22,17 @@
     ],
     "last_air_date": "2026-12-15",
     "last_episode_to_air": {
-        "air_date": "2026-12-15",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7904486,
-        "name": "The Florist Senior Patrolman / The Senior Patrolman in Love",
-        "overview": "A florist with a crush so potent it causes Chojo's powers to backfire on him shows up at the station.",
+        "air_date": "2026-12-22",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7904487,
+        "name": "The Video Letter Senior Patrolman / The Outbreak Senior Patrolman",
+        "overview": "Inukai and Keinain travel out of town to investigate an insidious pharmaceutical company.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 327765,
-        "still_path": "/w16geXZezxAvaSwYYrgVlNwmq8a.jpg",
+        "still_path": "/jhQYfReOFd2UYG773OGqLA8cQnj.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -195,21 +195,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7904487,
-        "name": "The Video Letter Senior Patrolman / The Outbreak Senior Patrolman",
-        "overview": "Inukai and Keinain travel out of town to investigate an insidious pharmaceutical company.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 1,
-        "show_id": 327765,
-        "still_path": "/jhQYfReOFd2UYG773OGqLA8cQnj.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -218,7 +204,7 @@
     "original_language": "ja",
     "original_name": "\u8d85\u5de1\uff01\u8d85\u6761\u5148\u8f29",
     "overview": "The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She\u2019s got a black belt in judo and earned the nickname \u201cGorilla\u201d for her insane strength. Then there\u2019s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can\u2019t seem to read the room. Now, these two are taking on crime together in Chinjuku.",
-    "popularity": 4.1077,
+    "popularity": 5.1931,
     "poster_path": "/zvaIdV2b5AuAAmcaloH3d4DTNCr.jpg",
     "production_companies": [
         {
@@ -300,7 +286,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-23",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},
