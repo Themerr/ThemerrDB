@@ -1,0 +1,78 @@
+{
+    "adult": false,
+    "backdrop_path": "/rZBc0S32bVNYOGJ5sKYsHhOwIT5.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/patl2k4AK0S6wVo1DwOp4nmvNLm.jpg",
+        "id": 37139,
+        "name": "The Naked Gun Collection",
+        "poster_path": "/5NEHozSumMyKCfkX7j8E3sEmXbk.jpg"
+    },
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 36593,
+    "imdb_id": "tt0110622",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Naked Gun 33\u2153: The Final Insult",
+    "overview": "Frank Drebin is persuaded out of retirement to go undercover in a state prison. There he has to find out what top terrorist, Rocco, has planned for when he escapes. Adding to his problems, Frank's wife, Jane, is desperate for a baby.",
+    "popularity": 7.9343,
+    "poster_path": "/p0AYsdgkudR9P5fNV5AjzbwQt8W.jpg",
+    "production_companies": [
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1994-03-18",
+    "revenue": 132032598,
+    "runtime": 83,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Mostly all new jokes.",
+    "title": "Naked Gun 33\u2153: The Final Insult",
+    "video": false,
+    "vote_average": 6.513,
+    "vote_count": 2719,
+    "youtube_theme_added": 1798013051,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9Bx20cflBBk"
+    },
+    "youtube_theme_edited": 1798013051,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=9Bx20cflBBk"
+}
