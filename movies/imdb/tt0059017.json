@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/vITHhBDV2t4QIT9UBcLl4zEa7Zy.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 37,
+            "name": "Western"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 11694,
+    "imdb_id": "tt0059017",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Cat Ballou",
+    "overview": "A woman seeking revenge for her murdered father hires a famous gunman, but he's very different from what she expects.",
+    "popularity": 3.3871,
+    "poster_path": "/3WJmB1F5z4mLwt84i1FuIrSYEe.jpg",
+    "production_companies": [
+        {
+            "id": 11585,
+            "logo_path": null,
+            "name": "Harold Hecht Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1965-06-24",
+    "revenue": 20666667,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It's That Way-Out Whopper Of A Funny Western...A She-Bang To End All She-Bangs!",
+    "title": "Cat Ballou",
+    "video": false,
+    "vote_average": 6.382,
+    "vote_count": 300,
+    "youtube_theme_added": 1798012870,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "frEzhvu0WfA"
+    },
+    "youtube_theme_edited": 1798012870,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=frEzhvu0WfA"
+}
