@@ -1,0 +1,149 @@
+{
+    "adult": false,
+    "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25,
+        26
+    ],
+    "first_air_date": "2026-11-26",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://www.foolnight.com",
+    "id": 326247,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2026-11-26",
+    "last_episode_to_air": {
+        "air_date": "2026-11-26",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 8026620,
+        "name": "Passion Flower",
+        "overview": "As a life-and-death fight rages, Mukuru asks Toshiro for friendship. Meanwhile, Yomiko makes a deal with Kudai and learns the truth behind transfloration.",
+        "production_code": null,
+        "runtime": 26,
+        "season_number": 1,
+        "show_id": 326247,
+        "still_path": "/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
+        "vote_average": 6.8,
+        "vote_count": 5
+    },
+    "name": "Fool Night",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP",
+        "US"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30d5\u30fc\u30eb\u30ca\u30a4\u30c8",
+    "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation \u2014 and unearths a deep-rooted conspiracy.",
+    "popularity": 23.709,
+    "poster_path": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+    "production_companies": [
+        {
+            "id": 3153,
+            "logo_path": "/yKZ9UarLSu9Y4Gpw33nKRQOPM7z.png",
+            "name": "SUNRISE",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6689,
+            "logo_path": "/l96PFbGQ8kUs030SrkYdK4LQklE.png",
+            "name": "SHAFT",
+            "origin_country": "JP"
+        },
+        {
+            "id": 173132,
+            "logo_path": "/yV9EORK2ZwdMg45K10PuVh6LlM3.png",
+            "name": "Bandai Namco Filmworks",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9149,
+            "logo_path": "/isLUpud9N56ifftJZ4XvzwBBpoG.png",
+            "name": "Shogakukan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 178464,
+            "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+            "name": "Netflix",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2026-11-26",
+            "episode_count": 12,
+            "id": 524075,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/7d4C8y7NwsrEQfjG3cD9PDSmwH3.jpg",
+            "season_number": 1,
+            "vote_average": 7.1
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "Living... there isn't a single thing fun about it.",
+    "type": "Miniseries",
+    "vote_average": 8.234,
+    "vote_count": 62,
+    "youtube_theme_added": 1798013312,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pNJqECkz9l0"
+    },
+    "youtube_theme_edited": 1798013312,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pNJqECkz9l0"
+}
