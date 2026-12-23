@@ -1,0 +1,103 @@
+{
+    "adult": false,
+    "backdrop_path": "/gV73dl2hKOHVIt6hQ126egLfwO5.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://www.filmfactoryentertainment.com/films/a-house-on-fire",
+    "id": 1218193,
+    "imdb_id": "tt29793197",
+    "origin_country": [
+        "IT",
+        "ES"
+    ],
+    "original_language": "ca",
+    "original_title": "Casa en flames",
+    "overview": "Montse, divorced and with two children who have long ignored her, prepares for a family reunion at her home on the Costa Brava.",
+    "popularity": 0.977,
+    "poster_path": "/62XgBKjAcKP0xarT4zJeZZPmfGT.jpg",
+    "production_companies": [
+        {
+            "id": 54844,
+            "logo_path": "/csK90KPmk8f54CQXbVeRUHp7nhM.png",
+            "name": "S\u00e1bado Pel\u00edculas",
+            "origin_country": "ES"
+        },
+        {
+            "id": 54843,
+            "logo_path": "/fNx9b6RjiQ8aEneWTy7tvuIpM1R.png",
+            "name": "Playtime Movies",
+            "origin_country": "ES"
+        },
+        {
+            "id": 211922,
+            "logo_path": "/jXI0xZEJabWaYtfqWxXyKuJJxzX.png",
+            "name": "3Cat",
+            "origin_country": "ES"
+        },
+        {
+            "id": 191556,
+            "logo_path": null,
+            "name": "Eliofilm",
+            "origin_country": "IT"
+        },
+        {
+            "id": 281730,
+            "logo_path": "/udDPNCGoaOFah1VRTPKbCqoM5uK.png",
+            "name": "Atresmedia Cine",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "2024-06-28",
+    "revenue": 3721161,
+    "runtime": 108,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Catalan; Valencian",
+            "iso_639_1": "ca",
+            "name": "catal\u00e0; valenci\u00e0"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "A House on Fire",
+    "video": false,
+    "vote_average": 6.914,
+    "vote_count": 134,
+    "youtube_theme_added": 1798014520,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "VZKBex_Vr0k"
+    },
+    "youtube_theme_edited": 1798014520,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=VZKBex_Vr0k"
+}
