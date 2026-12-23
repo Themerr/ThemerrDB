@@ -1,0 +1,251 @@
+{
+    "adult": false,
+    "backdrop_path": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+    "belongs_to_collection": null,
+    "budget": 5500000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "https://www.iconicreleasing.com/events/ice-cream-man/",
+    "id": 1477712,
+    "imdb_id": "tt36893729",
+    "origin_country": [
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Ice Cream Man",
+    "overview": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.",
+    "popularity": 10.0948,
+    "poster_path": "/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+    "production_companies": [
+        {
+            "id": 258079,
+            "logo_path": "/2cvSE4rsBLKXqK13tWtAJe7afAS.png",
+            "name": "The Horror Section",
+            "origin_country": "US"
+        },
+        {
+            "id": 221429,
+            "logo_path": "/rWqW00ts1tZ0efwyacZlGnVd6PB.png",
+            "name": "Media Capital Technologies",
+            "origin_country": "US"
+        },
+        {
+            "id": 5056,
+            "logo_path": "/ok7CQyn0RPEuI0upznPoo93YE6H.png",
+            "name": "Head Gear Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 62657,
+            "logo_path": "/lrjP8bqSziFpahMsE13qImlWLBQ.png",
+            "name": "Mass Appeal",
+            "origin_country": "US"
+        },
+        {
+            "id": 25954,
+            "logo_path": "/oga9DS7GZGbZ0iZ4JFuVTBMBv1C.png",
+            "name": "Metrol Technology",
+            "origin_country": "GB"
+        },
+        {
+            "id": 1778,
+            "logo_path": "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+            "name": "dentsu",
+            "origin_country": "JP"
+        },
+        {
+            "id": 252730,
+            "logo_path": "/4mXx4PAP9ivHVZ0WAjvyKTI8hGK.png",
+            "name": "Sixth Dimension",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2026-08-03",
+    "revenue": 8530501,
+    "runtime": 86,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "We all scream.",
+    "title": "Ice Cream Man",
+    "video": false,
+    "vote_average": 5.19,
+    "vote_count": 395,
+    "youtube_theme_added": 1798015459,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-23",
+        "checked_on": "2026-12-23",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "BMYb7ySAEjQ"
+    },
+    "youtube_theme_edited": 1798015459,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=BMYb7ySAEjQ"
+}
