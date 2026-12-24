@@ -860,15 +860,15 @@ on_document_ready(function() {
     initialize_theme_type_cards()
 
     document.getElementById("search_term").addEventListener("input", event => {
-        if (!event.target.value) run_search()
+        if (!event.target.value) void run_search()
     })
     document.getElementById("search_type").addEventListener("change", function () {
         if (document.getElementById("search-container").childElementCount) {
-            run_search()
+            void run_search()
         }
     })
     document.getElementById("searchForm").addEventListener("submit", function (event) {
         event.preventDefault()
-        run_search()
+        void run_search()
     })
 })

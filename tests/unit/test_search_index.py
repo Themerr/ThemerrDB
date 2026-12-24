@@ -34,3 +34,22 @@ def test_missing_page_fails_build(tmp_path):
 
     with pytest.raises(FileNotFoundError, match='all_page_1.json'):
         build_indexes(tmp_path, tmp_path / 'search')
+
+
+@pytest.mark.parametrize('count', [-1, 1.5, True])
+def test_invalid_page_count_fails_build(tmp_path, count):
+    (tmp_path / 'games').mkdir()
+    (tmp_path / 'games' / 'pages.json').write_text(json.dumps({'pages': count}), encoding='utf-8')
+
+    with pytest.raises(ValueError, match='Invalid page count'):
+        build_indexes(tmp_path, tmp_path / 'search')
+
+
+def test_page_gap_is_not_filled_by_a_stale_page(tmp_path):
+    category = tmp_path / 'movies'
+    category.mkdir()
+    (category / 'pages.json').write_text('{"pages":1}', encoding='utf-8')
+    (category / 'all_page_2.json').write_text('[]', encoding='utf-8')
+
+    with pytest.raises(FileNotFoundError, match='all_page_1.json'):
+        build_indexes(tmp_path, tmp_path / 'search')
