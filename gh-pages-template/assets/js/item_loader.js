@@ -119,7 +119,7 @@ let get_json_response = function (request) {
 /**
  * Load JSON with raw browser APIs.
  *
- * @param {{async?: boolean, success: Function, url: string}} options Request options.
+ * @param {{async?: boolean, success: Function, error?: Function, url: string}} options Request options.
  * @returns {void}
  */
 let request_json = function (options) {
@@ -130,8 +130,18 @@ let request_json = function (options) {
     request.open("GET", url, async)
     if (async) {
         request.addEventListener("load", function () {
-            options.success(get_json_response(request))
+            try {
+                options.success(get_json_response(request))
+            } catch (error) {
+                if (!options.error) {
+                    throw error
+                }
+                options.error()
+            }
         })
+        if (options.error) {
+            request.addEventListener("error", options.error)
+        }
     }
 
     request.send()
@@ -145,7 +155,6 @@ let request_json = function (options) {
  * Display configuration for each database category.
  *
  * @type {Object.<string, {
- *   all_search_items: Object[],
  *   base_url: string,
  *   container: HTMLElement,
  *   database: string,
@@ -156,7 +165,6 @@ let request_json = function (options) {
  */
 let types_dict = {
     "games": {
-        "all_search_items": [],
         "base_url": `${base_url}/games/`,
         "container": document.getElementById("games-container"),
         "database": "igdb",
@@ -165,7 +173,6 @@ let types_dict = {
         "title": "Games",
     },
     "game_collections": {
-        "all_search_items": [],
         "base_url": `${base_url}/game_collections/`,
         "container": document.getElementById("game-collections-container"),
         "database": "igdb",
@@ -174,7 +181,6 @@ let types_dict = {
         "title": "Game Collections",
     },
     "game_franchises": {
-        "all_search_items": [],
         "base_url": `${base_url}/game_franchises/`,
         "container": document.getElementById("game-franchises-container"),
         "database": "igdb",
@@ -183,7 +189,6 @@ let types_dict = {
         "title": "Game Franchises",
     },
     "movies": {
-        "all_search_items": [],
         "base_url": `${base_url}/movies/`,
         "container": document.getElementById("movies-container"),
         "database": "themoviedb",
@@ -192,7 +197,6 @@ let types_dict = {
         "title": "Movies",
     },
     "movie_collections": {
-        "all_search_items": [],
         "base_url": `${base_url}/movie_collections/`,
         "container": document.getElementById("movie-collections-container"),
         "database": "themoviedb",
@@ -201,7 +205,6 @@ let types_dict = {
         "title": "Movie Collections",
     },
     "tv_shows": {
-        "all_search_items": [],
         "base_url": `${base_url}/tv_shows/`,
         "container": document.getElementById("tv-shows-container"),
         "database": "themoviedb",
@@ -364,7 +367,7 @@ let append_load_more_controls = function (type, item_type_container, total_pages
 
     let load_more_button_clicked = false
     window.addEventListener("scroll", function() {
-        if (active_type !== type) {
+        if (active_type !== type || document.getElementById("search-container").childElementCount) {
             return
         }
 
@@ -500,6 +503,9 @@ let populate_results = function (type, result, item_type_container) {
 
         request_json({
             url: `${types_dict[type]['base_url']}/${types_dict[type]['database']}/${result[item]['id']}.json`,
+            error: function () {
+                item_container.textContent = `Could not load ${result[item].title}. Please try again.`
+            },
             success: function (themerr_data) {
                 let year = null
                 let poster_src = themerr_data['poster_path'] &&
@@ -650,90 +656,170 @@ let get_search_form_data = function () {
 
 
 /**
- * Load and cache all searchable items for a database category.
+ * Match words across differences in case, accents, punctuation and whitespace.
  *
- * @param {string} type Database category key from `types_dict`.
- * @returns {void}
+ * @param {string} text Query or title.
+ * @returns {string} Text used for comparisons only.
  */
-let load_search_items = function (type) {
-    if (types_dict[type]['all_search_items'].length !== 0) {
-        return
-    }
+function normalize_title(text) {
+    return text.normalize("NFKD").toLowerCase().replaceAll(/\p{M}/gu, "")
+        .replaceAll(/[^\p{L}\p{N}]+/gu, " ").trim()
+}
 
-    let page = 1
-    let total_pages = load_total_pages(type)
 
-    while (page <= total_pages) {
-        request_json({
-            async: false,
-            url: `${types_dict[type]['base_url']}all_page_${page}.json`,
-            success: function (result) {
-                for (let item of result) {
-                    types_dict[type]['all_search_items'].push(item)
-                }
+const search_indexes = new Map()
+
+
+/**
+ * Cache the in-flight request as well as its result, including an empty index.
+ * A failed request must be retried on the next search.
+ *
+ * @param {string} type Database category key.
+ * @returns {Promise<Object[]>} Titles with their normalized search text.
+ */
+function load_search_items(type) {
+    if (!search_indexes.has(type)) {
+        const url = get_trusted_json_url(`${base_path}/assets/search/${type}.json`)
+        const index = globalThis.fetch(url).then(async response => {
+            if (!response.ok) {
+                throw new Error(`Failed to load title index: ${response.status}`)
             }
+            const items = await response.json()
+            return items.map(item => ({...item, normalized: normalize_title(item.title)}))
+        }).catch(error => {
+            search_indexes.delete(type)
+            throw error
         })
-        page += 1
+        search_indexes.set(type, index)
     }
+    return search_indexes.get(type)
 }
 
 
 /**
- * Score cached items against a search term.
+ * Rank literal matches above fuzzy scores (0–100), independent of the length of the full title.
  *
- * @param {string} type Database category key from `types_dict`.
- * @param {string} search_term Search text.
- * @returns {Object[]} Items with scores at or above the display threshold.
+ * @param {string} title Normalized title.
+ * @param {string} term Normalized query.
+ * @returns {number} Match score.
  */
-let get_search_results = function (type, search_term) {
-    let result = []
-    let normalized_search_term = search_term.toLowerCase()
-    for (let item of types_dict[type]['all_search_items']) {
-        item['score'] = globalThis.levenshteinDistance(normalized_search_term, item['title'].toLowerCase())
-        if (item['score'] >= 40) {
-            result.push(item)
+function search_score(title, term) {
+    if (title === term) {
+        return 103
+    }
+    if (` ${title} `.includes(` ${term} `)) {
+        return 102
+    }
+    if (title.includes(term)) {
+        return 101
+    }
+    // The length difference alone can put the best possible similarity below 40%.
+    if (Math.min(title.length, term.length) < 0.4 * Math.max(title.length, term.length)) {
+        return 0
+    }
+    return globalThis.levenshteinDistance(term, title)
+}
+
+
+/**
+ * Yield between batches so a new search or a clear can interrupt a long scan.
+ *
+ * @param {Object[]} items Cached title index.
+ * @param {string} term Normalized query.
+ * @param {HTMLElement} results Current search's result container.
+ * @returns {Promise<Object[]>} Ranked matches for this search only.
+ */
+async function get_search_results(items, term, results) {
+    const matches = []
+    for (let i = 0; i < items.length; i++) {
+        if (i > 0 && i % 200 === 0) {
+            await new Promise(resolve => setTimeout(resolve, 0))
+            if (!results.isConnected) {
+                return []
+            }
+        }
+        const item = items[i]
+        const score = search_score(item.normalized, term)
+        if (score >= 40) {
+            matches.push({...item, score})
         }
     }
-
-    return result
+    return matches.sort(globalThis.rankingSorter("score", "title"))
 }
 
 
 /**
- * Run the search form and render matching item cards.
+ * Request details only for the visible batch, preserving the ranking as the cards load.
  *
+ * @param {string} type Database category key.
+ * @param {Object[]} matches Ranked titles.
+ * @param {HTMLElement} results Container for this query.
  * @returns {void}
  */
-let run_search = function () {
-    // get the search container
-    let search_container = document.getElementById("search-container")
-    search_container.innerHTML = ""
+function render_search_results(type, matches, results) {
+    const cards = document.createElement("div")
+    const more = document.createElement("button")
+    more.type = "button"
+    more.className = "btn btn-primary"
+    more.textContent = "Load More"
+    results.append(cards, more)
 
-    let data = get_search_form_data()
+    let offset = 0
 
-    // extract the search values from the data object
+    // Only advance through the results when this button is used.
+    function show_next_page() {
+        const page = matches.slice(offset, offset + 10)
+        populate_results(type, page, cards)
+        offset += page.length
+        if (offset === matches.length) {
+            more.remove()
+        }
+    }
+    more.addEventListener("click", show_next_page)
+    show_next_page()
+}
+
+
+/**
+ * Replace the previous search immediately. Detached searches cannot update the new results.
+ *
+ * @returns {Promise<void>}
+ */
+async function run_search() {
+    const container = document.getElementById("search-container")
+    const data = get_search_form_data()
     const type = data.get("search_type")
-    let search_term = data.get("search_term")
-
-    if (search_term.trim() === "") {
-        set_theme_type_picker_hidden(false)
-        set_content_sections_hidden(false)
+    const term = normalize_title(data.get("search_term"))
+    container.replaceChildren()
+    set_theme_type_picker_hidden(Boolean(term))
+    set_content_sections_hidden(Boolean(term))
+    if (!term) {
         return
     }
 
-    // hide the existing content
-    set_theme_type_picker_hidden(true)
-    set_content_sections_hidden(true)
-
-    load_search_items(type)
-    let result = get_search_results(type, search_term)
-
-    let item_type_container = document.createElement("div")
-    search_container.appendChild(item_type_container)
-
-    let sorted = result.toSorted(globalThis.rankingSorter('score', 'title'))
-
-    populate_results(type, sorted, item_type_container)
+    const results = document.createElement("div")
+    const status = document.createElement("p")
+    status.setAttribute("role", "status")
+    status.textContent = "Searching…"
+    container.append(status, results)
+    try {
+        const items = await load_search_items(type)
+        if (!results.isConnected) {
+            return
+        }
+        const matches = await get_search_results(items, term, results)
+        if (!results.isConnected) {
+            return
+        }
+        if (!matches.length) {
+            status.textContent = "No matching titles."
+            return
+        }
+        status.textContent = `Matches: ${matches.length}`
+        render_search_results(type, matches, results)
+    } catch {
+        status.textContent = "Could not load search results. Please try again."
+    }
 }
 
 globalThis.run_search = run_search
@@ -775,6 +861,11 @@ on_document_ready(function() {
 
     document.getElementById("search_term").addEventListener("input", event => {
         if (!event.target.value) run_search()
+    })
+    document.getElementById("search_type").addEventListener("change", function () {
+        if (document.getElementById("search-container").childElementCount) {
+            run_search()
+        }
     })
     document.getElementById("searchForm").addEventListener("submit", function (event) {
         event.preventDefault()

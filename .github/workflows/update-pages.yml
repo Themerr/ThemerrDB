@@ -94,6 +94,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: uv run --no-build --no-sync python -m src.approval_leaderboard
 
+      - name: Build title indexes
+        run: uv run --no-build --no-sync python -m src.search_index
+
       - name: Archive database
         shell: bash
         run: |
