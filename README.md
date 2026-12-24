@@ -116,8 +116,8 @@ front of the queue, the bot adds `approve-theme` and the workflow attempts to up
 
 ## Daily updates
 
-The database will be pushed to the [gh-pages](https://github.com/Themerr/ThemerrDB/tree/gh-pages) branch, once daily
-at UTC 12:00. Theme songs will not be available until they are published.
+The daily update runs at 12:00 UTC. It stores the records on the `database` branch and deploys the built site
+directly to GitHub Pages through GitHub Actions. New themes become available after deployment.
 
 The latest deployment timestamp is published at
 [`deployment.json`](https://themerr.lizardbyte.dev/ThemerrDB/deployment.json). Its `deployed_at` field is an ISO 8601 UTC
@@ -134,9 +134,9 @@ finds it available again. `videos_checked` and `videos_total` count distinct vid
 coverage, including while the initial checks are in progress.
 
 The organization site in `Themerr/Themerr.github.io` owns the `themerr.lizardbyte.dev` custom domain and serves the
-product page. ThemerrDB inherits that domain at `/ThemerrDB/`; keep this repository's Pages source set to the
-`gh-pages` branch and leave its custom domain unset. Publish the organization site before switching clients to
-the database's new URL.
+product page. ThemerrDB inherits that domain at `/ThemerrDB/`. Set this repository's Pages source to GitHub
+Actions, allow `master` to deploy to the `github-pages` environment, and leave the custom domain unset.
+Publish the organization site before switching clients to the database's new URL.
 
 ## How to use the database in your own project
 

@@ -1,0 +1,26 @@
+---
+title: ThemerrDB
+url: https://themerr.lizardbyte.dev
+baseurl: /ThemerrDB
+theme: jekyll-theme-jackal
+permalink: /:year-:month-:day-:title/
+
+jackal:
+  copyright: LizardByte
+  styles:
+    - /assets/jackal/components.css
+    - /assets/css/jackal-site.css
+  product:
+    palette: coral
+    logo: /assets/img/navbar-avatar.png
+    container: wide
+    default_theme: dark
+  nav:
+    - label: Themerr
+      url: https://themerr.lizardbyte.dev/
+    - label: Blog
+      url: https://app.lizardbyte.dev/blog/
+    - label: Support
+      url: https://app.lizardbyte.dev/support/
+    - label: GitHub
+      url: https://github.com/Themerr/ThemerrDB

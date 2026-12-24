@@ -1,18 +1,26 @@
 ---
 title: ThemerrDB
-layout: page
-full-width: true
-after-content:
-  - donate.html
-  - support.html
+layout: catalog
+after_content:
   - player-navbar.html
 
-# TODO: Add `cover-img` (supports multiple)
+theme_types:
+  - title: Games
+    icon: "M7 6h10q3 0 4 5l1 6q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-6q1-5 4-5z M6 11h4m-2-2v4m7-2h.2m2.4-2h.2"
+  - title: Game Collections
+    icon: "M6 3h12M4 6h16M7 9h10q3 0 4 5l1 5q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-5q1-5 4-5z M6 13h4m-2-2v4m7-1h.2m2-2h.2"
+  - title: Game Franchises
+    icon: "M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4"
+  - title: Movies
+    icon: "M2 4h20v16H2zM6 4v16M18 4v16M2 9h4m12 0h4M2 15h4m12 0h4M10 9l4 3-4 3z"
+  - title: Movie Collections
+    icon: "M3 10h18v11H3zM3 10L2 6l18-4 1 4zM7 5l4 3m2-4 4 3M7 15h10"
+  - title: TV Shows
+    icon: "M3 6h18v13H3zM8 2l4 4 4-4M7 22h10"
 
-ext-js:
-  - href: "https://cdn.jsdelivr.net/npm/@lizardbyte/shared-web@2026.1107.31840/dist/levenshtein-distance.js"
-  - href: "https://cdn.jsdelivr.net/npm/@lizardbyte/shared-web@2026.1107.31840/dist/ranking-sorter.js"
-js:
+scripts:
+  - src: "https://cdn.jsdelivr.net/npm/@lizardbyte/shared-web@2026.1107.31840/dist/levenshtein-distance.js"
+  - src: "https://cdn.jsdelivr.net/npm/@lizardbyte/shared-web@2026.1107.31840/dist/ranking-sorter.js"
   - /assets/js/item_loader.js
   - /assets/js/yt.js
 ---
@@ -23,200 +31,56 @@ globalThis.THEMERRDB_CONFIG = {
 };
 </script>
 
-<div class="container px-auto my-5">
-    <div class="col-lg-12 mx-auto" id="themerr-container" style="min-width: 335px">
+<section id="Search">
+  <form id="searchForm" class="input-group" role="search">
+    <label class="visually-hidden" for="search_type">Search type</label>
+    <select id="search_type">
+      {% for type in page.theme_types %}
+        <option value="{{ type.title | downcase | replace: ' ', '_' }}"{% if type.title == 'Movies' %} selected{% endif %}>{{ type.title }}</option>
+      {% endfor %}
+    </select>
+    <input type="search" placeholder="Search by title…" id="search_term" aria-label="Search by title">
+    <button type="submit" class="btn btn-primary">Search</button>
+  </form>
+  <div id="search-container"></div>
+</section>
 
-        <!-- Search section-->
-        <section class="py-5 offset-anchor" id="Search">
-            <div class="container mb-5">
-                <form id="searchForm">
-                    <div class="form-group row g-3 justify-content-center">
-                        <div class="col-12 col-md-4 col-lg-3">
-                            <select class="form-select rounded-0" aria-label="Search Type" id="search_type">
-                                <option value="0">Games</option>
-                                <option value="1">Game Collections</option>
-                                <option value="2">Game Franchises</option>
-                                <option selected value="3">Movies</option>
-                                <option value="4">Movie Collections</option>
-                                <option value="5">TV Shows</option>
-                            </select>
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-5">
-                            <input type="text" class="form-control rounded-0" placeholder="Search" id="search_term"
-                                   aria-label="Search">
-                        </div>
-                        <button type="button" class="btn btn-warning col-12 col-md-auto rounded-0" onclick="run_search()">
-                            <i class="fa-fw fas fa-search"></i>Search</button>
-                    </div>
-                </form>
-            </div>
-            <div id="search-container"></div>
-        </section>
+<section id="Theme Types">
+  <h2>Theme Types</h2>
+  <div id="theme-types-container">
+    {% for type in page.theme_types %}
+      <button type="button" class="card theme-type-card" aria-pressed="false"
+              data-theme-type="{{ type.title | downcase | replace: ' ', '_' }}">
+        <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" fill="none"
+             stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+          <path d="{{ type.icon }}"/>
+        </svg>
+        {{ type.title }}
+      </button>
+    {% endfor %}
+  </div>
+</section>
 
-        <!-- Theme Types section-->
-        <section class="py-5 offset-anchor" id="Theme Types">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Theme Types</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="theme-types-container">
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="games" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <i class="fa-fw fas fa-gamepad fa-2x text-warning"></i>
-                                <span class="h5 card-title mb-0 fw-bolder">Games</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="game_collections" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <span class="position-relative d-inline-flex align-items-center justify-content-center text-warning"
-                                      style="width: 3rem; height: 3rem;" aria-hidden="true">
-                                    <i class="fas fa-gamepad fa-2x"></i>
-                                    <span class="position-absolute bottom-0 end-0 d-inline-flex align-items-center justify-content-center rounded-circle bg-dark border border-warning"
-                                          style="width: 1.25rem; height: 1.25rem;">
-                                        <i class="fas fa-layer-group" style="font-size: 0.65rem;"></i>
-                                    </span>
-                                </span>
-                                <span class="h5 card-title mb-0 fw-bolder">Game Collections</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="game_franchises" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <span class="position-relative d-inline-flex align-items-center justify-content-center text-warning"
-                                      style="width: 3rem; height: 3rem;" aria-hidden="true">
-                                    <i class="fas fa-gamepad fa-2x"></i>
-                                    <span class="position-absolute bottom-0 end-0 d-inline-flex align-items-center justify-content-center rounded-circle bg-dark border border-warning"
-                                          style="width: 1.25rem; height: 1.25rem;">
-                                        <i class="fas fa-code-branch" style="font-size: 0.7rem;"></i>
-                                    </span>
-                                </span>
-                                <span class="h5 card-title mb-0 fw-bolder">Game Franchises</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="movies" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <i class="fa-fw fas fa-film fa-2x text-warning"></i>
-                                <span class="h5 card-title mb-0 fw-bolder">Movies</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="movie_collections" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <i class="fa-fw fas fa-clapperboard fa-2x text-warning"></i>
-                                <span class="h5 card-title mb-0 fw-bolder">Movie Collections</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-                <div class="col">
-                    <button type="button" class="card h-100 shadow border-0 rounded-0 w-100 text-start theme-type-card"
-                            data-theme-type="tv_shows" aria-pressed="false">
-                        <span class="card-body p-4">
-                            <span class="d-flex align-items-center gap-3">
-                                <i class="fa-fw fas fa-tv fa-2x text-warning"></i>
-                                <span class="h5 card-title mb-0 fw-bolder">TV Shows</span>
-                            </span>
-                        </span>
-                    </button>
-                </div>
-            </div>
-        </section>
+{% for type in page.theme_types %}
+  <section class="d-none theme-item-section" id="{{ type.title }}">
+    <h2>{{ type.title }}</h2>
+    <div id="{{ type.title | slugify }}-container"></div>
+  </section>
+{% endfor %}
 
-        <!-- Games section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="Games">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Games</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="games-container"></div>
-        </section>
-
-        <!-- Game Collections section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="Game Collections">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Game Collections</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="game-collections-container"></div>
-        </section>
-
-        <!-- Game Franchises section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="Game Franchises">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Game Franchises</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="game-franchises-container"></div>
-        </section>
-
-        <!-- Movies section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="Movies">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Movies</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="movies-container"></div>
-        </section>
-
-        <!-- Movie Collections section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="Movie Collections">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">Movie Collections</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="movie-collections-container"></div>
-        </section>
-
-        <!-- TV Shows section-->
-        <section class="py-5 offset-anchor d-none theme-item-section" id="TV Shows">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-8 col-xl-6">
-                    <div class="text-center">
-                        <h2 class="fw-bolder">TV Shows</h2>
-                    </div>
-                </div>
-            </div>
-            <div id="tv-shows-container"></div>
-        </section>
-
-    </div>
-</div>
+{% comment %}
+  Local copies keep the provider links independent of remote image hosts.
+  TMDB logo by Travis Bell: https://commons.wikimedia.org/wiki/File:Tmdb.new.logo.svg
+  IGDB profile image: https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg
+{% endcomment %}
+<section id="credits">
+  <h2>Credits</h2>
+  <p>
+    <a href="https://www.themoviedb.org/"><img src="{{ '/assets/img/tmdb.svg' | relative_url }}" alt="TMDB"></a>
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+  </p>
+  <p>
+    <a href="https://www.igdb.com/"><img src="{{ '/assets/img/igdb.jpg' | relative_url }}" alt="IGDB"></a>
+    Game data provided by IGDB.
+  </p>
+</section>

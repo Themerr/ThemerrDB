@@ -1,1 +1,8 @@
-<nav id="player-navbar"></nav>
+<aside id="player-navbar" aria-label="Theme player" hidden>
+  <header>
+    <strong id="player-title"></strong>
+    <a id="player-link" class="jackal-action" target="_blank" rel="noopener">YouTube</a>
+    {% include jackal/close-button.html id="close-player" label="Close player" %}
+  </header>
+  <div id="youtube-player"></div>
+</aside>

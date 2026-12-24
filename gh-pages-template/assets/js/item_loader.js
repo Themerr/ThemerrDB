@@ -149,7 +149,6 @@ let request_json = function (options) {
  *   base_url: string,
  *   container: HTMLElement,
  *   database: string,
- *   database-logo: string,
  *   initialized: boolean,
  *   section_id: string,
  *   title: string
@@ -161,7 +160,6 @@ let types_dict = {
         "base_url": `${base_url}/games/`,
         "container": document.getElementById("games-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Games",
         "title": "Games",
@@ -171,7 +169,6 @@ let types_dict = {
         "base_url": `${base_url}/game_collections/`,
         "container": document.getElementById("game-collections-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Game Collections",
         "title": "Game Collections",
@@ -181,7 +178,6 @@ let types_dict = {
         "base_url": `${base_url}/game_franchises/`,
         "container": document.getElementById("game-franchises-container"),
         "database": "igdb",
-        "database-logo": "https://pbs.twimg.com/profile_images/1186326995254288385/_LV6aKaA_400x400.jpg",
         "initialized": false,
         "section_id": "Game Franchises",
         "title": "Game Franchises",
@@ -191,7 +187,6 @@ let types_dict = {
         "base_url": `${base_url}/movies/`,
         "container": document.getElementById("movies-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "Movies",
         "title": "Movies",
@@ -201,7 +196,6 @@ let types_dict = {
         "base_url": `${base_url}/movie_collections/`,
         "container": document.getElementById("movie-collections-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "Movie Collections",
         "title": "Movie Collections",
@@ -211,7 +205,6 @@ let types_dict = {
         "base_url": `${base_url}/tv_shows/`,
         "container": document.getElementById("tv-shows-container"),
         "database": "themoviedb",
-        "database-logo": "https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg",
         "initialized": false,
         "section_id": "TV Shows",
         "title": "TV Shows",
@@ -309,10 +302,6 @@ let set_theme_type_picker_hidden = function (hidden) {
 let set_theme_type_card_selected = function (type) {
     for (let card of document.querySelectorAll(".theme-type-card")) {
         let selected = card.dataset.themeType === type
-        card.classList.toggle("border", selected)
-        card.classList.toggle("border-0", !selected)
-        card.classList.toggle("border-warning", selected)
-        card.classList.toggle("border-3", selected)
         card.setAttribute("aria-pressed", selected ? "true" : "false")
     }
 }
@@ -477,6 +466,23 @@ let initialize_theme_type_cards = function () {
 
 
 /**
+ * Return the earliest available release year across all platforms.
+ *
+ * @param {Object[]} dates Game release records.
+ * @returns {number|null} Earliest release year, if known.
+ */
+function first_release_year(dates) {
+    let year = null
+    for (const release of dates) {
+        if (release.y && (year === null || release.y < year)) {
+            year = release.y
+        }
+    }
+    return year
+}
+
+
+/**
  * Render item cards into a category container.
  *
  * @param {string} type Database category key from `types_dict`.
@@ -489,27 +495,23 @@ let populate_results = function (type, result, item_type_container) {
         // create the container here, so that they are ordered properly
         // JSON requests are async by default, so the order is not guaranteed.
         let item_container = document.createElement("div")
-        item_container.className = "container mb-5 shadow border-0 card-body rounded-0 px-0"
+        item_container.className = "theme-result card"
         item_type_container.appendChild(item_container)
 
         request_json({
             url: `${types_dict[type]['base_url']}/${types_dict[type]['database']}/${result[item]['id']}.json`,
             success: function (themerr_data) {
                 let year = null
-                let poster_src = null
-                let title = null
+                let poster_src = themerr_data['poster_path'] &&
+                    `https://image.tmdb.org/t/p/w185${themerr_data['poster_path']}`
+                let title = result[item]['title']
                 let summary = null
                 let database_link_src = null
                 let edit_link = null
 
                 if (type === "games") {
-                    // get the lowest year from release dates
-                    for (let release in themerr_data['release_dates']) {
-                        if (year == null || themerr_data['release_dates'][release]['y'] < year) {
-                            year = themerr_data['release_dates'][release]['y']
-                        }
-                    }
-                    poster_src = themerr_data['cover']['url'].replace('/t_thumb/', '/t_cover_big/')
+                    year = first_release_year(themerr_data.release_dates || [])
+                    poster_src = themerr_data.cover?.url.replace('/t_thumb/', '/t_cover_big/')
                     title = themerr_data['name']
                     summary = themerr_data['summary']
                     database_link_src = themerr_data['url']
@@ -522,109 +524,81 @@ let populate_results = function (type, result, item_type_container) {
                     edit_link = `https://github.com/${org_name}/${themerr_database}/issues/new?assignees=&labels=request-theme&template=theme.yml&title=${issue_title}${encodeURIComponent(title)}&database_url=${encodeURIComponent(database_link_src)}`
                 } else if (type === "movies") {
                     year = themerr_data['release_date'].split("-")[0]
-                    poster_src = `https://image.tmdb.org/t/p/w185${themerr_data['poster_path']}`
                     title = themerr_data['title']
                     summary = themerr_data['overview']
                     database_link_src = `https://www.themoviedb.org/movie/${themerr_data['id']}`
                     edit_link = `https://github.com/${org_name}/${themerr_database}/issues/new?assignees=&labels=request-theme&template=theme.yml&title=${encodeURIComponent('[MOVIE]: ')}${encodeURIComponent(title)}&database_url=${encodeURIComponent(database_link_src)}`
                 } else if (type === "movie_collections") {
-                    poster_src = `https://image.tmdb.org/t/p/w185${themerr_data['poster_path']}`
                     title = themerr_data['name']
                     summary = themerr_data['overview']
                     database_link_src = `https://www.themoviedb.org/collection/${themerr_data['id']}`
                     edit_link = `https://github.com/${org_name}/${themerr_database}/issues/new?assignees=&labels=request-theme&template=theme.yml&title=${encodeURIComponent('[MOVIE COLLECTION]: ')}${encodeURIComponent(title)}&database_url=${encodeURIComponent(database_link_src)}`
                 } else if (type === "tv_shows") {
                     year = themerr_data['first_air_date'].split("-")[0]
-                    poster_src = `https://image.tmdb.org/t/p/w185${themerr_data['poster_path']}`
                     title = themerr_data['name']
                     summary = themerr_data['overview']
                     database_link_src = `https://www.themoviedb.org/tv/${themerr_data['id']}`
                     edit_link = `https://github.com/${org_name}/${themerr_database}/issues/new?assignees=&labels=request-theme&template=theme.yml&title=${encodeURIComponent('[TV SHOW]: ')}${encodeURIComponent(title)}&database_url=${encodeURIComponent(database_link_src)}`
                 }
 
-                let inner_container = document.createElement("div")
-                inner_container.className = "container py-4 px-1"
-                item_container.appendChild(inner_container)
-
-                let table_row = document.createElement("div")
-                table_row.className = "d-flex g-0"
-                inner_container.appendChild(table_row)
-
-                let poster = document.createElement("img")
-                poster.className = "d-flex flex-column px-3 rounded-0 mx-auto"
-                poster.src = poster_src
-                poster.alt = ""
-                poster.height = 200
-                table_row.appendChild(poster)
-
-                let data_column = document.createElement("div")
-                // Border utilities like .border-* that generated from bootstrap original $theme-colors Sass map don’t
-                // yet respond to color modes, however, any .border-*-subtle utility will. This will be resolved in v6.
-                // https://getbootstrap.com/docs/5.3/utilities/borders/#color
-                // border-dark-subtle is a decent compromise for now
-                data_column.className = "d-flex flex-column border-dark-subtle px-3 border-start w-100"
-                table_row.appendChild(data_column)
-
-                let text_container = document.createElement("div")
-                data_column.appendChild(text_container)
-
-                let item_title = document.createElement("h4")
-                item_title.className = "card-title mb-3 fw-bolder ms-0 mx-2"
-                item_title.textContent = `${title} (${year})`
-                text_container.appendChild(item_title)
-
-                let item_summary = document.createElement("p")
-                item_summary.className = "card-text ms-0 mx-2"
-                item_summary.textContent = summary
-                text_container.appendChild(item_summary)
-
-                let card_footer = document.createElement("div")
-                // move to bottom of data_column
-                card_footer.className = "row w-100 mt-auto pt-4"
-                data_column.appendChild(card_footer)
-
-                let database_column = document.createElement("div")
-                database_column.className = "col-auto align-self-center me-1"
-                card_footer.appendChild(database_column)
-
-                let database_link = document.createElement("a")
-                database_link.href = database_link_src
-                database_link.target = "_blank"
-                database_column.appendChild(database_link)
-
-                let database_logo = document.createElement("img")
-                database_logo.src = types_dict[type]['database-logo']
-                database_logo.width = 40
-                database_link.appendChild(database_logo)
-
-                let player_column = document.createElement("div")
-                player_column.className = "col-auto align-self-center me-1"
-                card_footer.appendChild(player_column)
-
-                let player_logo = document.createElement("i")
-                let youtube_id = themerr_data['youtube_theme_url'].split("v=")[1]
-                player_logo.className = "fa-regular fa-play-circle fa-2x align-middle"
-                player_logo.style.cssText = "cursor:pointer;cursor:hand"
-                player_logo.onclick = function () {
-                    changeVideo(youtube_id)
+                if (poster_src) {
+                    const poster = document.createElement("img")
+                    poster.className = "theme-poster"
+                    poster.src = poster_src
+                    poster.alt = ""
+                    poster.loading = "lazy"
+                    item_container.appendChild(poster)
                 }
-                player_column.appendChild(player_logo)
 
-                let edit_column = document.createElement("div")
-                // right align with ms-auto
-                edit_column.className = "col-auto align-self-center ms-auto"
-                card_footer.appendChild(edit_column)
+                const details = document.createElement("div")
+                details.className = "theme-details"
+                item_container.appendChild(details)
 
-                let edit_button_link = document.createElement("a")
-                edit_button_link.href = edit_link
-                edit_button_link.target = "_blank"
-                edit_column.appendChild(edit_button_link)
+                const heading = document.createElement("h3")
+                heading.textContent = year ? `${title} (${year})` : title
+                details.appendChild(heading)
 
-                let edit_button = document.createElement("button")
-                edit_button.className = "btn btn-danger rounded-0"
-                edit_button.type = "button"
-                edit_button.textContent = "Edit"
-                edit_button_link.appendChild(edit_button)
+                if (summary) {
+                    const description = document.createElement("p")
+                    description.textContent = summary
+                    details.appendChild(description)
+                }
+
+                const actions = document.createElement("div")
+                actions.className = "theme-actions"
+                details.appendChild(actions)
+
+                const database = document.createElement("a")
+                database.href = database_link_src
+                database.target = "_blank"
+                database.rel = "noopener"
+                database.className = "btn provider-link"
+                const movie_database = types_dict[type].database === "themoviedb"
+                const logo = document.createElement("img")
+                logo.alt = movie_database ? "TMDB" : "IGDB"
+                logo.addEventListener("error", () => logo.replaceWith(logo.alt), {once: true})
+                logo.src = base_path + (movie_database ? "/assets/img/tmdb.svg" : "/assets/img/igdb.jpg")
+                database.appendChild(logo)
+                database.setAttribute("aria-label", movie_database
+                    ? "TMDB (The Movie Database)" : "IGDB (Internet Game Database)")
+                actions.appendChild(database)
+
+                const video = new URL(themerr_data.youtube_theme_url)
+                const youtube_id = video.searchParams.get("v") || video.pathname.split("/").pop()
+                const play = document.createElement("button")
+                play.className = "btn btn-primary play-theme"
+                play.type = "button"
+                play.textContent = "Play theme"
+                play.addEventListener("click", () => changeVideo(youtube_id, title, play))
+                actions.appendChild(play)
+
+                const edit = document.createElement("a")
+                edit.className = "btn"
+                edit.href = edit_link
+                edit.target = "_blank"
+                edit.rel = "noopener"
+                edit.textContent = "Edit"
+                actions.appendChild(edit)
             }
         })
     }
@@ -726,25 +700,6 @@ let get_search_results = function (type, search_term) {
 
 
 /**
- * Add the clear-results button and restore normal content when it is clicked.
- *
- * @param {HTMLElement} search_container Search results container.
- * @returns {void}
- */
-let add_clear_results_button = function (search_container) {
-    let clear_results_button = document.createElement("button")
-    clear_results_button.className = "btn btn-danger rounded-0 mb-5"
-    clear_results_button.textContent = "Clear Results"
-    search_container.appendChild(clear_results_button)
-    clear_results_button.onclick = function () {
-        search_container.innerHTML = ""
-        set_theme_type_picker_hidden(false)
-        set_content_sections_hidden(false)
-    }
-}
-
-
-/**
  * Run the search form and render matching item cards.
  *
  * @returns {void}
@@ -757,11 +712,12 @@ let run_search = function () {
     let data = get_search_form_data()
 
     // extract the search values from the data object
-    let search_type = data.get("search_type")
+    const type = data.get("search_type")
     let search_term = data.get("search_term")
 
-    // if the search term is empty, don't do anything
-    if (search_term === "") {
+    if (search_term.trim() === "") {
+        set_theme_type_picker_hidden(false)
+        set_content_sections_hidden(false)
         return
     }
 
@@ -769,14 +725,8 @@ let run_search = function () {
     set_theme_type_picker_hidden(true)
     set_content_sections_hidden(true)
 
-    // get the item type
-    let type = Object.keys(types_dict)[search_type]
-
     load_search_items(type)
     let result = get_search_results(type, search_term)
-
-    // add a clear results button
-    add_clear_results_button(search_container)
 
     let item_type_container = document.createElement("div")
     search_container.appendChild(item_type_container)
@@ -788,7 +738,6 @@ let run_search = function () {
 
 globalThis.run_search = run_search
 globalThis.themerrItemLoader = {
-    add_clear_results_button,
     append_load_more_controls,
     append_search_field,
     content_section_ids,
@@ -817,18 +766,18 @@ globalThis.themerrItemLoader = {
 }
 
 /**
- * Hook Enter key submission into the custom search renderer.
+ * Handle keyboard and button submissions using the same search renderer.
  *
  * @returns {void}
  */
 on_document_ready(function() {
     initialize_theme_type_cards()
 
-    // replace default function of enter key in search form
-    document.getElementById("searchForm").addEventListener("keypress", function (e) {
-        if (e.key === "Enter") {
-            e.preventDefault()
-            run_search()
-        }
+    document.getElementById("search_term").addEventListener("input", event => {
+        if (!event.target.value) run_search()
+    })
+    document.getElementById("searchForm").addEventListener("submit", function (event) {
+        event.preventDefault()
+        run_search()
     })
 })

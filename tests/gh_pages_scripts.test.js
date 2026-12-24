@@ -4,7 +4,7 @@
  *
  * @file Tests for the static GitHub Pages JavaScript.
  */
-/* global document, KeyboardEvent */
+/* global document */
 
 const {
   afterEach,
@@ -28,12 +28,12 @@ function buildItemLoaderDocument() {
   document.body.innerHTML = `
     <form id="searchForm">
       <select id="search_type">
-        <option value="0">Games</option>
-        <option value="1">Game Collections</option>
-        <option value="2">Game Franchises</option>
-        <option selected value="3">Movies</option>
-        <option value="4">Movie Collections</option>
-        <option value="5">TV Shows</option>
+        <option value="games">Games</option>
+        <option value="game_collections">Game Collections</option>
+        <option value="game_franchises">Game Franchises</option>
+        <option selected value="movies">Movies</option>
+        <option value="movie_collections">Movie Collections</option>
+        <option value="tv_shows">TV Shows</option>
       </select>
       <input id="search_term" value="goldeneye">
       <input id="include_missing" type="checkbox" checked>
@@ -45,18 +45,18 @@ function buildItemLoaderDocument() {
     </form>
     <div id="search-container"></div>
     <section id="Theme Types">
-      <button type="button" class="theme-type-card border-0" data-theme-type="games" aria-pressed="false">Games</button>
-      <button type="button" class="theme-type-card border-0" data-theme-type="game_collections" aria-pressed="false">
+      <button type="button" class="theme-type-card" data-theme-type="games" aria-pressed="false">Games</button>
+      <button type="button" class="theme-type-card" data-theme-type="game_collections" aria-pressed="false">
         Game Collections
       </button>
-      <button type="button" class="theme-type-card border-0" data-theme-type="game_franchises" aria-pressed="false">
+      <button type="button" class="theme-type-card" data-theme-type="game_franchises" aria-pressed="false">
         Game Franchises
       </button>
-      <button type="button" class="theme-type-card border-0" data-theme-type="movies" aria-pressed="false">Movies</button>
-      <button type="button" class="theme-type-card border-0" data-theme-type="movie_collections" aria-pressed="false">
+      <button type="button" class="theme-type-card" data-theme-type="movies" aria-pressed="false">Movies</button>
+      <button type="button" class="theme-type-card" data-theme-type="movie_collections" aria-pressed="false">
         Movie Collections
       </button>
-      <button type="button" class="theme-type-card border-0" data-theme-type="tv_shows" aria-pressed="false">TV Shows</button>
+      <button type="button" class="theme-type-card" data-theme-type="tv_shows" aria-pressed="false">TV Shows</button>
     </section>
     <section id="Games" class="d-none"><div id="games-container"></div></section>
     <section id="Game Collections" class="d-none"><div id="game-collections-container"></div></section>
@@ -73,10 +73,13 @@ function buildItemLoaderDocument() {
  * @returns {void}
  */
 function buildYouTubeDocument() {
-  document.body.innerHTML = `
-    <script id="first-script"></script>
-    <nav id="player-navbar"></nav>
-  `
+  const template = require('node:fs').readFileSync(
+    require.resolve('../gh-pages-template/_includes/player-navbar.html'), 'utf8'
+  )
+  // jsdom reads the source without running Jekyll. Supply the control rendered by Jackal.
+  const closeButton = '{% include jackal/close-button.html id="close-player" label="Close player" %}'
+  expect(template).toContain(closeButton)
+  document.body.innerHTML = template.replace(closeButton, '<button type="button" id="close-player">×</button>')
 }
 
 /**
@@ -115,13 +118,12 @@ function getItemDetails(url) {
       id: 37,
       name: 'James Bond',
       url: 'https://www.igdb.com/franchises/james-bond',
-      youtube_theme_url: 'https://www.youtube.com/watch?v=franchise'
+      youtube_theme_url: 'https://youtu.be/franchise'
     },
     '/igdb/42.json': {
       cover: {url: '//images.igdb.com/igdb/image/upload/t_thumb/co2.jpg'},
       id: 42,
       name: 'Second Game',
-      release_dates: [{y: 2000}],
       summary: 'Another game summary.',
       url: 'https://www.igdb.com/games/second-game',
       youtube_theme_url: 'https://www.youtube.com/watch?v=second'
@@ -140,10 +142,10 @@ function getItemDetails(url) {
       cover: {url: '//images.igdb.com/igdb/image/upload/t_thumb/co1.jpg'},
       id: 1638,
       name: 'GoldenEye 007',
-      release_dates: [{y: 1997}, {y: 1995}, {y: 1996}],
+      release_dates: [{y: 1997}, {}, {y: 1995}, {y: 1996}],
       summary: 'A game summary.',
       url: 'https://www.igdb.com/games/goldeneye-007',
-      youtube_theme_url: 'https://www.youtube.com/watch?v=game'
+      youtube_theme_url: 'https://www.youtube.com/watch?v=game&list=example'
     },
     '/themoviedb/645.json': {
       id: 645,
@@ -308,48 +310,6 @@ function findRequest(requests, pathname) {
   return requests.find(request => new URL(request.url, TEST_URL_BASE).pathname === pathname)
 }
 
-/**
- * Create a mock YouTube iframe player.
- *
- * @returns {{config: Object|null, intervalCallback: Function|null, player: Object, states: Object}} Mock player state.
- */
-function mockYouTubeApi() {
-  const states = {
-    BUFFERING: 3,
-    ENDED: 0,
-    PAUSED: 2,
-    PLAYING: 1,
-    UNSTARTED: -1
-  }
-  const player = {
-    getCurrentTime: jest.fn(() => 5),
-    getDuration: jest.fn(() => 10),
-    getPlayerState: jest.fn(() => states.PAUSED),
-    loadVideoById: jest.fn(),
-    pauseVideo: jest.fn(),
-    playVideo: jest.fn(),
-    setPlaybackQuality: jest.fn()
-  }
-  const mockState = {
-    config: null,
-    intervalCallback: null,
-    player,
-    states
-  }
-  globalThis.YT = {
-    Player: jest.fn((elementId, config) => {
-      mockState.config = config
-      return player
-    }),
-    PlayerState: states
-  }
-  jest.spyOn(globalThis, 'setInterval').mockImplementation(callback => {
-    mockState.intervalCallback = callback
-    return 0
-  })
-  return mockState
-}
-
 describe('gh-pages item loader', () => {
   beforeEach(() => {
     jest.resetModules()
@@ -401,17 +361,15 @@ describe('gh-pages item loader', () => {
     expect(globalThis.themerrItemLoader.get_type_section('games')).toBe(document.getElementById('Games'))
     expect(document.querySelector('[data-theme-type="games"]').getAttribute('aria-pressed')).toBe('true')
     expect(document.querySelector('[data-theme-type="movies"]').getAttribute('aria-pressed')).toBe('false')
-    expect(document.querySelector('[data-theme-type="games"]').classList.contains('border-0')).toBe(false)
-    expect(document.querySelector('[data-theme-type="movies"]').classList.contains('border-0')).toBe(true)
     expect(document.getElementById('Games').classList.contains('d-none')).toBe(false)
     expect(document.getElementById('Movies').classList.contains('d-none')).toBe(true)
     expect(document.getElementById('games-container').textContent).toContain('GoldenEye 007 (1995)')
     expect(document.querySelector('#games-container a[href*="/issues/new"]').href)
       .toContain('https://github.com/Themerr/ThemerrDB/issues/new?')
 
-    document.querySelector('.fa-play-circle').click()
+    document.querySelector('.play-theme').click()
 
-    expect(globalThis.changeVideo).toHaveBeenCalledWith('game')
+    expect(globalThis.changeVideo).toHaveBeenCalledWith('game', 'GoldenEye 007', document.querySelector('.play-theme'))
 
     globalThis.dispatchEvent(new Event('scroll'))
     globalThis.dispatchEvent(new Event('scroll'))
@@ -432,11 +390,13 @@ describe('gh-pages item loader', () => {
     globalThis.themerrItemLoader.show_theme_type('game_collections')
 
     expect(document.getElementById('Games').classList.contains('d-none')).toBe(true)
-    expect(document.getElementById('game-collections-container').textContent).toContain('James Bond (null)')
+    expect(document.getElementById('game-collections-container').textContent).toContain('James Bond')
 
+    expect(document.getElementById('game-collections-container').textContent).not.toContain('null')
+    expect(document.querySelector('#game-collections-container .theme-poster')).toBeNull()
     globalThis.themerrItemLoader.show_theme_type('game_franchises')
 
-    expect(document.getElementById('game-franchises-container').textContent).toContain('James Bond (null)')
+    expect(document.getElementById('game-franchises-container').textContent).toContain('James Bond')
     expect(document.getElementById('game-franchises-container').querySelector('a[href*="GAME%20FRANCHISE"]'))
       .not.toBeNull()
 
@@ -448,11 +408,19 @@ describe('gh-pages item loader', () => {
       block: 'start'
     })
     expect(document.getElementById('movies-container').textContent).toContain('GoldenEye (1995)')
+    for (const [type, label, asset] of [['movies', 'TMDB', 'tmdb.svg'], ['games', 'IGDB', 'igdb.jpg']]) {
+      const provider = document.querySelector(`#${type}-container .theme-actions .provider-link`)
+      const logo = provider.querySelector('img')
+      expect(logo.getAttribute('src')).toBe(`/ThemerrDB/assets/img/${asset}`)
+      expect(logo.alt).toBe(label)
+      logo.dispatchEvent(new Event('error'))
+      expect(provider.textContent).toBe(label)
+    }
 
     globalThis.themerrItemLoader.show_theme_type('movie_collections')
 
     expect(document.getElementById('movie-collections-container').textContent)
-      .toContain('James Bond Collection (null)')
+      .toContain('James Bond Collection')
 
     globalThis.themerrItemLoader.show_theme_type('tv_shows')
     globalThis.dispatchEvent(new Event('scroll'))
@@ -466,12 +434,13 @@ describe('gh-pages item loader', () => {
       all_search_items: [],
       base_url: 'https://themerr.lizardbyte.dev/ThemerrDB/unknown/',
       container: fallbackContainer,
-      database: 'igdb',
-      'database-logo': 'https://example.invalid/logo.png'
+      database: 'igdb'
     }
     globalThis.themerrItemLoader.populate_results('unknown', [{id: 404, title: 'Unknown'}], fallbackContainer)
 
-    expect(fallbackContainer.textContent).toContain('null (null)')
+    expect(fallbackContainer.textContent).toContain('Unknown')
+    globalThis.themerrItemLoader.populate_results('games', [{id: 42}], fallbackContainer)
+    expect(fallbackContainer.querySelector('.theme-result:last-child h3').textContent).toBe('Second Game')
   })
 
   test('serializes form data, searches cached items, and clears results', () => {
@@ -479,17 +448,13 @@ describe('gh-pages item loader', () => {
 
     globalThis.themerrItemLoader.show_theme_type('movies')
 
-    document.getElementById('searchForm').dispatchEvent(new KeyboardEvent('keypress', {
-      bubbles: true,
-      key: 'Space'
-    }))
-    document.getElementById('searchForm').dispatchEvent(new KeyboardEvent('keypress', {
-      bubbles: true,
-      key: 'Enter'
-    }))
+    const submit = new Event('submit', {bubbles: true, cancelable: true})
+    document.getElementById('searchForm').dispatchEvent(submit)
+    expect(submit.defaultPrevented).toBe(true)
     globalThis.run_search()
 
     const formData = globalThis.themerrItemLoader.get_search_form_data()
+    expect(formData.get('search_type')).toBe('movies')
     expect(formData.get('include_missing')).toBe('true')
     expect(formData.get('checked_radio')).toBe('checked')
     expect(formData.get('unchecked_radio')).toBeNull()
@@ -500,13 +465,16 @@ describe('gh-pages item loader', () => {
     expect(globalThis.levenshteinDistance).toHaveBeenCalledWith('goldeneye', 'unrelated movie')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(true)
     expect(document.getElementById('Movies').classList.contains('d-none')).toBe(true)
-    expect(document.getElementById('search-container').textContent).toContain('Clear Results')
     expect(document.getElementById('search-container').textContent).toContain('GoldenEye (1995)')
     expect(document.getElementById('search-container').textContent).not.toContain('Unrelated Movie')
     expect(findRequest(requests, '/ThemerrDB/movies/all_page_1.json')).toBeDefined()
 
     globalThis.themerrItemLoader.load_search_items('movies')
-    document.querySelector('#search-container button').click()
+    const field = document.getElementById('search_term')
+    field.dispatchEvent(new Event('input'))
+    expect(document.getElementById('search-container').textContent).toContain('GoldenEye (1995)')
+    field.value = ''
+    field.dispatchEvent(new Event('input'))
 
     expect(document.getElementById('search-container').textContent).toBe('')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(false)
@@ -584,83 +552,32 @@ describe('gh-pages YouTube player', () => {
 
   afterEach(() => {
     jest.restoreAllMocks()
-    delete globalThis.YT
     delete globalThis.changeVideo
-    delete globalThis.onYouTubeIframeAPIReady
-    delete globalThis.themerrYouTubePlayer
   })
 
-  test('loads the iframe API script and identifies playing states', () => {
-    const {player, states} = mockYouTubeApi()
-
+  test('only loads the selected theme, replaces it and stops playback on close', () => {
     require(YOUTUBE_PLAYER_PATH)
+    const panel = document.getElementById('player-navbar')
+    const trigger = document.createElement('button')
+    document.body.appendChild(trigger)
+    expect(panel.hidden).toBe(true)
+    expect(panel.querySelector('iframe')).toBeNull()
 
-    expect(document.querySelector('script[src="https://www.youtube.com/iframe_api"]')).not.toBeNull()
-    player.getPlayerState.mockReturnValue(states.PLAYING)
-    expect(globalThis.themerrYouTubePlayer.isPlaying(player)).toBe(true)
-    player.getPlayerState.mockReturnValue(states.BUFFERING)
-    expect(globalThis.themerrYouTubePlayer.isPlaying(player)).toBe(true)
-    player.getPlayerState.mockReturnValue(states.PAUSED)
-    expect(globalThis.themerrYouTubePlayer.isPlaying(player)).toBe(false)
-    player.getPlayerState.mockReturnValue(states.ENDED)
-    expect(globalThis.themerrYouTubePlayer.isPlaying(player)).toBe(false)
-    player.getPlayerState.mockReturnValue(states.UNSTARTED)
-    expect(globalThis.themerrYouTubePlayer.isPlaying(player)).toBe(false)
-  })
+    globalThis.changeVideo('first', 'GoldenEye 007', trigger)
+    expect(panel.hidden).toBe(false)
+    const first = panel.querySelector('iframe')
+    expect(first.src).toBe('https://www.youtube.com/embed/first?autoplay=1&playsinline=1')
+    expect(first.title).toBe('GoldenEye 007 theme')
+    expect(document.activeElement).toBe(document.getElementById('close-player'))
 
-  test('builds player controls and handles playback updates', () => {
-    const mockState = mockYouTubeApi()
-    const {player, states} = mockState
-
-    require(YOUTUBE_PLAYER_PATH)
-    globalThis.onYouTubeIframeAPIReady()
-
-    const playerConfig = mockState.config
-    const progressBar = document.getElementById('youtube-progress')
-    const icon = document.getElementById('youtube-icon')
-
-    expect(globalThis.YT.Player).toHaveBeenCalledWith('youtube-player', expect.objectContaining({
-      height: '0',
-      width: '0'
-    }))
-    expect(document.body.style.paddingBottom).toBe('50px')
-    expect(document.getElementById('player-navbar').className)
-      .toBe('navbar bg-dark border-1 border-top border-bottom-0 text-white')
-
-    player.getPlayerState.mockReturnValue(states.PAUSED)
-    playerConfig.events.onReady()
-
-    expect(player.setPlaybackQuality).toHaveBeenCalledWith('small')
-    expect(icon.classList.contains('fa-circle-play')).toBe(true)
-
-    player.getPlayerState.mockReturnValue(states.PLAYING)
-    playerConfig.events.onStateChange()
-    expect(icon.classList.contains('fa-circle-pause')).toBe(true)
-    icon.click()
-    expect(player.pauseVideo).toHaveBeenCalled()
-
-    player.getPlayerState.mockReturnValue(states.PAUSED)
-    icon.click()
-    expect(player.playVideo).toHaveBeenCalled()
-
-    player.getPlayerState.mockReturnValue(states.PLAYING)
-    mockState.intervalCallback()
-    expect(progressBar.getAttribute('style')).toBe('width: 50%;')
-    expect(progressBar.getAttribute('aria-valuemax')).toBe('10')
-    expect(progressBar.getAttribute('aria-valuenow')).toBe('5')
-    expect(globalThis.themerrYouTubePlayer.isPlaying()).toBe(true)
-
-    player.getPlayerState.mockReturnValue(states.ENDED)
-    mockState.intervalCallback()
-    expect(progressBar.getAttribute('style')).toBe('width: 100%;')
-    expect(progressBar.getAttribute('aria-valuenow')).toBe('100')
-
-    player.getPlayerState.mockReturnValue(states.PAUSED)
-    mockState.intervalCallback()
-
-    globalThis.changeVideo('abc123')
-
-    expect(player.loadVideoById).toHaveBeenCalledWith('abc123')
-    expect(icon.classList.contains('fa-circle-pause')).toBe(true)
+    globalThis.changeVideo('second', 'James Bond', trigger)
+    expect(first.isConnected).toBe(false)
+    expect(panel.querySelectorAll('iframe')).toHaveLength(1)
+    expect(panel.querySelector('a').href).toBe('https://www.youtube.com/watch?v=second')
+    expect(panel.querySelector('#player-title').textContent).toBe('James Bond')
+    document.getElementById('close-player').click()
+    expect(panel.hidden).toBe(true)
+    expect(panel.querySelector('iframe')).toBeNull()
+    expect(document.activeElement).toBe(trigger)
   })
 })

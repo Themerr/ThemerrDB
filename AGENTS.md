@@ -58,7 +58,7 @@ listening review incomplete. Never recommend approval on that basis.
 ## File replacements for unavailable themes
 
 When the maintainer requests a replacement run, start from
-[`unavailable_themes.json`](https://github.com/Themerr/ThemerrDB/blob/gh-pages/unavailable_themes.json).
+[`unavailable_themes.json`](https://github.com/Themerr/ThemerrDB/blob/database/unavailable_themes.json).
 Match each entry to the live `database` branch by item type and provider ID. Confirm that its theme URL still
 matches the report and that a successful YouTube lookup still shows it as unavailable. Check for open requests
 for the same item, including queued requests and any unlabeled issue left by a previous run. Recheck the
