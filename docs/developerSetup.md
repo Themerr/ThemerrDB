@@ -49,3 +49,13 @@ CI runs `uv sync --locked`, so dependency changes fail until `uv.lock` is curren
 ```shell
 uv sync --locked --extra dev
 ```
+
+## Test site search locally
+
+With the `database` branch checked out in the `database/` subdirectory, run
+`uv run python -m src.search_index` before building the site. This creates one UTF-8 JSON file per category
+in `gh-pages-template/assets/search/` from the pages listed in its `pages.json`. Only IDs and titles are
+included. The site build runs this step for previews and deployments, even when the database refresh is skipped.
+
+In the Movies search, try `Shawshank` and then `The Shawshank Redemption`. Both should find the same movie.
+The first search requests one title index. Later searches reuse it, and each batch loads at most ten details.

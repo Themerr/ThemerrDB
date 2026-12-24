@@ -97,7 +97,8 @@ function getPageItems(path) {
     '/ThemerrDB/game_franchises/all_page_1.json': [{id: 37, title: 'James Bond'}],
     '/ThemerrDB/movies/all_page_1.json': [
       {id: 710, title: 'GoldenEye'},
-      {id: 999, title: 'Unrelated Movie'}
+      {id: 999, title: 'Unrelated Movie'},
+      {id: 278, title: 'The Shawshank Redemption'}
     ],
     '/ThemerrDB/movie_collections/all_page_1.json': [{id: 645, title: 'James Bond Collection'}],
     '/ThemerrDB/tv_shows/all_page_1.json': [{id: 1930, title: 'The Beverly Hillbillies'}]
@@ -153,6 +154,12 @@ function getItemDetails(url) {
       overview: 'A collection summary.',
       poster_path: '/james-bond.jpg',
       youtube_theme_url: 'https://www.youtube.com/watch?v=tmdbcollection'
+    },
+    '/themoviedb/278.json': {
+      id: 278,
+      release_date: '1994-09-23',
+      title: 'The Shawshank Redemption',
+      youtube_theme_url: 'https://youtu.be/movie'
     },
     '/themoviedb/710.json': {
       id: 710,
@@ -284,6 +291,10 @@ function loadItemLoader(options = {}) {
     return 0
   })
   globalThis.changeVideo = jest.fn()
+  globalThis.fetch = jest.fn(async url => {
+    const type = new URL(url, TEST_URL_BASE).pathname.split('/').pop().replace('.json', '')
+    return {ok: true, json: async () => getPageItems(`/ThemerrDB/${type}/all_page_1.json`)}
+  })
   globalThis.levenshteinDistance = jest.fn((searchTerm, title) => (
     title.includes(searchTerm) ? 100 : 20
   ))
@@ -320,6 +331,7 @@ describe('gh-pages item loader', () => {
   afterEach(() => {
     jest.restoreAllMocks()
     delete globalThis.changeVideo
+    delete globalThis.fetch
     delete globalThis.levenshteinDistance
     delete globalThis.rankingSorter
     delete globalThis.run_search
@@ -431,7 +443,6 @@ describe('gh-pages item loader', () => {
 
     const fallbackContainer = document.createElement('div')
     globalThis.themerrItemLoader.types_dict.unknown = {
-      all_search_items: [],
       base_url: 'https://themerr.lizardbyte.dev/ThemerrDB/unknown/',
       container: fallbackContainer,
       database: 'igdb'
@@ -443,7 +454,7 @@ describe('gh-pages item loader', () => {
     expect(fallbackContainer.querySelector('.theme-result:last-child h3').textContent).toBe('Second Game')
   })
 
-  test('serializes form data, searches cached items, and clears results', () => {
+  test('serializes form data, searches cached items, and clears results', async () => {
     const {requests} = loadItemLoader()
 
     globalThis.themerrItemLoader.show_theme_type('movies')
@@ -451,7 +462,8 @@ describe('gh-pages item loader', () => {
     const submit = new Event('submit', {bubbles: true, cancelable: true})
     document.getElementById('searchForm').dispatchEvent(submit)
     expect(submit.defaultPrevented).toBe(true)
-    globalThis.run_search()
+    await globalThis.run_search()
+    expect(globalThis.fetch).toHaveBeenCalledTimes(1)
 
     const formData = globalThis.themerrItemLoader.get_search_form_data()
     expect(formData.get('search_type')).toBe('movies')
@@ -461,7 +473,7 @@ describe('gh-pages item loader', () => {
     expect(formData.get('notes')).toBe('note text')
     expect(formData.get('search_button')).toBeNull()
     expect(formData.get('submit_button')).toBeNull()
-    expect(globalThis.levenshteinDistance).toHaveBeenCalledWith('goldeneye', 'goldeneye')
+    expect(globalThis.levenshteinDistance).not.toHaveBeenCalledWith('goldeneye', 'goldeneye')
     expect(globalThis.levenshteinDistance).toHaveBeenCalledWith('goldeneye', 'unrelated movie')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(true)
     expect(document.getElementById('Movies').classList.contains('d-none')).toBe(true)
@@ -479,6 +491,170 @@ describe('gh-pages item loader', () => {
     expect(document.getElementById('search-container').textContent).toBe('')
     expect(document.getElementById('Theme Types').classList.contains('d-none')).toBe(false)
     expect(document.getElementById('Movies').classList.contains('d-none')).toBe(false)
+  })
+
+  test.each([
+    ['movies', 'GoldenEye', 'GoldenEye (1995)'],
+    ['games', 'GoldenEye', 'GoldenEye 007 (1995)'],
+    ['game_collections', 'Bond', 'James Bond'],
+    ['game_franchises', 'James', 'James Bond'],
+    ['movie_collections', 'Bond', 'James Bond Collection'],
+    ['tv_shows', 'Beverly', 'The Beverly Hillbillies (1962)']
+  ])('loads one index and only matching details for %s', async (type, query, expected) => {
+    const {requests} = loadItemLoader({basePath: '6732'})
+    document.getElementById('search_type').value = type
+    document.getElementById('search_term').value = query
+    const container = document.getElementById('search-container')
+    const search = globalThis.run_search()
+    expect(container.querySelector('[role=status]').textContent).toBe('Searching…')
+    expect(requests).toHaveLength(0)
+    await search
+
+    expect(globalThis.fetch).toHaveBeenCalledWith(`/6732/assets/search/${type}.json?_=123456789`)
+    expect(container.querySelector('h3').textContent).toBe(expected)
+    expect(requests).toHaveLength(1)
+    expect(requests[0].async).toBe(true)
+    document.getElementById('search_term').value = 'no matching title'
+    await globalThis.run_search()
+    expect(container.textContent).toBe('No matching titles.')
+    expect(globalThis.fetch).toHaveBeenCalledTimes(1)
+    expect(requests).toHaveLength(1)
+  })
+
+  test('finds Shawshank even when its full-title similarity is below the fuzzy cutoff', async () => {
+    const {requests} = loadItemLoader()
+    globalThis.levenshteinDistance.mockReturnValue(37.5)
+    const field = document.getElementById('search_term')
+    for (const query of ['Shawshank', '  THE   sháwshank-redemption  ']) {
+      field.value = query
+      await globalThis.run_search()
+      expect(document.querySelector('#search-container h3')?.textContent).toBe('The Shawshank Redemption (1994)')
+    }
+    expect(requests.every(request => request.async && request.url.includes('/themoviedb/278.json'))).toBe(true)
+  })
+
+  test('ranks literal matches ahead of fuzzy matches without changing the index', async () => {
+    loadItemLoader()
+    const titles = ['Shawshankville', 'The Shawshank Redemption', 'SHÁWSHANK', 'Shawshonk', 'It']
+    globalThis.fetch.mockResolvedValue({ok: true, json: async () => titles.map((title, id) => ({title, id}))})
+    globalThis.levenshteinDistance.mockReturnValue(90)
+    const loader = globalThis.themerrItemLoader
+    const items = await loader.load_search_items('movies')
+    const results = await loader.get_search_results(items, 'shawshank', document.body)
+    expect(results.map(item => item.id)).toEqual([2, 1, 0, 3])
+    expect(globalThis.levenshteinDistance).toHaveBeenCalledTimes(1)
+    expect(items.every(item => !Object.hasOwn(item, 'score'))).toBe(true)
+
+    document.getElementById('search_term').value = '  THE   sháwshank-redemption  '
+    await globalThis.run_search()
+    expect(document.querySelector('#search-container .theme-result').textContent)
+      .toBe('Could not load The Shawshank Redemption. Please try again.')
+  })
+
+  test('paginates details and keeps hidden browse lists idle while scrolling', async () => {
+    const {requests} = loadItemLoader()
+    globalThis.themerrItemLoader.show_theme_type('games')
+    const titles = Array.from({length: 11}, () => ({id: 710, title: 'GoldenEye'}))
+    globalThis.fetch.mockResolvedValue({ok: true, json: async () => titles})
+    const before = requests.length
+    await globalThis.run_search()
+    globalThis.dispatchEvent(new Event('scroll'))
+    const more = document.querySelector('#search-container button.btn-primary:not(.play-theme)')
+    expect(more.isConnected).toBe(true)
+    expect(requests.length - before).toBe(10)
+    more.click()
+    expect(more.isConnected).toBe(false)
+    expect(requests.length - before).toBe(11)
+  })
+
+  test('keeps keyboard focus on the first new result on intermediate and final pages', async () => {
+    const {xhr} = loadItemLoader()
+    const titles = Array.from({length: 21}, (_, i) => ({id: 710, title: `GoldenEye ${i + 10}`}))
+    globalThis.fetch.mockResolvedValue({ok: true, json: async () => titles})
+    const field = document.getElementById('search_term')
+    field.focus()
+    await globalThis.run_search()
+    expect(document.activeElement).toBe(field)
+
+    const more = document.querySelector('#search-container button.btn-primary:not(.play-theme)')
+    // Empty cards are hidden by the site stylesheet until the detail response arrives.
+    const delayed = new globalThis.XMLHttpRequest()
+    const finish = delayed.send.bind(delayed)
+    delayed.send = jest.fn()
+    xhr.mockReturnValueOnce(delayed)
+    more.focus()
+    more.click()
+    const first = document.querySelectorAll('#search-container .theme-result')[10]
+    expect(document.activeElement).toBe(first)
+    expect(first.tabIndex).toBe(-1)
+    expect(first.getAttribute('role')).toBe('group')
+    expect(first.getAttribute('aria-label')).toBe('GoldenEye 20')
+    expect(first.textContent).toBe('GoldenEye 20')
+    finish()
+    expect(document.activeElement).toBe(first)
+    expect(first.textContent).not.toContain('GoldenEye 20')
+    expect(first.querySelector('h3').textContent).toBe('GoldenEye (1995)')
+
+    more.focus()
+    more.click()
+    expect(more.isConnected).toBe(false)
+    expect(document.activeElement).toBe(document.querySelectorAll('#search-container .theme-result')[20])
+    expect(document.activeElement.getAttribute('aria-label')).toBe('GoldenEye 30')
+  })
+
+  test('retries a failed index and caches an empty one', async () => {
+    loadItemLoader()
+    globalThis.fetch.mockResolvedValueOnce({ok: false, status: 503})
+      .mockRejectedValueOnce(new Error('Offline'))
+      .mockResolvedValueOnce({ok: true, json: async () => []})
+    const container = document.getElementById('search-container')
+    for (let i = 0; i < 2; i++) {
+      await globalThis.run_search()
+      expect(container.textContent).toContain('Please try again')
+    }
+    await globalThis.run_search()
+    await globalThis.run_search()
+    expect(container.textContent).toBe('No matching titles.')
+    expect(globalThis.fetch).toHaveBeenCalledTimes(3)
+  })
+
+  test('ignores a superseded category even when the first response arrives last', async () => {
+    const {requests} = loadItemLoader()
+    let finish
+    globalThis.fetch.mockReturnValueOnce(new Promise(resolve => { finish = resolve }))
+    const select = document.getElementById('search_type')
+    select.dispatchEvent(new Event('change'))
+    expect(globalThis.fetch).not.toHaveBeenCalled()
+    const first = globalThis.run_search()
+    select.value = 'games'
+    select.dispatchEvent(new Event('change'))
+    await globalThis.run_search()
+    finish({ok: true, json: async () => [{id: 710, title: 'GoldenEye'}]})
+    await first
+    expect(requests).toHaveLength(1)
+    expect(document.querySelector('#search-container h3').textContent).toBe('GoldenEye 007 (1995)')
+  })
+
+  test('yields while scoring and cancels work after clearing the field', async () => {
+    const {timeoutCallbacks, requests} = loadItemLoader()
+    const titles = Array.from({length: 201}, () => ({id: 710, title: 'GoldenEye'}))
+    globalThis.fetch.mockResolvedValue({ok: true, json: async () => titles})
+    const loader = globalThis.themerrItemLoader
+    await loader.load_search_items('movies')
+    const first = globalThis.run_search()
+    await Promise.resolve()
+    document.getElementById('search_term').value = ''
+    await globalThis.run_search()
+    timeoutCallbacks.pop()()
+    await first
+    expect(requests).toHaveLength(0)
+    expect(document.getElementById('search-container').textContent).toBe('')
+    document.getElementById('search_term').value = 'GoldenEye'
+    const second = globalThis.run_search()
+    await Promise.resolve()
+    timeoutCallbacks.pop()()
+    await second
+    expect(requests).toHaveLength(10)
   })
 
   test('skips empty searches', () => {
@@ -536,6 +712,10 @@ describe('gh-pages item loader', () => {
       .toThrow('Untrusted JSON request URL: https://themerr.lizardbyte.dev/other/missing.json')
     expect(globalThis.themerrItemLoader.get_trusted_json_url('https://themerr.lizardbyte.dev/ThemerrDB/games/pages.json'))
       .toBe('/ThemerrDB/games/pages.json?_=123456789')
+    expect(() => globalThis.themerrItemLoader.request_json({
+      success: jest.fn(),
+      url: '/ThemerrDB/missing.json'
+    })).toThrow('Failed to load JSON from /ThemerrDB/missing.json?_=123456789: 404')
     expect(() => globalThis.themerrItemLoader.request_json({
       async: false,
       success: jest.fn(),

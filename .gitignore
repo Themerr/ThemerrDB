@@ -165,6 +165,7 @@ submission.json
 # files from tmdb
 *.json.gz
 database/
+gh-pages-template/assets/search/
 gh-pages-template/games/
 gh-pages-template/movies/
 
