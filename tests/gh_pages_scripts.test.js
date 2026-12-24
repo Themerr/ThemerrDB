@@ -73,9 +73,13 @@ function buildItemLoaderDocument() {
  * @returns {void}
  */
 function buildYouTubeDocument() {
-  document.body.innerHTML = require('node:fs').readFileSync(
+  const template = require('node:fs').readFileSync(
     require.resolve('../gh-pages-template/_includes/player-navbar.html'), 'utf8'
   )
+  // jsdom reads the source without running Jekyll. Supply the control rendered by Jackal.
+  const closeButton = '{% include jackal/close-button.html id="close-player" label="Close player" %}'
+  expect(template).toContain(closeButton)
+  document.body.innerHTML = template.replace(closeButton, '<button type="button" id="close-player">×</button>')
 }
 
 /**
