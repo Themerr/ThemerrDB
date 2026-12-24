@@ -26,7 +26,7 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-11-26",
+    "last_air_date": "2026-12-17",
     "last_episode_to_air": {
         "air_date": "2026-12-17",
         "episode_number": 11,
@@ -75,9 +75,9 @@
         "episode_type": "finale",
         "id": 7903898,
         "name": "Imperial Sword \"Royal Guard\"",
-        "overview": "",
+        "overview": "After the National Day festivities, Brigitte summons Desir to meet someone, who turns out to be...",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 2,
         "show_id": 230050,
         "still_path": "/jNv4BOyVGA9VwCGV3GsHKEJ94Wf.jpg",

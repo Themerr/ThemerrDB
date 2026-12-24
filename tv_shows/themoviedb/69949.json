@@ -56,7 +56,21 @@
             "origin_country": "HU"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-09",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8322675,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 11,
+        "show_id": 69949,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 162,
     "number_of_seasons": 11,
     "origin_country": [
@@ -199,8 +213,8 @@
             "vote_average": 10.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-01-09",
+            "episode_count": 4,
             "id": 550930,
             "name": "Season 11",
             "overview": "",

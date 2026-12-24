@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "The Dark Knight",
             "video": false,
-            "vote_average": 8.541,
-            "vote_count": 37764
+            "vote_average": 8.542,
+            "vote_count": 37767
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "The Dark Knight Rises",
             "video": false,
             "vote_average": 7.801,
-            "vote_count": 25555
+            "vote_count": 25557
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Batman Begins",
             "video": false,
             "vote_average": 7.734,
-            "vote_count": 23764
+            "vote_count": 23767
         }
     ],
     "poster_path": "/l4T8JVwircGZlZuSl29U3TS9mpl.jpg",

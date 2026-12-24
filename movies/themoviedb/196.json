@@ -10,16 +10,16 @@
     "budget": 40000000,
     "genres": [
         {
-            "id": 12,
-            "name": "Adventure"
-        },
-        {
             "id": 35,
             "name": "Comedy"
         },
         {
             "id": 878,
             "name": "Science Fiction"
+        },
+        {
+            "id": 37,
+            "name": "Western"
         }
     ],
     "homepage": "http://www.backtothefuture.com/movies/backtothefuture3",
@@ -68,8 +68,8 @@
     "tagline": "They've saved the best trip for last... But this time they may have gone too far.",
     "title": "Back to the Future Part III",
     "video": false,
-    "vote_average": 7.494,
-    "vote_count": 12146,
+    "vote_average": 7.5,
+    "vote_count": 12147,
     "youtube_theme_added": 1695998592,
     "youtube_theme_added_by": "133672088",
     "youtube_theme_availability": {

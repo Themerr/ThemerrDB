@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 254953,
         "still_path": "/t7mVImlbs6cVBiuePZg6V4TIhwE.jpg",
-        "vote_average": 7.0,
-        "vote_count": 11
+        "vote_average": 6.667,
+        "vote_count": 12
     },
     "name": "Rooster",
     "networks": [
@@ -98,7 +98,7 @@
             "overview": "",
             "poster_path": "/5O9t2xxzBnPdBRmD3vzZKRVhMKB.jpg",
             "season_number": 1,
-            "vote_average": 7.1
+            "vote_average": 7.0
         }
     ],
     "softcore": false,

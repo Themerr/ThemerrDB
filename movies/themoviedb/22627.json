@@ -31,19 +31,19 @@
     "original_language": "en",
     "original_title": "Pure Country",
     "overview": "Dusty Chandler is a super star in the country music world, but his shows have the style of a '70s rock concert. One day he takes a walk - out of his overdone concerts to find his real country roots. He's helped and hindered by friends and staff, but pushes on in his search for a real music style as well as a real romance.",
-    "popularity": 1.1517,
+    "popularity": 1.4437,
     "poster_path": "/nVilYjaslgywSsDPqLeiW94Kc7R.jpg",
     "production_companies": [
-        {
-            "id": 17,
-            "logo_path": "/famoQxsF9T7bDspYcFAfEcv2o3z.png",
-            "name": "Warner Bros. Entertainment",
-            "origin_country": "US"
-        },
         {
             "id": 2596,
             "logo_path": "/755EAcJW7MqKFpCPgbWicsb2QV6.png",
             "name": "Jerry Weintraub Productions",
+            "origin_country": "US"
+        },
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
             "origin_country": "US"
         }
     ],

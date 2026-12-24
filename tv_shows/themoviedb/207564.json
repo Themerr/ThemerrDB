@@ -142,7 +142,7 @@
     ],
     "seasons": [
         {
-            "air_date": "2023-07-04",
+            "air_date": "2023-07-05",
             "episode_count": 12,
             "id": 303584,
             "name": "Season 1",
@@ -152,7 +152,7 @@
             "vote_average": 7.0
         },
         {
-            "air_date": "2025-07-01",
+            "air_date": "2025-07-02",
             "episode_count": 12,
             "id": 421223,
             "name": "Season 2",
@@ -162,7 +162,7 @@
             "vote_average": 6.4
         },
         {
-            "air_date": "2026-03-31",
+            "air_date": "2026-04-01",
             "episode_count": 12,
             "id": 479363,
             "name": "Season 3",
@@ -183,7 +183,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 6.84,
+    "vote_average": 6.8,
     "vote_count": 72,
     "youtube_theme_added": 1780763303,
     "youtube_theme_added_by": "30657709",

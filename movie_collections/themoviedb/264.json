@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "Back to the Future",
             "video": false,
-            "vote_average": 8.332,
-            "vote_count": 23020
+            "vote_average": 8.3,
+            "vote_count": 23023
         },
         {
             "adult": false,
@@ -48,15 +48,15 @@
             "title": "Back to the Future Part II",
             "video": false,
             "vote_average": 7.783,
-            "vote_count": 14680
+            "vote_count": 14682
         },
         {
             "adult": false,
             "backdrop_path": "/AtF7TESJEMmImBRUj9Z7HmW2ZH0.jpg",
             "genre_ids": [
-                12,
                 35,
-                878
+                878,
+                37
             ],
             "id": 196,
             "media_type": "movie",
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "Back to the Future Part III",
             "video": false,
-            "vote_average": 7.494,
-            "vote_count": 12145
+            "vote_average": 7.5,
+            "vote_count": 12147
         }
     ],
     "poster_path": "/5Xsu2o5IsZRuuxCEVZ9nVve21FP.jpg",
