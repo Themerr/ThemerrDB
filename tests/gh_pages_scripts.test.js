@@ -567,6 +567,41 @@ describe('gh-pages item loader', () => {
     expect(requests.length - before).toBe(11)
   })
 
+  test('keeps keyboard focus on the first new result on intermediate and final pages', async () => {
+    const {xhr} = loadItemLoader()
+    const titles = Array.from({length: 21}, (_, i) => ({id: 710, title: `GoldenEye ${i + 10}`}))
+    globalThis.fetch.mockResolvedValue({ok: true, json: async () => titles})
+    const field = document.getElementById('search_term')
+    field.focus()
+    await globalThis.run_search()
+    expect(document.activeElement).toBe(field)
+
+    const more = document.querySelector('#search-container button.btn-primary:not(.play-theme)')
+    // Empty cards are hidden by the site stylesheet until the detail response arrives.
+    const delayed = new globalThis.XMLHttpRequest()
+    const finish = delayed.send.bind(delayed)
+    delayed.send = jest.fn()
+    xhr.mockReturnValueOnce(delayed)
+    more.focus()
+    more.click()
+    const first = document.querySelectorAll('#search-container .theme-result')[10]
+    expect(document.activeElement).toBe(first)
+    expect(first.tabIndex).toBe(-1)
+    expect(first.getAttribute('role')).toBe('group')
+    expect(first.getAttribute('aria-label')).toBe('GoldenEye 20')
+    expect(first.textContent).toBe('GoldenEye 20')
+    finish()
+    expect(document.activeElement).toBe(first)
+    expect(first.textContent).not.toContain('GoldenEye 20')
+    expect(first.querySelector('h3').textContent).toBe('GoldenEye (1995)')
+
+    more.focus()
+    more.click()
+    expect(more.isConnected).toBe(false)
+    expect(document.activeElement).toBe(document.querySelectorAll('#search-container .theme-result')[20])
+    expect(document.activeElement.getAttribute('aria-label')).toBe('GoldenEye 30')
+  })
+
   test('retries a failed index and caches an empty one', async () => {
     loadItemLoader()
     globalThis.fetch.mockResolvedValueOnce({ok: false, status: 503})

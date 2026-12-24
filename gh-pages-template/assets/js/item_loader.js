@@ -547,6 +547,8 @@ let populate_results = function (type, result, item_type_container) {
                     edit_link = `https://github.com/${org_name}/${themerr_database}/issues/new?assignees=&labels=request-theme&template=theme.yml&title=${encodeURIComponent('[TV SHOW]: ')}${encodeURIComponent(title)}&database_url=${encodeURIComponent(database_link_src)}`
                 }
 
+                // Replace any temporary title without replacing the focused card.
+                item_container.replaceChildren()
                 if (poster_src) {
                     const poster = document.createElement("img")
                     poster.className = "theme-poster"
@@ -770,6 +772,17 @@ function render_search_results(type, matches, results) {
     function show_next_page() {
         const page = matches.slice(offset, offset + 10)
         populate_results(type, page, cards)
+        if (document.activeElement === more) {
+            const first_card = cards.children[offset]
+            first_card.tabIndex = -1
+            first_card.setAttribute("role", "group")
+            first_card.setAttribute("aria-label", page[0].title)
+            // Empty cards are hidden until their asynchronous detail request finishes.
+            if (!first_card.hasChildNodes()) {
+                first_card.textContent = page[0].title
+            }
+            first_card.focus()
+        }
         offset += page.length
         if (offset === matches.length) {
             more.remove()
