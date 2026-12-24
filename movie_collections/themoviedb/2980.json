@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "Ghostbusters",
             "video": false,
-            "vote_average": 7.496,
-            "vote_count": 10275
+            "vote_average": 7.495,
+            "vote_count": 10276
         },
         {
             "adult": false,
@@ -67,8 +67,8 @@
             "softcore": false,
             "title": "Ghostbusters: Afterlife",
             "video": false,
-            "vote_average": 7.283,
-            "vote_count": 5513
+            "vote_average": 7.282,
+            "vote_count": 5514
         },
         {
             "adult": false,
@@ -99,7 +99,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

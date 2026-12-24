@@ -66,9 +66,9 @@
         "runtime": 29,
         "season_number": 6,
         "show_id": 82596,
-        "still_path": null,
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/n70f5lyg4TTTbAV7X1RodQ7pQNe.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -169,9 +169,9 @@
             "id": 493251,
             "name": "Season 6",
             "overview": "",
-            "poster_path": "/A8tZ1WazaKrS1lSuzhRII86wWZy.jpg",
+            "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
             "season_number": 6,
-            "vote_average": 0.0
+            "vote_average": 6.5
         }
     ],
     "softcore": false,
@@ -191,7 +191,7 @@
     "tagline": "The best journeys take unexpected turns.",
     "type": "Scripted",
     "vote_average": 7.5,
-    "vote_count": 1630,
+    "vote_count": 1631,
     "youtube_theme_added": 1790721962,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_availability": {

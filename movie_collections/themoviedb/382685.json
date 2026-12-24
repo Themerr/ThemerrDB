@@ -25,7 +25,7 @@
             "title": "Now You See Me",
             "video": false,
             "vote_average": 7.322,
-            "vote_count": 17502
+            "vote_count": 17503
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "Now You See Me 2",
             "video": false,
             "vote_average": 6.817,
-            "vote_count": 12068
+            "vote_count": 12069
         },
         {
             "adult": false,
@@ -98,7 +98,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

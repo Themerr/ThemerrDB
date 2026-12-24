@@ -18,7 +18,7 @@
     ],
     "homepage": "https://korinojoheki-pr.com",
     "id": 283428,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
@@ -214,8 +214,8 @@
         "episode_number": 27,
         "episode_type": "finale",
         "id": 7899782,
-        "name": "Episode 27",
-        "overview": "",
+        "name": "The Thaw",
+        "overview": "A long-overdue conversation with her mom cracks something open in Koyuki. As the seasons change and time passes, the last of her walls finally thaws.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
@@ -286,17 +286,17 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.7,
-    "vote_count": 91,
+    "vote_count": 93,
     "youtube_theme_added": 1792870592,
     "youtube_theme_added_by": "129887843",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

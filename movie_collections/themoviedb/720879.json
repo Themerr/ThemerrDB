@@ -50,7 +50,7 @@
             "title": "Sonic the Hedgehog",
             "video": false,
             "vote_average": 7.257,
-            "vote_count": 10759
+            "vote_count": 10761
         },
         {
             "adult": false,
@@ -105,7 +105,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

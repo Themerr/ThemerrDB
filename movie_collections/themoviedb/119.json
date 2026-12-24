@@ -26,7 +26,7 @@
             "title": "The Lord of the Rings: The Fellowship of the Ring",
             "video": false,
             "vote_average": 8.454,
-            "vote_count": 29209
+            "vote_count": 29210
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "The Lord of the Rings: The Two Towers",
             "video": false,
             "vote_average": 8.436,
-            "vote_count": 25283
+            "vote_count": 25285
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "The Lord of the Rings: The Return of the King",
             "video": false,
             "vote_average": 8.511,
-            "vote_count": 28149
+            "vote_count": 28151
         }
     ],
     "poster_path": "/oENY593nKRVL2PnxXsMtlh8izb4.jpg",
@@ -79,7 +79,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

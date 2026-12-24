@@ -27,7 +27,7 @@
             "title": "Frozen",
             "video": false,
             "vote_average": 7.2,
-            "vote_count": 18225
+            "vote_count": 18228
         },
         {
             "adult": false,
@@ -50,8 +50,8 @@
             "softcore": false,
             "title": "Frozen II",
             "video": false,
-            "vote_average": 7.214,
-            "vote_count": 10648
+            "vote_average": 7.2,
+            "vote_count": 10650
         },
         {
             "adult": false,
@@ -108,7 +108,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-16",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

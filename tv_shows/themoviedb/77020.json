@@ -26,8 +26,8 @@
     "id": 77020,
     "in_production": false,
     "languages": [
-        "en",
-        "de"
+        "de",
+        "en"
     ],
     "last_air_date": "2015-10-13",
     "last_episode_to_air": {
@@ -124,14 +124,14 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "English",
-            "iso_639_1": "en",
-            "name": "English"
-        },
-        {
             "english_name": "German",
             "iso_639_1": "de",
             "name": "Deutsch"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
         }
     ],
     "status": "Canceled",

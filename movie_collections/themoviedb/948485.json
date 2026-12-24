@@ -26,7 +26,7 @@
             "title": "The Batman",
             "video": false,
             "vote_average": 7.676,
-            "vote_count": 13144
+            "vote_count": 13147
         },
         {
             "adult": false,
@@ -57,7 +57,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-24",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

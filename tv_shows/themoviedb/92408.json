@@ -39,15 +39,15 @@
     "last_episode_to_air": {
         "air_date": "2026-12-22",
         "episode_number": 10,
-        "episode_type": "standard",
+        "episode_type": "finale",
         "id": 8079446,
         "name": "New Year's Eve Soba",
         "overview": "",
         "production_code": null,
-        "runtime": null,
+        "runtime": 23,
         "season_number": 3,
         "show_id": 92408,
-        "still_path": null,
+        "still_path": "/9wkkqS5pWVTQtxfQRzmOKaDQCsr.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
