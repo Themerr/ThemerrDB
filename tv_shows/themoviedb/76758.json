@@ -24,8 +24,8 @@
     "id": 76758,
     "in_production": false,
     "languages": [
-        "ja",
-        "en"
+        "en",
+        "ja"
     ],
     "last_air_date": "2018-06-22",
     "last_episode_to_air": {
@@ -61,7 +61,7 @@
     "original_language": "ja",
     "original_name": "\u30d2\u30ca\u307e\u3064\u308a",
     "overview": "One night, a strange object falls on the head of Nitta, a member of the yakuza. Inside the box is a strange young girl named Hina. She has tremendous supernatural powers, and Nitta finds himself reluctantly taking her in. Her powers can come in handy for his yakuza business, but he also runs the risk of her using them on him! Not to mention, if she doesn't use her powers, she will eventually go berserk and destroy everything around her. Nitta and Hina's strange life together is just beginning...",
-    "popularity": 5.7551,
+    "popularity": 6.8449,
     "poster_path": "/c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
     "production_companies": [
         {
@@ -122,14 +122,14 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Japanese",
-            "iso_639_1": "ja",
-            "name": "\u65e5\u672c\u8a9e"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
         }
     ],
     "status": "Ended",

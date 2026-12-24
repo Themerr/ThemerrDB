@@ -26,17 +26,17 @@
     ],
     "last_air_date": "2026-12-16",
     "last_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7895633,
-        "name": "Keys to Slaying the Dragon",
-        "overview": "Sasaki comes up with a plan to destroy the kraken using the death game's participants.",
+        "air_date": "2026-12-23",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7895635,
+        "name": "Sasaki and Peeps and the Neighbor",
+        "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
         "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 206630,
-        "still_path": "/j9YrFcv8ZP9L53MwRX6Ioghq7dB.jpg",
+        "still_path": "/saBfAxNLcPKQpXg7c7M4YBpRwub.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -49,21 +49,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-23",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7895635,
-        "name": "Sasaki and Peeps and the Neighbor",
-        "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 2,
-        "show_id": 206630,
-        "still_path": "/saBfAxNLcPKQpXg7c7M4YBpRwub.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 24,
     "number_of_seasons": 2,
     "origin_country": [
@@ -72,7 +58,7 @@
     "original_language": "ja",
     "original_name": "\u4f50\u3005\u6728\u3068\u30d4\u30fc\u3061\u3083\u3093",
     "overview": "Sasaki is a middle-aged office worker living in Japan. Feeling drained by the vapid corporate world, he heads to the pet shop in search of a new companion. There he finds an adorable bird named Peeps and takes him home. But Sasaki quickly learns that Peeps isn\u2019t your average bird\u2026he\u2019s a powerful mage from another world! Together, they embark on a magical adventure filled with swords and sorcery.",
-    "popularity": 10.18,
+    "popularity": 13.4102,
     "poster_path": "/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
     "production_companies": [
         {

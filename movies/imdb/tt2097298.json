@@ -50,21 +50,21 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Spanish",
-            "iso_639_1": "es",
-            "name": "Espa\u00f1ol"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
         }
     ],
     "status": "Released",
     "tagline": "Champions can come from anywhere.",
     "title": "McFarland, USA",
     "video": false,
-    "vote_average": 7.501,
+    "vote_average": 7.5,
     "vote_count": 1001,
     "youtube_theme_added": 1720646089,
     "youtube_theme_added_by": "118304977",

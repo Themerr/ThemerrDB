@@ -65,7 +65,7 @@
         "id": 8298259,
         "name": "Episode 1",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 5,
         "show_id": 135934,
@@ -73,7 +73,7 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 49,
+    "number_of_episodes": 60,
     "number_of_seasons": 5,
     "origin_country": [
         "US"
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "The Legend of Vox Machina",
     "overview": "They're rowdy, they're ragtag, they're misfits turned mercenaries for hire. Vox Machina is more interested in easy money and cheap ale than actually protecting the realm. But when the kingdom is threatened by evil, this boisterous crew realizes that they are the only ones capable of restoring justice.",
-    "popularity": 28.021,
+    "popularity": 28.8741,
     "poster_path": "/zjQTSYZEmy0GVnK1aFLvNiAwluo.jpg",
     "production_companies": [
         {
@@ -174,10 +174,10 @@
         },
         {
             "air_date": "2027-04-14",
-            "episode_count": 1,
+            "episode_count": 12,
             "id": 565639,
             "name": "Season 5",
-            "overview": "",
+            "overview": "In the epic final season, The Whispered One has ascended, now all but unstoppable. As Vox Machina faces an immortal threat, they must decide if they have the strength to keep going. Unless they can achieve the impossible, the fate of Exandria will change forever.",
             "poster_path": null,
             "season_number": 5,
             "vote_average": 0.0
