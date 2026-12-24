@@ -65,18 +65,9 @@
   background: var(--jackal-surface);
   box-shadow: 0 1rem 3rem #0005;
 }
-#player-navbar header { display: flex; align-items: center; padding-inline-start: 1rem; gap: .5rem; }
+#player-navbar header { display: flex; align-items: center; padding: .5rem .5rem .5rem 1rem; gap: .5rem; }
 #player-title { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #player-link { font-size: .9rem; white-space: nowrap; }
-#close-player {
-  width: 2.75rem;
-  height: 2.75rem;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  font-size: 1.6rem;
-  cursor: pointer;
-}
 #youtube-player iframe { display: block; width: 100%; min-height: 200px; aspect-ratio: 16 / 9; border: 0; }
 
 @media (max-width: 62rem) {
