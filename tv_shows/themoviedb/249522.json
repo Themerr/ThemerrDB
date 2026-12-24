@@ -51,19 +51,19 @@
     ],
     "last_air_date": "2026-12-16",
     "last_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 3,
+        "air_date": "2026-12-23",
+        "episode_number": 5,
         "episode_type": "standard",
-        "id": 8138148,
-        "name": "The Price of Power",
-        "overview": "Three captains decide how much they're willing to sacrifice to protect their teams from elimination. Underground in Elimination City, the first chance at redemption demands more than a steady hand. Who can keep their cool when a sudden twist slithers in?",
+        "id": 8138150,
+        "name": "Episode 5",
+        "overview": "The game has changed! Ten eliminated players earn a second chance at the $5,000,000 grand prize and storm back into Beast City hungry for revenge. Then the infamous Cube returns where players can bribe each other with everything they've won. Everyone has a price. Who's willing to pay it?",
         "production_code": null,
-        "runtime": 55,
+        "runtime": 56,
         "season_number": 3,
         "show_id": 249522,
-        "still_path": "/4fJ3z1c2EU5ffc1IAbnl0mFyu4l.jpg",
-        "vote_average": 9.667,
-        "vote_count": 3
+        "still_path": "/foMGCpvwxJsYuvD8W3ibgZgD9xY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Beast Games",
     "networks": [
@@ -75,17 +75,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-23",
-        "episode_number": 4,
+        "air_date": "2026-12-30",
+        "episode_number": 6,
         "episode_type": "standard",
-        "id": 8138149,
-        "name": "Episode 4",
-        "overview": "Lamborghinis, motorbikes, and huge sums of cash are up for grabs at the first ever Golden Games, played in front of a live packed stadium! In Elimination City, a brutal gauntlet ends at the dinner table with a menu that's still moving. Who has the stomach to keep their redemption hopes alive?",
+        "id": 8138151,
+        "name": "Episode 6",
+        "overview": "",
         "production_code": null,
-        "runtime": 57,
+        "runtime": null,
         "season_number": 3,
         "show_id": 249522,
-        "still_path": "/68POlhSpu4Ay6qnhnEgzOTAk7GU.jpg",
+        "still_path": "/Ah157pzZAEwce91Nrf1dlFDKXE3.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Beast Games",
     "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-    "popularity": 33.0294,
+    "popularity": 44.9488,
     "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
     "production_companies": [
         {
@@ -176,7 +176,7 @@
             "overview": "In Season Three, MrBeast unites competitors from every corner of the planet, each representing their nation in the battle for $5,000,000. Challenges of strength, skill, and strategy push every player to their limit, while bribes, betrayals, and twists reveal just how far they'll go for a chance at life-changing money. Alliances cross borders. Rivalries divide continents. Only one will emerge victorious. Who will take home the glory for their nation and be crowned the Beast Games world champion?",
             "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
             "season_number": 3,
-            "vote_average": 9.9
+            "vote_average": 9.4
         }
     ],
     "softcore": false,
@@ -190,8 +190,8 @@
     "status": "Returning Series",
     "tagline": "1,000 players. 5 million dollars. 1 winner.",
     "type": "Reality",
-    "vote_average": 7.3,
-    "vote_count": 270,
+    "vote_average": 7.284,
+    "vote_count": 271,
     "youtube_theme_added": 1797031497,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

@@ -29,30 +29,6 @@
     ],
     "last_air_date": "2026-12-09",
     "last_episode_to_air": {
-        "air_date": "2026-12-16",
-        "episode_number": 14,
-        "episode_type": "standard",
-        "id": 8125300,
-        "name": "Roast Redux",
-        "overview": "The ladies split up to explore the island on their final day in Maui and everyone has different feelings about events surrounding the previous night's roast. New information about someone\u2019s marriage comes to light. Despite a peaceful start to their luau, a rebuttal to the previous night\u2019s roast opens new wounds.",
-        "production_code": null,
-        "runtime": 42,
-        "season_number": 7,
-        "show_id": 110381,
-        "still_path": "/nXG2ZOaFGEmoGMdXFxJvbZhSRTe.jpg",
-        "vote_average": 10.0,
-        "vote_count": 1
-    },
-    "name": "The Real Housewives of Salt Lake City",
-    "networks": [
-        {
-            "id": 74,
-            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
-            "name": "Bravo",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-23",
         "episode_number": 15,
         "episode_type": "standard",
@@ -67,6 +43,30 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Real Housewives of Salt Lake City",
+    "networks": [
+        {
+            "id": 74,
+            "logo_path": "/wX5HsfS47u6UUCSpYXqaQ1x2qdu.png",
+            "name": "Bravo",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2027-01-06",
+        "episode_number": 16,
+        "episode_type": "standard",
+        "id": 8261175,
+        "name": "A Prom to Remember",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 7,
+        "show_id": 110381,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 129,
     "number_of_seasons": 7,
     "origin_country": [
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "The Real Housewives of Salt Lake City",
     "overview": "Fueled by multi-million-dollar businesses and brands, a hidden social circle of successful women have created their own paradise in the majestic mountains of Utah.",
-    "popularity": 15.0227,
+    "popularity": 14.9667,
     "poster_path": "/57DhzlJaKkkx2RlbH7Epb8P8YFJ.jpg",
     "production_companies": [
         {

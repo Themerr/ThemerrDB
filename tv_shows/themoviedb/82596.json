@@ -25,7 +25,7 @@
     ],
     "homepage": "https://www.netflix.com/title/81037371",
     "id": 82596,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en",
         "fr"
@@ -61,9 +61,9 @@
         "episode_type": "standard",
         "id": 7731170,
         "name": "From Greece With Love",
-        "overview": "",
+        "overview": "While dealing with a royal pain at the office, Emily mixes business with pleasure to pull off a boozy bachelorette party in Greece.",
         "production_code": null,
-        "runtime": 28,
+        "runtime": 29,
         "season_number": 6,
         "show_id": 82596,
         "still_path": null,
@@ -78,7 +78,7 @@
     "original_language": "en",
     "original_name": "Emily in Paris",
     "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-    "popularity": 35.6456,
+    "popularity": 38.7099,
     "poster_path": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
     "production_companies": [
         {
@@ -187,11 +187,11 @@
             "name": "fran\u00e7ais"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "The best journeys take unexpected turns.",
     "type": "Scripted",
-    "vote_average": 7.526,
-    "vote_count": 1627,
+    "vote_average": 7.5,
+    "vote_count": 1630,
     "youtube_theme_added": 1790721962,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_availability": {

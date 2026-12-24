@@ -94,7 +94,7 @@
     "original_language": "ja",
     "original_name": "\u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3",
     "overview": "Denji has a simple dream\u2014to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash.",
-    "popularity": 30.0914,
+    "popularity": 31.092,
     "poster_path": "/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
     "production_companies": [
         {
@@ -111,6 +111,16 @@
         }
     ],
     "seasons": [
+        {
+            "air_date": "2025-10-24",
+            "episode_count": 1,
+            "id": 566623,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/rJhFqu2Qzez52QAxBCWNNwZyw16.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
         {
             "air_date": "2022-10-12",
             "episode_count": 12,
@@ -143,8 +153,8 @@
     "status": "Returning Series",
     "tagline": "A broken boy, a borrowed heart, and a world that refuses to let him dream.",
     "type": "Scripted",
-    "vote_average": 8.512,
-    "vote_count": 2432,
+    "vote_average": 8.511,
+    "vote_count": 2434,
     "youtube_theme_added": 1711225574,
     "youtube_theme_added_by": "95215142",
     "youtube_theme_availability": {

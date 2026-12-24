@@ -8,7 +8,7 @@
     "parts": [
         {
             "adult": false,
-            "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+            "backdrop_path": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
             "genre_ids": [
                 28,
                 53
@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "Die Hard",
             "video": false,
-            "vote_average": 7.821,
-            "vote_count": 13053
+            "vote_average": 7.8,
+            "vote_count": 13054
         },
         {
             "adult": false,
@@ -45,8 +45,8 @@
             "softcore": false,
             "title": "Live Free or Die Hard",
             "video": false,
-            "vote_average": 6.645,
-            "vote_count": 6695
+            "vote_average": 6.644,
+            "vote_count": 6696
         },
         {
             "adult": false,

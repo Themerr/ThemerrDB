@@ -1,7 +1,12 @@
 {
     "adult": false,
     "backdrop_path": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
-    "belongs_to_collection": null,
+    "belongs_to_collection": {
+        "backdrop_path": null,
+        "id": 1889687,
+        "name": "Die Dollar-Trilogie",
+        "poster_path": null
+    },
     "budget": 600000,
     "genres": [
         {
@@ -18,7 +23,7 @@
     "original_language": "it",
     "original_title": "Per qualche dollaro in pi\u00f9",
     "overview": "Two bounty hunters both pursue the brutal and sadistic bandit, El Indio, who has a large bounty on his head.",
-    "popularity": 8.3243,
+    "popularity": 19.255,
     "poster_path": "/ooqASvA7qxlTVKL3KwOzBwy57Dh.jpg",
     "production_companies": [
         {
@@ -75,8 +80,8 @@
     "tagline": "The man with no name is back... the man in black is waiting... a walking arsenal - he uncoils, strikes and kills!",
     "title": "For a Few Dollars More",
     "video": false,
-    "vote_average": 8.027,
-    "vote_count": 4763,
+    "vote_average": 8.0,
+    "vote_count": 4767,
     "youtube_theme_added": 1702143413,
     "youtube_theme_added_by": "37486202",
     "youtube_theme_availability": {
