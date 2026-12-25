@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+    "backdrop_path": "/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
     "created_by": [],
     "episode_run_time": [
         24
@@ -57,9 +57,9 @@
         "episode_type": "finale",
         "id": 7895668,
         "name": "The Boy Who Is the World's Strongest Sorcerer Makes the World...",
-        "overview": "",
+        "overview": "Ray finally catches up with Linus and Amelia, but Linus's magic is extremely powerful. What's Ray's next move?",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 2,
         "show_id": 200777,
         "still_path": "/k1S86wNs4b4O1W0mG8Mxr423VH4.jpg",
@@ -74,7 +74,7 @@
     "original_language": "ja",
     "original_name": "\u51b0\u5263\u306e\u9b54\u8853\u5e2b\u304c\u4e16\u754c\u3092\u7d71\u3079\u308b",
     "overview": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-    "popularity": 11.4018,
+    "popularity": 15.6524,
     "poster_path": "/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
     "production_companies": [
         {
@@ -150,8 +150,8 @@
             "episode_count": 12,
             "id": 291619,
             "name": "The Iceblade Sorcerer Shall Rule the World",
-            "overview": "",
-            "poster_path": "/xBlJYF8ROyYppm6RbZ1Ga8nERWs.jpg",
+            "overview": "As the first commoner to attend the prestigious Arnold Academy of Sorcery, Ray White is immediately met with contempt from some of the students hailing from nobility. Unbeknownst to them, Ray's real identity is that of the famous Iceblade Sorcerer\u2014a hero who led the country to victory in a past war and is one of the seven strongest sorcerers alive. Despite his legendary status, Ray wants nothing more than to live out the ordinary school life he never had.\n\nRay quickly makes friends with some of the most influential students thanks to his kind and amiable nature. Unfortunately, as those with nefarious motives begin to make their move, Ray may soon have no choice but to use his true power to preserve the bonds that make his new life worthwhile.",
+            "poster_path": "/iN2NHobYpEIXpL7tkoRIMCdF7jm.jpg",
             "season_number": 1,
             "vote_average": 6.6
         },
@@ -160,7 +160,7 @@
             "episode_count": 12,
             "id": 542197,
             "name": "The Iceblade Sorcerer Shall Rule the World II",
-            "overview": "",
+            "overview": "As the new school year begins at Arnold Academy, Ray White and his friends prepare for the Magicks War, a fierce competition between magical academies. Alongside Amelia and Ariane, Ray faces powerful rivals, dangerous conspiracies, and new challenges that test their abilities and friendships. Meanwhile, mysterious forces connected to the Seven Grand Sorcerers threaten the magical world, pushing the legendary Iceblade Sorcerer toward another battle that could change everything.",
             "poster_path": "/efgmNqFfVRLsP1T9QG9cdddOaIr.jpg",
             "season_number": 2,
             "vote_average": 8.0
@@ -184,7 +184,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

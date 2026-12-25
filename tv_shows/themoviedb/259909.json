@@ -46,8 +46,8 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/y82ku0Q8tL92e4HpghpNMdTTS8A.jpg",
-        "vote_average": 8.768,
-        "vote_count": 28
+        "vote_average": 8.717,
+        "vote_count": 30
     },
     "name": "Dexter: Resurrection",
     "networks": [
@@ -64,14 +64,14 @@
         "episode_type": "standard",
         "id": 7784671,
         "name": "Credit Where Credit is Due",
-        "overview": "Dexter races to stay ahead of both the NYPD and The Five Borough Killer.",
+        "overview": "Dexter faces mounting pressure as multiple investigations collide.",
         "production_code": "",
         "runtime": 50,
         "season_number": 2,
         "show_id": 259909,
-        "still_path": "/6lXnhmNNCJ50b64LuQA0qPJrUPx.jpg",
-        "vote_average": 5.5,
-        "vote_count": 2
+        "still_path": "/iOvzrgjXIgNA3q2VFt6iC8nfwWU.jpg",
+        "vote_average": 7.0,
+        "vote_count": 6
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Dexter: Resurrection",
     "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "popularity": 144.7857,
+    "popularity": 130.4399,
     "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
     "production_companies": [
         {
@@ -150,7 +150,7 @@
             "overview": "Season 2 finds Dexter caught between two killers, one notorious and the other terrorizing New York in ways no one ever anticipated, all while battling his greatest enemy yet, a mid-life crisis. Harrison continues his own pursuit of justice as father and son face their darkest chapter.",
             "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
             "season_number": 2,
-            "vote_average": 8.1
+            "vote_average": 8.2
         }
     ],
     "softcore": false,
@@ -164,8 +164,8 @@
     "status": "Returning Series",
     "tagline": "Back and sharper than ever.",
     "type": "Scripted",
-    "vote_average": 8.6,
-    "vote_count": 846,
+    "vote_average": 8.562,
+    "vote_count": 848,
     "youtube_theme_added": 1778727904,
     "youtube_theme_added_by": "6266356",
     "youtube_theme_availability": {

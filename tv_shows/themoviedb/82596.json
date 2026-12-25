@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+    "backdrop_path": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
     "created_by": [
         {
             "credit_id": "5bab1661c3a3683ab5019ef5",
@@ -30,21 +30,21 @@
         "en",
         "fr"
     ],
-    "last_air_date": "2025-12-18",
+    "last_air_date": "2026-12-24",
     "last_episode_to_air": {
-        "air_date": "2025-12-18",
+        "air_date": "2026-12-24",
         "episode_number": 10,
         "episode_type": "finale",
-        "id": 6621273,
-        "name": "Veni, Vidi, Venezia",
-        "overview": "In the sink-or-swim chaos of Venice Fashion Week, Emily scrambles to hit a high-water mark. Back in Paris, the agency faces a tidal wave of its own.",
-        "production_code": "",
-        "runtime": 36,
-        "season_number": 5,
+        "id": 7731180,
+        "name": "FIN",
+        "overview": "A fateful night threatens to unravel the life Emily's built in Paris, forcing her to confront where \u2014 and with whom \u2014 she truly belongs.",
+        "production_code": null,
+        "runtime": 47,
+        "season_number": 6,
         "show_id": 82596,
-        "still_path": "/yD4HhWmXfWm6KQd52PxnWXhTMer.jpg",
-        "vote_average": 7.2,
-        "vote_count": 14
+        "still_path": "/ew2CGJuKbfmCf8Qw034B8Vcoj9v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "Emily in Paris",
     "networks": [
@@ -55,21 +55,7 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-24",
-        "episode_number": 1,
-        "episode_type": "standard",
-        "id": 7731170,
-        "name": "From Greece With Love",
-        "overview": "While dealing with a royal pain at the office, Emily mixes business with pleasure to pull off a boozy bachelorette party in Greece.",
-        "production_code": null,
-        "runtime": 29,
-        "season_number": 6,
-        "show_id": 82596,
-        "still_path": "/n70f5lyg4TTTbAV7X1RodQ7pQNe.jpg",
-        "vote_average": 7.0,
-        "vote_count": 1
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 60,
     "number_of_seasons": 6,
     "origin_country": [
@@ -78,8 +64,8 @@
     "original_language": "en",
     "original_name": "Emily in Paris",
     "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-    "popularity": 38.7099,
-    "poster_path": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+    "popularity": 83.0253,
+    "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
     "production_companies": [
         {
             "id": 6329,
@@ -171,7 +157,7 @@
             "overview": "",
             "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
             "season_number": 6,
-            "vote_average": 6.5
+            "vote_average": 6.7
         }
     ],
     "softcore": false,
@@ -190,8 +176,8 @@
     "status": "Ended",
     "tagline": "The best journeys take unexpected turns.",
     "type": "Scripted",
-    "vote_average": 7.5,
-    "vote_count": 1631,
+    "vote_average": 7.516,
+    "vote_count": 1635,
     "youtube_theme_added": 1790721962,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_availability": {

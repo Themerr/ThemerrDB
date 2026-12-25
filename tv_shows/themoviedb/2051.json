@@ -46,11 +46,11 @@
     ],
     "last_air_date": "2026-11-16",
     "last_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 65,
+        "air_date": "2026-12-24",
+        "episode_number": 67,
         "episode_type": "standard",
-        "id": 8300267,
-        "name": "Episode 65",
+        "id": 8330814,
+        "name": "Episode 67",
         "overview": "",
         "production_code": "",
         "runtime": 37,
@@ -78,7 +78,7 @@
     "original_language": "en",
     "original_name": "The Price Is Right",
     "overview": "\"Come on down!\" The Price Is Right features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items.\u00a0",
-    "popularity": 57.7977,
+    "popularity": 51.8964,
     "poster_path": "/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
     "production_companies": [
         {
@@ -161,7 +161,7 @@
     "seasons": [
         {
             "air_date": "2003-02-07",
-            "episode_count": 73,
+            "episode_count": 74,
             "id": 6200,
             "name": "Specials",
             "overview": "",
@@ -501,7 +501,7 @@
         },
         {
             "air_date": null,
-            "episode_count": 0,
+            "episode_count": 54,
             "id": 138567,
             "name": "Season 46",
             "overview": "",
@@ -591,7 +591,7 @@
         },
         {
             "air_date": "2026-09-21",
-            "episode_count": 65,
+            "episode_count": 67,
             "id": 544278,
             "name": "Season 55",
             "overview": "",

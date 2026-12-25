@@ -33,32 +33,8 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-17",
+    "last_air_date": "2026-12-24",
     "last_episode_to_air": {
-        "air_date": "2026-12-17",
-        "episode_number": 9,
-        "episode_type": "standard",
-        "id": 7480261,
-        "name": "Reunion",
-        "overview": "Jonah goes rogue to save Saga while Jurek closes in on unfinished business.",
-        "production_code": null,
-        "runtime": 41,
-        "season_number": 1,
-        "show_id": 292741,
-        "still_path": "/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg",
-        "vote_average": 8.559,
-        "vote_count": 17
-    },
-    "name": "Nocturne",
-    "networks": [
-        {
-            "id": 2552,
-            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
-            "name": "Apple TV",
-            "origin_country": ""
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-24",
         "episode_number": 10,
         "episode_type": "finale",
@@ -70,9 +46,19 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/p8cNXwCB2LJD7pj0KrRMOPONaqB.jpg",
-        "vote_average": 6.583,
-        "vote_count": 6
+        "vote_average": 7.5,
+        "vote_count": 10
     },
+    "name": "Nocturne",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 10,
     "number_of_seasons": 1,
     "origin_country": [
@@ -81,7 +67,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 72.7941,
+    "popularity": 73.3203,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -130,7 +116,7 @@
             "overview": "",
             "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "season_number": 1,
-            "vote_average": 6.9
+            "vote_average": 7.0
         }
     ],
     "softcore": false,
@@ -144,14 +130,14 @@
     "status": "Returning Series",
     "tagline": "Outthink the killer. Outrun the lies.",
     "type": "Scripted",
-    "vote_average": 7.563,
-    "vote_count": 111,
+    "vote_average": 7.55,
+    "vote_count": 121,
     "youtube_theme_added": 1797028564,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

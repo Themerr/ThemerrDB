@@ -53,7 +53,7 @@
         "id": 2743237,
         "name": "The Last Adventure!",
         "overview": "The future of adventuring hangs in the balance as the Duck family uncovers earth-shattering secrets in a final standoff with F.O.W.L.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 67,
         "season_number": 3,
         "show_id": 72350,
@@ -85,7 +85,7 @@
     "original_language": "en",
     "original_name": "DuckTales",
     "overview": "The adventures of billionaire Scrooge McDuck and his nephews Huey, Dewey and Louie, their famous uncle Donald Duck, pilot extraordinaire Launchpad, Mrs. Beakly, Webby and Roboduck. Adventures and hidden treasures are everywhere, in their hometown Duckburg and all around the world.",
-    "popularity": 31.774,
+    "popularity": 30.573,
     "poster_path": "/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg",
     "production_companies": [
         {
@@ -154,7 +154,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.853,
+    "vote_average": 7.9,
     "vote_count": 344,
     "youtube_theme_added": 1797055610,
     "youtube_theme_added_by": "112124049",

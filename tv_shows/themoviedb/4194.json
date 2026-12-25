@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Star Wars: The Clone Wars",
     "overview": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists.",
-    "popularity": 68.7871,
+    "popularity": 63.2552,
     "poster_path": "/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg",
     "production_companies": [
         {
@@ -202,14 +202,14 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.5,
-    "vote_count": 2503,
+    "vote_average": 8.452,
+    "vote_count": 2504,
     "youtube_theme_added": 1715445840,
     "youtube_theme_added_by": "49787110",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

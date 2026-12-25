@@ -21,14 +21,14 @@
             "original_language": "en",
             "original_title": "High School Musical",
             "overview": "A popular high school athlete and an academically gifted girl get roles in the school musical and develop a friendship that threatens East High's social order.",
-            "popularity": 4.2934,
+            "popularity": 4.1689,
             "poster_path": "/1DGmWZjUJPeKGFRHGCA6VPFUBML.jpg",
             "release_date": "2006-01-20",
             "softcore": false,
             "title": "High School Musical",
             "video": false,
             "vote_average": 6.542,
-            "vote_count": 4911
+            "vote_count": 4912
         },
         {
             "adult": false,
@@ -43,14 +43,14 @@
             "original_language": "en",
             "original_title": "High School Musical 2",
             "overview": "The East High Wildcats are gearing up for big fun as they land the coolest summer jobs imaginable. Troy, Gabriella, Chad, and Taylor have scored sweet gigs at the Lava Springs Country Club owned by Sharpay and Ryan's family. Sharpay's first rule of business: Get Troy. As Troy experiences a life of privilege he's never known, will he give up the Wildcats and Gabriella to rise to the top?",
-            "popularity": 3.8704,
+            "popularity": 4.0597,
             "poster_path": "/kqImEYXsDIlzPpu0KxyTXIx7smW.jpg",
             "release_date": "2007-08-17",
             "softcore": false,
             "title": "High School Musical 2",
             "video": false,
             "vote_average": 6.5,
-            "vote_count": 3957
+            "vote_count": 3958
         },
         {
             "adult": false,
@@ -65,14 +65,14 @@
             "original_language": "en",
             "original_title": "High School Musical 3: Senior Year",
             "overview": "As seniors in high school, Troy and Gabriella struggle with the idea of being separated from one another as college approaches. Along with the rest of the Wildcats, they stage a spring musical to address their experiences, hopes and fears about their future.",
-            "popularity": 3.088,
+            "popularity": 3.6179,
             "poster_path": "/aq2o1wT0crBOTxof36O6KTyjpgE.jpg",
             "release_date": "2008-10-11",
             "softcore": false,
             "title": "High School Musical 3: Senior Year",
             "video": false,
-            "vote_average": 6.5,
-            "vote_count": 3678
+            "vote_average": 6.537,
+            "vote_count": 3679
         }
     ],
     "poster_path": "/dXIgM9sEWIkUfRH8GZUKHv1t5n.jpg",
@@ -81,7 +81,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

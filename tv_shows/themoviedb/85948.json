@@ -43,12 +43,12 @@
         "id": 5501769,
         "name": "The New Next Generation (2)",
         "overview": "Season finale where lots of wild stuff happens!",
-        "production_code": "",
+        "production_code": null,
         "runtime": 34,
         "season_number": 5,
         "show_id": 85948,
         "still_path": "/1gCainIaYfxn7Sh3cGljmj0wwvV.jpg",
-        "vote_average": 8.545,
+        "vote_average": 8.5,
         "vote_count": 11
     },
     "name": "Star Trek: Lower Decks",
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Star Trek: Lower Decks",
     "overview": "The lives of the support crew serving on one of Starfleet's least important ships, the U.S.S. Cerritos, in 2380. Ensigns Mariner, Boimler, Rutherford and Tendi have to keep up with their duties and their social lives, often while the ship is being rocked by a multitude of sci-fi anomalies.",
-    "popularity": 25.3217,
+    "popularity": 24.8752,
     "poster_path": "/i7Em3r7KCyNfkOwMkyqN8UMvK8S.jpg",
     "production_companies": [
         {
@@ -194,7 +194,7 @@
     "status": "Ended",
     "tagline": "The adventure begins when their shift ends.",
     "type": "Scripted",
-    "vote_average": 7.653,
+    "vote_average": 7.7,
     "vote_count": 512,
     "youtube_theme_added": 1795063493,
     "youtube_theme_added_by": "176828345",

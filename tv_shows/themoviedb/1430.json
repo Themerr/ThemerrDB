@@ -47,7 +47,7 @@
     "networks": [
         {
             "id": 14,
-            "logo_path": "/4Fn4eQmEmJZ9YWjiIhZ6cF1QHAi.png",
+            "logo_path": "/hp2Fs7AIdsMlEjiDUC1V8Ows2jM.png",
             "name": "PBS",
             "origin_country": "US"
         }
@@ -61,7 +61,7 @@
     "original_language": "en",
     "original_name": "Cosmos: A Personal Voyage",
     "overview": "Carl Sagan covers a wide range of scientific subjects, including the origin of life and a perspective of our place in the universe.",
-    "popularity": 5.683,
+    "popularity": 5.6952,
     "poster_path": "/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
     "production_companies": [
         {
@@ -120,14 +120,14 @@
     "status": "Ended",
     "tagline": "If you wish to make an apple pie from scratch, you must first invent the universe.",
     "type": "Documentary",
-    "vote_average": 8.666,
-    "vote_count": 473,
+    "vote_average": 8.669,
+    "vote_count": 474,
     "youtube_theme_added": 1788897295,
     "youtube_theme_added_by": "254223658",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

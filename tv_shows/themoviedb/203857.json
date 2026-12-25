@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/hzznrBI07C2chXivlLYvEmQESP7.jpg",
+    "backdrop_path": "/zJRp5YP2K5NiEbaUPpccFpiCi5T.jpg",
     "created_by": [
         {
             "credit_id": "62c9f31805f9cf004c83c7f6",
@@ -42,8 +42,8 @@
         "season_number": 4,
         "show_id": 203857,
         "still_path": "/4IlMSRBx7MIbnYDIWL1hRW6m9ze.jpg",
-        "vote_average": 9.0,
-        "vote_count": 16
+        "vote_average": 8.912,
+        "vote_count": 17
     },
     "name": "The Diplomat",
     "networks": [
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "The Diplomat",
     "overview": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
-    "popularity": 33.4324,
+    "popularity": 31.3476,
     "poster_path": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
     "production_companies": [
         {
@@ -144,7 +144,7 @@
     "status": "Returning Series",
     "tagline": "Keep your friends close. Keep your enemies closer.",
     "type": "Scripted",
-    "vote_average": 7.675,
+    "vote_average": 7.7,
     "vote_count": 570,
     "youtube_theme_added": 1793022599,
     "youtube_theme_added_by": "6615410",

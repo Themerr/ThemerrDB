@@ -45,7 +45,7 @@
     ],
     "homepage": "https://www.amazon.com/dp/B0B8TQTZ99",
     "id": 114922,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en"
     ],
@@ -83,8 +83,8 @@
     "original_language": "en",
     "original_name": "Citadel",
     "overview": "What if you lost your memory? What if a spy didn't know they were a spy? Years ago, the top agents of Citadel, Mason Kane and Nadia Sinh, had their minds wiped. But, they're called back to action as sinister forces emerge from the past. With the help of spymaster Bernard Orlick, these former lovers must remember the past to save the future.",
-    "popularity": 14.7592,
-    "poster_path": "/5MHtxPEfmN4b0rHzfEZRcm6v9WI.jpg",
+    "popularity": 16.608,
+    "poster_path": "/AcrDB32TqpAGwvQFbICALGxSzn3.jpg",
     "production_companies": [
         {
             "id": 106544,
@@ -175,10 +175,10 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "Canceled",
     "tagline": "New team. New mission. One chance to save the world.",
     "type": "Scripted",
-    "vote_average": 6.856,
+    "vote_average": 6.9,
     "vote_count": 610,
     "youtube_theme_added": 1717383303,
     "youtube_theme_added_by": "67849115",

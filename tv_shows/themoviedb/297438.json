@@ -200,7 +200,7 @@
     "original_language": "ja",
     "original_name": "\u3042\u304b\u306d\u567a",
     "overview": "As a child, Akane witnesses a shocking event during her father's career-defining show. Now in high school, she vows to reach the art's highest rank.",
-    "popularity": 12.7237,
+    "popularity": 13.0586,
     "poster_path": "/wqpVouqT0vX8CQ0hO3DUdDQbZcP.jpg",
     "production_companies": [
         {
@@ -253,6 +253,16 @@
         }
     ],
     "seasons": [
+        {
+            "air_date": "2026-04-05",
+            "episode_count": 12,
+            "id": 566944,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/ajc74RV6w9i1hcvT0ofdi1QTmuQ.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
         {
             "air_date": "2026-04-04",
             "episode_count": 12,

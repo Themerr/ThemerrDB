@@ -25,7 +25,7 @@
     ],
     "homepage": "https://tv.apple.com/show/umc.cmc.4luj45vtqpmjsvb6sc2675oeg",
     "id": 196322,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en"
     ],
@@ -63,8 +63,8 @@
     "original_language": "en",
     "original_name": "Dark Matter",
     "overview": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
-    "popularity": 20.545,
-    "poster_path": "/3Q6IF6vMeurpZE0hytEoqRueQpM.jpg",
+    "popularity": 23.507,
+    "poster_path": "/c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg",
     "production_companies": [
         {
             "id": 53462,
@@ -121,11 +121,11 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "Canceled",
     "tagline": "There's no world like home.",
     "type": "Scripted",
-    "vote_average": 7.783,
-    "vote_count": 920,
+    "vote_average": 7.782,
+    "vote_count": 922,
     "youtube_theme_added": 1717383937,
     "youtube_theme_added_by": "67849115",
     "youtube_theme_availability": {

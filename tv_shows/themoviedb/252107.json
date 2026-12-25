@@ -45,7 +45,7 @@
     ],
     "homepage": "https://tv.apple.com/show/umc.cmc.2l8p785osmtmiyk64bh6tfde1",
     "id": 252107,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "en"
     ],
@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Star City",
     "overview": "Step into a thrilling chapter inspired by For All Mankind. Same alt-history universe. Different perspective: the Soviet Union's. Go behind the Iron Curtain with the cosmonauts, engineers, and intelligence officers who risked it all in the race for the Moon.",
-    "popularity": 9.3812,
+    "popularity": 10.2629,
     "poster_path": "/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
     "production_companies": [
         {
@@ -131,7 +131,7 @@
             "name": "English"
         }
     ],
-    "status": "Returning Series",
+    "status": "Canceled",
     "tagline": "In the race for glory, every secret has gravity.",
     "type": "Scripted",
     "vote_average": 7.6,
@@ -141,7 +141,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

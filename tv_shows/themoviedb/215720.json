@@ -45,8 +45,8 @@
     "languages": [
         "de",
         "en",
-        "hi",
-        "ko"
+        "ko",
+        "hi"
     ],
     "last_air_date": "2024-04-28",
     "last_episode_to_air": {
@@ -82,7 +82,7 @@
     "original_language": "ko",
     "original_name": "\ub208\ubb3c\uc758 \uc5ec\uc655",
     "overview": "The queen of department stores and the prince of supermarkets weather a marital crisis\u2014until love miraculously begins to bloom again.",
-    "popularity": 15.0398,
+    "popularity": 18.968,
     "poster_path": "/7ZXLZ3KYL3IVvsSHBZaHjcNQzNU.jpg",
     "production_companies": [
         {
@@ -151,20 +151,20 @@
             "name": "English"
         },
         {
-            "english_name": "Hindi",
-            "iso_639_1": "hi",
-            "name": "\u0939\u093f\u0902\u0926\u0940"
-        },
-        {
             "english_name": "Korean",
             "iso_639_1": "ko",
             "name": "\ud55c\uad6d\uc5b4"
+        },
+        {
+            "english_name": "Hindi",
+            "iso_639_1": "hi",
+            "name": "\u0939\u093f\u0902\u0926\u0940"
         }
     ],
     "status": "Ended",
     "tagline": "The wedding of the century or the war of the century?",
     "type": "Scripted",
-    "vote_average": 8.418,
+    "vote_average": 8.4,
     "vote_count": 541,
     "youtube_theme_added": 1715362572,
     "youtube_theme_added_by": "121477531",

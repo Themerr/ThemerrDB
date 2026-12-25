@@ -54,8 +54,8 @@
         "season_number": 1,
         "show_id": 271267,
         "still_path": "/bT1E0NAcjaoaD5t8ESWcOOPtX3Q.jpg",
-        "vote_average": 7.6,
-        "vote_count": 14
+        "vote_average": 7.433,
+        "vote_count": 15
     },
     "name": "The Chair Company",
     "networks": [
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "The Chair Company",
     "overview": "After an embarrassing incident at work, suburban family man William Ronald Trosper finds himself investigating a far-reaching conspiracy.",
-    "popularity": 8.7136,
+    "popularity": 9.0499,
     "poster_path": "/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
     "production_companies": [
         {
@@ -112,7 +112,7 @@
             "overview": "",
             "poster_path": "/xZgftEXZXTM47k2rZlXo8kr8HZF.jpg",
             "season_number": 1,
-            "vote_average": 7.8
+            "vote_average": 7.7
         },
         {
             "air_date": null,
@@ -136,14 +136,14 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.056,
-    "vote_count": 125,
+    "vote_average": 7.04,
+    "vote_count": 126,
     "youtube_theme_added": 1797045995,
     "youtube_theme_added_by": "183387396",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

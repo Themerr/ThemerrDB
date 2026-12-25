@@ -10,16 +10,12 @@
     "budget": 0,
     "genres": [
         {
-            "id": 878,
-            "name": "Science Fiction"
-        },
-        {
-            "id": 27,
-            "name": "Horror"
-        },
-        {
             "id": 53,
             "name": "Thriller"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
         }
     ],
     "homepage": "https://www.netflix.com/title/81284730",
@@ -31,7 +27,7 @@
     "original_language": "es",
     "original_title": "El hoyo 2",
     "overview": "After a mysterious leader imposes his law in a brutal system of vertical cells, a new arrival battles against a dubious food distribution method.",
-    "popularity": 3.7603,
+    "popularity": 3.6668,
     "poster_path": "/tvIpBg12IIA5Dr9Sjn38ygS1vQp.jpg",
     "production_companies": [
         {
@@ -62,14 +58,14 @@
     "tagline": "Hunger will be the least of your worries.",
     "title": "The Platform 2",
     "video": false,
-    "vote_average": 5.544,
-    "vote_count": 1561,
+    "vote_average": 5.5,
+    "vote_count": 1562,
     "youtube_theme_added": 1791727126,
     "youtube_theme_added_by": "273565834",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

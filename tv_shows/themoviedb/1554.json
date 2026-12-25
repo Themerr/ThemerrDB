@@ -37,8 +37,8 @@
         "id": 8209257,
         "name": "Xmas",
         "overview": "Sandi Toksvig has an the Xmas episode of QI with Howard Goodall, Lou Sanders, Cally Beaton, Alan Davies and special guest Dame Evelyn Glennie.",
-        "production_code": "",
-        "runtime": 44,
+        "production_code": null,
+        "runtime": 45,
         "season_number": 24,
         "show_id": 1554,
         "still_path": null,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "QI",
     "overview": "Comedy quiz show full of quirky facts, in which contestants are rewarded more if their answers are 'quite interesting'.",
-    "popularity": 50.4959,
+    "popularity": 47.9147,
     "poster_path": "/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
     "production_companies": [
         {

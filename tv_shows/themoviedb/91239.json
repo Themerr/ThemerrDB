@@ -50,8 +50,22 @@
             "origin_country": ""
         }
     ],
-    "next_episode_to_air": null,
-    "number_of_episodes": 32,
+    "next_episode_to_air": {
+        "air_date": "2027-05-13",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8330515,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 5,
+        "show_id": 91239,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 40,
     "number_of_seasons": 5,
     "origin_country": [
         "US"
@@ -59,7 +73,7 @@
     "original_language": "en",
     "original_name": "Bridgerton",
     "overview": "Wealth, lust, and betrayal set in the backdrop of Regency era England, seen through the eyes of the powerful Bridgerton family.",
-    "popularity": 38.4485,
+    "popularity": 38.5752,
     "poster_path": "/uXTg565ahu9RwonCX1V2Hex1NU6.jpg",
     "production_companies": [
         {
@@ -123,12 +137,12 @@
             "vote_average": 6.1
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-05-13",
+            "episode_count": 8,
             "id": 506871,
             "name": "Season 5",
             "overview": "",
-            "poster_path": "/eelOcJwsTW0NYRGfhB9X5dePYOB.jpg",
+            "poster_path": "/1b137DtLCkQQflFufXDQMIjQKrW.jpg",
             "season_number": 5,
             "vote_average": 0.0
         }
@@ -144,7 +158,7 @@
     "status": "Returning Series",
     "tagline": "Even a wallflower can bloom.",
     "type": "Scripted",
-    "vote_average": 8.038,
+    "vote_average": 8.0,
     "vote_count": 3482,
     "youtube_theme_added": 1719323498,
     "youtube_theme_added_by": "18548570",

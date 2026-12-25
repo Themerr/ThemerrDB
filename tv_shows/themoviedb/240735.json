@@ -29,17 +29,17 @@
     ],
     "last_air_date": "2026-12-10",
     "last_episode_to_air": {
-        "air_date": "2026-12-10",
-        "episode_number": 1,
+        "air_date": "2026-12-24",
+        "episode_number": 2,
         "episode_type": "standard",
-        "id": 8174426,
-        "name": "Johnny Cupid",
-        "overview": "Johnny Cupid (Ben Schwartz) is looking for a comeback \u2013 and the perfect match.",
+        "id": 8174427,
+        "name": "Purple and the Green",
+        "overview": "Storybook duo (Angela Giarratana & Jeremy Culhane) face a final chapter... and teach Vic a lesson.",
         "production_code": null,
-        "runtime": 32,
+        "runtime": 27,
         "season_number": 4,
         "show_id": 240735,
-        "still_path": "/aWXTE2WcFCnGrR6Y6kOgYotogsC.jpg",
+        "still_path": "/sZGbGaZtYLIUCpkAivqzD1adm5V.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -53,17 +53,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-24",
-        "episode_number": 2,
+        "air_date": "2027-01-07",
+        "episode_number": 3,
         "episode_type": "standard",
-        "id": 8174427,
-        "name": "Purple and the Green",
-        "overview": "Storybook duo (Angela Giarratana & Jeremy Culhane) face a final chapter... and teach Vic a lesson.",
-        "production_code": null,
-        "runtime": 31,
+        "id": 8174428,
+        "name": "Episode 3",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
         "season_number": 4,
         "show_id": 240735,
-        "still_path": "/sZGbGaZtYLIUCpkAivqzD1adm5V.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -75,7 +75,7 @@
     "original_language": "en",
     "original_name": "Very Important People",
     "overview": "Comedians are given makeovers to be transformed into someone completely new, and then have a fully-improvised interview with host Vic Michaelis.",
-    "popularity": 12.0574,
+    "popularity": 11.2609,
     "poster_path": "/aSFobr0lugnxJLmb7ssSINLXORI.jpg",
     "production_companies": [
         {
@@ -160,7 +160,7 @@
     "youtube_theme_added_by": "121971714",
     "youtube_theme_availability": {
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-25",
         "reason": "not_returned",
         "status": "unavailable",
         "video_id": "c3-iCDtyefA"

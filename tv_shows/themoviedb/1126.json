@@ -76,6 +76,12 @@
             "origin_country": ""
         },
         {
+            "id": 1436,
+            "logo_path": "/9nCeig9m4R1HoDJYBZnt9flureo.png",
+            "name": "YouTube Premium",
+            "origin_country": ""
+        },
+        {
             "id": 4931,
             "logo_path": "/uNYM3iYy46IOF9L4JSkH5GP9T.png",
             "name": "Mondo Media",
@@ -91,7 +97,7 @@
     "original_language": "en",
     "original_name": "Happy Tree Friends",
     "overview": "This action and adventure comedy is drawn in simple appearance and combines cute forest animals with extreme graphic violence. Each episode revolves around the characters enduring accidental events of bloodshed, pain, dismemberment and/or death.",
-    "popularity": 19.4242,
+    "popularity": 19.9936,
     "poster_path": "/ztbEMJuGfj3QmceGTiwI7kFwBok.jpg",
     "production_companies": [
         {
@@ -246,7 +252,7 @@
     "status": "Canceled",
     "tagline": "Cute, cuddly and horribly wrong",
     "type": "Scripted",
-    "vote_average": 7.775,
+    "vote_average": 7.8,
     "vote_count": 677,
     "youtube_theme_added": 1797045481,
     "youtube_theme_added_by": "196570696",

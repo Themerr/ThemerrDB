@@ -46,8 +46,8 @@
         "season_number": 18,
         "show_id": 387,
         "still_path": "/pFqSNX3clRC0Aqk5A9KYzKBsxPh.jpg",
-        "vote_average": 9.5,
-        "vote_count": 2
+        "vote_average": 8.8,
+        "vote_count": 3
     },
     "name": "SpongeBob SquarePants",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "SpongeBob SquarePants",
     "overview": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks.",
-    "popularity": 21.4944,
+    "popularity": 19.9195,
     "poster_path": "/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
     "production_companies": [
         {
@@ -256,7 +256,7 @@
             "id": 358178,
             "name": "Season 14",
             "overview": "Excitement is bubbling up in Bikini Bottom with SpongeBob SquarePants, the incurably optimistic sea sponge and his undersea friends! Watch as Plankton learns self-defense from Sandy and Squidward and Bubble Bass are forced to tolerate each other's company on a trip to Jetsam City. Then SpongeBob and Patrick teach Sandy all about Bikini Bottom's fascinating, yet questionable, history.",
-            "poster_path": "/bTbtaWxaoCjTeAsh6M4ghzFfIlT.jpg",
+            "poster_path": "/y3ulZAUl25iGPeMmbd96HzOFhUQ.jpg",
             "season_number": 14,
             "vote_average": 8.1
         },
@@ -298,7 +298,7 @@
             "overview": "",
             "poster_path": "/mtO71aeX3d1isJK3AEEcu6nP7Or.jpg",
             "season_number": 18,
-            "vote_average": 9.5
+            "vote_average": 9.3
         }
     ],
     "softcore": false,
@@ -312,7 +312,7 @@
     "status": "Returning Series",
     "tagline": "Be there and be square!",
     "type": "Scripted",
-    "vote_average": 7.723,
+    "vote_average": 7.7,
     "vote_count": 3337,
     "youtube_theme_added": 1715446345,
     "youtube_theme_added_by": "100185670",
