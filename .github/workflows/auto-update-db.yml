@@ -3,9 +3,6 @@ name: Auto Update DB
 run-name: ${{ github.event.label.name }} ${{ github.event.issue.title }}
 permissions: {}
 
-env:
-  PYTHON_VERSION: '3.14'
-
 on:
   issues:
     types:
@@ -67,9 +64,10 @@ jobs:
           filter: blob:none  # full history for rebase, but skip historical file blobs
 
       - name: Setup Python
+        id: setup-python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
-          python-version: ${{ env.PYTHON_VERSION }}
+          python-version: '3.14'
 
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
@@ -77,7 +75,9 @@ jobs:
           enable-cache: true
 
       - name: Setup Python Dependencies
-        run: uv sync --locked --no-build --no-install-project --no-python-downloads --python "${PYTHON_VERSION}"
+        env:
+          UV_PYTHON: ${{ steps.setup-python.outputs.python-path }}
+        run: uv sync --locked --no-build --no-install-project --no-python-downloads
 
       - name: Parse Issue
         uses: stefanbuck/github-issue-parser@cb6e97157cbf851e3a393ff8d57c93a484cc323f  # v3.2.5
