@@ -79,14 +79,14 @@
     "tagline": "The movie ACME doesn't want you to see.",
     "title": "Coyote vs. Acme",
     "video": false,
-    "vote_average": 8.06,
-    "vote_count": 1777,
+    "vote_average": 8.061,
+    "vote_count": 1780,
     "youtube_theme_added": 1793023038,
     "youtube_theme_added_by": "337251551",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-26",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

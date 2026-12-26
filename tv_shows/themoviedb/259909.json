@@ -70,8 +70,8 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/6lXnhmNNCJ50b64LuQA0qPJrUPx.jpg",
-        "vote_average": 7.6,
-        "vote_count": 8
+        "vote_average": 7.7,
+        "vote_count": 9
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -164,14 +164,14 @@
     "status": "Returning Series",
     "tagline": "Back and sharper than ever.",
     "type": "Scripted",
-    "vote_average": 8.565,
-    "vote_count": 849,
+    "vote_average": 8.567,
+    "vote_count": 851,
     "youtube_theme_added": 1778727904,
     "youtube_theme_added_by": "6266356",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-26",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

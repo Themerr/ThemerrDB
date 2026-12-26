@@ -1,7 +1,16 @@
 {
     "adult": false,
     "backdrop_path": "/hdJvh2K7nljN5E81ANPQ6Pjp89L.jpg",
-    "created_by": [],
+    "created_by": [
+        {
+            "credit_id": "6b2fd27c6774596b68c8c301",
+            "gender": 2,
+            "id": 1815872,
+            "name": "Makoto Kedouin",
+            "original_name": "\u7941\u7b54\u9662\u614e",
+            "profile_path": null
+        }
+    ],
     "episode_run_time": [
         29
     ],
