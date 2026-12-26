@@ -33,7 +33,7 @@
     ],
     "homepage": "https://www.paramountplus.com/shows/among-us",
     "id": 229544,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "en"
     ],
@@ -125,10 +125,10 @@
             "name": "English"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "Don't trust anyone.",
     "type": "Scripted",
-    "vote_average": 8.931,
+    "vote_average": 8.9,
     "vote_count": 225,
     "youtube_theme_added": 1790727318,
     "youtube_theme_added_by": "314957548",

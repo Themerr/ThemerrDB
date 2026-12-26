@@ -59,14 +59,6 @@
         {
             "iso_3166_1": "US",
             "name": "United States"
-        },
-        {
-            "iso_3166_1": "JP",
-            "name": "Japan"
-        },
-        {
-            "iso_3166_1": "KR",
-            "name": "South Korea"
         }
     ],
     "release_date": "1990-11-16",
@@ -84,7 +76,7 @@
     "tagline": "Hang on for the most thrilling ride of your life!",
     "title": "The Rescuers Down Under",
     "video": false,
-    "vote_average": 6.6,
+    "vote_average": 6.648,
     "vote_count": 1470,
     "youtube_theme_added": 1701628165,
     "youtube_theme_added_by": "4533568",

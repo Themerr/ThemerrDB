@@ -1,12 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-    "belongs_to_collection": {
-        "backdrop_path": null,
-        "id": 1890013,
-        "name": "Peanuts TV Specials Collection",
-        "poster_path": "/n6pmMw81ZIu0U7PjTDi8KHswuvh.jpg"
-    },
+    "belongs_to_collection": null,
     "budget": 96000,
     "genres": [
         {
@@ -84,8 +79,8 @@
     "tagline": "That's what Christmas is all about, Charlie Brown!",
     "title": "A Charlie Brown Christmas",
     "video": false,
-    "vote_average": 7.694,
-    "vote_count": 852,
+    "vote_average": 7.692,
+    "vote_count": 853,
     "youtube_theme_added": 1698802168,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {
