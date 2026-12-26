@@ -28,8 +28,8 @@
     "id": 72737,
     "in_production": false,
     "languages": [
-        "ja",
-        "en"
+        "en",
+        "ja"
     ],
     "last_air_date": "2017-09-29",
     "last_episode_to_air": {
@@ -65,7 +65,7 @@
     "original_language": "ja",
     "original_name": "18if",
     "overview": "Haruto Tsukishiro wakes up in a dream world dominated by strange and powerful entities called Witches. To survive, he gets the assistance of research professor Katsumi Kanzaki and a mysterious white-haired girl called Lily. With their help, Haruto must outsmart the witches and find a way to return to the real world.",
-    "popularity": 7.1461,
+    "popularity": 7.3715,
     "poster_path": "/gvKKFv5aIYSAyRY0lCmcYvHqIsN.jpg",
     "production_companies": [
         {
@@ -96,14 +96,14 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Japanese",
-            "iso_639_1": "ja",
-            "name": "\u65e5\u672c\u8a9e"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
         }
     ],
     "status": "Ended",

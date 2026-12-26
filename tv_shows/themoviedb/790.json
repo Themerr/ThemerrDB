@@ -1,10 +1,8 @@
 {
     "adult": false,
-    "backdrop_path": "/jB3CQHS4zBzD00yZG936WmsH6P4.jpg",
+    "backdrop_path": "/pnQ08fj12f5g4cnZ0hzN6cx6BjS.jpg",
     "created_by": [],
-    "episode_run_time": [
-        50
-    ],
+    "episode_run_time": [],
     "first_air_date": "1989-01-08",
     "genres": [
         {
@@ -60,7 +58,7 @@
     "original_language": "en",
     "original_name": "Agatha Christie's Poirot",
     "overview": "From England to Egypt, accompanied by his elegant and trustworthy sidekicks, the intelligent yet eccentrically-refined Belgian detective Hercule Poirot pits his wits against a collection of first class deceptions.",
-    "popularity": 70.6316,
+    "popularity": 73.1217,
     "poster_path": "/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
     "production_companies": [
         {
@@ -276,7 +274,7 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.2,
-    "vote_count": 616,
+    "vote_count": 617,
     "youtube_theme_added": 1788551207,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

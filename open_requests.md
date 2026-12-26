@@ -4,7 +4,7 @@ title: Open Theme Requests by Submitter
 permalink: /open_requests.html
 ---
 
-134 open · Updated 2026-12-25 UTC
+144 open · Updated 2026-12-26 UTC
 
 [View all open theme requests on GitHub](https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme)
 
@@ -13,13 +13,15 @@ permalink: /open_requests.html
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3AKisnov">@Kisnov</a> | 57 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3Ajj3005">@jj3005</a> | 24 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3Aericdcloe">@ericdcloe</a> | 20 |
+| <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3ADatMomoAgain">@DatMomoAgain</a> | 7 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3AReenigneArcher">@ReenigneArcher</a> | 7 |
+| <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3Add231344">@dd231344</a> | 6 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3ASantaJack-cmyk">@SantaJack-cmyk</a> | 5 |
-| <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3Add231344">@dd231344</a> | 4 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3AErza">@Erza</a> | 3 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3ATgirlAngela">@TgirlAngela</a> | 3 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3APingolfer">@Pingolfer</a> | 2 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3AxMrLargo">@xMrLargo</a> | 2 |
+| <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3ACowiUY">@CowiUY</a> | 1 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3AIsaTTeN">@IsaTTeN</a> | 1 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3ANevio024">@Nevio024</a> | 1 |
 | <a href="https://github.com/Themerr/ThemerrDB/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest-theme%20author%3Aoleksandrszubchenko-byte">@oleksandrszubchenko-byte</a> | 1 |

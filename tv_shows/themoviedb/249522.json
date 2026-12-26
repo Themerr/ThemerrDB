@@ -86,8 +86,8 @@
         "season_number": 3,
         "show_id": 249522,
         "still_path": "/Ah157pzZAEwce91Nrf1dlFDKXE3.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "number_of_episodes": 30,
     "number_of_seasons": 3,
@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Beast Games",
     "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-    "popularity": 39.17,
+    "popularity": 35.6392,
     "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
     "production_companies": [
         {
@@ -176,7 +176,7 @@
             "overview": "In Season Three, MrBeast unites competitors from every corner of the planet, each representing their nation in the battle for $5,000,000. Challenges of strength, skill, and strategy push every player to their limit, while bribes, betrayals, and twists reveal just how far they'll go for a chance at life-changing money. Alliances cross borders. Rivalries divide continents. Only one will emerge victorious. Who will take home the glory for their nation and be crowned the Beast Games world champion?",
             "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
             "season_number": 3,
-            "vote_average": 9.7
+            "vote_average": 9.6
         }
     ],
     "softcore": false,

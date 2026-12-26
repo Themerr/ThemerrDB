@@ -22,36 +22,12 @@
     ],
     "homepage": "https://hyouken-anime.com",
     "id": 200777,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-18",
+    "last_air_date": "2026-12-25",
     "last_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7895667,
-        "name": "The Boy Who Is the World's Strongest Sorcerer Stands on the Battlefield Again",
-        "overview": "How are the Seven Sages alive when they should be dead? And why does Eins look so much like Ray?",
-        "production_code": null,
-        "runtime": 25,
-        "season_number": 2,
-        "show_id": 200777,
-        "still_path": "/g97aNoHKnVPTWEcg2MdC5qSEMgZ.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "The Iceblade Sorcerer Shall Rule the World",
-    "networks": [
-        {
-            "id": 160,
-            "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
-            "name": "TBS",
-            "origin_country": "JP"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-25",
         "episode_number": 12,
         "episode_type": "finale",
@@ -66,6 +42,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "The Iceblade Sorcerer Shall Rule the World",
+    "networks": [
+        {
+            "id": 160,
+            "logo_path": "/lUACMATs6jcscXIrzNCQzbvNVN5.png",
+            "name": "TBS",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 24,
     "number_of_seasons": 2,
     "origin_country": [
@@ -74,7 +60,7 @@
     "original_language": "ja",
     "original_name": "\u51b0\u5263\u306e\u9b54\u8853\u5e2b\u304c\u4e16\u754c\u3092\u7d71\u3079\u308b",
     "overview": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-    "popularity": 15.6524,
+    "popularity": 20.0241,
     "poster_path": "/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
     "production_companies": [
         {
@@ -174,7 +160,7 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 7.0,

@@ -29,7 +29,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-17",
+    "last_air_date": "2026-12-24",
     "last_episode_to_air": {
         "air_date": "2026-12-24",
         "episode_number": 5,
@@ -42,8 +42,8 @@
         "season_number": 2,
         "show_id": 218347,
         "still_path": "/5l3BOS7jEcBrlP8EiygqRiDflRF.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 10.0,
+        "vote_count": 2
     },
     "name": "Sweetpea",
     "networks": [
@@ -83,7 +83,7 @@
     "original_language": "en",
     "original_name": "Sweetpea",
     "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
-    "popularity": 20.473,
+    "popularity": 21.6181,
     "poster_path": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
     "production_companies": [
         {
@@ -136,7 +136,7 @@
             "overview": "In Season 2, wallflower-turned-killer Rhiannon Lewis is navigating a new promotion, an irresistible rebound, and a copycat killer threatening to expose her. The kill list is mounting, and she is forced to question whether her perfect ex, AJ, was right: is she a monster?",
             "poster_path": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
             "season_number": 2,
-            "vote_average": 9.0
+            "vote_average": 9.2
         }
     ],
     "softcore": false,
@@ -150,7 +150,7 @@
     "status": "Returning Series",
     "tagline": "A killer comeback.",
     "type": "Scripted",
-    "vote_average": 7.466,
+    "vote_average": 7.5,
     "vote_count": 338,
     "youtube_theme_added": 1788526473,
     "youtube_theme_added_by": "212600392",

@@ -49,7 +49,7 @@
         "id": 1206371,
         "name": "The Tale of the Night Nurse",
         "overview": "Nicki and AJ are seeing the ghosts from a birthday party that happened many years ago. It's the party of a little girl who died mysteriously, and everyone blamed her Nurse. Now, the Nurse is back, and she's trying to make history repeat itself.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 23,
         "season_number": 7,
         "show_id": 2913,
@@ -61,7 +61,7 @@
     "networks": [
         {
             "id": 13,
-            "logo_path": "/aYkLXz4dxHgOrFNH7Jv7Cpy56Ms.png",
+            "logo_path": "/i0e7qsKhCcB6EJy0qvjhnFB2lgp.png",
             "name": "Nickelodeon",
             "origin_country": "US"
         },
@@ -88,7 +88,7 @@
     "original_language": "en",
     "original_name": "Are You Afraid of the Dark?",
     "overview": "This spooky anthology series for kids recounts ghost stories told by the young members of the Midnight Society as they gather around a campfire. Each episode opens with members of the Midnight Society at their secret spot in the woods, where they prepare their fire and the night's storyteller announces the title of the his or her offering. However, the cameras soon leave the storyteller and switch to the tale being told.",
-    "popularity": 21.131,
+    "popularity": 23.1595,
     "poster_path": "/hcVvglRh3l38IRhhtawlT2nUDY8.jpg",
     "production_companies": [
         {
@@ -210,7 +210,7 @@
     "tagline": "Submitted for the approval of the Midnight Society, I call this story...",
     "type": "Scripted",
     "vote_average": 8.2,
-    "vote_count": 636,
+    "vote_count": 637,
     "youtube_theme_added": 1791672347,
     "youtube_theme_added_by": "46484767",
     "youtube_theme_availability": {

@@ -1,12 +1,7 @@
 {
     "adult": false,
     "backdrop_path": "/k7F9aj6Vmz8rJ9lcm2mIgUiWDWV.jpg",
-    "belongs_to_collection": {
-        "backdrop_path": null,
-        "id": 1890013,
-        "name": "Peanuts TV Specials Collection",
-        "poster_path": "/n6pmMw81ZIu0U7PjTDi8KHswuvh.jpg"
-    },
+    "belongs_to_collection": null,
     "budget": 0,
     "genres": [
         {
@@ -31,7 +26,7 @@
     "original_language": "en",
     "original_title": "It's the Great Pumpkin, Charlie Brown",
     "overview": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle.",
-    "popularity": 3.7429,
+    "popularity": 3.554,
     "poster_path": "/59wp9OWexYsxlSPHYmVLsl5xlFt.jpg",
     "production_companies": [
         {

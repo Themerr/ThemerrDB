@@ -23,7 +23,7 @@
     "id": 91239,
     "in_production": true,
     "languages": [
-        "cs"
+        "en"
     ],
     "last_air_date": "2026-02-26",
     "last_episode_to_air": {
@@ -61,7 +61,7 @@
         "runtime": null,
         "season_number": 5,
         "show_id": 91239,
-        "still_path": null,
+        "still_path": "/xbThDERG5xG4noTJx6IP6mjODov.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Bridgerton",
     "overview": "Wealth, lust, and betrayal set in the backdrop of Regency era England, seen through the eyes of the powerful Bridgerton family.",
-    "popularity": 38.5752,
+    "popularity": 44.1536,
     "poster_path": "/uXTg565ahu9RwonCX1V2Hex1NU6.jpg",
     "production_companies": [
         {
@@ -141,7 +141,7 @@
             "episode_count": 8,
             "id": 506871,
             "name": "Season 5",
-            "overview": "",
+            "overview": "Two years after losing her beloved husband, John,  Francesca decides to re-enter the marriage mart for practical reasons. But when John\u2019s cousin Michaela returns to London to tend to the Kilmartin estate, Francesca\u2019s complicated feelings will have her questioning whether to stick to her pragmatic intentions or pursue her inner passions.",
             "poster_path": "/1b137DtLCkQQflFufXDQMIjQKrW.jpg",
             "season_number": 5,
             "vote_average": 0.0
@@ -150,9 +150,9 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Czech",
-            "iso_639_1": "cs",
-            "name": "\u010de\u0161tina"
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
         }
     ],
     "status": "Returning Series",

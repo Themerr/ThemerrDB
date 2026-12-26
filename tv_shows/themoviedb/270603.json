@@ -26,17 +26,17 @@
     ],
     "last_air_date": "2026-12-18",
     "last_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 25,
-        "episode_type": "standard",
-        "id": 7445359,
-        "name": "Nightmare",
-        "overview": "As the Dreamlord closes in, the party members share their stats with each other to maximize their strength.",
+        "air_date": "2026-12-25",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 7445361,
+        "name": "Elymas the Reincarnated Heavy Knight",
+        "overview": "The party uses everything they have to suppress the Skull Lord\u2019s attack, but it's not enough to defeat it.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 270603,
-        "still_path": "/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
+        "still_path": "/6KQ9rBi4dJpFUu1E5shU1KtuPCt.jpg",
         "vote_average": 7.0,
         "vote_count": 1
     },
@@ -211,21 +211,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-25",
-        "episode_number": 26,
-        "episode_type": "finale",
-        "id": 7445361,
-        "name": "Elymas the Reincarnated Heavy Knight",
-        "overview": "The party uses everything they have to suppress the Skull Lord\u2019s attack, but it's not enough to defeat it.",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 1,
-        "show_id": 270603,
-        "still_path": "/6KQ9rBi4dJpFUu1E5shU1KtuPCt.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 26,
     "number_of_seasons": 1,
     "origin_country": [
@@ -234,7 +220,7 @@
     "original_language": "ja",
     "original_name": "\u8ffd\u653e\u3055\u308c\u305f\u8ee2\u751f\u91cd\u9a0e\u58eb\u306f\u30b2\u30fc\u30e0\u77e5\u8b58\u3067\u7121\u53cc\u3059\u308b",
     "overview": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life\u2014and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
-    "popularity": 19.8612,
+    "popularity": 18.9487,
     "poster_path": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
     "production_companies": [
         {

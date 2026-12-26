@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+    "backdrop_path": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
     "created_by": [
         {
             "credit_id": "6abbbb52dbbdebb1ee43e277",
@@ -33,9 +33,9 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-24",
+    "last_air_date": "2026-12-22",
     "last_episode_to_air": {
-        "air_date": "2026-12-24",
+        "air_date": "2026-12-22",
         "episode_number": 10,
         "episode_type": "finale",
         "id": 7480263,
@@ -46,8 +46,8 @@
         "season_number": 1,
         "show_id": 292741,
         "still_path": "/p8cNXwCB2LJD7pj0KrRMOPONaqB.jpg",
-        "vote_average": 7.5,
-        "vote_count": 10
+        "vote_average": 7.792,
+        "vote_count": 12
     },
     "name": "Nocturne",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Nocturne",
     "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
-    "popularity": 73.3203,
+    "popularity": 71.6869,
     "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
     "production_companies": [
         {
@@ -116,7 +116,7 @@
             "overview": "",
             "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
             "season_number": 1,
-            "vote_average": 7.0
+            "vote_average": 7.1
         }
     ],
     "softcore": false,
@@ -130,8 +130,8 @@
     "status": "Returning Series",
     "tagline": "Outthink the killer. Outrun the lies.",
     "type": "Scripted",
-    "vote_average": 7.55,
-    "vote_count": 121,
+    "vote_average": 7.567,
+    "vote_count": 126,
     "youtube_theme_added": 1797028564,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {

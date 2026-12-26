@@ -24,23 +24,23 @@
     ],
     "homepage": "https://toaru-project.com/item/",
     "id": 284580,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-18",
+    "last_air_date": "2026-12-25",
     "last_episode_to_air": {
-        "air_date": "2026-12-18",
-        "episode_number": 10,
-        "episode_type": "standard",
-        "id": 7928514,
-        "name": "Kaede Ibotanokikouji",
-        "overview": "A furious ITEM corners Kaede in a bus stop.",
-        "production_code": null,
+        "air_date": "2026-12-25",
+        "episode_number": 11,
+        "episode_type": "finale",
+        "id": 7928515,
+        "name": "Shizuri Mugino - Meltdowner",
+        "overview": "Mugino faces Kaede in a final confrontation.",
+        "production_code": "24",
         "runtime": 24,
         "season_number": 1,
         "show_id": 284580,
-        "still_path": "/2mu1OOlIsK0DXWPNHUNrX4pRH2s.jpg",
+        "still_path": "/eNqcPGHCgchUVu22ASPqZGLMUnN.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -53,21 +53,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-25",
-        "episode_number": 11,
-        "episode_type": "finale",
-        "id": 7928515,
-        "name": "Meltdowner",
-        "overview": "",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 1,
-        "show_id": 284580,
-        "still_path": "/eNqcPGHCgchUVu22ASPqZGLMUnN.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 11,
     "number_of_seasons": 1,
     "origin_country": [
@@ -76,7 +62,7 @@
     "original_language": "ja",
     "original_name": "\u3068\u3042\u308b\u6697\u90e8\u306e\u5c11\u5973\u5171\u68f2",
     "overview": "In Academy City, psychic powers promise a brighter future. But beneath the city's peaceful surface lurks a merciless dark side. ITEM, an elite team of four girls with deadly abilities, carries out dangerous missions that can never see the light of day. When a fifth girl enters their lives, ITEM is drawn deeper into a world of violence, brutality, and moral corruption.",
-    "popularity": 5.5819,
+    "popularity": 7.3571,
     "poster_path": "/zMaqNvoaeTD6XYszBkz6Oz6ngWK.jpg",
     "production_companies": [
         {
@@ -154,7 +140,7 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.3,

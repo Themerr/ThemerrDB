@@ -60,14 +60,14 @@
         "season_number": 1,
         "show_id": 6024,
         "still_path": "/tVX0dbIMi5QaI2lPf524qv9vXZx.jpg",
-        "vote_average": 7.5,
-        "vote_count": 20
+        "vote_average": 7.429,
+        "vote_count": 21
     },
     "name": "Police Squad!",
     "networks": [
         {
             "id": 2,
-            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "logo_path": "/ndAvF4JLsliGreX87jAc9GdjmJY.png",
             "name": "ABC",
             "origin_country": "US"
         }
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Police Squad!",
     "overview": "In this cult parody of cop dramas, replete with farce and sight gags, Lieutenant Frank Drebin and his fellow officers from Police Squad bungle their way though crime investigations.",
-    "popularity": 5.2181,
+    "popularity": 6.1549,
     "poster_path": "/nTysaMSwBxy7FLK7M6ivfm6BVRc.jpg",
     "production_companies": [
         {
@@ -130,8 +130,8 @@
     "status": "Canceled",
     "tagline": "There are 8 million stories in the Naked City. Here are six.",
     "type": "Scripted",
-    "vote_average": 7.871,
-    "vote_count": 475,
+    "vote_average": 7.869,
+    "vote_count": 476,
     "youtube_theme_added": 1789719703,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

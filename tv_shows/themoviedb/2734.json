@@ -46,14 +46,14 @@
         "season_number": 28,
         "show_id": 2734,
         "still_path": "/670cMdNjWPbYKvoo8dbNUaT0KlG.jpg",
-        "vote_average": 8.8,
-        "vote_count": 4
+        "vote_average": 9.0,
+        "vote_count": 5
     },
     "name": "Law & Order: Special Victims Unit",
     "networks": [
         {
             "id": 6,
-            "logo_path": "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+            "logo_path": "/tosPgLoyVqTNtf4xCbSeVTnOLbV.png",
             "name": "NBC",
             "origin_country": "US"
         }
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Law & Order: Special Victims Unit",
     "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-    "popularity": 287.5573,
+    "popularity": 288.6742,
     "poster_path": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
     "production_companies": [
         {
@@ -404,7 +404,7 @@
             "overview": "",
             "poster_path": "/9jSAze0V2amiU65HXHvhFJ6h26Q.jpg",
             "season_number": 28,
-            "vote_average": 8.8
+            "vote_average": 8.9
         }
     ],
     "softcore": false,

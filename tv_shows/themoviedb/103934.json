@@ -16,7 +16,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-10-14",
+    "last_air_date": "2026-10-28",
     "last_episode_to_air": {
         "air_date": "2026-10-28",
         "episode_number": 8,
@@ -36,13 +36,13 @@
     "networks": [
         {
             "id": 2,
-            "logo_path": "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+            "logo_path": "/ndAvF4JLsliGreX87jAc9GdjmJY.png",
             "name": "ABC",
             "origin_country": "US"
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 51,
+    "number_of_episodes": 49,
     "number_of_seasons": 5,
     "origin_country": [
         "US"
@@ -50,8 +50,8 @@
     "original_language": "en",
     "original_name": "Who Wants to Be a Millionaire",
     "overview": "Hosted by Jimmy Kimmel, celebrities play to win a million dollars for a charity of their choosing. Contestants have 15 questions to win a million dollars in this classic game show.",
-    "popularity": 9.7689,
-    "poster_path": "/s0iphaXxqU2chmBgZ0GpD9As4BN.jpg",
+    "popularity": 11.3021,
+    "poster_path": "/vquyeQ69Ppv1UcLyBHsC59lUTm4.jpg",
     "production_companies": [
         {
             "id": 23601,
@@ -125,7 +125,7 @@
             "id": 525354,
             "name": "Season 5",
             "overview": "",
-            "poster_path": "/mj3NN7XvzWcFM6eIbu8K84zldj5.jpg",
+            "poster_path": "/rAmKltZkeoMqLT8Odl0UVfPTIc5.jpg",
             "season_number": 5,
             "vote_average": 10.0
         }
