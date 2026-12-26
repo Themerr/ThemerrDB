@@ -19,7 +19,7 @@ dependencies = [
     "iso3166==3.0.0",
     "isodate==0.7.2",
     "matplotlib==3.11.2",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
     "requests==2.34.2",
 ]
 
