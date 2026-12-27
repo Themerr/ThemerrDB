@@ -122,10 +122,13 @@
     "youtube_theme_added": 1676063641,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {
-        "changed_on": "2026-12-19",
-        "checked_on": "2026-12-19",
-        "reason": "not_returned",
-        "status": "unavailable",
+        "age_restricted": false,
+        "changed_on": "2026-12-27",
+        "checked_on": "2026-12-27",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
         "video_id": "yM_mIz1Rs0k"
     },
     "youtube_theme_edited": 1676063641,
