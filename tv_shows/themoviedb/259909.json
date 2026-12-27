@@ -46,14 +46,14 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/y82ku0Q8tL92e4HpghpNMdTTS8A.jpg",
-        "vote_average": 8.758,
-        "vote_count": 31
+        "vote_average": 8.734,
+        "vote_count": 32
     },
     "name": "Dexter: Resurrection",
     "networks": [
         {
             "id": 6631,
-            "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
+            "logo_path": "/fiSyxN8dz0ICDkXOIhgInwHTYIC.png",
             "name": "Paramount+ with Showtime",
             "origin_country": "US"
         }
@@ -70,8 +70,8 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/6lXnhmNNCJ50b64LuQA0qPJrUPx.jpg",
-        "vote_average": 7.7,
-        "vote_count": 9
+        "vote_average": 7.833,
+        "vote_count": 12
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Dexter: Resurrection",
     "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "popularity": 142.0832,
+    "popularity": 144.9466,
     "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
     "production_companies": [
         {
@@ -165,7 +165,7 @@
     "tagline": "Back and sharper than ever.",
     "type": "Scripted",
     "vote_average": 8.567,
-    "vote_count": 851,
+    "vote_count": 856,
     "youtube_theme_added": 1778727904,
     "youtube_theme_added_by": "6266356",
     "youtube_theme_availability": {

@@ -37,8 +37,8 @@
         "season_number": 13,
         "show_id": 790,
         "still_path": "/ptNDuxfpm6d4tpC7riKzB6p950c.jpg",
-        "vote_average": 8.5,
-        "vote_count": 26
+        "vote_average": 8.519,
+        "vote_count": 27
     },
     "name": "Agatha Christie's Poirot",
     "networks": [
@@ -58,7 +58,7 @@
     "original_language": "en",
     "original_name": "Agatha Christie's Poirot",
     "overview": "From England to Egypt, accompanied by his elegant and trustworthy sidekicks, the intelligent yet eccentrically-refined Belgian detective Hercule Poirot pits his wits against a collection of first class deceptions.",
-    "popularity": 73.1217,
+    "popularity": 73.2365,
     "poster_path": "/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
     "production_companies": [
         {
@@ -149,7 +149,7 @@
             "overview": "In the second series, as always, Poirot's ingenious mind manages to find a way through a number of mysteries. He even manages to feign disinterest in a case when it is apparent that Hastings wishes to take the glory in order to impress a lady.",
             "poster_path": "/lhlbiX3DZHQOZ0SHPDAbhFcf9Zs.jpg",
             "season_number": 2,
-            "vote_average": 7.6
+            "vote_average": 7.7
         },
         {
             "air_date": "1990-09-16",
@@ -159,7 +159,7 @@
             "overview": "",
             "poster_path": "/irZBhO1knsBi46PZUZxQKM26hxW.jpg",
             "season_number": 3,
-            "vote_average": 7.8
+            "vote_average": 7.9
         },
         {
             "air_date": "1992-01-05",
@@ -199,7 +199,7 @@
             "overview": "",
             "poster_path": "/lMXwk2TGyi4PsZi1UiW1HOgmED2.jpg",
             "season_number": 7,
-            "vote_average": 7.6
+            "vote_average": 7.7
         },
         {
             "air_date": "2001-04-20",
@@ -219,7 +219,7 @@
             "overview": "",
             "poster_path": "/oVpSzKXWD12unrxBTLL4VkizrQH.jpg",
             "season_number": 9,
-            "vote_average": 7.7
+            "vote_average": 7.8
         },
         {
             "air_date": "2006-01-01",
@@ -229,7 +229,7 @@
             "overview": "",
             "poster_path": "/thGvb5O0CYbbr3Jd0GvEnPkMXs7.jpg",
             "season_number": 10,
-            "vote_average": 7.5
+            "vote_average": 7.6
         },
         {
             "air_date": "2008-09-14",
@@ -274,7 +274,7 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.2,
-    "vote_count": 617,
+    "vote_count": 618,
     "youtube_theme_added": 1788551207,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

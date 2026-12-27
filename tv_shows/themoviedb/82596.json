@@ -43,8 +43,8 @@
         "season_number": 6,
         "show_id": 82596,
         "still_path": "/ew2CGJuKbfmCf8Qw034B8Vcoj9v.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "Emily in Paris",
     "networks": [
@@ -64,7 +64,7 @@
     "original_language": "en",
     "original_name": "Emily in Paris",
     "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-    "popularity": 106.9682,
+    "popularity": 121.7449,
     "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
     "production_companies": [
         {
@@ -157,7 +157,7 @@
             "overview": "",
             "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
             "season_number": 6,
-            "vote_average": 6.8
+            "vote_average": 6.9
         }
     ],
     "softcore": false,
@@ -176,8 +176,8 @@
     "status": "Ended",
     "tagline": "The best journeys take unexpected turns.",
     "type": "Scripted",
-    "vote_average": 7.515,
-    "vote_count": 1637,
+    "vote_average": 7.516,
+    "vote_count": 1639,
     "youtube_theme_added": 1790721962,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_availability": {

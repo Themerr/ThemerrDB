@@ -54,8 +54,8 @@
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/rfIIqLbRWkW9fHGcWk4lWnUdO0s.jpg",
-        "vote_average": 9.5,
-        "vote_count": 24
+        "vote_average": 9.3,
+        "vote_count": 26
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -72,7 +72,7 @@
         "episode_type": "standard",
         "id": 8151102,
         "name": "London Bridges",
-        "overview": "",
+        "overview": "As the pressure mounts around the investigation, the trio split up to pursue separate leads across London.",
         "production_code": null,
         "runtime": null,
         "season_number": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 179.5706,
+    "popularity": 186.8934,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -196,8 +196,8 @@
     "status": "Returning Series",
     "tagline": "The building always wins.",
     "type": "Scripted",
-    "vote_average": 8.388,
-    "vote_count": 2407,
+    "vote_average": 8.387,
+    "vote_count": 2408,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {

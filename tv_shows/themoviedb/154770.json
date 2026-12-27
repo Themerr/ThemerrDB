@@ -18,19 +18,19 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-12-12",
+    "last_air_date": "2026-12-19",
     "last_episode_to_air": {
-        "air_date": "2026-12-19",
-        "episode_number": 49,
+        "air_date": "2026-12-26",
+        "episode_number": 50,
         "episode_type": "standard",
-        "id": 8219660,
-        "name": "Episode 49",
+        "id": 8297995,
+        "name": "Episode 50",
         "overview": "",
         "production_code": null,
-        "runtime": 90,
+        "runtime": 95,
         "season_number": 5,
         "show_id": 154770,
-        "still_path": "/kbi829qj6GEWADjznVi8nclWTiV.jpg",
+        "still_path": "/f7fXKItaBfPyYBQ7HiUv3kQCTJS.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -50,21 +50,21 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-26",
-        "episode_number": 50,
+        "air_date": "2027-01-02",
+        "episode_number": 1,
         "episode_type": "standard",
-        "id": 8297995,
-        "name": "Episode 50",
+        "id": 8298264,
+        "name": "Episode 1",
         "overview": "",
-        "production_code": null,
-        "runtime": 95,
-        "season_number": 5,
+        "production_code": "",
+        "runtime": null,
+        "season_number": 6,
         "show_id": 154770,
-        "still_path": "/f7fXKItaBfPyYBQ7HiUv3kQCTJS.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 246,
+    "number_of_episodes": 249,
     "number_of_seasons": 6,
     "origin_country": [
         "CN"
@@ -72,7 +72,7 @@
     "original_language": "zh",
     "original_name": "\u4f60\u597d\uff0c\u661f\u671f\u516d",
     "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
-    "popularity": 80.6032,
+    "popularity": 79.0034,
     "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
     "production_companies": [
         {

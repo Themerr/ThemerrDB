@@ -25,12 +25,20 @@
             "name": "Action & Adventure"
         },
         {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
             "id": 10765,
             "name": "Sci-Fi & Fantasy"
         },
         {
             "id": 35,
             "name": "Comedy"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
         }
     ],
     "homepage": "https://www.primevideo.com/detail/0MB3JFI1M3COYORIXUYA0QF1JL",
@@ -74,7 +82,7 @@
     "original_language": "en",
     "original_name": "Murder Drones",
     "overview": "Uzi, a sardonic teen worker robot gone rogue befriends N, an excitable optimistic disassembly drone sent to destroy her, creating what we can assume is a very bad relationship for mankind.",
-    "popularity": 8.0746,
+    "popularity": 8.2975,
     "poster_path": "/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
     "production_companies": [
         {
@@ -128,7 +136,7 @@
     "status": "Ended",
     "tagline": "Cute little robots that murder each other for reasons.",
     "type": "Miniseries",
-    "vote_average": 8.509,
+    "vote_average": 8.5,
     "vote_count": 106,
     "youtube_theme_added": 1788546997,
     "youtube_theme_added_by": "69097558",

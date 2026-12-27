@@ -63,7 +63,7 @@
         },
         {
             "id": 6631,
-            "logo_path": "/zFEsDBjBEj5OiM0FDRYY1NnG7a9.png",
+            "logo_path": "/fiSyxN8dz0ICDkXOIhgInwHTYIC.png",
             "name": "Paramount+ with Showtime",
             "origin_country": "US"
         }
@@ -80,8 +80,8 @@
         "season_number": 4,
         "show_id": 117488,
         "still_path": "/3v3r4vTa3tkQB364BGTRyDx6Ki6.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.0,
+        "vote_count": 2
     },
     "number_of_episodes": 39,
     "number_of_seasons": 4,
@@ -91,7 +91,7 @@
     "original_language": "en",
     "original_name": "Yellowjackets",
     "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they\u2019ve attempted to piece back together nearly 25 years later.",
-    "popularity": 62.775,
+    "popularity": 65.6985,
     "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
     "production_companies": [
         {
@@ -198,8 +198,8 @@
     "status": "Returning Series",
     "tagline": "We hear the wilderness and it hears us.",
     "type": "Scripted",
-    "vote_average": 7.4,
-    "vote_count": 1110,
+    "vote_average": 7.43,
+    "vote_count": 1111,
     "youtube_theme_added": 1790208394,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

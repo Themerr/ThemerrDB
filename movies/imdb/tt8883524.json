@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "Bloodline",
     "overview": "Evan values family above all else, and anyone who gets between him, his wife, and newborn son learns that the hard way. But when it comes to violent tendencies, it seems the apple doesn\u2019t fall far from the tree.",
-    "popularity": 1.3655,
+    "popularity": 1.4316,
     "poster_path": "/u9UfbDVilnhT3fa82aTFs3O0TsA.jpg",
     "production_companies": [
         {
@@ -42,12 +42,28 @@
             "logo_path": "/5qSrmPricJH5TKXvfRSmUc7o1wP.png",
             "name": "Mind Hive Films",
             "origin_country": "US"
+        },
+        {
+            "id": 90589,
+            "logo_path": null,
+            "name": "Meridian Entertainment",
+            "origin_country": "CN"
+        },
+        {
+            "id": 103536,
+            "logo_path": null,
+            "name": "Symbolic Exchange",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
         {
             "iso_3166_1": "US",
             "name": "United States"
+        },
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
         }
     ],
     "release_date": "2019-09-20",
@@ -65,7 +81,7 @@
     "tagline": "",
     "title": "Bloodline",
     "video": false,
-    "vote_average": 5.914,
+    "vote_average": 5.9,
     "vote_count": 304,
     "youtube_theme_added": 1717510933,
     "youtube_theme_added_by": "118304977",

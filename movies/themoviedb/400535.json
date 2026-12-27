@@ -31,7 +31,7 @@
     "original_language": "en",
     "original_title": "Sicario: Day of the Soldado",
     "overview": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
-    "popularity": 6.9572,
+    "popularity": 8.0062,
     "poster_path": "/OdD7A0LgLXPjqzmfcEl9sTYVPo.jpg",
     "production_companies": [
         {
@@ -51,25 +51,9 @@
             "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
             "name": "Columbia Pictures",
             "origin_country": "US"
-        },
-        {
-            "id": 1632,
-            "logo_path": "/cisLn1YAUuptXVBa0xjq7ST9cH0.png",
-            "name": "Lionsgate",
-            "origin_country": "US"
-        },
-        {
-            "id": 41921,
-            "logo_path": "/bSxCLP0hx6F9XzqaReXdEohJZ9y.png",
-            "name": "Redrum",
-            "origin_country": "MX"
         }
     ],
     "production_countries": [
-        {
-            "iso_3166_1": "MX",
-            "name": "Mexico"
-        },
         {
             "iso_3166_1": "US",
             "name": "United States"

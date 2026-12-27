@@ -26,21 +26,21 @@
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-19",
+    "last_air_date": "2026-12-26",
     "last_episode_to_air": {
-        "air_date": "2026-12-19",
-        "episode_number": 12,
-        "episode_type": "standard",
-        "id": 7903824,
-        "name": "The King of Devils and the Boys with No Magic",
-        "overview": "Asta and Liebe have their final showdown with Lucifero.",
+        "air_date": "2026-12-26",
+        "episode_number": 13,
+        "episode_type": "mid_season",
+        "id": 7903825,
+        "name": "Final Declaration",
+        "overview": "The battle with the devils comes to an end and Asta goes to make a long-awaited confession. But then...",
         "production_code": "",
         "runtime": 24,
         "season_number": 2,
         "show_id": 73223,
-        "still_path": "/abRpstcEMF4gisg5Y52k43I06XG.jpg",
-        "vote_average": 10.0,
-        "vote_count": 3
+        "still_path": "/jkZD4DupRV6Ou1C3e4llcCzICfI.jpg",
+        "vote_average": 9.5,
+        "vote_count": 2
     },
     "name": "Black Clover",
     "networks": [
@@ -82,11 +82,11 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-26",
-        "episode_number": 13,
-        "episode_type": "mid_season",
-        "id": 7903825,
-        "name": "Episode 13",
+        "air_date": "2027-01-02",
+        "episode_number": 14,
+        "episode_type": "standard",
+        "id": 7903826,
+        "name": "Episode 14",
         "overview": "",
         "production_code": "",
         "runtime": null,
@@ -104,7 +104,7 @@
     "original_language": "ja",
     "original_name": "\u30d6\u30e9\u30c3\u30af\u30af\u30ed\u30fc\u30d0\u30fc",
     "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they\u2019ll each find their own path to greatness\u2014with or without magic.",
-    "popularity": 33.7657,
+    "popularity": 36.7624,
     "poster_path": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
     "production_companies": [
         {
@@ -171,9 +171,9 @@
             "id": 547848,
             "name": "Season 2",
             "overview": "",
-            "poster_path": "/k7XtJOiflFofEOP8l5i75y4p5po.jpg",
+            "poster_path": "/oglUwEFbLteukkUmWzIeqBgH4GB.jpg",
             "season_number": 2,
-            "vote_average": 8.3
+            "vote_average": 8.5
         }
     ],
     "softcore": false,
@@ -188,7 +188,7 @@
     "tagline": "",
     "type": "Scripted",
     "vote_average": 8.5,
-    "vote_count": 2363,
+    "vote_count": 2365,
     "youtube_theme_added": 1711934743,
     "youtube_theme_added_by": "16854045",
     "youtube_theme_availability": {
