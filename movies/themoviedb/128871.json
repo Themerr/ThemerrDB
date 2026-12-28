@@ -1,0 +1,86 @@
+{
+    "adult": false,
+    "backdrop_path": "/n65ypE18pRsYjrYbCwEtiSgNEpx.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/2IxX864lSyaC3Yn748Bw3ulhoeT.jpg",
+        "id": 117354,
+        "name": "Crayon Shinchan the Movie Collection",
+        "poster_path": "/l0xXzzMz0xzR1J9nwB5fVz3ywNZ.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 128871,
+    "imdb_id": "tt2643796",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30af\u30ec\u30e8\u30f3\u3057\u3093\u3061\u3083\u3093 \u30d8\u30f3\u30c0\u30fc\u30e9\u30f3\u30c9\u306e\u5927\u5192\u967a",
+    "overview": "The Futaba Kindergarten kids are so excited for their trip to the Henderland amusement park, but Shin-chan soon learns there are evil forces at play!",
+    "popularity": 4.4537,
+    "poster_path": "/3NjKuVRkzHcW1enHw2RGJPT6Ej9.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1996-04-13",
+    "revenue": 0,
+    "runtime": 97,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "I'll win this match no matter what!!",
+    "title": "Crayon Shinchan the Movie: The Great Adventure in Henderland",
+    "video": false,
+    "vote_average": 7.133,
+    "vote_count": 60,
+    "youtube_theme_added": 1798444824,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2026-12-28",
+        "checked_on": "2026-12-28",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "F8JqESzMxgU"
+    },
+    "youtube_theme_edited": 1798444824,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=F8JqESzMxgU"
+}
