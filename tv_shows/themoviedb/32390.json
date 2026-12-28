@@ -91,7 +91,7 @@
             "overview": "",
             "poster_path": "/nB17deJC74uBGNGKKK2iH0Ie36u.jpg",
             "season_number": 1,
-            "vote_average": 7.0
+            "vote_average": 7.2
         },
         {
             "air_date": "2011-09-05",
@@ -255,14 +255,14 @@
     "status": "Returning Series",
     "tagline": "Lights. Camera. 90210.",
     "type": "Reality",
-    "vote_average": 6.1,
-    "vote_count": 112,
+    "vote_average": 6.155,
+    "vote_count": 113,
     "youtube_theme_added": 1790721215,
     "youtube_theme_added_by": "96702753",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

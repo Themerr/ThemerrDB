@@ -26,7 +26,7 @@
             "title": "The Hobbit: An Unexpected Journey",
             "video": false,
             "vote_average": 7.391,
-            "vote_count": 20556
+            "vote_count": 20558
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "The Hobbit: The Desolation of Smaug",
             "video": false,
-            "vote_average": 7.58,
-            "vote_count": 14999
+            "vote_average": 7.6,
+            "vote_count": 15000
         },
         {
             "adult": false,
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "The Hobbit: The Battle of the Five Armies",
             "video": false,
-            "vote_average": 7.342,
-            "vote_count": 16172
+            "vote_average": 7.3,
+            "vote_count": 16173
         }
     ],
     "poster_path": "/hQghXOjSS2xfzx9XnMyZqt8brCF.jpg",
@@ -79,7 +79,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

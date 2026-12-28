@@ -26,7 +26,7 @@
             "title": "Back to the Future",
             "video": false,
             "vote_average": 8.331,
-            "vote_count": 23061
+            "vote_count": 23064
         },
         {
             "adult": false,
@@ -47,8 +47,8 @@
             "softcore": false,
             "title": "Back to the Future Part II",
             "video": false,
-            "vote_average": 7.782,
-            "vote_count": 14706
+            "vote_average": 7.783,
+            "vote_count": 14709
         },
         {
             "adult": false,
@@ -70,7 +70,7 @@
             "title": "Back to the Future Part III",
             "video": false,
             "vote_average": 7.494,
-            "vote_count": 12163
+            "vote_count": 12166
         }
     ],
     "poster_path": "/5Xsu2o5IsZRuuxCEVZ9nVve21FP.jpg",
@@ -79,7 +79,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

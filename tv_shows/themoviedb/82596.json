@@ -43,8 +43,8 @@
         "season_number": 6,
         "show_id": 82596,
         "still_path": "/ew2CGJuKbfmCf8Qw034B8Vcoj9v.jpg",
-        "vote_average": 7.5,
-        "vote_count": 2
+        "vote_average": 7.0,
+        "vote_count": 3
     },
     "name": "Emily in Paris",
     "networks": [
@@ -157,7 +157,7 @@
             "overview": "",
             "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
             "season_number": 6,
-            "vote_average": 7.2
+            "vote_average": 7.0
         }
     ],
     "softcore": false,
@@ -176,14 +176,14 @@
     "status": "Ended",
     "tagline": "The best journeys take unexpected turns.",
     "type": "Scripted",
-    "vote_average": 7.516,
-    "vote_count": 1642,
+    "vote_average": 7.52,
+    "vote_count": 1643,
     "youtube_theme_added": 1790721962,
     "youtube_theme_added_by": "28492134",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

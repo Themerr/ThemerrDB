@@ -46,7 +46,7 @@
             "softcore": false,
             "title": "Jaws 2",
             "video": false,
-            "vote_average": 6.031,
+            "vote_average": 6.0,
             "vote_count": 2243
         },
         {
@@ -99,7 +99,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

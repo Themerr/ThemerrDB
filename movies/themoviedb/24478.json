@@ -64,9 +64,9 @@
     "youtube_theme_added_by": "2750628",
     "youtube_theme_availability": {
         "age_restricted": false,
-        "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
-        "embeddable": false,
+        "changed_on": "2026-12-28",
+        "checked_on": "2026-12-28",
+        "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},
         "status": "available",

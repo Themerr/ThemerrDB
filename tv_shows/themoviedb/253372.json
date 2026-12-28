@@ -44,7 +44,7 @@
         "season_number": 2,
         "show_id": 253372,
         "still_path": "/l661E7OP2ZVRj8PReMJR4qCCOGi.jpg",
-        "vote_average": 8.462,
+        "vote_average": 8.5,
         "vote_count": 13
     },
     "name": "The Institute",
@@ -108,7 +108,7 @@
             "overview": "",
             "poster_path": "/7JXZdWifaa6wL0XLRi0GJOlOA8y.jpg",
             "season_number": 1,
-            "vote_average": 8.1
+            "vote_average": 8.0
         },
         {
             "air_date": "2026-11-08",
@@ -132,14 +132,14 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.467,
-    "vote_count": 243,
+    "vote_average": 7.461,
+    "vote_count": 244,
     "youtube_theme_added": 1797038111,
     "youtube_theme_added_by": "169986222",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

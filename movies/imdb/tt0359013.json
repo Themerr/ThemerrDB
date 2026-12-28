@@ -16,6 +16,10 @@
         {
             "id": 27,
             "name": "Horror"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
         }
     ],
     "homepage": "https://www.warnerbros.com/movies/blade-trinity",
@@ -87,8 +91,8 @@
     "tagline": "The final hunt begins.",
     "title": "Blade: Trinity",
     "video": false,
-    "vote_average": 5.9,
-    "vote_count": 4605,
+    "vote_average": 5.858,
+    "vote_count": 4606,
     "youtube_theme_added": 1717505977,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

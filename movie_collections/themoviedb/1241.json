@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "Harry Potter and the Philosopher's Stone",
             "video": false,
-            "vote_average": 7.902,
-            "vote_count": 30938
+            "vote_average": 7.9,
+            "vote_count": 30942
         },
         {
             "adult": false,
@@ -45,8 +45,8 @@
             "softcore": false,
             "title": "Harry Potter and the Chamber of Secrets",
             "video": false,
-            "vote_average": 7.708,
-            "vote_count": 24643
+            "vote_average": 7.707,
+            "vote_count": 24645
         },
         {
             "adult": false,
@@ -66,8 +66,8 @@
             "softcore": false,
             "title": "Harry Potter and the Goblet of Fire",
             "video": false,
-            "vote_average": 7.802,
-            "vote_count": 23181
+            "vote_average": 7.8,
+            "vote_count": 23182
         },
         {
             "adult": false,
@@ -87,8 +87,8 @@
             "softcore": false,
             "title": "Harry Potter and the Half-Blood Prince",
             "video": false,
-            "vote_average": 7.679,
-            "vote_count": 21660
+            "vote_average": 7.7,
+            "vote_count": 21663
         },
         {
             "adult": false,
@@ -109,7 +109,7 @@
             "title": "Harry Potter and the Prisoner of Azkaban",
             "video": false,
             "vote_average": 8.013,
-            "vote_count": 24243
+            "vote_count": 24245
         },
         {
             "adult": false,
@@ -130,7 +130,7 @@
             "title": "Harry Potter and the Order of the Phoenix",
             "video": false,
             "vote_average": 7.669,
-            "vote_count": 21699
+            "vote_count": 21702
         },
         {
             "adult": false,
@@ -151,7 +151,7 @@
             "title": "Harry Potter and the Deathly Hallows: Part 1",
             "video": false,
             "vote_average": 7.729,
-            "vote_count": 21269
+            "vote_count": 21272
         },
         {
             "adult": false,
@@ -172,7 +172,7 @@
             "title": "Harry Potter and the Deathly Hallows: Part 2",
             "video": false,
             "vote_average": 8.078,
-            "vote_count": 22983
+            "vote_count": 22985
         }
     ],
     "poster_path": "/eVPs2Y0LyvTLZn6AP5Z6O2rtiGB.jpg",

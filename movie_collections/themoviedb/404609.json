@@ -25,7 +25,7 @@
             "title": "John Wick",
             "video": false,
             "vote_average": 7.47,
-            "vote_count": 21878
+            "vote_count": 21881
         },
         {
             "adult": false,
@@ -47,7 +47,7 @@
             "title": "John Wick: Chapter 2",
             "video": false,
             "vote_average": 7.348,
-            "vote_count": 15035
+            "vote_count": 15038
         },
         {
             "adult": false,
@@ -68,8 +68,8 @@
             "softcore": false,
             "title": "John Wick: Chapter 3 - Parabellum",
             "video": false,
-            "vote_average": 7.437,
-            "vote_count": 12454
+            "vote_average": 7.436,
+            "vote_count": 12457
         },
         {
             "adult": false,
@@ -91,7 +91,7 @@
             "title": "John Wick: Chapter 4",
             "video": false,
             "vote_average": 7.704,
-            "vote_count": 8711
+            "vote_count": 8712
         }
     ],
     "poster_path": "/gOa5QhSrMKB4HrBtNUSFz4OjuAT.jpg",

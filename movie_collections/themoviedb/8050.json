@@ -25,8 +25,8 @@
             "softcore": false,
             "title": "Highlander",
             "video": false,
-            "vote_average": 6.862,
-            "vote_count": 3140
+            "vote_average": 6.9,
+            "vote_count": 3141
         },
         {
             "adult": false,
@@ -117,6 +117,27 @@
             "video": false,
             "vote_average": 4.069,
             "vote_count": 248
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nQ0I9zv1Cb3N6v2O3DmqhVz0xZu.jpg",
+            "genre_ids": [
+                28,
+                14
+            ],
+            "id": 339727,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Highlander",
+            "overview": "A 16th-century Scottish warrior discovers he is one of a race of immortals fated to battle through the ages and must confront the sadistic Kurgan in a final duel for the Prize\u2014a power that could shape humanity's future.",
+            "popularity": 3.7024,
+            "poster_path": "/4TmiCz0PiP89fteH8lftNxCxWrN.jpg",
+            "release_date": "",
+            "softcore": false,
+            "title": "Highlander",
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
         }
     ],
     "poster_path": "/atExtfKEzHuDtm558RK69FWwTd4.jpg",

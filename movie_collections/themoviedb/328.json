@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "Jurassic Park",
             "video": false,
-            "vote_average": 8.0,
-            "vote_count": 18851
+            "vote_average": 7.979,
+            "vote_count": 18855
         },
         {
             "adult": false,
@@ -46,8 +46,8 @@
             "softcore": false,
             "title": "The Lost World: Jurassic Park",
             "video": false,
-            "vote_average": 6.567,
-            "vote_count": 9733
+            "vote_average": 6.6,
+            "vote_count": 9734
         },
         {
             "adult": false,
@@ -69,7 +69,7 @@
             "softcore": false,
             "title": "Jurassic Park III",
             "video": false,
-            "vote_average": 6.182,
+            "vote_average": 6.2,
             "vote_count": 8284
         },
         {
@@ -93,7 +93,7 @@
             "title": "Jurassic World",
             "video": false,
             "vote_average": 6.702,
-            "vote_count": 22280
+            "vote_count": 22283
         },
         {
             "adult": false,
@@ -115,7 +115,7 @@
             "title": "Jurassic World: Fallen Kingdom",
             "video": false,
             "vote_average": 6.514,
-            "vote_count": 13277
+            "vote_count": 13278
         },
         {
             "adult": false,
@@ -137,7 +137,7 @@
             "title": "Jurassic World Dominion",
             "video": false,
             "vote_average": 6.563,
-            "vote_count": 7507
+            "vote_count": 7508
         },
         {
             "adult": false,
@@ -159,7 +159,7 @@
             "title": "Jurassic World Rebirth",
             "video": false,
             "vote_average": 6.229,
-            "vote_count": 4056
+            "vote_count": 4057
         },
         {
             "adult": false,
@@ -189,7 +189,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-14",
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-28",
         "embeddable": true,
         "privacy_status": "unlisted",
         "region_restriction": {},

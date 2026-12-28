@@ -61,9 +61,9 @@
         "episode_type": "mid_season",
         "id": 7904391,
         "name": "Explosure",
-        "overview": "",
+        "overview": "Ageha and his friends have been separated. Goldorf moves to block Hiryu\u2019s way, when Oboro appears to save him. At the same time, Dolkey hunts down Ageha and Kabuto, launching a carpet bombing attack on them. Under serious threat, Kabuto\u2019s abilities manifest. He acts as a decoy to catch Dolkey\u2019s attention, finding himself cornered in a life-or-death situation\u2026when Ageha takes a gamble to survive.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 24,
         "season_number": 1,
         "show_id": 297903,
         "still_path": "/zuK9LlOJbVa0EeTcutNa99PbW3V.jpg",
@@ -137,6 +137,16 @@
         }
     ],
     "seasons": [
+        {
+            "air_date": "2026-11-23",
+            "episode_count": 1,
+            "id": 567732,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
         {
             "air_date": "2026-10-05",
             "episode_count": 13,
