@@ -22,7 +22,7 @@
     "original_language": "en",
     "original_title": "I Swear",
     "overview": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
-    "popularity": 14.8113,
+    "popularity": 17.0218,
     "poster_path": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
     "production_companies": [
         {
@@ -36,12 +36,22 @@
             "logo_path": "/b2blyz6adfykkLdLQId8SNHGfZk.png",
             "name": "Tempo Productions",
             "origin_country": "GB"
+        },
+        {
+            "id": 324798,
+            "logo_path": null,
+            "name": "I Swear",
+            "origin_country": "GB"
         }
     ],
     "production_countries": [
         {
             "iso_3166_1": "GB",
             "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "IE",
+            "name": "Ireland"
         }
     ],
     "release_date": "2025-09-22",
@@ -60,7 +70,7 @@
     "title": "I Swear",
     "video": false,
     "vote_average": 8.253,
-    "vote_count": 787,
+    "vote_count": 791,
     "youtube_theme_added": 1797039143,
     "youtube_theme_added_by": "170107945",
     "youtube_theme_availability": {

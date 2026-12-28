@@ -42,8 +42,8 @@
         "season_number": 1,
         "show_id": 215995,
         "still_path": "/Qd7oVI23KM0we41VWNyB3eAby5.jpg",
-        "vote_average": 4.3,
-        "vote_count": 17
+        "vote_average": 4.5,
+        "vote_count": 18
     },
     "name": "Smoke",
     "networks": [
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Smoke",
     "overview": "When an arson investigator begrudgingly teams up with a police detective, their race to stop two arsonists ignites a twisted game of secrets and suspicions.",
-    "popularity": 9.4503,
+    "popularity": 11.4697,
     "poster_path": "/c6xRvQCL07MVNamjfVU2an600q9.jpg",
     "production_companies": [
         {
@@ -118,7 +118,7 @@
             "overview": "",
             "poster_path": "/p789YfZtMqe3ErII3t61FWmAaFQ.jpg",
             "season_number": 1,
-            "vote_average": 4.2
+            "vote_average": 4.4
         }
     ],
     "softcore": false,

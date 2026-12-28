@@ -66,8 +66,8 @@
         "season_number": 2,
         "show_id": 2603,
         "still_path": "/zFqN4DCPbw7M3aElzMjwDzad6Jw.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 6.0,
+        "vote_count": 1
     },
     "name": "Hex",
     "networks": [
@@ -87,7 +87,7 @@
     "original_language": "en",
     "original_name": "Hex",
     "overview": "Shy college student Cassie Hughes only wants to be accepted by others, but is only truly loved by her best friend Thelma Bates. Cassie later discovers that she possesses dangerous powers, and is being drawn into a world far beyond her control. And the man that she should fear the most manages to find a way into her heart.",
-    "popularity": 7.7155,
+    "popularity": 9.7543,
     "poster_path": "/tly4HEw1PEBHdtzNsDmQBxthUvR.jpg",
     "production_companies": [
         {
@@ -122,7 +122,7 @@
             "overview": "",
             "poster_path": "/8hF2ohWrhsGVuKXI2GN7WsO1xAW.jpg",
             "season_number": 1,
-            "vote_average": 2.7
+            "vote_average": 5.4
         },
         {
             "air_date": "2005-09-17",
@@ -132,7 +132,7 @@
             "overview": "",
             "poster_path": "/tE5T3poFKidmVTZU34CNY100q2P.jpg",
             "season_number": 2,
-            "vote_average": 1.5
+            "vote_average": 5.7
         }
     ],
     "softcore": false,

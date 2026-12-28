@@ -32,17 +32,17 @@
     ],
     "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 11,
-        "episode_type": "standard",
-        "id": 7936522,
-        "name": "Makoto Takatsuki Attends a Party",
-        "overview": "The girls enjoy the town while Makoto checks the shady circus. Then a monster attack ruins their dinner party.",
+        "air_date": "2026-12-27",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 7936523,
+        "name": "Makoto Takatsuki Makes His Decision",
+        "overview": "Makoto uses Synchro on Princess Sophia to save the city from a blight giant and becomes the Hero of Roses.",
         "production_code": null,
         "runtime": 24,
         "season_number": 1,
         "show_id": 288588,
-        "still_path": "/4Ds6lygubjJoaMOaqhRNVRqjinb.jpg",
+        "still_path": "/hkKPyrnD0fQjZft1x8Yw0eXYr4I.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -55,21 +55,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-27",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 7936523,
-        "name": "Makoto Takatsuki Makes His Decision",
-        "overview": "",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 1,
-        "show_id": 288588,
-        "still_path": "/hkKPyrnD0fQjZft1x8Yw0eXYr4I.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 12,
     "number_of_seasons": 1,
     "origin_country": [
@@ -78,7 +64,7 @@
     "original_language": "ja",
     "original_name": "\u4fe1\u8005\u30bc\u30ed\u306e\u5973\u795e\u30b5\u30de\u3068\u59cb\u3081\u308b\u7570\u4e16\u754c\u653b\u7565",
     "overview": "An isekai fantasy where an ordinary gamer reincarnates without special powers, teams up with a minor goddess, and rises from the weakest to the strongest in a new world.",
-    "popularity": 7.5849,
+    "popularity": 11.0348,
     "poster_path": "/yXzXgRmPaQGhkmitPkTzYKKujJQ.jpg",
     "production_companies": [
         {

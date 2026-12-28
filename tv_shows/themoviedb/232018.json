@@ -27,8 +27,8 @@
     "id": 232018,
     "in_production": true,
     "languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
     ],
     "last_air_date": "2026-10-26",
     "last_episode_to_air": {
@@ -64,7 +64,7 @@
     "original_language": "fr",
     "original_name": "Has Fallen",
     "overview": "A protection officer and an MI6 operative team up after a terrorist attack. They suspect a mole as they race to thwart a larger conspiracy threatening Paris.",
-    "popularity": 12.6474,
+    "popularity": 15.6241,
     "poster_path": "/eyK6fy2NWfjmyBjUvRAR14FynPK.jpg",
     "production_companies": [
         {
@@ -141,14 +141,14 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "French",
-            "iso_639_1": "fr",
-            "name": "fran\u00e7ais"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
         }
     ],
     "status": "Returning Series",

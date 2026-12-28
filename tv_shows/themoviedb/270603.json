@@ -20,7 +20,7 @@
     ],
     "homepage": "https://sh-anime.shochiku.co.jp/jukishi-anime",
     "id": 270603,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
@@ -38,7 +38,7 @@
         "show_id": 270603,
         "still_path": "/6KQ9rBi4dJpFUu1E5shU1KtuPCt.jpg",
         "vote_average": 7.0,
-        "vote_count": 1
+        "vote_count": 2
     },
     "name": "The Exiled Heavy Knight Knows How to Game the System",
     "networks": [
@@ -220,7 +220,7 @@
     "original_language": "ja",
     "original_name": "\u8ffd\u653e\u3055\u308c\u305f\u8ee2\u751f\u91cd\u9a0e\u58eb\u306f\u30b2\u30fc\u30e0\u77e5\u8b58\u3067\u7121\u53cc\u3059\u308b",
     "overview": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life\u2014and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
-    "popularity": 17.5275,
+    "popularity": 18.9595,
     "poster_path": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
     "production_companies": [
         {
@@ -279,7 +279,7 @@
             "overview": "",
             "poster_path": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
             "season_number": 1,
-            "vote_average": 7.2
+            "vote_average": 7.3
         }
     ],
     "softcore": false,
@@ -290,11 +290,11 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.569,
-    "vote_count": 51,
+    "vote_average": 7.6,
+    "vote_count": 54,
     "youtube_theme_added": 1792870947,
     "youtube_theme_added_by": "183387396",
     "youtube_theme_availability": {

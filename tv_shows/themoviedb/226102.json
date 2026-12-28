@@ -46,8 +46,8 @@
         "season_number": 2,
         "show_id": 226102,
         "still_path": "/gKyn5dsOFMPQOebmvzCdEWRXgCw.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "vote_average": 8.0,
+        "vote_count": 1
     },
     "name": "Crash",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "ko",
     "original_name": "\ud06c\ub798\uc2dc",
     "overview": "A drama about Cha Yeon-ho, a reasonable individualist from KAIST, and Min So-hee, a traffic investigation ace with cool judgment and warm sensitivity at the Traffic Crime Investigation (TCI).",
-    "popularity": 17.8601,
+    "popularity": 21.5143,
     "poster_path": "/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg",
     "production_companies": [
         {
@@ -108,7 +108,7 @@
             "overview": "A genius investigator returns to solve traffic crime alongside an expanded team as his jurisdiction grows to encompass the entire country.",
             "poster_path": "/zIsNHWp7ZUtdcUNChZXGii9wg1g.jpg",
             "season_number": 2,
-            "vote_average": 0.0
+            "vote_average": 8.0
         }
     ],
     "softcore": false,

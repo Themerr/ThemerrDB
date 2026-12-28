@@ -49,8 +49,8 @@
         "season_number": 7,
         "show_id": 799,
         "still_path": "/wMuUNx8hUrk0qm9pOcXb781FhPj.jpg",
-        "vote_average": 7.5,
-        "vote_count": 9
+        "vote_average": 7.35,
+        "vote_count": 10
     },
     "name": "Sherlock Holmes",
     "networks": [
@@ -70,7 +70,7 @@
     "original_language": "en",
     "original_name": "Sherlock Holmes",
     "overview": "Sherlock Holmes, along with his friend Dr Watson, uses his abilities to take on cases by private clients and those that the Scotland Yard are unable to solve.",
-    "popularity": 26.0528,
+    "popularity": 30.7444,
     "poster_path": "/mVmGmdfdWxVZ2vSbC8De0UG5QJW.jpg",
     "production_companies": [
         {
@@ -105,7 +105,7 @@
             "overview": "Based on stories by Sir Arthur Conan Doyle, originally published in The Strand magazine and in Doyle's first collection of\u00a0Sherlock Holmes short stories titled \"The Adventures of Sherlock Holmes.\"",
             "poster_path": "/by7CriyenTJt0LkYSCDtToQXOgb.jpg",
             "season_number": 2,
-            "vote_average": 8.2
+            "vote_average": 8.1
         },
         {
             "air_date": "1986-07-09",
@@ -115,7 +115,7 @@
             "overview": "The series continues under the name \"The Return of Sherlock Holmes\". The stories come from Doyle's\u00a0second collection of short stories titled \"The Return of Sherlock Holmes\". Edward Hardwicke replaces David Burke as Dr. John Watson.",
             "poster_path": "/ya6wbZphWv3zuF88mlxCFa2q74o.jpg",
             "season_number": 3,
-            "vote_average": 7.5
+            "vote_average": 7.4
         },
         {
             "air_date": "1987-12-29",
@@ -125,7 +125,7 @@
             "overview": "Adaptations to some of Doyle's short stories from \"The Return of\u00a0Sherlock Holmes\", and two feature-length TV movies based on novels\u00a0written by Doyle: \"The Sign of Four\" and the ever popular \"The Hound of the Baskervilles.\"",
             "poster_path": "/arFmp3ujl36FSFQMuvqf33IDmdF.jpg",
             "season_number": 4,
-            "vote_average": 7.6
+            "vote_average": 7.5
         },
         {
             "air_date": "1991-02-21",
@@ -145,7 +145,7 @@
             "overview": "Adaptations into feature length TV movies to three short stories found in Doyle's books \"The Return of Sherlock Holmes\", \"The Case-Book of Sherlock Holmes\", and \"The Adventures of Sherlock Holmes.\"",
             "poster_path": "/wOdiMSg4bLv5GjRGbM7kgKodmN9.jpg",
             "season_number": 6,
-            "vote_average": 7.1
+            "vote_average": 7.3
         },
         {
             "air_date": "1994-03-07",
@@ -155,7 +155,7 @@
             "overview": "The final season of Sherlock Holmes as portrayed by Jeremy Brett.\u00a0The plan had been to adapt all of Doyle's Sherlock Holmes stories but Granada decided to end the series when Brett died.\u00a0The series was first known as \"The Memoirs of Sherlock Holmes, after the title of the collected short stories written by\u00a0Sir Arthur Conan Doyle.",
             "poster_path": "/lhPrOMMMIzDpzxknbPc8EQPdVR2.jpg",
             "season_number": 7,
-            "vote_average": 7.3
+            "vote_average": 7.2
         }
     ],
     "softcore": false,
@@ -174,7 +174,7 @@
     "status": "Ended",
     "tagline": "Jeremy Brett is Sherlock Holmes.",
     "type": "Scripted",
-    "vote_average": 8.173,
+    "vote_average": 8.18,
     "vote_count": 284,
     "youtube_theme_added": 1788429068,
     "youtube_theme_added_by": "192108971",

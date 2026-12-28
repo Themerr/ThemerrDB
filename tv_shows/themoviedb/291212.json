@@ -82,7 +82,7 @@
     "original_language": "en",
     "original_name": "Murder Drones",
     "overview": "Uzi, a sardonic teen worker robot gone rogue befriends N, an excitable optimistic disassembly drone sent to destroy her, creating what we can assume is a very bad relationship for mankind.",
-    "popularity": 8.2975,
+    "popularity": 9.3799,
     "poster_path": "/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
     "production_companies": [
         {
@@ -90,6 +90,12 @@
             "logo_path": "/tqqq3IpYg26z7d7BG6pdwHoG6JI.png",
             "name": "Glitch Productions",
             "origin_country": "AU"
+        },
+        {
+            "id": 114247,
+            "logo_path": "/bwcRttyGrH1lxP36JbmXxSe48J3.png",
+            "name": "YouTube",
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -137,7 +143,7 @@
     "tagline": "Cute little robots that murder each other for reasons.",
     "type": "Miniseries",
     "vote_average": 8.5,
-    "vote_count": 106,
+    "vote_count": 107,
     "youtube_theme_added": 1788546997,
     "youtube_theme_added_by": "69097558",
     "youtube_theme_availability": {

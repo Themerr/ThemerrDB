@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+    "backdrop_path": "/ydMJoY627c69xlG8BqwKqCuGwb1.jpg",
     "created_by": [],
     "episode_run_time": [
         25
@@ -22,23 +22,23 @@
     ],
     "homepage": "https://mission-yozakura-family.com",
     "id": 216467,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-27",
     "last_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 23,
-        "episode_type": "standard",
-        "id": 7981040,
-        "name": "Tsubomi's Visit",
-        "overview": "The family receives a visit from the founder of the Yozakura bloodline, and the person at the center of the recent series of incidents - Tsubomi. She's found in a greatly weakened state, collapsed at the door, with cracks running all over her body, barely able to breathe. As Nanao monitors her condition, it's revealed that she's escaped from the lab where she'd been held along with Momo and Rei's heart. As Shion analyzes her further, she discovers that the preceding incidents involving Tsubomi all have a strong connection to the Yozakura siblings...",
+        "air_date": "2026-12-27",
+        "episode_number": 24,
+        "episode_type": "finale",
+        "id": 7981041,
+        "name": "Mission: Yozakura Family",
+        "overview": "Following Momo's instructions, the siblings screen the Yozakura Album. Though they play tons of videos depicting young Mutsumi's birthdays and young Futaba's Sports Day, all they see onscreen is their family's ordinary memories. While the others grow nostalgic, Kyoichiro notices that something's slightly off. For some reason, Momo, who should've been present at the time, has been deliberately erased from every single video! Based on this miniscule clue, Shion starts analyzing the footage. It's then that the message Momo left behind starts playing... ?!",
         "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 216467,
-        "still_path": "/w61OdeCq8BGm9ZUljLu3BoatQMG.jpg",
+        "still_path": "/cIB9jioJI3HZSZqztjhdQRBeS7M.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -219,21 +219,7 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-27",
-        "episode_number": 24,
-        "episode_type": "finale",
-        "id": 7981041,
-        "name": "Mission: Yozakura Family",
-        "overview": "Following Momo's instructions, the siblings screen the Yozakura Album. Though they play tons of videos depicting young Mutsumi's birthdays and young Futaba's Sports Day, all they see onscreen is their family's ordinary memories. While the others grow nostalgic, Kyoichiro notices that something's slightly off. For some reason, Momo, who should've been present at the time, has been deliberately erased from every single video! Based on this miniscule clue, Shion starts analyzing the footage. It's then that the message Momo left behind starts playing... ?!",
-        "production_code": null,
-        "runtime": 24,
-        "season_number": 2,
-        "show_id": 216467,
-        "still_path": "/cIB9jioJI3HZSZqztjhdQRBeS7M.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
+    "next_episode_to_air": null,
     "number_of_episodes": 51,
     "number_of_seasons": 2,
     "origin_country": [
@@ -242,7 +228,7 @@
     "original_language": "ja",
     "original_name": "\u591c\u685c\u3055\u3093\u3061\u306e\u5927\u4f5c\u6226",
     "overview": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret\u2014she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap\u2014marriage! Because in the Yozakura family, family cannot kill family.",
-    "popularity": 34.8368,
+    "popularity": 48.6624,
     "poster_path": "/dTtXbR0DenriganfBidZxFLk4Xx.jpg",
     "production_companies": [
         {
@@ -301,7 +287,7 @@
             "id": 387592,
             "name": "Specials",
             "overview": "",
-            "poster_path": null,
+            "poster_path": "/724jE1FTrbYFTtxiEZ1NtnF0RB8.jpg",
             "season_number": 0,
             "vote_average": 0.0
         },
@@ -310,7 +296,7 @@
             "episode_count": 27,
             "id": 320333,
             "name": "Season 1",
-            "overview": "",
+            "overview": "After losing his entire family in a car crash, Taiyou Asano tries to pull away from his childhood friend, Mutsumi Yozakura, but she assures him she is not going anywhere. Nevertheless, Taiyou becomes socially awkward, struggling to make friends at school despite the efforts of his classmates.\n\nOne day, the vice principal calls Taiyou to his office, only to begin threatening the boy's life. Taiyou is swept away by a stranger and eventually awakens to Mutsumi, who introduces him to her siblings\u2014a family of spies.\n\nThe vice principal's real name is Kyoichiro Yozakura, and he is the eldest son of the family. As Kyouichiro believes that Taiyou is a threat to Mutsumi's life, the only way to keep both Taiyou and Mutsumi safe is for them to get married; the family has a rule that prevents them from killing within the Yozakura household. Though at first reluctant, Taiyou agrees and now he must train as a Yozakura spy to ward off the constant threats on the lives of both Mutsumi and himself.",
             "poster_path": "/dTtXbR0DenriganfBidZxFLk4Xx.jpg",
             "season_number": 1,
             "vote_average": 6.4
@@ -320,8 +306,8 @@
             "episode_count": 24,
             "id": 422103,
             "name": "Season 2",
-            "overview": "",
-            "poster_path": "/bwS6NlDr0CcKFERNiPR3tF9C1B4.jpg",
+            "overview": "Taiyou Asano has settled into his career, having married into the Yozakura spy family. While he still struggles to control the powers granted to him by his wife, Mutsumi Yozakura, Taiyou works hard to complete missions alongside his new siblings. After taking down the organization Tanpopo, Taiyou and the Yozakuras agree to look after six-year-old Ai, one of Tanpopo's test subjects.\n\nHowever, Taiyou's health soon begins to decline due to the Yozakura blood within his body. He dreams that the first head of the family, Tsubomi Yozakura, gives him a new mission: to kill her. To that end, he will have to learn more about his new family, become a silver-ranked spy, and push himself even more to succeed and continue protecting his family.",
+            "poster_path": "/gr4Nj8RzDDB8dYLbu9ZCrt2zAyZ.jpg",
             "season_number": 2,
             "vote_average": 6.1
         }
@@ -334,10 +320,10 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 7.481,
+    "vote_average": 7.5,
     "vote_count": 78,
     "youtube_theme_added": 1722274885,
     "youtube_theme_added_by": "78506706",

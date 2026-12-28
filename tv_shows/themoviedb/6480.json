@@ -22,15 +22,15 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-06",
+    "last_air_date": "2026-12-27",
     "last_episode_to_air": {
-        "air_date": "2026-12-26",
-        "episode_number": 5,
+        "air_date": "2026-12-27",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 8228578,
-        "name": "Chalice of Flames",
-        "overview": "A couple's ready to find a waterfront home with beach access on Virginia's Chesapeake Bay. He's an architect and wants a place to reno that's big and bold, but she prefers move-in ready charm with dreams of one day hosting their daughter's wedding.",
-        "production_code": "",
+        "id": 8228591,
+        "name": "Main Character Energy",
+        "overview": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 282,
         "show_id": 6480,
@@ -48,13 +48,13 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-27",
-        "episode_number": 10,
+        "air_date": "2026-12-30",
+        "episode_number": 12,
         "episode_type": "standard",
-        "id": 8228591,
-        "name": "Main Character Energy",
+        "id": 8228593,
+        "name": "Passing the Naked Test",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 282,
         "show_id": 6480,
@@ -62,7 +62,7 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 1523,
+    "number_of_episodes": 1524,
     "number_of_seasons": 284,
     "origin_country": [
         "US"
@@ -70,7 +70,7 @@
     "original_language": "en",
     "original_name": "House Hunters",
     "overview": "Hosted by Suzanne Whang, the show takes viewers behind the scenes as individuals, couples and families learn what to look for and decide whether or not a home is meant for them. Focusing on the emotional experience of finding and purchasing a new home, each episode follows a prospective buyer and real estate agent through the home-buying process, from start to finish.",
-    "popularity": 13.0872,
+    "popularity": 15.6728,
     "poster_path": "/2WGhHei4SbocBacJ078mwzxOpLk.jpg",
     "production_companies": [
         {
@@ -2946,7 +2946,7 @@
     "tagline": "",
     "type": "Reality",
     "vote_average": 5.5,
-    "vote_count": 35,
+    "vote_count": 36,
     "youtube_theme_added": 1797132454,
     "youtube_theme_added_by": "367127266",
     "youtube_theme_availability": {

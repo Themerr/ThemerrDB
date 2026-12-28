@@ -30,7 +30,7 @@
         "id": 894968,
         "name": "Episode 26",
         "overview": "Let's have a birthday party for Nano! Professor, what do you mean, \"a little one?\" Got it! I'll take this ugly one away, too! Cake, cake, cake!",
-        "production_code": "",
+        "production_code": null,
         "runtime": 25,
         "season_number": 1,
         "show_id": 44684,
@@ -56,7 +56,7 @@
     "original_language": "ja",
     "original_name": "\u65e5\u5e38",
     "overview": "Follow the adventures of three ordinary girls as they make life\u2019s awkward moments a thousand times worse. Along with a colorful bunch of classmates, they learn their most important lessons the hard way. Meanwhile down the street, a pocket-sized professor makes life difficult for a robot who just wants to be normal. But normal is the last thing you can expect in a town where salmon falls from the sky. In fact, the only thing you can count on is your friends, but even they are totally weird.",
-    "popularity": 12.2339,
+    "popularity": 13.763,
     "poster_path": "/tseISx2XcDj1fqqqlBq58yOKmpm.jpg",
     "production_companies": [
         {
@@ -106,7 +106,7 @@
     "tagline": "The key to friendship is stuck in a robot.",
     "type": "Scripted",
     "vote_average": 8.5,
-    "vote_count": 169,
+    "vote_count": 170,
     "youtube_theme_added": 1791717276,
     "youtube_theme_added_by": "297266467",
     "youtube_theme_availability": {

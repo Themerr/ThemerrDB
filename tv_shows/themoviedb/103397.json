@@ -28,17 +28,17 @@
     ],
     "last_air_date": "2026-12-25",
     "last_episode_to_air": {
-        "air_date": "2026-12-25",
-        "episode_number": 6,
+        "air_date": "2026-12-27",
+        "episode_number": 1,
         "episode_type": "standard",
-        "id": 7717931,
-        "name": "Episode 6",
+        "id": 8315147,
+        "name": "Episode 1",
         "overview": "",
         "production_code": null,
-        "runtime": 47,
-        "season_number": 8,
+        "runtime": null,
+        "season_number": 9,
         "show_id": 103397,
-        "still_path": "/hV2yxPtV8Z0s5XlH9Pp1qoVCiYd.jpg",
+        "still_path": "/spLADtXowGInpAG9vRi32zbUPnI.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -52,15 +52,15 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-27",
-        "episode_number": 1,
+        "air_date": "2027-01-01",
+        "episode_number": 7,
         "episode_type": "standard",
-        "id": 8315147,
-        "name": "Episode 1",
+        "id": 7717932,
+        "name": "Episode 7",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
-        "season_number": 9,
+        "season_number": 8,
         "show_id": 103397,
         "still_path": null,
         "vote_average": 0.0,
@@ -74,7 +74,7 @@
     "original_language": "zh",
     "original_name": "\u5b88\u62a4\u89e3\u653e\u897f",
     "overview": "",
-    "popularity": 5.4797,
+    "popularity": 6.2708,
     "poster_path": "/3gIc5PjBV3LmMODWKkAaY5CnGy1.jpg",
     "production_companies": [
         {
@@ -183,7 +183,7 @@
             "id": 538196,
             "name": "Season 8",
             "overview": "",
-            "poster_path": "/3DtIGoEC4UWsW0JftwxhUPYORl3.jpg",
+            "poster_path": "/xBXP58B73jytDEYJSzqWqtCBp2l.jpg",
             "season_number": 8,
             "vote_average": 0.0
         },
@@ -193,7 +193,7 @@
             "id": 566261,
             "name": "Season 9",
             "overview": "",
-            "poster_path": "/a0HjwUV2aR0vpdjy3nESW5hyax5.jpg",
+            "poster_path": "/92GFzLRW16P49L46n9Qwhg4mfpa.jpg",
             "season_number": 9,
             "vote_average": 0.0
         }

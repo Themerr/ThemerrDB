@@ -52,8 +52,8 @@
         "season_number": 12,
         "show_id": 326,
         "still_path": "/6Q0EdanIYYzoUSDpdmcXESHn4OJ.jpg",
-        "vote_average": 7.1,
-        "vote_count": 9
+        "vote_average": 7.2,
+        "vote_count": 10
     },
     "name": "Red Dwarf",
     "networks": [
@@ -79,7 +79,7 @@
     "original_language": "en",
     "original_name": "Red Dwarf",
     "overview": "The adventures of the last human alive and his friends, stranded three million years into deep space on the mining ship Red Dwarf.",
-    "popularity": 32.121,
+    "popularity": 34.4707,
     "poster_path": "/cU9RFlyvJXbzyCzCGRqRmZrTDZU.jpg",
     "production_companies": [
         {
@@ -142,7 +142,7 @@
             "overview": "",
             "poster_path": "/2veQKRTPb9vEwJeAMVZ3Wp4tgjB.jpg",
             "season_number": 2,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "1989-11-14",
@@ -212,7 +212,7 @@
             "overview": "",
             "poster_path": "/i9XbPo5Uv0Rluv72mirEXn0hxME.jpg",
             "season_number": 9,
-            "vote_average": 6.3
+            "vote_average": 6.4
         },
         {
             "air_date": "2012-10-04",
@@ -222,7 +222,7 @@
             "overview": "Red Dwarf X, the tenth series of the British science fiction sitcom Red Dwarf, was broadcast on UK television channel Dave between 4 October 2012 and 8 November 2012. There are six episodes and it is the first full series of Red Dwarf since 1999.",
             "poster_path": "/fe8ZlZPSmYbfVILyKkO4AYXRisB.jpg",
             "season_number": 10,
-            "vote_average": 7.6
+            "vote_average": 7.5
         },
         {
             "air_date": "2016-09-22",
@@ -256,7 +256,7 @@
     "status": "Ended",
     "tagline": "Smeg Head!",
     "type": "Scripted",
-    "vote_average": 8.066,
+    "vote_average": 8.074,
     "vote_count": 484,
     "youtube_theme_added": 1797038559,
     "youtube_theme_added_by": "112124049",

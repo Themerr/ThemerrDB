@@ -35,8 +35,8 @@
     "id": 88989,
     "in_production": true,
     "languages": [
-        "ru",
-        "en"
+        "en",
+        "ru"
     ],
     "last_air_date": "2025-07-02",
     "last_episode_to_air": {
@@ -72,7 +72,7 @@
     "original_language": "en",
     "original_name": "Nine Perfect Strangers",
     "overview": "At a boutique health-and-wellness resort that promises healing and transformation, nine stressed city dwellers try to get on a path to a better way of living. Watching over them during this 10-day retreat is the resort's director, Masha, a woman on a mission to reinvigorate their tired minds and bodies. However, these nine \"perfect\" strangers have no idea what is about to hit them.",
-    "popularity": 11.4976,
+    "popularity": 13.8982,
     "poster_path": "/oPcqsZIFHrv7HoGgFQnsGDiPulD.jpg",
     "production_companies": [
         {
@@ -137,20 +137,20 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Russian",
-            "iso_639_1": "ru",
-            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
-        },
-        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
+        },
+        {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
         }
     ],
     "status": "Returning Series",
     "tagline": "Retreat from reality.",
     "type": "Scripted",
-    "vote_average": 6.872,
+    "vote_average": 6.9,
     "vote_count": 664,
     "youtube_theme_added": 1791019080,
     "youtube_theme_added_by": "34431195",

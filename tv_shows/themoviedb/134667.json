@@ -31,11 +31,11 @@
     ],
     "homepage": "https://tenken-anime.com",
     "id": 134667,
-    "in_production": false,
+    "in_production": true,
     "languages": [
         "ja"
     ],
-    "last_air_date": "2026-12-17",
+    "last_air_date": "2026-12-24",
     "last_episode_to_air": {
         "air_date": "2026-12-24",
         "episode_number": 12,
@@ -75,7 +75,7 @@
     "original_language": "ja",
     "original_name": "\u8ee2\u751f\u3057\u305f\u3089\u5263\u3067\u3057\u305f",
     "overview": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
-    "popularity": 21.9138,
+    "popularity": 26.4652,
     "poster_path": "/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
     "production_companies": [
         {
@@ -185,7 +185,7 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Ended",
+    "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 7.2,

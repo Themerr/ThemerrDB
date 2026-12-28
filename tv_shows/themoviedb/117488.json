@@ -39,19 +39,19 @@
     ],
     "last_air_date": "2026-12-20",
     "last_episode_to_air": {
-        "air_date": "2026-12-20",
-        "episode_number": 5,
+        "air_date": "2026-12-27",
+        "episode_number": 6,
         "episode_type": "standard",
-        "id": 7984839,
-        "name": "Feed on the Weak",
-        "overview": "The Yellowjackets return to high school and learn to put the 'u' in 'trauma.' Gen worries that the gods will not save them. Misty tries making friends and winning hearts while Geraldine comes along for a ride to re-up on the connect.",
+        "id": 7984848,
+        "name": "Other Ty",
+        "overview": "Nobody minds their own business anymore, yet far across the distance and spaces between, Van comes to show she goes on. Tai's politics start to get in the way of things, and neighborhood shenanigans force Shauna to confront a new type of restraint.",
         "production_code": "",
-        "runtime": 61,
+        "runtime": 59,
         "season_number": 4,
         "show_id": 117488,
-        "still_path": "/mK7exvzT2Fcj3uquqU6jMcOGftN.jpg",
-        "vote_average": 8.0,
-        "vote_count": 5
+        "still_path": "/3v3r4vTa3tkQB364BGTRyDx6Ki6.jpg",
+        "vote_average": 8.333,
+        "vote_count": 3
     },
     "name": "Yellowjackets",
     "networks": [
@@ -69,19 +69,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-27",
-        "episode_number": 6,
+        "air_date": "2027-01-03",
+        "episode_number": 7,
         "episode_type": "standard",
-        "id": 7984848,
-        "name": "Other Ty",
-        "overview": "Nobody minds their own business anymore, yet far across the distance and spaces between, Van comes to show she goes on. Tai's politics start to get in the way of things, and neighborhood shenanigans force Shauna to confront a new type of restraint.",
+        "id": 7984853,
+        "name": "Oops! All Berries",
+        "overview": "Welcome to The Beehive, where a fresh start puts confessions back on the menu. Today's specials include trip advisories for a departing comrade, Shauna and Tai partying up as punks in the beerlight, and a come-to-treesus moment for Geraldine & Misty.",
         "production_code": "",
-        "runtime": 61,
+        "runtime": null,
         "season_number": 4,
         "show_id": 117488,
-        "still_path": "/3v3r4vTa3tkQB364BGTRyDx6Ki6.jpg",
-        "vote_average": 8.0,
-        "vote_count": 2
+        "still_path": "/o0MbweJxTfXA9hUAVnQDOLKFfPr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "number_of_episodes": 39,
     "number_of_seasons": 4,
@@ -91,7 +91,7 @@
     "original_language": "en",
     "original_name": "Yellowjackets",
     "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they\u2019ve attempted to piece back together nearly 25 years later.",
-    "popularity": 65.6985,
+    "popularity": 70.8152,
     "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
     "production_companies": [
         {
@@ -184,7 +184,7 @@
             "overview": "Rescue draws closer to the teens\u2019 wilderness location, but the survivors\u2019 long-awaited salvation threatens to expose their darkest secrets. In the present-day timeline, an old flame has a homecoming of her own, returning to town with a hidden agenda. Happy returns? Not in the Yellowjackets\u2019 world.",
             "poster_path": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
             "season_number": 4,
-            "vote_average": 8.0
+            "vote_average": 8.1
         }
     ],
     "softcore": false,
@@ -198,8 +198,8 @@
     "status": "Returning Series",
     "tagline": "We hear the wilderness and it hears us.",
     "type": "Scripted",
-    "vote_average": 7.43,
-    "vote_count": 1111,
+    "vote_average": 7.4,
+    "vote_count": 1112,
     "youtube_theme_added": 1790208394,
     "youtube_theme_added_by": "34431195",
     "youtube_theme_availability": {

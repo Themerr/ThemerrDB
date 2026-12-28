@@ -35,11 +35,11 @@
     "last_episode_to_air": {
         "air_date": "2026-06-27",
         "episode_number": 16,
-        "episode_type": "standard",
+        "episode_type": "finale",
         "id": 7385966,
         "name": "Episode 16",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 10,
         "show_id": 69949,
@@ -79,7 +79,7 @@
     "original_language": "hu",
     "original_name": "A mi kis falunk",
     "overview": "The amusing everyday life of a small, stereotypical Hungarian village focusing on a corrupt mayor, a bodybuilder priest, a hot bartender girl, a dumb police officer, and a womanizing football coach.",
-    "popularity": 6.9443,
+    "popularity": 6.2982,
     "poster_path": "/dR3Op6l0SyBb6XthoOZGmzbus0S.jpg",
     "production_companies": [
         {

@@ -60,8 +60,8 @@
         "season_number": 11,
         "show_id": 3452,
         "still_path": "/touT6QbaNaUPyhEFl7DXLxRlueS.jpg",
-        "vote_average": 8.4,
-        "vote_count": 8
+        "vote_average": 8.333,
+        "vote_count": 9
     },
     "name": "Frasier",
     "networks": [
@@ -81,7 +81,7 @@
     "original_language": "en",
     "original_name": "Frasier",
     "overview": "After many years spent at the \u201cCheers\u201d bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty.",
-    "popularity": 92.6723,
+    "popularity": 106.257,
     "poster_path": "/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
     "production_companies": [
         {
@@ -134,7 +134,7 @@
             "overview": "The first season of Frasier originally aired from September 16, 1993 to May 19, 1994 on NBC.",
             "poster_path": "/hCWw08J3VcIkuxx26i5mOg8BLel.jpg",
             "season_number": 1,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "1994-09-20",
@@ -144,7 +144,7 @@
             "overview": "In season 2,  Frasier Crane, returns for another hilarious round of comedy that has him ice fishing with Marty and Niles and taking a girlfriend on an ill-fated trip to Bora Bora.",
             "poster_path": "/1n4dobNvDo4esXnznNzqNCgzsVP.jpg",
             "season_number": 2,
-            "vote_average": 8.1
+            "vote_average": 8.0
         },
         {
             "air_date": "1995-09-19",
@@ -154,7 +154,7 @@
             "overview": "The third season of Frasier originally aired from September 19, 1995 to May 21, 1996 on NBC.",
             "poster_path": "/uTl30mPq7f7Hw5Oo3HLs8acW3Lb.jpg",
             "season_number": 3,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "1996-09-17",
@@ -164,7 +164,7 @@
             "overview": "The fourth season of Frasier originally aired from September 17, 1996 to May 20, 1997 on NBC.",
             "poster_path": "/fnb06oMVYOLgbPxcbG6q9qmN4MU.jpg",
             "season_number": 4,
-            "vote_average": 8.3
+            "vote_average": 8.1
         },
         {
             "air_date": "1997-09-23",
@@ -174,7 +174,7 @@
             "overview": "The fifth season of Frasier originally aired from September 23, 1997 to May 19, 1998 on NBC.",
             "poster_path": "/cZTArNa4oGMjxpGGveyi0EzB0Nu.jpg",
             "season_number": 5,
-            "vote_average": 8.2
+            "vote_average": 8.1
         },
         {
             "air_date": "1998-09-24",
@@ -184,7 +184,7 @@
             "overview": "The sixth season of Frasier originally aired from September 24, 1998 to May 29, 1999 on NBC.",
             "poster_path": "/a0PDWJYAOcLHDPBhqaRjmyKElIb.jpg",
             "season_number": 6,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "1999-09-23",
@@ -194,7 +194,7 @@
             "overview": "The seventh season of Frasier originally aired from September 23, 1999 to May 18, 2000 on NBC.",
             "poster_path": "/rJCnTPgFezsrNGG0bQsyFYdL6vm.jpg",
             "season_number": 7,
-            "vote_average": 8.1
+            "vote_average": 8.0
         },
         {
             "air_date": "2000-10-24",
@@ -204,7 +204,7 @@
             "overview": "The eighth season of Frasier originally aired from October 24, 2000 to May 22, 2001 on NBC.",
             "poster_path": "/jERNUteJJD0FBIqxeWHJNvfxwPo.jpg",
             "season_number": 8,
-            "vote_average": 8.0
+            "vote_average": 7.9
         },
         {
             "air_date": "2001-09-25",
@@ -214,7 +214,7 @@
             "overview": "",
             "poster_path": "/oVRC5s9CF1NrLY9PIYkurvfoCQX.jpg",
             "season_number": 9,
-            "vote_average": 7.9
+            "vote_average": 7.8
         },
         {
             "air_date": "2002-09-24",
@@ -224,7 +224,7 @@
             "overview": "",
             "poster_path": "/ddPH7qhiU271Tj3hNJIdhAZF9NW.jpg",
             "season_number": 10,
-            "vote_average": 8.2
+            "vote_average": 8.0
         },
         {
             "air_date": "2003-09-23",
@@ -234,7 +234,7 @@
             "overview": "",
             "poster_path": "/hUW8HFVJYiJYIFEOOcLoKJM07oV.jpg",
             "season_number": 11,
-            "vote_average": 7.9
+            "vote_average": 7.8
         }
     ],
     "softcore": false,

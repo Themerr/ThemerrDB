@@ -17,7 +17,7 @@
             "name": "Mystery"
         }
     ],
-    "homepage": "http://a24films.com/films/witch/",
+    "homepage": "https://a24films.com/films/the-witch",
     "id": 310131,
     "imdb_id": "tt4263482",
     "origin_country": [
@@ -25,19 +25,19 @@
     ],
     "original_language": "en",
     "original_title": "The Witch",
-    "overview": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways.",
-    "popularity": 15.0309,
+    "overview": "A man relocates his family to a remote area where unsettling things happen. With paranoia mounting, the family's faith is tested in shocking ways.",
+    "popularity": 18.3524,
     "poster_path": "/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
     "production_companies": [
         {
             "id": 79436,
             "logo_path": null,
             "name": "Very Special Projects",
-            "origin_country": ""
+            "origin_country": "US"
         },
         {
             "id": 6531,
-            "logo_path": null,
+            "logo_path": "/f0Co9M67sLVm8UEO68chpKmyg5Z.png",
             "name": "Parts & Labor",
             "origin_country": "US"
         },
@@ -81,7 +81,7 @@
             "id": 79435,
             "logo_path": null,
             "name": "Mott Street Pictures",
-            "origin_country": ""
+            "origin_country": "US"
         }
     ],
     "production_countries": [
@@ -118,7 +118,7 @@
     "title": "The Witch",
     "video": false,
     "vote_average": 7.009,
-    "vote_count": 8158,
+    "vote_count": 8171,
     "youtube_theme_added": 1674867326,
     "youtube_theme_added_by": "15357950",
     "youtube_theme_availability": {
