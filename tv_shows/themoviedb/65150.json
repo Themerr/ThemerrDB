@@ -60,14 +60,14 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 18,
-    "number_of_seasons": 3,
+    "number_of_seasons": 2,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "Vice Principals",
     "overview": "After North Jackson High's long-time principal steps down to tend to his ailing wife, Neal Gamby and Lee Russell, the school's vice principals, are forced to put their mutual disdain aside and form an unholy alliance in order to sabotage the newly appointed principal, Dr. Belinda Brown.",
-    "popularity": 10.2465,
+    "popularity": 10.2003,
     "poster_path": "/uMtT2KyxQe4BPdDCVbjFU8i7vmu.jpg",
     "production_companies": [
         {
@@ -119,16 +119,6 @@
             "poster_path": "/3CrFdQZaqYRQfut3LYq5ailn3jh.jpg",
             "season_number": 2,
             "vote_average": 7.3
-        },
-        {
-            "air_date": null,
-            "episode_count": 0,
-            "id": 567536,
-            "name": "Ignore",
-            "overview": "",
-            "poster_path": null,
-            "season_number": 3,
-            "vote_average": 0.0
         }
     ],
     "softcore": false,

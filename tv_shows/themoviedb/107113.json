@@ -50,12 +50,12 @@
         "name": "Forced Perspective",
         "overview": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder \u2013 but only at a steep price. Forced to think outside the box, Charles, Oliver, and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story\u2026 depending on the angle it's taken from.",
         "production_code": null,
-        "runtime": 38,
+        "runtime": 37,
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/rfIIqLbRWkW9fHGcWk4lWnUdO0s.jpg",
-        "vote_average": 9.4,
-        "vote_count": 27
+        "vote_average": 9.414,
+        "vote_count": 29
     },
     "name": "Only Murders in the Building",
     "networks": [
@@ -74,12 +74,12 @@
         "name": "London Bridges",
         "overview": "As the pressure mounts around the investigation, the trio split up to pursue separate leads across London. Old grudges, complicated relationships, and long-held misconceptions come to the surface, forcing Charles, Oliver, and Mabel to go head-to-head \u2013 literally! \u2013 with family, foe, and a frightening new suspect.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 40,
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/hbYEoczrxg4SFO7Z6DoMQnNfNT5.jpg",
-        "vote_average": 10.0,
-        "vote_count": 7
+        "vote_average": 9.2,
+        "vote_count": 10
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 208.4797,
+    "popularity": 221.011,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -182,7 +182,7 @@
             "overview": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
             "poster_path": "/tj1LzMsxWFWlbasq7XLF3z7jy4N.jpg",
             "season_number": 6,
-            "vote_average": 9.6
+            "vote_average": 9.5
         }
     ],
     "softcore": false,
@@ -197,13 +197,13 @@
     "tagline": "The building always wins.",
     "type": "Scripted",
     "vote_average": 8.4,
-    "vote_count": 2412,
+    "vote_count": 2413,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-29",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

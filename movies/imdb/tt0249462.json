@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/urzflyf41uySpgciGHdQzpcaMOY.jpg",
+    "backdrop_path": "/qYt91jP1XRTKA6uHiOvBUeVyfND.jpg",
     "belongs_to_collection": null,
     "budget": 5000000,
     "genres": [
@@ -26,7 +26,7 @@
     "original_language": "en",
     "original_title": "Billy Elliot",
     "overview": "County Durham, England, 1984. The miners' strike has started and the police have started coming up from Bethnal Green, starting a class war with the lower classes suffering. Caught in the middle of the conflict is 11-year old Billy Elliot, who, after leaving his boxing club for the day, stumbles upon a ballet class and finds out that he's naturally talented. He practices with his teacher Mrs. Wilkinson for an upcoming audition in Newcastle-upon Tyne for the royal Ballet school in London.",
-    "popularity": 7.7065,
+    "popularity": 7.289,
     "poster_path": "/mYtqgWCJiXpDeZwjVcC3OQGD8IR.jpg",
     "production_companies": [
         {
@@ -108,7 +108,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-29",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

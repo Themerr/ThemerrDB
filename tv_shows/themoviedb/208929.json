@@ -18,19 +18,19 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-12-13",
+    "last_air_date": "2026-12-06",
     "last_episode_to_air": {
-        "air_date": "2026-12-13",
-        "episode_number": 7,
-        "episode_type": "standard",
-        "id": 8347486,
-        "name": "Episode 7",
-        "overview": "",
+        "air_date": "2026-12-06",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 7992032,
+        "name": "Future Seas",
+        "overview": "The ocean faces unprecedented challenges, but solutions are within reach. Meet the scientists, conservationists and innovators using new technology to help marine life recover.",
         "production_code": "",
-        "runtime": null,
+        "runtime": 59,
         "season_number": 1,
         "show_id": 208929,
-        "still_path": null,
+        "still_path": "/9SK29J0Lyeaby2Y4yo2Xq89guxx.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -44,7 +44,7 @@
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 7,
+    "number_of_episodes": 6,
     "number_of_seasons": 1,
     "origin_country": [
         "GB"
@@ -52,7 +52,7 @@
     "original_language": "en",
     "original_name": "Blue Planet III",
     "overview": "The third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate seas, polar seas, high seas and deep seas. Venture deeper beneath the waves. David Attenborough reveals ocean life more surprising, more intelligent and more precious than we ever realised.",
-    "popularity": 4.5626,
+    "popularity": 5.0805,
     "poster_path": "/3K7dHJvcGy8RJNh46xZJcLmwfSJ.jpg",
     "production_companies": [
         {
@@ -91,7 +91,7 @@
     "seasons": [
         {
             "air_date": "2026-11-01",
-            "episode_count": 7,
+            "episode_count": 6,
             "id": 306041,
             "name": "Miniseries",
             "overview": "",
@@ -118,7 +118,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-29",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

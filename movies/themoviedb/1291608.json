@@ -29,9 +29,9 @@
         "IN"
     ],
     "original_language": "hi",
-    "original_title": "Dhurandhar",
+    "original_title": "\u0927\u0941\u0930\u0902\u0927\u0930",
     "overview": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
-    "popularity": 15.1643,
+    "popularity": 15.4067,
     "poster_path": "/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
     "production_companies": [
         {
@@ -64,21 +64,26 @@
             "name": "\u0939\u093f\u0902\u0926\u0940"
         },
         {
-            "english_name": "Punjabi",
-            "iso_639_1": "pa",
-            "name": "\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40"
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
         },
         {
             "english_name": "Urdu",
             "iso_639_1": "ur",
             "name": "\u0627\u0631\u062f\u0648"
+        },
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
         }
     ],
     "status": "Released",
     "tagline": "",
     "title": "Dhurandhar",
     "video": false,
-    "vote_average": 7.311,
+    "vote_average": 7.3,
     "vote_count": 412,
     "youtube_theme_added": 1792009915,
     "youtube_theme_added_by": "42495505",

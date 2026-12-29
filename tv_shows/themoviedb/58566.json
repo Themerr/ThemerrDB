@@ -43,11 +43,11 @@
     ],
     "last_air_date": "2015-08-14",
     "last_episode_to_air": {
-        "air_date": "2015-08-14",
-        "episode_number": 545,
-        "episode_type": "finale",
-        "id": 2560494,
-        "name": "Episode 545",
+        "air_date": "2015-08-17",
+        "episode_number": 546,
+        "episode_type": "standard",
+        "id": 8352957,
+        "name": "Episode 546",
         "overview": "",
         "production_code": "",
         "runtime": 45,
@@ -76,7 +76,7 @@
     "original_language": "pt",
     "original_name": "Chiquititas",
     "overview": "Based on the original version of same name created by Cris Morena, the series tells the story of a group of orphans living in a manor, known as Raio de Luz, struggling and being guided by a young woman, Carol, that assumes a maternal figure for them. Their experiences such as discovering first love, deceptions, loneliness and friendship, as well as adventures in fantasy, are depicted throughout the series. The narrative is followed by musical themes and videoclips.",
-    "popularity": 19.0917,
+    "popularity": 18.2852,
     "poster_path": "/aWvjgcYHTZ3VrzZzuFTagVj3IJB.jpg",
     "production_companies": [
         {
@@ -95,7 +95,7 @@
     "seasons": [
         {
             "air_date": "2013-07-15",
-            "episode_count": 545,
+            "episode_count": 546,
             "id": 110536,
             "name": "Season 1",
             "overview": "",

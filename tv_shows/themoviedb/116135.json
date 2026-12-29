@@ -46,7 +46,7 @@
         "season_number": 3,
         "show_id": 116135,
         "still_path": "/rX5IPjjU8zz26httjy7PbH85Mqw.jpg",
-        "vote_average": 7.1,
+        "vote_average": 7.056,
         "vote_count": 18
     },
     "name": "Vikings: Valhalla",
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Vikings: Valhalla",
     "overview": "In this sequel to \"Vikings,\" a hundred years have passed and a new generation of legendary heroes arises to forge its own destiny \u2014 and make history.",
-    "popularity": 23.9854,
+    "popularity": 25.8238,
     "poster_path": "/uCr7Ov7Rpzx0c0EPqbPcoEruTYl.jpg",
     "production_companies": [
         {
@@ -148,14 +148,14 @@
     "status": "Ended",
     "tagline": "Kneel to no one.",
     "type": "Scripted",
-    "vote_average": 7.605,
-    "vote_count": 1129,
+    "vote_average": 7.604,
+    "vote_count": 1130,
     "youtube_theme_added": 1722446466,
     "youtube_theme_added_by": "22320669",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-29",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

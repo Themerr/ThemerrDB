@@ -46,8 +46,8 @@
         "season_number": 2,
         "show_id": 100088,
         "still_path": "/5xCYzdb4ASjn6wZQr5esz5aRf5U.jpg",
-        "vote_average": 6.201,
-        "vote_count": 117
+        "vote_average": 6.216,
+        "vote_count": 118
     },
     "name": "The Last of Us",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "The Last of Us",
     "overview": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival.",
-    "popularity": 53.3815,
+    "popularity": 51.3684,
     "poster_path": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
     "production_companies": [
         {
@@ -146,14 +146,14 @@
     "status": "Returning Series",
     "tagline": "Every path has a price.",
     "type": "Scripted",
-    "vote_average": 8.384,
-    "vote_count": 7627,
+    "vote_average": 8.383,
+    "vote_count": 7632,
     "youtube_theme_added": 1706845822,
     "youtube_theme_added_by": "112442672",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-15",
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-29",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

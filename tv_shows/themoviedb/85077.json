@@ -17,14 +17,6 @@
     "first_air_date": "2019-04-21",
     "genres": [
         {
-            "id": 10759,
-            "name": "Action & Adventure"
-        },
-        {
-            "id": 10751,
-            "name": "Family"
-        },
-        {
             "id": 18,
             "name": "Drama"
         }
@@ -101,7 +93,7 @@
     "original_language": "en",
     "original_name": "The Chosen",
     "overview": "The life of Christ through the eyes of those who encountered him.",
-    "popularity": 70.3173,
+    "popularity": 78.809,
     "poster_path": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
     "production_companies": [
         {
@@ -228,7 +220,7 @@
     "status": "Returning Series",
     "tagline": "Rise up.",
     "type": "Scripted",
-    "vote_average": 8.874,
+    "vote_average": 8.9,
     "vote_count": 1121,
     "youtube_theme_added": 1719323909,
     "youtube_theme_added_by": "39831475",
