@@ -34,9 +34,9 @@
     "in_production": false,
     "languages": [
         "de",
+        "en",
         "it",
-        "fr",
-        "en"
+        "fr"
     ],
     "last_air_date": "2020-11-11",
     "last_episode_to_air": {
@@ -72,7 +72,7 @@
     "original_language": "en",
     "original_name": "The Liberator",
     "overview": "A diverse, dedicated, rough-and-tumble squad of soldiers spearheads the Allied invasion of Italy during World War II.",
-    "popularity": 4.0182,
+    "popularity": 3.6405,
     "poster_path": "/kivHJpsGFWgqnDMRDnnpOSgLD1s.jpg",
     "production_companies": [
         {
@@ -120,6 +120,11 @@
             "name": "Deutsch"
         },
         {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
             "english_name": "Italian",
             "iso_639_1": "it",
             "name": "Italiano"
@@ -128,11 +133,6 @@
             "english_name": "French",
             "iso_639_1": "fr",
             "name": "fran\u00e7ais"
-        },
-        {
-            "english_name": "English",
-            "iso_639_1": "en",
-            "name": "English"
         }
     ],
     "status": "Ended",

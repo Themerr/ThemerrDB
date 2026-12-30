@@ -22,7 +22,7 @@
     ],
     "homepage": "https://tanmoshi-anime.jp",
     "id": 117061,
-    "in_production": true,
+    "in_production": false,
     "languages": [
         "ja"
     ],
@@ -56,13 +56,13 @@
         "episode_number": 13,
         "episode_type": "finale",
         "id": 7895754,
-        "name": "That Is My \"To Live\"",
-        "overview": "",
+        "name": "This Is My \"To Live\"",
+        "overview": "Kimihiko and his friends go to save Siesta one last time.",
         "production_code": null,
-        "runtime": null,
+        "runtime": 48,
         "season_number": 2,
         "show_id": 117061,
-        "still_path": null,
+        "still_path": "/8K17lVqlyrrAdZ4OQ8A64MtBs6n.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -74,7 +74,7 @@
     "original_language": "ja",
     "original_name": "\u63a2\u5075\u306f\u3082\u3046\u3001\u6b7b\u3093\u3067\u3044\u308b\u3002",
     "overview": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving\u2014until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-    "popularity": 24.7989,
+    "popularity": 23.7894,
     "poster_path": "/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
     "production_companies": [
         {
@@ -122,7 +122,7 @@
     ],
     "seasons": [
         {
-            "air_date": "2021-05-21",
+            "air_date": "2020-06-24",
             "episode_count": 8,
             "id": 367522,
             "name": "Specials",
@@ -136,7 +136,7 @@
             "episode_count": 12,
             "id": 177393,
             "name": "Season 1",
-            "overview": "",
+            "overview": "Kimihiko Kimizuka has found himself entangled in various crimes more times than he can remember, referring to himself as a magnet for trouble. One day, as if it was nothing out of the ordinary, a group of unknown men kidnaps him, forcing him to board a flight\u2014where he also encounters a hijacking. Amid the chaos, however, Kimizuka meets a stunning silver-haired beauty, going by the codename Siesta, who then saves the day.\n\nClaiming to be a legendary detective, Siesta enlists Kimizuka to be her sidekick. Though Kimizuka refuses at first, with Siesta's insistence, he eventually joins her\u2014marking the start of a grand adventure spanning the entire world, preventing multiple threats that could spell doom for humanity.\n\nUnfortunately, after three years of their unpredictable yet enjoyable time together, Siesta abruptly passes away. Distraught, Kimizuka tries to leave all memories of her behind, but as he begins to meet more people, it seems that Siesta's influence will never truly die.",
             "poster_path": "/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
             "season_number": 1,
             "vote_average": 6.2
@@ -146,7 +146,7 @@
             "episode_count": 13,
             "id": 301978,
             "name": "Season 2",
-            "overview": "",
+            "overview": "The story continues as Kimihiko Kimizuka finds himself drawn into a new series of mysteries connected to the legacy of the legendary detective Siesta. Alongside Nagisa Natsunagi, Yui Saikawa, Charlotte Arisaka Anderson, and their companions, he faces unexpected encounters, dangerous enemies, and secrets that refuse to stay buried. As the mysteries surrounding Siesta's past and the sinister organization SPES continue to unfold, Kimihiko must navigate a world filled with deception, hidden motives, and unanswered questions. With new challenges awaiting at every turn, the bonds between the group will be tested as they move closer to uncovering the truth. Even though the detective is gone, her influence remains stronger than ever, proving that the greatest mysteries are not always solved with her presence.",
             "poster_path": "/gob5oouCFv74rO3MaVAm3hKqc7r.jpg",
             "season_number": 2,
             "vote_average": 0.0
@@ -160,11 +160,11 @@
             "name": "\u65e5\u672c\u8a9e"
         }
     ],
-    "status": "Returning Series",
+    "status": "Ended",
     "tagline": "",
     "type": "Scripted",
     "vote_average": 5.7,
-    "vote_count": 66,
+    "vote_count": 67,
     "youtube_theme_added": 1792879365,
     "youtube_theme_added_by": "30657709",
     "youtube_theme_availability": {

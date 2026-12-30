@@ -46,8 +46,8 @@
         "season_number": 51,
         "show_id": 14658,
         "still_path": "/3yuvzlfCcPVdTC4PWD6gjj7y8qI.jpg",
-        "vote_average": 4.083,
-        "vote_count": 6
+        "vote_average": 4.571,
+        "vote_count": 7
     },
     "name": "Survivor",
     "networks": [
@@ -67,7 +67,7 @@
     "original_language": "en",
     "original_name": "Survivor",
     "overview": "A reality show contest where sixteen or more castaways split between two or more \u201cTribes\u201d are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for \u201cImmunity\u201d, forcing the other tribe to attend \u201cTribal Council\u201d, where they must vote off one of their players.",
-    "popularity": 77.9851,
+    "popularity": 74.9952,
     "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
     "production_companies": [
         {
@@ -541,17 +541,17 @@
             "vote_average": 8.5
         },
         {
-            "air_date": "2021-09-22",
+            "air_date": "2021-09-21",
             "episode_count": 13,
             "id": 202001,
-            "name": "Season 41",
+            "name": "Mamanuca Islands",
             "overview": "As TV's preeminent reality series for 20 years, Survivor 41 begins a bold new era with the introduction of exciting fresh elements to the competition, which promise to intensify the battle for $1 million and the title of Sole Survivor.",
             "poster_path": "/tWX3aEKGYotEh7G6xylpRDp1XgQ.jpg",
             "season_number": 41,
             "vote_average": 3.1
         },
         {
-            "air_date": "2022-03-09",
+            "air_date": "2022-03-07",
             "episode_count": 12,
             "id": 245706,
             "name": "Season 42",
@@ -561,7 +561,7 @@
             "vote_average": 4.6
         },
         {
-            "air_date": "2022-09-21",
+            "air_date": "2022-09-19",
             "episode_count": 13,
             "id": 306455,
             "name": "Season 43",
@@ -571,7 +571,7 @@
             "vote_average": 5.1
         },
         {
-            "air_date": "2023-03-01",
+            "air_date": "2023-02-27",
             "episode_count": 13,
             "id": 316420,
             "name": "Season 44",
@@ -581,7 +581,7 @@
             "vote_average": 5.8
         },
         {
-            "air_date": "2023-09-27",
+            "air_date": "2023-09-25",
             "episode_count": 13,
             "id": 351259,
             "name": "Season 45",
@@ -631,20 +631,20 @@
             "vote_average": 2.3
         },
         {
-            "air_date": "2026-02-25",
+            "air_date": "2026-02-24",
             "episode_count": 13,
             "id": 490189,
-            "name": "Season 50",
+            "name": "In the Hands of the Fans",
             "overview": "Survivor 50 will push the series into uncharted territory as 24 legendary castaways selected from 49 unforgettable seasons return to face surprise twists, high-stakes challenges, and fan-driven decisions. Survivor 50 is a celebration of legacy, strategy, and audience impact in the evolution of this groundbreaking game. This milestone season promises unparalleled gameplay as contestants battle for the title of Sole Survivor and the $1 million prize.",
             "poster_path": "/j8TSxFHOgRnXr0dCqWFUJi3cd83.jpg",
             "season_number": 50,
             "vote_average": 3.6
         },
         {
-            "air_date": "2026-09-23",
+            "air_date": "2026-09-22",
             "episode_count": 13,
             "id": 517683,
-            "name": "Season 51",
+            "name": "The Open Era",
             "overview": "21 new Castaways are set to embark on the adventure of a lifetime. Stranded on the beaches of Fiji they\u2019re tasked with forming a new society, adapting to their surroundings, and navigating an unpredictable social game to ensure their torch stays lit. The Open Era will test their endurance, strategy, and willpower in pursuit of the title of Sole Survivor and the $1 million grand prize.",
             "poster_path": "/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
             "season_number": 51,

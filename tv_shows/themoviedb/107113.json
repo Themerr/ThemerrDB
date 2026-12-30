@@ -43,30 +43,6 @@
     ],
     "last_air_date": "2026-12-22",
     "last_episode_to_air": {
-        "air_date": "2026-12-22",
-        "episode_number": 5,
-        "episode_type": "standard",
-        "id": 8151100,
-        "name": "Forced Perspective",
-        "overview": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder \u2013 but only at a steep price. Forced to think outside the box, Charles, Oliver, and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story\u2026 depending on the angle it's taken from.",
-        "production_code": null,
-        "runtime": 37,
-        "season_number": 6,
-        "show_id": 107113,
-        "still_path": "/rfIIqLbRWkW9fHGcWk4lWnUdO0s.jpg",
-        "vote_average": 9.414,
-        "vote_count": 29
-    },
-    "name": "Only Murders in the Building",
-    "networks": [
-        {
-            "id": 453,
-            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
-            "name": "Hulu",
-            "origin_country": "US"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2026-12-29",
         "episode_number": 6,
         "episode_type": "standard",
@@ -78,8 +54,32 @@
         "season_number": 6,
         "show_id": 107113,
         "still_path": "/hbYEoczrxg4SFO7Z6DoMQnNfNT5.jpg",
-        "vote_average": 9.2,
-        "vote_count": 10
+        "vote_average": 8.9,
+        "vote_count": 15
+    },
+    "name": "Only Murders in the Building",
+    "networks": [
+        {
+            "id": 453,
+            "logo_path": "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+            "name": "Hulu",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2027-01-05",
+        "episode_number": 7,
+        "episode_type": "standard",
+        "id": 8151103,
+        "name": "The Country House",
+        "overview": "",
+        "production_code": null,
+        "runtime": null,
+        "season_number": 6,
+        "show_id": 107113,
+        "still_path": null,
+        "vote_average": 10.0,
+        "vote_count": 2
     },
     "number_of_episodes": 60,
     "number_of_seasons": 6,
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "popularity": 221.011,
+    "popularity": 256.1513,
     "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "production_companies": [
         {
@@ -196,8 +196,8 @@
     "status": "Returning Series",
     "tagline": "The building always wins.",
     "type": "Scripted",
-    "vote_average": 8.4,
-    "vote_count": 2413,
+    "vote_average": 8.388,
+    "vote_count": 2414,
     "youtube_theme_added": 1719501899,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {

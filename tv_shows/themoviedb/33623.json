@@ -63,8 +63,8 @@
         "id": 777756,
         "name": "Avengers Assemble",
         "overview": "The Avengers and their allies face the ultimate test when Galactus, the Devourer of Planets comes to consume Earth.",
-        "production_code": "",
-        "runtime": 25,
+        "production_code": null,
+        "runtime": 22,
         "season_number": 2,
         "show_id": 33623,
         "still_path": "/8ZRm2TcI5QgcjPAu02syvN4uE1P.jpg",
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "The Avengers: Earth's Mightiest Heroes",
     "overview": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger.",
-    "popularity": 28.9052,
+    "popularity": 27.3933,
     "poster_path": "/r1JDhMrqCOZKh7lc0vQlRYQ46cE.jpg",
     "production_companies": [
         {
@@ -140,7 +140,7 @@
             "overview": "",
             "poster_path": "/qQqndwtPzgZMKtn6cZGYtqZW8PY.jpg",
             "season_number": 2,
-            "vote_average": 6.6
+            "vote_average": 6.9
         }
     ],
     "softcore": false,

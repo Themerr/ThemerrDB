@@ -31,7 +31,7 @@
     "original_language": "hu",
     "original_title": "Macskafog\u00f3",
     "overview": "In the year 80 AMM (After Mickey Mouse) on the anthropomorphic animal-controlled Planet X, a party of mafioso cats plot to enact a genocide against the mouse population of the world. Mouse scientist Professor Fushimishi seems to have found the weapon against the threat to his people's lives and calls Intermouse, who then call its best (albeit retired) agent, Nick Grabowsky, to get the plans, and as a distraction, they send a second agent - Sergeant Lazy Dick - for the mission.",
-    "popularity": 1.5272,
+    "popularity": 1.4151,
     "poster_path": "/8cPcKE7HEieNJVTft11xRKXFpAv.jpg",
     "production_companies": [
         {
@@ -53,10 +53,6 @@
             "name": "Hungary"
         },
         {
-            "iso_3166_1": "CA",
-            "name": "Canada"
-        },
-        {
             "iso_3166_1": "DE",
             "name": "Germany"
         }
@@ -67,11 +63,6 @@
     "softcore": false,
     "spoken_languages": [
         {
-            "english_name": "Arabic",
-            "iso_639_1": "ar",
-            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
-        },
-        {
             "english_name": "Hungarian",
             "iso_639_1": "hu",
             "name": "magyar"
@@ -81,7 +72,7 @@
     "tagline": "",
     "title": "Cat City",
     "video": false,
-    "vote_average": 7.595,
+    "vote_average": 7.6,
     "vote_count": 111,
     "youtube_theme_added": 1791640305,
     "youtube_theme_added_by": "34431195",
