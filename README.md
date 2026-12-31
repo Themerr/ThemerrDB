@@ -188,8 +188,21 @@ Publish the organization site before switching clients to the database's new URL
 
 ## Projects using ThemerrDB
 
-- [Themerr](https://github.com/Themerr/Themerr)
-- [Themerr-jellyfin](https://github.com/Themerr/Themerr-jellyfin) `(archived)`
-- [Themerr-kodi](https://github.com/Themerr/Themerr-kodi) `(archived)`
+| Project                                                                                                    | Status                                                      |
+| ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr]                             | [![Latest release][themerr-release-badge]][themerr-release] |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr-jellyfin]                    | ![Archived][archived-badge]                                 |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr-kodi]                        | ![Archived][archived-badge]                                 |
+| <img src="https://www.tinymediamanager.org/images/favicon-32x32.png" width="24" alt=""> [tinyMediaManager] | [![Latest release][tmm-release-badge]][tmm-release]         |
 
 Something missing? Let us know by opening a PR to update the README.
+
+[Themerr]: https://github.com/Themerr/Themerr
+[Themerr-jellyfin]: https://github.com/Themerr/Themerr-jellyfin
+[Themerr-kodi]: https://github.com/Themerr/Themerr-kodi
+[tinyMediaManager]: https://gitlab.com/tinyMediaManager/tinyMediaManager
+[themerr-release]: https://github.com/Themerr/Themerr/releases/latest
+[themerr-release-badge]: https://img.shields.io/github/v/release/Themerr/Themerr?style=flat-square
+[tmm-release]: https://gitlab.com/tinyMediaManager/tinyMediaManager/-/releases/permalink/latest
+[tmm-release-badge]: https://img.shields.io/gitlab/v/release/tinyMediaManager%2FtinyMediaManager?style=flat-square
+[archived-badge]: https://img.shields.io/badge/status-archived-lightgrey?style=flat-square
