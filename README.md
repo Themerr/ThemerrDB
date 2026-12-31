@@ -202,7 +202,7 @@ Something missing? Let us know by opening a PR to update the README.
 [Themerr-kodi]: https://github.com/Themerr/Themerr-kodi
 [tinyMediaManager]: https://gitlab.com/tinyMediaManager/tinyMediaManager
 [themerr-release]: https://github.com/Themerr/Themerr/releases/latest
-[themerr-release-badge]: https://img.shields.io/github/v/release/Themerr/Themerr
+[themerr-release-badge]: https://img.shields.io/github/v/release/Themerr/Themerr?style=flat-square
 [tmm-release]: https://gitlab.com/tinyMediaManager/tinyMediaManager/-/releases/permalink/latest
-[tmm-release-badge]: https://img.shields.io/gitlab/v/release/tinyMediaManager%2FtinyMediaManager
-[archived-badge]: https://img.shields.io/badge/status-archived-lightgrey
+[tmm-release-badge]: https://img.shields.io/gitlab/v/release/tinyMediaManager%2FtinyMediaManager?style=flat-square
+[archived-badge]: https://img.shields.io/badge/status-archived-lightgrey?style=flat-square
