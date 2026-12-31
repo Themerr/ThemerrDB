@@ -30,25 +30,13 @@
     "original_language": "ja",
     "original_title": "\u6642\u3092\u304b\u3051\u308b\u5c11\u5973",
     "overview": "When 17-year-old Makoto Konno gains the ability to 'leap' backwards through time, she immediately sets about improving her grades and preventing personal mishaps. However, she soon realises that changing the past isn't as simple as it seems, and eventually, will have to rely on her new powers to shape the future of herself and her friends.",
-    "popularity": 7.6775,
+    "popularity": 7.8263,
     "poster_path": "/fmK92C7HGu6sK0axItlQ0YsO9qR.jpg",
     "production_companies": [
         {
             "id": 3464,
             "logo_path": "/9k0nr75nwnNeT2MHerf1OXJN0hj.png",
             "name": "Madhouse",
-            "origin_country": "JP"
-        },
-        {
-            "id": 822,
-            "logo_path": "/HF2fFP8MH9juSCoN2VtQCFQYPD.png",
-            "name": "Happinet Pictures",
-            "origin_country": "JP"
-        },
-        {
-            "id": 2073,
-            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
-            "name": "KADOKAWA",
             "origin_country": "JP"
         },
         {
@@ -70,9 +58,27 @@
             "origin_country": "JP"
         },
         {
-            "id": 15662,
-            "logo_path": "/onTO8FymA6J6puYznAjZDsXvHYf.png",
-            "name": "Studio Chizu",
+            "id": 193549,
+            "logo_path": "/HF2fFP8MH9juSCoN2VtQCFQYPD.png",
+            "name": "Happinet",
+            "origin_country": "JP"
+        },
+        {
+            "id": 278520,
+            "logo_path": null,
+            "name": "G.T.Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 325161,
+            "logo_path": null,
+            "name": "Kadokawa Anime Fund",
+            "origin_country": "JP"
+        },
+        {
+            "id": 325162,
+            "logo_path": null,
+            "name": "Kadokawa Herald Pictures",
             "origin_country": "JP"
         }
     ],
@@ -97,8 +103,8 @@
     "tagline": "There is a future that we can't wait for.",
     "title": "The Girl Who Leapt Through Time",
     "video": false,
-    "vote_average": 7.772,
-    "vote_count": 2389,
+    "vote_average": 7.8,
+    "vote_count": 2390,
     "youtube_theme_added": 1676063743,
     "youtube_theme_added_by": "88998541",
     "youtube_theme_availability": {

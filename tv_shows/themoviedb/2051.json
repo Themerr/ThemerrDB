@@ -44,7 +44,7 @@
     "languages": [
         "en"
     ],
-    "last_air_date": "2026-11-16",
+    "last_air_date": "2026-12-24",
     "last_episode_to_air": {
         "air_date": "2026-12-24",
         "episode_number": 67,
@@ -70,15 +70,15 @@
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 3212,
-    "number_of_seasons": 43,
+    "number_of_episodes": 3627,
+    "number_of_seasons": 49,
     "origin_country": [
         "US"
     ],
     "original_language": "en",
     "original_name": "The Price Is Right",
     "overview": "\"Come on down!\" The Price Is Right features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items.\u00a0",
-    "popularity": 30.78,
+    "popularity": 27.3309,
     "poster_path": "/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
     "production_companies": [
         {
@@ -230,6 +230,16 @@
             "vote_average": 0.0
         },
         {
+            "air_date": "1978-08-28",
+            "episode_count": 1,
+            "id": 568403,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 7,
+            "vote_average": 0.0
+        },
+        {
             "air_date": "1979-08-27",
             "episode_count": 191,
             "id": 208349,
@@ -240,8 +250,18 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 2,
+            "air_date": "1980-08-25",
+            "episode_count": 1,
+            "id": 568402,
+            "name": "Season 9",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 9,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1981-09-07",
+            "episode_count": 3,
             "id": 220319,
             "name": "Season 10",
             "overview": "",
@@ -260,8 +280,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1983-09-12",
+            "episode_count": 1,
             "id": 439683,
             "name": "Season 12",
             "overview": "9/12/1983 - 6/22/1984",
@@ -270,8 +290,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1984-09-10",
+            "episode_count": 1,
             "id": 439684,
             "name": "Season 13",
             "overview": "9/10/1984-7/5/1985",
@@ -280,8 +300,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1985-09-09",
+            "episode_count": 1,
             "id": 439685,
             "name": "Season 14",
             "overview": "",
@@ -290,8 +310,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1986-09-08",
+            "episode_count": 1,
             "id": 439686,
             "name": "Season 15",
             "overview": "",
@@ -300,8 +320,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1987-09-14",
+            "episode_count": 1,
             "id": 439687,
             "name": "Season 16",
             "overview": "",
@@ -310,8 +330,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1988-09-12",
+            "episode_count": 1,
             "id": 439688,
             "name": "Season 17",
             "overview": "",
@@ -320,8 +340,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1989-09-11",
+            "episode_count": 1,
             "id": 439689,
             "name": "Season 18",
             "overview": "",
@@ -330,8 +350,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "1990-09-10",
+            "episode_count": 1,
             "id": 439690,
             "name": "Season 19",
             "overview": "",
@@ -340,8 +360,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 1,
+            "air_date": "1991-09-09",
+            "episode_count": 2,
             "id": 361760,
             "name": "Season 20",
             "overview": "",
@@ -380,6 +400,16 @@
             "vote_average": 0.0
         },
         {
+            "air_date": "2001-09-24",
+            "episode_count": 1,
+            "id": 568404,
+            "name": "Season 30",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 30,
+            "vote_average": 0.0
+        },
+        {
             "air_date": "2002-09-23",
             "episode_count": 9,
             "id": 234254,
@@ -387,6 +417,36 @@
             "overview": "",
             "poster_path": null,
             "season_number": 31,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2003-09-22",
+            "episode_count": 1,
+            "id": 568405,
+            "name": "Season 32",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 32,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2004-09-20",
+            "episode_count": 1,
+            "id": 568406,
+            "name": "Season 33",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 33,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2005-09-19",
+            "episode_count": 1,
+            "id": 568407,
+            "name": "Season 34",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 34,
             "vote_average": 0.0
         },
         {
@@ -420,8 +480,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 1,
+            "air_date": "2009-09-21",
+            "episode_count": 2,
             "id": 6198,
             "name": "Season 38",
             "overview": "",
@@ -490,8 +550,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 44,
+            "air_date": "2016-09-19",
+            "episode_count": 45,
             "id": 138566,
             "name": "Season 45",
             "overview": "",
@@ -500,8 +560,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 117,
+            "air_date": "2017-09-18",
+            "episode_count": 119,
             "id": 138567,
             "name": "Season 46",
             "overview": "",
@@ -521,7 +581,7 @@
         },
         {
             "air_date": "2019-09-23",
-            "episode_count": 142,
+            "episode_count": 160,
             "id": 138563,
             "name": "Season 48",
             "overview": "",
@@ -611,7 +671,7 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Reality",
-    "vote_average": 6.275,
+    "vote_average": 6.3,
     "vote_count": 100,
     "youtube_theme_added": 1715472388,
     "youtube_theme_added_by": "2215838",

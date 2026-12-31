@@ -51,19 +51,19 @@
     ],
     "last_air_date": "2026-12-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-23",
-        "episode_number": 5,
+        "air_date": "2026-12-30",
+        "episode_number": 7,
         "episode_type": "standard",
-        "id": 8138150,
-        "name": "Worlds Collide",
-        "overview": "The game has changed! Ten eliminated players earn a second chance at the $5,000,000 grand prize and storm back into Beast City hungry for revenge. Then the infamous Cube returns where players can bribe each other with everything they've won. Everyone has a price. Who's willing to pay it?",
+        "id": 8138152,
+        "name": "One Drop From Elimination",
+        "overview": "A test of memory, precision, and laser focus determines who advances to the Top 10 as one player risks it all to survive. Then, Beast City plunges into chaos as the $1,000,000 Split or Steal returns with an emotional twist that turns the game upside down.",
         "production_code": null,
-        "runtime": 56,
+        "runtime": 52,
         "season_number": 3,
         "show_id": 249522,
-        "still_path": "/foMGCpvwxJsYuvD8W3ibgZgD9xY.jpg",
-        "vote_average": 10.0,
-        "vote_count": 2
+        "still_path": "/dymlkVJN5fbSXXEiqv8Dyvw2SpO.jpg",
+        "vote_average": 7.0,
+        "vote_count": 1
     },
     "name": "Beast Games",
     "networks": [
@@ -75,19 +75,19 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2026-12-30",
-        "episode_number": 6,
+        "air_date": "2027-01-06",
+        "episode_number": 8,
         "episode_type": "standard",
-        "id": 8138151,
-        "name": "Last Ship Standing",
-        "overview": "It's a battle on the water as teams scramble to blast each other's ships out of the ocean. The last team standing decides who goes home for good, but the deadliest shot of the day might come from within: a secret $1,000,000 offer that tests the loyalty of every team captain. Who will sink their own ship and send their entire team down with it?",
+        "id": 8138153,
+        "name": "Split $1,000,000 or Steal It All?",
+        "overview": "",
         "production_code": null,
-        "runtime": 45,
+        "runtime": null,
         "season_number": 3,
         "show_id": 249522,
-        "still_path": "/Ah157pzZAEwce91Nrf1dlFDKXE3.jpg",
-        "vote_average": 9.0,
-        "vote_count": 1
+        "still_path": "/6pDfGLlZxtLaOWnKt1GJ6aOXvXt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "number_of_episodes": 30,
     "number_of_seasons": 3,
@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Beast Games",
     "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-    "popularity": 35.2179,
+    "popularity": 37.7884,
     "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
     "production_companies": [
         {
@@ -176,7 +176,7 @@
             "overview": "In Season Three, MrBeast unites competitors from every corner of the planet, each representing their nation in the battle for $5,000,000. Challenges of strength, skill, and strategy push every player to their limit, while bribes, betrayals, and twists reveal just how far they'll go for a chance at life-changing money. Alliances cross borders. Rivalries divide continents. Only one will emerge victorious. Who will take home the glory for their nation and be crowned the Beast Games world champion?",
             "poster_path": "/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
             "season_number": 3,
-            "vote_average": 9.6
+            "vote_average": 8.9
         }
     ],
     "softcore": false,

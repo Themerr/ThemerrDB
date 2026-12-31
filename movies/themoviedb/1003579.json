@@ -13,12 +13,12 @@
             "name": "Fantasy"
         },
         {
-            "id": 28,
-            "name": "Action"
-        },
-        {
             "id": 9648,
             "name": "Mystery"
+        },
+        {
+            "id": 28,
+            "name": "Action"
         }
     ],
     "homepage": "https://www.warnerbros.com/movies/batman-doom-came-gotham",
@@ -30,7 +30,7 @@
     "original_language": "en",
     "original_title": "Batman: The Doom That Came to Gotham",
     "overview": "Explorer Bruce Wayne accidentally unleashes an ancient evil, and returns to Gotham after being away for two decades. There, Batman battles Lovecraftian supernatural forces and encounters allies and enemies such as Green Arrow, Ra's al Ghul, Mr. Freeze, Killer Croc, Two-Face and James Gordon.",
-    "popularity": 2.1567,
+    "popularity": 2.1414,
     "poster_path": "/sKWN5ZzDxnfVixUavs09HfBCCA3.jpg",
     "production_companies": [
         {

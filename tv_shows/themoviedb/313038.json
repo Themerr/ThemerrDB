@@ -14,10 +14,12 @@
             "name": "Animation"
         }
     ],
-    "homepage": "",
+    "homepage": "https://www.warnerbros.com/movies/animatrix",
     "id": 313038,
     "in_production": false,
-    "languages": [],
+    "languages": [
+        "en"
+    ],
     "last_air_date": "2003-06-03",
     "last_episode_to_air": {
         "air_date": "2003-06-03",
@@ -26,7 +28,7 @@
         "id": 6908129,
         "name": "Matriculated",
         "overview": "The human resistance works to convert a sentinel to their side.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 16,
         "season_number": 1,
         "show_id": 313038,
@@ -40,12 +42,13 @@
     "number_of_episodes": 9,
     "number_of_seasons": 1,
     "origin_country": [
-        "US"
+        "US",
+        "JP"
     ],
     "original_language": "en",
     "original_name": "The Animatrix",
     "overview": "Straight from the creators of the groundbreaking Matrix trilogy, this collection of short animated films from the world's leading anime directors fuses computer graphics and Japanese anime to provide the background of the Matrix universe and the conflict between man and machines. The shorts include Final Flight of the Osiris, The Second Renaissance, Kid's Story, Program, World Record, Beyond, A Detective Story and Matriculated.",
-    "popularity": 5.6557,
+    "popularity": 5.3815,
     "poster_path": "/3lKYUWSHUeKpfyBOjATX3GkSCzn.jpg",
     "production_companies": [
         {
@@ -93,11 +96,17 @@
         }
     ],
     "softcore": false,
-    "spoken_languages": [],
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.056,
+    "vote_average": 8.1,
     "vote_count": 9,
     "youtube_theme_added": 1788425020,
     "youtube_theme_added_by": "21358555",
