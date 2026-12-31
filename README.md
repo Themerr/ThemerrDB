@@ -188,8 +188,11 @@ Publish the organization site before switching clients to the database's new URL
 
 ## Projects using ThemerrDB
 
-- [Themerr](https://github.com/Themerr/Themerr)
-- [Themerr-jellyfin](https://github.com/Themerr/Themerr-jellyfin) `(archived)`
-- [Themerr-kodi](https://github.com/Themerr/Themerr-kodi) `(archived)`
+| Project                                                                                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr](https://github.com/Themerr/Themerr)                                                        |
+| <img src="https://gitlab.com/uploads/-/system/project/avatar/9945251/tmm.png" width="24" alt=""> [tinyMediaManager](https://gitlab.com/tinyMediaManager/tinyMediaManager) |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr-jellyfin](https://github.com/Themerr/Themerr-jellyfin) `(archived)`                         |
+| <img src="https://github.com/Themerr.png?size=24" width="24" alt=""> [Themerr-kodi](https://github.com/Themerr/Themerr-kodi) `(archived)`                                 |
 
 Something missing? Let us know by opening a PR to update the README.
