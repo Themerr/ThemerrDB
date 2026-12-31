@@ -26,8 +26,8 @@
             "softcore": false,
             "title": "Toy Story",
             "video": false,
-            "vote_average": 8.0,
-            "vote_count": 21082
+            "vote_average": 7.992,
+            "vote_count": 21085
         },
         {
             "adult": false,
@@ -48,8 +48,8 @@
             "softcore": false,
             "title": "Toy Story 2",
             "video": false,
-            "vote_average": 7.625,
-            "vote_count": 15769
+            "vote_average": 7.626,
+            "vote_count": 15771
         },
         {
             "adult": false,
@@ -71,7 +71,7 @@
             "title": "Toy Story 3",
             "video": false,
             "vote_average": 7.818,
-            "vote_count": 16642
+            "vote_count": 16645
         },
         {
             "adult": false,
@@ -94,7 +94,7 @@
             "title": "Toy Story 4",
             "video": false,
             "vote_average": 7.454,
-            "vote_count": 11298
+            "vote_count": 11301
         },
         {
             "adult": false,
@@ -116,8 +116,8 @@
             "softcore": false,
             "title": "Toy Story 5",
             "video": false,
-            "vote_average": 8.179,
-            "vote_count": 3092
+            "vote_average": 8.177,
+            "vote_count": 3096
         }
     ],
     "poster_path": "/rki5qLuwb0xnnE9seehxO9TlLhW.jpg",
