@@ -33,9 +33,9 @@
     "id": 93870,
     "in_production": true,
     "languages": [
+        "de",
         "en",
-        "hu",
-        "de"
+        "hu"
     ],
     "last_air_date": "2025-01-26",
     "last_episode_to_air": {
@@ -45,12 +45,12 @@
         "id": 5755687,
         "name": "Episode 6",
         "overview": "The SAS return to Britain and are given some time to decompress from the events in Italy. Bill is shocked to hear about the intended role for the SAS in the invasion of France.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 58,
         "season_number": 2,
         "show_id": 93870,
         "still_path": "/kNiZy5ZYVK62WhfsHuFqxTiknDH.jpg",
-        "vote_average": 7.65,
+        "vote_average": 7.7,
         "vote_count": 10
     },
     "name": "SAS Rogue Heroes",
@@ -118,6 +118,11 @@
     "softcore": false,
     "spoken_languages": [
         {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
             "english_name": "English",
             "iso_639_1": "en",
             "name": "English"
@@ -126,18 +131,13 @@
             "english_name": "Hungarian",
             "iso_639_1": "hu",
             "name": "magyar"
-        },
-        {
-            "english_name": "German",
-            "iso_639_1": "de",
-            "name": "Deutsch"
         }
     ],
     "status": "Returning Series",
     "tagline": "Who dares wins.",
     "type": "Scripted",
-    "vote_average": 7.785,
-    "vote_count": 247,
+    "vote_average": 7.79,
+    "vote_count": 248,
     "youtube_theme_added": 1797027987,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {
