@@ -1,0 +1,119 @@
+{
+    "adult": false,
+    "backdrop_path": "/2hABgVIhalvUB30Z2kIPVv8YX9n.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/z5Wj3wkksrRjyjhZ2flr00gSjTR.jpg",
+        "id": 124492,
+        "name": "The Dirty Dozen Collection",
+        "poster_path": "/g8BP6WcJoNEaOhUrjp6EAMLkamX.jpg"
+    },
+    "budget": 5400000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10752,
+            "name": "War"
+        }
+    ],
+    "homepage": "",
+    "id": 1654,
+    "imdb_id": "tt0061578",
+    "origin_country": [
+        "GB",
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Dirty Dozen",
+    "overview": "12 American military prisoners in World War II are ordered to infiltrate a well-guarded enemy ch\u00e2teau and kill the Nazi officers vacationing there. The soldiers, most of whom are facing death sentences for a variety of violent crimes, agree to the mission and the possible commuting of their sentences.",
+    "popularity": 7.7916,
+    "poster_path": "/tFWWsuhp22zJ6OG6QepJIiPUfeF.jpg",
+    "production_companies": [
+        {
+            "id": 14159,
+            "logo_path": "/37ARKvgRg0MZbmCKJXQZ7Yv1Rv9.png",
+            "name": "Seven Arts Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 79298,
+            "logo_path": null,
+            "name": "MKH",
+            "origin_country": "GB"
+        },
+        {
+            "id": 21,
+            "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+            "name": "Metro-Goldwyn-Mayer",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1967-06-15",
+    "revenue": 45300000,
+    "runtime": 149,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Latin",
+            "iso_639_1": "la",
+            "name": "Latin"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Train them! Excite them! Arm them!...Then turn them loose on the Nazis!",
+    "title": "The Dirty Dozen",
+    "video": false,
+    "vote_average": 7.587,
+    "vote_count": 1423,
+    "youtube_theme_added": 1798830240,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "mzylijGfBwQ"
+    },
+    "youtube_theme_edited": 1798830240,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=mzylijGfBwQ"
+}
