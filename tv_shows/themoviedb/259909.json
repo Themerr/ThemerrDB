@@ -46,7 +46,7 @@
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/6lXnhmNNCJ50b64LuQA0qPJrUPx.jpg",
-        "vote_average": 8.588,
+        "vote_average": 8.6,
         "vote_count": 34
     },
     "name": "Dexter: Resurrection",
@@ -64,14 +64,14 @@
         "episode_type": "finale",
         "id": 7784673,
         "name": "Now You See Me",
-        "overview": "A surprise confronts Dexter Morgan with uncertainty.",
+        "overview": "A surprise leaves Dexter facing an uncertain road ahead.",
         "production_code": "",
         "runtime": 52,
         "season_number": 2,
         "show_id": 259909,
         "still_path": "/4UCIbRJ6cU35rnbCH2twkGUSNeF.jpg",
-        "vote_average": 10.0,
-        "vote_count": 1
+        "vote_average": 8.75,
+        "vote_count": 4
     },
     "number_of_episodes": 20,
     "number_of_seasons": 2,
@@ -150,7 +150,7 @@
             "overview": "Season 2 finds Dexter caught between two killers, one notorious and the other terrorizing New York in ways no one ever anticipated, all while battling his greatest enemy yet, a mid-life crisis. Harrison continues his own pursuit of justice as father and son face their darkest chapter.",
             "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
             "season_number": 2,
-            "vote_average": 8.6
+            "vote_average": 8.5
         }
     ],
     "softcore": false,

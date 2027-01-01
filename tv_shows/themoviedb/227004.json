@@ -60,8 +60,8 @@
         "season_number": 1,
         "show_id": 227004,
         "still_path": "/4Ov0AxByPUbNdDDZ9Oo2DcEror8.jpg",
-        "vote_average": 6.5,
-        "vote_count": 11
+        "vote_average": 6.583,
+        "vote_count": 12
     },
     "name": "The Brothers Sun",
     "networks": [
@@ -130,14 +130,14 @@
     "status": "Canceled",
     "tagline": "Blood runs in the family.",
     "type": "Scripted",
-    "vote_average": 7.543,
-    "vote_count": 247,
+    "vote_average": 7.542,
+    "vote_count": 249,
     "youtube_theme_added": 1797037187,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-25",
+        "checked_on": "2027-01-01",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

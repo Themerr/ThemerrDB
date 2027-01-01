@@ -27,7 +27,7 @@
             "title": "Kung Fu Panda",
             "video": false,
             "vote_average": 7.349,
-            "vote_count": 13376
+            "vote_count": 13380
         },
         {
             "adult": false,
@@ -50,7 +50,7 @@
             "title": "Kung Fu Panda 2",
             "video": false,
             "vote_average": 7.093,
-            "vote_count": 8417
+            "vote_count": 8419
         },
         {
             "adult": false,
@@ -74,7 +74,7 @@
             "title": "Kung Fu Panda 3",
             "video": false,
             "vote_average": 6.94,
-            "vote_count": 6981
+            "vote_count": 6984
         },
         {
             "adult": false,
@@ -97,8 +97,8 @@
             "softcore": false,
             "title": "Kung Fu Panda 4",
             "video": false,
-            "vote_average": 6.961,
-            "vote_count": 3817
+            "vote_average": 6.96,
+            "vote_count": 3818
         }
     ],
     "poster_path": "/xoYc0RYKSc3xC4S9OpPZxKocKtj.jpg",
@@ -107,7 +107,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-25",
+        "checked_on": "2027-01-01",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

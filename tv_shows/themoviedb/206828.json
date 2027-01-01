@@ -30,9 +30,7 @@
     "homepage": "https://www.hbo.com/content/dtf-st-louis",
     "id": 206828,
     "in_production": false,
-    "languages": [
-        "en"
-    ],
+    "languages": [],
     "last_air_date": "2026-04-12",
     "last_episode_to_air": {
         "air_date": "2026-04-12",
@@ -41,7 +39,7 @@
         "id": 6893551,
         "name": "No One's Normal. It Just Looks That Way from Across the Street",
         "overview": "With Tiger Tiger out of the picture, Clark proposes a new plan. After a series of revelations, Plumb and Homer are forced to question everything they thought they knew about the case.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 56,
         "season_number": 1,
         "show_id": 206828,
@@ -120,13 +118,7 @@
         }
     ],
     "softcore": false,
-    "spoken_languages": [
-        {
-            "english_name": "English",
-            "iso_639_1": "en",
-            "name": "English"
-        }
-    ],
+    "spoken_languages": [],
     "status": "Ended",
     "tagline": "You never know which way a friendship will swing.",
     "type": "Miniseries",
@@ -137,7 +129,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-17",
-        "checked_on": "2026-12-25",
+        "checked_on": "2027-01-01",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},
