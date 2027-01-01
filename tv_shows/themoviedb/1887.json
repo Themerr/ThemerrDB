@@ -1,0 +1,176 @@
+{
+    "adult": false,
+    "backdrop_path": "/nJZKoCSZz13liBNhyzLLWqnXndp.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257182819c29571140a31ae",
+            "gender": 2,
+            "id": 114383,
+            "name": "Herman van Veen",
+            "original_name": "Herman van Veen",
+            "profile_path": "/7KMz5fQkhM4wLi9C0wKNWX4WTFU.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "1989-04-03",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10762,
+            "name": "Kids"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 1887,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "1990-03-29",
+    "last_episode_to_air": {
+        "air_date": "1990-03-29",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 118482,
+        "name": "Happily ever after",
+        "overview": "Alfred and Winnie quarrel. Dolf escapes from prison and takes Winnie as a hostage. Alfred and the professor do everything they can to find the villain and the girl.",
+        "production_code": "Avontuur 3",
+        "runtime": 25,
+        "season_number": 2,
+        "show_id": 1887,
+        "still_path": "/jM14CwTE58dzvhw2cqX9YLi9VTJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Alfred J. Kwak",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 52,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u5c0f\u3055\u306a\u30a2\u30d2\u30eb\u306e\u5927\u304d\u306a\u611b\u306e\u7269\u8a9e \u3042\u3072\u308b\u306e\u30af\u30ef\u30c3\u30af",
+    "overview": "Alfred J. Kwak lost his parents when he was just a duckling. Raised by a mole, the brave duck grows up to have lots of adventures around the world.",
+    "popularity": 14.0046,
+    "poster_path": "/2L2MPMiIduc0GFN8hA8kWZ5c4Yb.jpg",
+    "production_companies": [
+        {
+            "id": 10268,
+            "logo_path": null,
+            "name": "Telecable Benelux B.V.",
+            "origin_country": "NL"
+        },
+        {
+            "id": 29459,
+            "logo_path": "/el8phAL6Xa6vXvvaQNiELmEOgx8.png",
+            "name": "VARA",
+            "origin_country": "NL"
+        },
+        {
+            "id": 4606,
+            "logo_path": "/otZHbf1HmzLRQsZFSqJXkf8EHz7.png",
+            "name": "ZDF",
+            "origin_country": "DE"
+        },
+        {
+            "id": 981,
+            "logo_path": "/pkrdO9ykplO4Zc8edikoSX5APUN.png",
+            "name": "TVE",
+            "origin_country": "ES"
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        },
+        {
+            "iso_3166_1": "NL",
+            "name": "Netherlands"
+        },
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1989-04-03",
+            "episode_count": 26,
+            "id": 5418,
+            "name": "\u30b7\u30fc\u30ba\u30f31",
+            "overview": "",
+            "poster_path": "/tGLpCwfJU6tkf1E6KBELuuhP0La.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1989-10-02",
+            "episode_count": 26,
+            "id": 5419,
+            "name": "\u30b7\u30fc\u30ba\u30f32",
+            "overview": "",
+            "poster_path": "/iXJcjAVpu1tjXFwxqbp949k8u6H.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.576,
+    "vote_count": 46,
+    "youtube_theme_added": 1798829094,
+    "youtube_theme_added_by": "375145938",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KsIDLzmo_p4"
+    },
+    "youtube_theme_edited": 1798829094,
+    "youtube_theme_edited_by": "375145938",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=KsIDLzmo_p4"
+}
