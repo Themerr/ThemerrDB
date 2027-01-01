@@ -1,0 +1,169 @@
+{
+    "adult": false,
+    "backdrop_path": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        23
+    ],
+    "first_air_date": "2024-04-07",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.vap.co.jp/the-fable-anime/",
+    "id": 238843,
+    "in_production": true,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2024-09-29",
+    "last_episode_to_air": {
+        "air_date": "2024-09-29",
+        "episode_number": 25,
+        "episode_type": "finale",
+        "id": 5343493,
+        "name": "Imagination Man",
+        "overview": "Isaki arranges for a getaway car but runs into a snag. Otherwise, life goes on for everyone else.",
+        "production_code": "",
+        "runtime": 23,
+        "season_number": 1,
+        "show_id": 238843,
+        "still_path": "/jPAOqIibVwFRoS7CYErx2dIEzjq.jpg",
+        "vote_average": 6.6,
+        "vote_count": 7
+    },
+    "name": "The Fable",
+    "networks": [
+        {
+            "id": 57,
+            "logo_path": "/uxaXSoT8K0S2NE5PWsBpHUl3GGU.png",
+            "name": "Nippon TV",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": {
+        "air_date": "2027-01-09",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 7101544,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 2,
+        "show_id": 238843,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "number_of_episodes": 26,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30b6\u30fb\u30d5\u30a1\u30d6\u30eb",
+    "overview": "A legendary hitman trained to become the world's best assassin is asked to lay low for a year by the head of his crime family.",
+    "popularity": 24.6206,
+    "poster_path": "/qvRIgZQBi9rfxhYe8es3CKWTUSJ.jpg",
+    "production_companies": [
+        {
+            "id": 4262,
+            "logo_path": "/K1m4DWOObFOKCJp6XGOskEKymE.png",
+            "name": "Tezuka Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 59118,
+            "logo_path": "/9nTCEBgGaaI5swkv8gy2vny0Mb5.png",
+            "name": "Kodansha",
+            "origin_country": "JP"
+        },
+        {
+            "id": 6755,
+            "logo_path": "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+            "name": "Nippon Television Network Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 11725,
+            "logo_path": "/3OZxd70DZ1LbVelmZK8mR5FIXxO.png",
+            "name": "VAP",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-04-07",
+            "episode_count": 25,
+            "id": 364363,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/aQeVABaQ7gZedtmtDRwhrgOQwgq.jpg",
+            "season_number": 1,
+            "vote_average": 6.5
+        },
+        {
+            "air_date": "2027-01-09",
+            "episode_count": 1,
+            "id": 508434,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/d0ezMaPj86ZQIJnYIZdbZqUeaHu.jpg",
+            "season_number": 2,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.7,
+    "vote_count": 55,
+    "youtube_theme_added": 1798834612,
+    "youtube_theme_added_by": "183860647",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "C8548IZvdTE"
+    },
+    "youtube_theme_edited": 1798834612,
+    "youtube_theme_edited_by": "183860647",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=C8548IZvdTE"
+}
