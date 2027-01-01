@@ -1,0 +1,104 @@
+{
+    "adult": false,
+    "backdrop_path": "/17s9ojb8j8QnBGCfqDUJraXLlFi.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "https://www.productionig.com/contents/works_sp/14_/index.html",
+    "id": 919,
+    "imdb_id": "tt0275230",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "BLOOD THE LAST VAMPIRE",
+    "overview": "In Japan, the vampire-hunter Saya, who is a powerful original, is sent by her liaison with the government, David, posed as a teenage student to the Yokota High School on the eve of Halloween to hunt down vampires. Saya asks David to give a new katana to her. Soon she saves the school nurse Makiho Amano from two vampires disguised of classmates and Makiho witnesses her fight against the powerful demon.",
+    "popularity": 3.0832,
+    "poster_path": "/uRwR5lcl55n5JSaTiYPwp5KjP6A.jpg",
+    "production_companies": [
+        {
+            "id": 529,
+            "logo_path": "/rwB6w2aPENQbx756pBWSw44Ouk.png",
+            "name": "Production I.G",
+            "origin_country": "JP"
+        },
+        {
+            "id": 50829,
+            "logo_path": null,
+            "name": "SPE Visual Works",
+            "origin_country": "JP"
+        },
+        {
+            "id": 30794,
+            "logo_path": "/14dfdpGLgh7dRVR7EkXX8oFCF8g.png",
+            "name": "Sony Computer Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 289513,
+            "logo_path": null,
+            "name": "I.G Plus",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2000-11-18",
+    "revenue": 0,
+    "runtime": 48,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Where evil grows, she preys.",
+    "title": "Blood: The Last Vampire",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 397,
+    "youtube_theme_added": 1798827250,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "F1AeEaMEB2E"
+    },
+    "youtube_theme_edited": 1798827250,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=F1AeEaMEB2E"
+}
