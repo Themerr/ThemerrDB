@@ -1,0 +1,100 @@
+{
+    "adult": false,
+    "backdrop_path": "/4xAxAvrcnelGOBA5mQsW0aEHpqW.jpg",
+    "belongs_to_collection": null,
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 4105,
+    "imdb_id": "tt0096933",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Black Rain",
+    "overview": "Two New York cops get involved in a gang war between members of the Yakuza, the Japanese Mafia. They arrest one of their killers and are ordered to escort him back to Japan. However, in Japan he manages to escape, and as they try to track him down, they get deeper and deeper into the Japanese Mafia scene and they have to learn that they can only win by playing the game\u2014the Japanese way.",
+    "popularity": 6.0133,
+    "poster_path": "/funhGWt9ee3Uwb6Ar8SGCCvbJdV.jpg",
+    "production_companies": [
+        {
+            "id": 1561,
+            "logo_path": null,
+            "name": "Pegasus Film Partners",
+            "origin_country": ""
+        },
+        {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 14361,
+            "logo_path": null,
+            "name": "Jaffe-Lansing",
+            "origin_country": ""
+        },
+        {
+            "id": 309046,
+            "logo_path": null,
+            "name": "Michael Douglas Productions",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1989-09-22",
+    "revenue": 134212055,
+    "runtime": 125,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "An American cop in Japan. Their country. Their laws. Their game. His rules.",
+    "title": "Black Rain",
+    "video": false,
+    "vote_average": 6.575,
+    "vote_count": 1354,
+    "youtube_theme_added": 1798832006,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "8IL9S5iB4aA"
+    },
+    "youtube_theme_edited": 1798832006,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=8IL9S5iB4aA"
+}
