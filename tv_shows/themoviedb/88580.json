@@ -1,6 +1,6 @@
 {
     "adult": false,
-    "backdrop_path": "/z04L1YRsQ1x7H4tN2BqIKD0Ker0.jpg",
+    "backdrop_path": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
     "created_by": [
         {
             "credit_id": "68ada489fb7c180113a9ac63",
@@ -59,7 +59,7 @@
         "id": 8355514,
         "name": "Episode 1",
         "overview": "",
-        "production_code": "",
+        "production_code": null,
         "runtime": null,
         "season_number": 10,
         "show_id": 88580,
@@ -67,7 +67,7 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
-    "number_of_episodes": 155,
+    "number_of_episodes": 156,
     "number_of_seasons": 10,
     "origin_country": [
         "CN"
@@ -75,8 +75,8 @@
     "original_language": "zh",
     "original_name": "\u738b\u724c\u5bf9\u738b\u724c",
     "overview": "",
-    "popularity": 112.6967,
-    "poster_path": "/dJLq9SHSJ04sVghgStXR1ypGHDA.jpg",
+    "popularity": 84.2956,
+    "poster_path": "/kogycCzsTOcR6B6i0sGOdlVmXgb.jpg",
     "production_companies": [],
     "production_countries": [
         {
@@ -191,7 +191,7 @@
             "id": 567915,
             "name": "Season 10",
             "overview": "",
-            "poster_path": "/AoszYnlaolrf91Wnp7stisrLkFK.jpg",
+            "poster_path": "/kogycCzsTOcR6B6i0sGOdlVmXgb.jpg",
             "season_number": 10,
             "vote_average": 0.0
         }

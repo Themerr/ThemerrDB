@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="900" height="683" viewBox="0 0 900 683">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="900" height="717" viewBox="0 0 900 717">
 <title id="title">Open Theme Requests by Submitter</title>
-<desc id="desc">306 open · Updated 2026-12-31 UTC. All submitters with open theme requests, ordered by request count.</desc>
+<desc id="desc">322 open · Updated 2027-01-01 UTC. All submitters with open theme requests, ordered by request count.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f2f6ff}
 .muted{fill:#aabbd2;font-size:14px}
@@ -8,17 +8,17 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f2
 </style>
 <rect width="100%" height="100%" rx="16" fill="#101827"/>
 <text x="24" y="36" font-size="27" font-weight="700">Open Theme Requests by Submitter</text>
-<text class="muted" x="24" y="60">306 open · Updated 2026-12-31 UTC</text>
-<rect x="24" y="77" width="418" height="582" rx="10" fill="#172235"/>
-<rect x="458" y="77" width="418" height="582" rx="10" fill="#172235"/>
+<text class="muted" x="24" y="60">322 open · Updated 2027-01-01 UTC</text>
+<rect x="24" y="77" width="418" height="616" rx="10" fill="#172235"/>
+<rect x="458" y="77" width="418" height="616" rx="10" fill="#172235"/>
 <text x="42" y="99" font-size="14">@Kisnov</text>
 <text class="count" x="424" y="99" text-anchor="end">98</text>
 <rect x="42" y="104" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="42" y="104" width="382.00" height="4" rx="2" fill="#ffc785"/>
 <text x="42" y="133" font-size="14">@turtle12</text>
-<text class="count" x="424" y="133" text-anchor="end">69</text>
+<text class="count" x="424" y="133" text-anchor="end">82</text>
 <rect x="42" y="138" width="382" height="4" rx="2" fill="#2e405b"/>
-<rect x="42" y="138" width="268.96" height="4" rx="2" fill="#ffc785"/>
+<rect x="42" y="138" width="319.63" height="4" rx="2" fill="#ffc785"/>
 <text x="42" y="167" font-size="14">@jj3005</text>
 <text class="count" x="424" y="167" text-anchor="end">24</text>
 <rect x="42" y="172" width="382" height="4" rx="2" fill="#2e405b"/>
@@ -79,11 +79,15 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f2
 <text class="count" x="424" y="643" text-anchor="end">3</text>
 <rect x="42" y="648" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="42" y="648" width="11.69" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="99" font-size="14">@benmeyer50</text>
+<text x="42" y="677" font-size="14">@benmeyer50</text>
+<text class="count" x="424" y="677" text-anchor="end">2</text>
+<rect x="42" y="682" width="382" height="4" rx="2" fill="#2e405b"/>
+<rect x="42" y="682" width="7.80" height="4" rx="2" fill="#ffc785"/>
+<text x="476" y="99" font-size="14">@dave20070</text>
 <text class="count" x="858" y="99" text-anchor="end">2</text>
 <rect x="476" y="104" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="104" width="7.80" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="133" font-size="14">@dave20070</text>
+<text x="476" y="133" font-size="14">@NJ-MICHAEL</text>
 <text class="count" x="858" y="133" text-anchor="end">2</text>
 <rect x="476" y="138" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="138" width="7.80" height="4" rx="2" fill="#ffc785"/>
@@ -99,48 +103,52 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#f2
 <text class="count" x="858" y="235" text-anchor="end">2</text>
 <rect x="476" y="240" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="240" width="7.80" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="269" font-size="14">@CowiUY</text>
+<text x="476" y="269" font-size="14">@aiwillruleusall</text>
 <text class="count" x="858" y="269" text-anchor="end">1</text>
 <rect x="476" y="274" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="274" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="303" font-size="14">@CrowMash</text>
+<text x="476" y="303" font-size="14">@CowiUY</text>
 <text class="count" x="858" y="303" text-anchor="end">1</text>
 <rect x="476" y="308" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="308" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="337" font-size="14">@Harrymf281</text>
+<text x="476" y="337" font-size="14">@CrowMash</text>
 <text class="count" x="858" y="337" text-anchor="end">1</text>
 <rect x="476" y="342" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="342" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="371" font-size="14">@IsaTTeN</text>
+<text x="476" y="371" font-size="14">@exiledfathom-dotcom</text>
 <text class="count" x="858" y="371" text-anchor="end">1</text>
 <rect x="476" y="376" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="376" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="405" font-size="14">@Mcgowan412</text>
+<text x="476" y="405" font-size="14">@Harrymf281</text>
 <text class="count" x="858" y="405" text-anchor="end">1</text>
 <rect x="476" y="410" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="410" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="439" font-size="14">@Nevio024</text>
+<text x="476" y="439" font-size="14">@Mcgowan412</text>
 <text class="count" x="858" y="439" text-anchor="end">1</text>
 <rect x="476" y="444" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="444" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="473" font-size="14">@stewi6381</text>
+<text x="476" y="473" font-size="14">@Nevio024</text>
 <text class="count" x="858" y="473" text-anchor="end">1</text>
 <rect x="476" y="478" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="478" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="507" font-size="14">@supervo87</text>
+<text x="476" y="507" font-size="14">@stewi6381</text>
 <text class="count" x="858" y="507" text-anchor="end">1</text>
 <rect x="476" y="512" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="512" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="541" font-size="14">@TgirlAngela</text>
+<text x="476" y="541" font-size="14">@supervo87</text>
 <text class="count" x="858" y="541" text-anchor="end">1</text>
 <rect x="476" y="546" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="546" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="575" font-size="14">@TonyAsCut</text>
+<text x="476" y="575" font-size="14">@TgirlAngela</text>
 <text class="count" x="858" y="575" text-anchor="end">1</text>
 <rect x="476" y="580" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="580" width="3.90" height="4" rx="2" fill="#ffc785"/>
-<text x="476" y="609" font-size="14">@zdimension</text>
+<text x="476" y="609" font-size="14">@TonyAsCut</text>
 <text class="count" x="858" y="609" text-anchor="end">1</text>
 <rect x="476" y="614" width="382" height="4" rx="2" fill="#2e405b"/>
 <rect x="476" y="614" width="3.90" height="4" rx="2" fill="#ffc785"/>
+<text x="476" y="643" font-size="14">@zdimension</text>
+<text class="count" x="858" y="643" text-anchor="end">1</text>
+<rect x="476" y="648" width="382" height="4" rx="2" fill="#2e405b"/>
+<rect x="476" y="648" width="3.90" height="4" rx="2" fill="#ffc785"/>
 </svg>

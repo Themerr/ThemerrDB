@@ -55,8 +55,8 @@
         "episode_number": 7,
         "episode_type": "standard",
         "id": 8089585,
-        "name": "Episode 7",
-        "overview": "",
+        "name": "Tow the Line",
+        "overview": "Tensions erupt when Richard refuses to put hospital profits over patient care. Simone manages Wes' rare diagnosis; Link's painkiller misuse hits a breaking point, and Lucas and Dani's tension boils over.",
         "production_code": null,
         "runtime": null,
         "season_number": 23,
@@ -73,7 +73,7 @@
     "original_language": "en",
     "original_name": "Grey's Anatomy",
     "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-    "popularity": 217.9939,
+    "popularity": 205.9566,
     "poster_path": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
     "production_companies": [
         {
@@ -374,7 +374,7 @@
         },
         {
             "air_date": "2026-10-15",
-            "episode_count": 7,
+            "episode_count": 9,
             "id": 532939,
             "name": "Season 23",
             "overview": "",

@@ -47,7 +47,21 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-04-01",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8370196,
+        "name": "Episode 1",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 4,
+        "show_id": 76075,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 37,
     "number_of_seasons": 4,
     "origin_country": [
@@ -56,7 +70,7 @@
     "original_language": "ja",
     "original_name": "\u3086\u308b\u30ad\u30e3\u30f3\u25b3",
     "overview": "Nadeshiko, a high school student who had moved from Shizuoka to Yamanashi, decides to see the famous, 1000 yen-bill-featured Mount Fuji. Even though she manages to bike all the way to Motosu, she's forced to turn back because of worsening weather. Unable to set her eyes on her goal, she faints partway to her destination. When she wakes up, it's night, in a place she's never been before, with no way of knowing how to get home. Nadeshiko is saved when she encounters Rin, a girl who is out camping by herself. This outdoorsy girls story begins with this first encounter between Nadeshiko and Rin.",
-    "popularity": 52.4282,
+    "popularity": 47.5673,
     "poster_path": "/1c5xBDBQQwa1bvX5fibAeymReGg.jpg",
     "production_companies": [
         {
@@ -192,8 +206,8 @@
             "vote_average": 7.7
         },
         {
-            "air_date": null,
-            "episode_count": 0,
+            "air_date": "2027-04-01",
+            "episode_count": 1,
             "id": 503121,
             "name": "Season 4",
             "overview": "",

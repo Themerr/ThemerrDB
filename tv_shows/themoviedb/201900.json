@@ -31,7 +31,7 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-10-14",
+    "last_air_date": "2026-12-16",
     "last_episode_to_air": {
         "air_date": "2026-12-16",
         "episode_number": 1084,
@@ -50,14 +50,14 @@
     "name": "Dee Girls Talk",
     "networks": [
         {
-            "id": 5938,
-            "logo_path": "/9qagXCunwEv8MSQ0rnffHax0ijl.png",
-            "name": "\u4e1c\u68ee\u7efc\u5408",
+            "id": 2302,
+            "logo_path": "/pfSd7gAdUvOGmrY08HssUkKdoa7.png",
+            "name": "EBC Variety",
             "origin_country": "TW"
         }
     ],
     "next_episode_to_air": null,
-    "number_of_episodes": 1049,
+    "number_of_episodes": 1084,
     "number_of_seasons": 1,
     "origin_country": [
         "TW"
@@ -65,7 +65,7 @@
     "original_language": "zh",
     "original_name": "\u5c0f\u59d0\u4e0d\u7199\u5a23",
     "overview": "",
-    "popularity": 48.92,
+    "popularity": 45.9914,
     "poster_path": "/hEi1zZmS0Bgm8j2X7j8Rvv2yfHJ.jpg",
     "production_companies": [],
     "production_countries": [],

@@ -32,21 +32,21 @@
     ],
     "last_air_date": "2024-10-19",
     "last_episode_to_air": {
-        "air_date": "2024-10-19",
-        "episode_number": 14,
-        "episode_type": "finale",
-        "id": 5672922,
-        "name": "SHINOBUMONOGATARI Shinobu Mustard (6)",
-        "overview": "Koyomi joins the girls' basketball meetup and asks them what the five missing people have in common. He reaches a certain conviction as he listens to them and quickly leaves. In the meantime, who paid Suicide-Master a visit, as she was waiting alone at the Kanbaru residence...?",
-        "production_code": "",
-        "runtime": 27,
+        "air_date": "2026-12-31",
+        "episode_number": 16,
+        "episode_type": "standard",
+        "id": 8367998,
+        "name": "WAZAMONOGATARI Karen Ogre (2)",
+        "overview": "Just before she could fall from Mount Senshin, Karen is saved by a young girl with a blonde bob haircut: Shinobu Oshino. After Karen is saved by her a second time, she finally reaches the last mountain. As she makes her way through the thick fog, a familiar sound reaches her ears...",
+        "production_code": null,
+        "runtime": 24,
         "season_number": 5,
         "show_id": 46195,
-        "still_path": "/6iCTB3Ek8gchOMKAISXFDu7AYKe.jpg",
-        "vote_average": 10.0,
-        "vote_count": 2
+        "still_path": "/6rFjfWNpAGFQfVLEFVp1Ugv2I2q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
-    "name": "Monogatari",
+    "name": "MONOGATARI Series",
     "networks": [
         {
             "id": 861,
@@ -85,22 +85,8 @@
             "origin_country": "JP"
         }
     ],
-    "next_episode_to_air": {
-        "air_date": "2026-12-31",
-        "episode_number": 15,
-        "episode_type": "standard",
-        "id": 7448847,
-        "name": "WAZAMONOGATARI: Karen Ogre",
-        "overview": "",
-        "production_code": null,
-        "runtime": null,
-        "season_number": 5,
-        "show_id": 46195,
-        "still_path": "/xRlyRdHJl1R63ktBfMyuz28Dt7N.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "number_of_episodes": 73,
+    "next_episode_to_air": null,
+    "number_of_episodes": 74,
     "number_of_seasons": 5,
     "origin_country": [
         "JP"
@@ -108,7 +94,7 @@
     "original_language": "ja",
     "original_name": "\u5316\u7269\u8a9e",
     "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
-    "popularity": 134.9691,
+    "popularity": 113.3313,
     "poster_path": "/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
     "production_companies": [
         {
@@ -195,7 +181,7 @@
         },
         {
             "air_date": "2024-07-06",
-            "episode_count": 15,
+            "episode_count": 17,
             "id": 400986,
             "name": "MONOGATARI Series OFF & MONSTER Season",
             "overview": "After graduating from high school, the story of Koyomi Araragi came to an end. This time, it truly ended. However, the story of the girls who were saved by Araragi was not over. It is a prequel, or perhaps a sequel to their struggles in youth.",

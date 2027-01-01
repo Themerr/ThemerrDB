@@ -35,7 +35,7 @@
         "name": "Episode 1",
         "overview": "",
         "production_code": null,
-        "runtime": null,
+        "runtime": 50,
         "season_number": 9,
         "show_id": 103397,
         "still_path": "/spLADtXowGInpAG9vRi32zbUPnI.jpg",
@@ -74,7 +74,7 @@
     "original_language": "zh",
     "original_name": "\u5b88\u62a4\u89e3\u653e\u897f",
     "overview": "",
-    "popularity": 6.7754,
+    "popularity": 6.5704,
     "poster_path": "/3gIc5PjBV3LmMODWKkAaY5CnGy1.jpg",
     "production_companies": [
         {

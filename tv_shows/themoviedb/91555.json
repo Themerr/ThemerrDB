@@ -24,19 +24,19 @@
     ],
     "last_air_date": "2026-12-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-23",
-        "episode_number": 51,
+        "air_date": "2026-12-30",
+        "episode_number": 52,
         "episode_type": "standard",
-        "id": 8117238,
-        "name": "December 23, 2026: Holiday Bash 2026",
-        "overview": "AEW Dynamite: Holiday Bash is live from the Wintrust Arena in Chicago, Illinois. The final combatants from the Casino Battle Royale will face off as Nick Wayne battles Wardlow and Konosuke Takeshita in a three-way match. Following Saturday's ladder match at Worlds End, the AEW World Championship is no longer vacant. Tune in for the final AEW Dynamite broadcast of 2026!",
+        "id": 8370170,
+        "name": "Best of Dynamite 2026",
+        "overview": "Best of Dynamite 2026: a look back at the top matches and moments from AEW Dynamite's 2026 season, airing in Dynamite's regular Wednesday slot.",
         "production_code": null,
-        "runtime": 152,
+        "runtime": 96,
         "season_number": 8,
         "show_id": 91555,
-        "still_path": "/o2Zeu0ZfEmze6vdB3i645kjWvBl.jpg",
-        "vote_average": 7.0,
-        "vote_count": 1
+        "still_path": "/ylAetb5T9D1qJSBoXVMdNuR0Rk6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
     },
     "name": "All Elite Wrestling: Dynamite",
     "networks": [
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 89.3932,
+    "popularity": 90.7301,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {
@@ -175,7 +175,7 @@
         },
         {
             "air_date": "2026-01-07",
-            "episode_count": 51,
+            "episode_count": 52,
             "id": 489200,
             "name": "Season 8",
             "overview": "",
