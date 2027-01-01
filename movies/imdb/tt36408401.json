@@ -1,0 +1,100 @@
+{
+    "adult": false,
+    "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/5t6J9C1nRESZtk6Ovs6OUDYHVV.jpg",
+        "id": 1458846,
+        "name": "Once Upon a Time in... Hollywood Collection",
+        "poster_path": "/ifmCtmyNsyMiQtM6d3JWdJtq4vQ.jpg"
+    },
+    "budget": 200000000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.cliffboothfilm.com",
+    "id": 1457866,
+    "imdb_id": "tt36408401",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "popularity": 196.8536,
+    "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "production_companies": [
+        {
+            "id": 178464,
+            "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+            "name": "Netflix",
+            "origin_country": "US"
+        },
+        {
+            "id": 81,
+            "logo_path": "/8wOfUhA7vwU2gbPjQy7Vv3EiF0o.png",
+            "name": "Plan B Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2026-11-24",
+    "revenue": 0,
+    "runtime": 143,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Tagalog",
+            "iso_639_1": "tl",
+            "name": ""
+        }
+    ],
+    "status": "Released",
+    "tagline": "Penniless, pitiless... principled.",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "video": false,
+    "vote_average": 7.257,
+    "vote_count": 586,
+    "youtube_theme_added": 1798828283,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "r__PpIEQlDI"
+    },
+    "youtube_theme_edited": 1798828283,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=r__PpIEQlDI"
+}
