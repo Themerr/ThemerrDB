@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/1Kzrk49o1oX15yqjWVuGPAEnjgd.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/lCTHir1L6IDfHNv8U1skkGQnImr.jpg",
+        "id": 3963,
+        "name": "The Crimson Rivers Collection",
+        "poster_path": "/m2sYTskB7ctwX29Hmm43viKNUww.jpg"
+    },
+    "budget": 2365000,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 60670,
+    "imdb_id": "tt0228786",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Les Rivi\u00e8res pourpres",
+    "overview": "Two French policemen, one investigating a grisly murder at a remote mountain college, the other working on the desecration of a young girl's grave by skinheads, are brought together by the clues from their respective cases. Soon after they start working together, more murders are committed, and the pair begin to discover just what dark secrets are behind the killings.",
+    "popularity": 4.2555,
+    "poster_path": "/npvDhiKkpQBuTaQ8cbWRT2iEfkE.jpg",
+    "production_companies": [
+        {
+            "id": 9,
+            "logo_path": "/h4zSRszvKHr1tjqEp8voJVahuza.png",
+            "name": "Gaumont",
+            "origin_country": "FR"
+        },
+        {
+            "id": 356,
+            "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+            "name": "TF1 Films Production",
+            "origin_country": "FR"
+        },
+        {
+            "id": 22997,
+            "logo_path": "/niPdWsCgM1HoAEnh3Z200V4nDIo.png",
+            "name": "L\u00e9gende Films",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2000-09-27",
+    "revenue": 0,
+    "runtime": 106,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Evil rises to new heights.",
+    "title": "The Crimson Rivers",
+    "video": false,
+    "vote_average": 6.927,
+    "vote_count": 1877,
+    "youtube_theme_added": 1798827866,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "-fPP_ewOpQM"
+    },
+    "youtube_theme_edited": 1798827866,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=-fPP_ewOpQM"
+}
