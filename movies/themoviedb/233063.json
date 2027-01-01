@@ -1,0 +1,80 @@
+{
+    "adult": false,
+    "backdrop_path": "/p8LlfRewGJkf67UhVM0s70IfNBt.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/tj2K4AL9UpCk52d0XZls9XUmFe2.jpg",
+        "id": 344555,
+        "name": "Suck Me Shakespeer Collection",
+        "poster_path": "/81c2mJyT0PaKaG9v7J5ANh9YR8x.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://fjg-film.de/",
+    "id": 233063,
+    "imdb_id": "tt2987732",
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_title": "Fack ju G\u00f6hte",
+    "overview": "Ex-con Zeki M\u00fcller goes undercover as a teacher at a below average Gymnasium to find money he'd stashed prior to incarceration.",
+    "popularity": 2.5926,
+    "poster_path": "/hV88MiailtnGVF6rbp6Ug6UBKYS.jpg",
+    "production_companies": [
+        {
+            "id": 5754,
+            "logo_path": "/lYPqogOigbGMmErpSBBn2SnVypQ.png",
+            "name": "Rat Pack Filmproduktion",
+            "origin_country": "DE"
+        },
+        {
+            "id": 47,
+            "logo_path": "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+            "name": "Constantin Film",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "release_date": "2013-11-07",
+    "revenue": 77676735,
+    "runtime": 117,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Suck Me Shakespeer",
+    "video": false,
+    "vote_average": 7.0,
+    "vote_count": 1834,
+    "youtube_theme_added": 1798827906,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "uFTczdP8F20"
+    },
+    "youtube_theme_edited": 1798827906,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=uFTczdP8F20"
+}
