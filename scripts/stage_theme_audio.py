@@ -169,6 +169,18 @@ def _load_review_urls() -> dict[str, list[int]]:
     return review_urls
 
 
+def _resolve_review_urls(issue_number: int | None, theme_url: str | None) -> dict[str, list[int]]:
+    """Resolve explicit arguments or the repository mapping into validated review inputs."""
+    if (issue_number is None) != (theme_url is None):
+        raise ValueError('issue_number and theme_url must be provided together')
+    if issue_number is None:
+        return _load_review_urls()
+    if issue_number < 1:
+        raise ValueError('issue_number must be positive')
+    _video_id(theme_url)
+    return {theme_url: [issue_number]}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description=__doc__,
@@ -191,16 +203,8 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    if (args.issue_number is None) != (args.theme_url is None):
-        parser.error('issue_number and theme_url must be provided together')
     try:
-        if args.issue_number is None:
-            review_urls = _load_review_urls()
-        else:
-            if args.issue_number < 1:
-                raise ValueError('issue_number must be positive')
-            _video_id(args.theme_url)
-            review_urls = {args.theme_url: [args.issue_number]}
+        review_urls = _resolve_review_urls(args.issue_number, args.theme_url)
     except (
         OSError,
         ValueError,
