@@ -25,6 +25,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
+    "av==19.1.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "yt-dlp[default]==2026.12.12",
