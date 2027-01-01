@@ -1,0 +1,68 @@
+{
+    "backdrop_path": "/uKN4mENg8BVeKCxwWXGCvFeUim8.jpg",
+    "id": 91660,
+    "name": "30 Days of Night Collection",
+    "original_language": "en",
+    "original_name": "30 Days of Night Collection",
+    "overview": "Forget Twilight, these Vampires don't sparkle, and they don't want to be friends.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/w8VDpCcKezdBbXJEWMHwttI35mU.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 4513,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "30 Days of Night",
+            "overview": "This is the story of an isolated Alaskan town that is plunged into darkness for a month each year when the sun sinks below the horizon. As the last rays of light fade, the town is attacked by a bloodthirsty gang of vampires bent on an uninterrupted orgy of destruction. Only the small town's husband-and-wife Sheriff team stand between the survivors and certain destruction.",
+            "popularity": 5.7138,
+            "poster_path": "/7LwSrvFA0gz1KAlcrGcinoQPene.jpg",
+            "release_date": "2007-10-17",
+            "softcore": false,
+            "title": "30 Days of Night",
+            "video": false,
+            "vote_average": 6.45,
+            "vote_count": 3291
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nw0gWNJ33ZD2DyRsKjN0Bq0KMrv.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 42941,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "30 Days of Night: Dark Days",
+            "overview": "After surviving the incidents in Barrow, Alaska, Stella Olemaun relocates to Los Angeles, where she intentionally attracts the attention of the local vampire population in order to avenge the death of her husband, Eben.",
+            "popularity": 2.5434,
+            "poster_path": "/bXHaXVGncI2WKUrNRYDyTyj3ymR.jpg",
+            "release_date": "2010-10-04",
+            "softcore": false,
+            "title": "30 Days of Night: Dark Days",
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 631
+        }
+    ],
+    "poster_path": "/d1uNuiyjtkx7fekKgT2BSNByCIX.jpg",
+    "youtube_theme_added": 1798836184,
+    "youtube_theme_added_by": "268195536",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "9xW_AFUxABQ"
+    },
+    "youtube_theme_edited": 1798836184,
+    "youtube_theme_edited_by": "268195536",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=9xW_AFUxABQ"
+}
