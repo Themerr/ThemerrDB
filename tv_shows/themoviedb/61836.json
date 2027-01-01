@@ -1,0 +1,287 @@
+{
+    "adult": false,
+    "backdrop_path": "/3WILnmLKifjv6OHHw0Hzplnrrgd.jpg",
+    "created_by": [
+        {
+            "credit_id": "54af99279251411ef6003a32",
+            "gender": 2,
+            "id": 575123,
+            "name": "Per-Olav S\u00f8rensen",
+            "original_name": "Per-Olav S\u00f8rensen",
+            "profile_path": "/jYokZbnDxAUXlmWjO44dPx2TcHM.jpg"
+        },
+        {
+            "credit_id": "54af991c9251414ae5001594",
+            "gender": 2,
+            "id": 222731,
+            "name": "Petter Rosenlund",
+            "original_name": "Petter Rosenlund",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        45
+    ],
+    "first_air_date": "2015-01-04",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10768,
+            "name": "War & Politics"
+        }
+    ],
+    "homepage": "https://tv.nrk.no/serie/kampen-om-tungtvannet",
+    "id": 61836,
+    "in_production": false,
+    "languages": [
+        "da",
+        "en",
+        "de",
+        "no"
+    ],
+    "last_air_date": "2015-02-01",
+    "last_episode_to_air": {
+        "air_date": "2015-02-01",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 1033809,
+        "name": "Episode 6",
+        "overview": "The Germans decide to move the heavy water factory to Germany and the allies once again decide to sabotage the German plan. Leif Tronstad arrives back in Norway to conduct operation \"Sunshine\".",
+        "production_code": "",
+        "runtime": 45,
+        "season_number": 1,
+        "show_id": 61836,
+        "still_path": "/9alSVqHPQiEMYX62sGfhLQtYRy.jpg",
+        "vote_average": 7.0,
+        "vote_count": 5
+    },
+    "name": "The Saboteurs",
+    "networks": [
+        {
+            "id": 379,
+            "logo_path": "/8bsyUus23sgM2XPq88kGTnlgDaz.png",
+            "name": "NRK1",
+            "origin_country": "NO"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "NO"
+    ],
+    "original_language": "no",
+    "original_name": "Kampen om tungtvannet",
+    "overview": "When the Nazis secure a heavy water plant to realize their plan to create an atomic bomb, the Norwegian Allies struggle to sabotage the operation.",
+    "popularity": 4.2776,
+    "poster_path": "/dawk3arN8G6JaOsCvA2aiBCaNao.jpg",
+    "production_companies": [
+        {
+            "id": 43554,
+            "logo_path": null,
+            "name": "Sebasto Film & TV",
+            "origin_country": ""
+        },
+        {
+            "id": 1003,
+            "logo_path": null,
+            "name": "Filmkameratene",
+            "origin_country": "NO"
+        },
+        {
+            "id": 13151,
+            "logo_path": null,
+            "name": "Headline Pictures",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "NO",
+            "name": "Norway"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2015-01-04",
+            "episode_count": 6,
+            "id": 64389,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/lkFqzQSLOl49i9LjR42BVmHok5B.jpg",
+            "season_number": 1,
+            "vote_average": 6.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Danish",
+            "iso_639_1": "da",
+            "name": "dansk"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Norwegian",
+            "iso_639_1": "no",
+            "name": "Norsk"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.2,
+    "vote_count": 92,
+    "youtube_theme_added": 1798830418,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "g7gNTPc8Cyw"
+    },
+    "youtube_theme_edited": 1798830418,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=g7gNTPc8Cyw"
+}
