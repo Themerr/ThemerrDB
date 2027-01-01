@@ -1,0 +1,125 @@
+{
+    "adult": false,
+    "backdrop_path": "/xCQLnprJLmotyRua4zLX0nK89Y9.jpg",
+    "created_by": [
+        {
+            "credit_id": "55d7386ac3a368436800253f",
+            "gender": 2,
+            "id": 78014,
+            "name": "Leiji Matsumoto",
+            "original_name": "\u677e\u672c\u96f6\u58eb",
+            "profile_path": "/muSDczQxWUkLQQuwVvLO8fSdshM.jpg"
+        }
+    ],
+    "episode_run_time": [
+        26
+    ],
+    "first_air_date": "1999-01-25",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 35205,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "1999-11-25",
+    "last_episode_to_air": {
+        "air_date": "1999-11-25",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 1099896,
+        "name": "Episode 6",
+        "overview": "",
+        "production_code": "",
+        "runtime": 29,
+        "season_number": 1,
+        "show_id": 35205,
+        "still_path": "/5HpRNblBc7f42UXcE7kKG6jqxFG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Harlock Saga - The Ring of the Nibelungs",
+    "networks": [],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u30cf\u30fc\u30ed\u30c3\u30af\u30fb\u30b5\u30fc\u30ac \u30cb\u30fc\u30d9\u30eb\u30f3\u30b0\u306e\u6307\u74b0 -\u30e9\u30a4\u30f3\u306e\u9ec4\u91d1-",
+    "overview": "Harlock Saga is a six-part anime miniseries by Leiji Matsumoto. An adaptation of Das Rheingold, it tells the story of space pirate Captain Harlock and his crew as they try to stop a man who has stolen gold from the center of the galaxy and forged it into a powerful ring.",
+    "popularity": 3.1034,
+    "poster_path": "/f2Jgw8ekuZ8NZ3BDAVlmjRGPOh3.jpg",
+    "production_companies": [
+        {
+            "id": 528,
+            "logo_path": "/fO3Aof3lXQclYpBByYC8aneTXwA.png",
+            "name": "Bandai Visual",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1999-01-25",
+            "episode_count": 6,
+            "id": 69784,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/vKXBBpKn5A3BtQsd4WfDlTfS48z.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.438,
+    "vote_count": 8,
+    "youtube_theme_added": 1798828834,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cB028Rd3DSM"
+    },
+    "youtube_theme_edited": 1798828834,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cB028Rd3DSM"
+}
