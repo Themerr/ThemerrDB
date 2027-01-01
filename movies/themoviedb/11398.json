@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/dE6xTBdthy3d9GYIIbbndFr4AOD.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/9G3CBEg7QlQ9MQcNgA5IwcghNYO.jpg",
+        "id": 25410,
+        "name": "The Art of War Collection",
+        "poster_path": "/8VJpn8DZwZvKnyA3HBfQfjGKupG.jpg"
+    },
+    "budget": 40000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "",
+    "id": 11398,
+    "imdb_id": "tt0160009",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Art of War",
+    "overview": "Neil Shaw is both agent and weapon - a critical line of defense for the Secretary General of the United Nations. He does not even officially exist. As an international security expert, he must uncover an international plot in which ruthless terrorists threatened to bring down the United Nations on the eve of an historic summit with China. A mysterious chain of events leads to the murder of the Chinese U.N. Ambassador, and the terrorists frame Neil Shaw, the one man they believe can stop them. Accused of the crime, Shaw goes underground \u2014 in effect, vanishing from his own life \u2014 as he tries to stop what could become World War III.",
+    "popularity": 3.1029,
+    "poster_path": "/9fbStI2ht3gMgsVRusqoBDWeK9c.jpg",
+    "production_companies": [
+        {
+            "id": 421,
+            "logo_path": null,
+            "name": "Amen Ra Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 1403,
+            "logo_path": "/pMTQNUhHCwr39CsS7yUmSg503E7.png",
+            "name": "Franchise Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 40759,
+            "logo_path": null,
+            "name": "Filmline International",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2000-08-25",
+    "revenue": 30199105,
+    "runtime": 117,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Do you know who your enemy is?",
+    "title": "The Art of War",
+    "video": false,
+    "vote_average": 5.689,
+    "vote_count": 607,
+    "youtube_theme_added": 1798832168,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "pcIV9a6ukyw"
+    },
+    "youtube_theme_edited": 1798832168,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=pcIV9a6ukyw"
+}
