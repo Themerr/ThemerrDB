@@ -100,18 +100,18 @@
     "tagline": "Live for nothing, or die for something.",
     "title": "Rambo",
     "video": false,
-    "vote_average": 6.716,
-    "vote_count": 4568,
+    "vote_average": 6.715,
+    "vote_count": 4570,
     "youtube_theme_added": 1675715542,
     "youtube_theme_added_by": "15357950",
     "youtube_theme_availability": {
         "age_restricted": false,
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-30",
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
         "embeddable": true,
-        "privacy_status": "unlisted",
+        "privacy_status": "public",
         "region_restriction": {
-            "blocked": [
+            "allowed": [
                 "AD",
                 "AE",
                 "AF",
@@ -364,9 +364,9 @@
             ]
         },
         "status": "available",
-        "video_id": "Mkb-Ba4WXtQ"
+        "video_id": "aYhmHG-lSDQ"
     },
-    "youtube_theme_edited": 1675715542,
-    "youtube_theme_edited_by": "15357950",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=Mkb-Ba4WXtQ"
+    "youtube_theme_edited": 1798829701,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=aYhmHG-lSDQ"
 }
