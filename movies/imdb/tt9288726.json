@@ -1,0 +1,109 @@
+{
+    "adult": false,
+    "backdrop_path": "/4a5OaHgAEWWM7mFAszUeuz6hn8M.jpg",
+    "belongs_to_collection": null,
+    "budget": 5080800,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 575463,
+    "imdb_id": "tt9288726",
+    "origin_country": [
+        "FR",
+        "BE"
+    ],
+    "original_language": "fr",
+    "original_title": "La Daronne",
+    "overview": "A translator working for the police gets involved in the other side of drug dealing.",
+    "popularity": 1.335,
+    "poster_path": "/ykXCevEZyEjiT8dMg8a8DDPrN3e.jpg",
+    "production_companies": [
+        {
+            "id": 1249,
+            "logo_path": null,
+            "name": "Les Films du Lendemain",
+            "origin_country": "FR"
+        },
+        {
+            "id": 11199,
+            "logo_path": "/tWXanyy8XwpcOPannNJ33QUcXp5.png",
+            "name": "SCOPE Pictures",
+            "origin_country": "BE"
+        },
+        {
+            "id": 167305,
+            "logo_path": null,
+            "name": "La Bo\u00e9tie Films",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        },
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        }
+    ],
+    "release_date": "2020-09-09",
+    "revenue": 5460628,
+    "runtime": 104,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Yiddish",
+            "iso_639_1": "yi",
+            "name": ""
+        },
+        {
+            "english_name": "Arabic",
+            "iso_639_1": "ar",
+            "name": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Mama Weed",
+    "video": false,
+    "vote_average": 5.881,
+    "vote_count": 298,
+    "youtube_theme_added": 1798828021,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "sUZywKwcvkw"
+    },
+    "youtube_theme_edited": 1798828021,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=sUZywKwcvkw"
+}
