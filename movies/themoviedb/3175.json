@@ -1,0 +1,100 @@
+{
+    "adult": false,
+    "backdrop_path": "/okdg55jhsr9k1F2lxsZoQncrLZL.jpg",
+    "belongs_to_collection": null,
+    "budget": 11000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        }
+    ],
+    "homepage": "https://www.warnerbros.com/movies/barry-lyndon",
+    "id": 3175,
+    "imdb_id": "tt0072684",
+    "origin_country": [
+        "US",
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Barry Lyndon",
+    "overview": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+    "popularity": 8.4176,
+    "poster_path": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 88,
+            "logo_path": null,
+            "name": "Hawk Films",
+            "origin_country": "GB"
+        },
+        {
+            "id": 11272,
+            "logo_path": null,
+            "name": "Peregrine",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1975-12-16",
+    "revenue": 31500000,
+    "runtime": 188,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Upstart. Soldier. Hero. Deserter. Scoundrel.",
+    "title": "Barry Lyndon",
+    "video": false,
+    "vote_average": 7.995,
+    "vote_count": 3429,
+    "youtube_theme_added": 1798833245,
+    "youtube_theme_added_by": "109605767",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "AWMR79IMQ-M"
+    },
+    "youtube_theme_edited": 1798833245,
+    "youtube_theme_edited_by": "109605767",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=AWMR79IMQ-M"
+}
