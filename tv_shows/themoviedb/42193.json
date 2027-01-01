@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/dBvAjjdLSiD2x3xLLaMu8gDibkO.jpg",
+    "created_by": [
+        {
+            "credit_id": "61eb8461c669ad00421e2b60",
+            "gender": 2,
+            "id": 1231330,
+            "name": "Mark Evans",
+            "original_name": "Mark Evans",
+            "profile_path": "/ukSNyRXki2bC5yb32aBpnlkyLBr.jpg"
+        }
+    ],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "2012-02-20",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://www.bbc.co.uk/programmes/b0195ngq",
+    "id": 42193,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2012-03-05",
+    "last_episode_to_air": {
+        "air_date": "2012-03-05",
+        "episode_number": 3,
+        "episode_type": "finale",
+        "id": 878689,
+        "name": "Episode 3",
+        "overview": "Reduced to poverty and gin addiction Jedrington is at his lowest ebb, until his loyal and true servant Servegood restores him to sobriety by the gentle application of a massive cudgel. Reunited with Conceptiva, the two take the evil Mr Harmswell Grimstone to court to demand the return of the business and their daughter. But when the judge turns out to be Grimstone's uncle the case seems hopeless. Just when all seems lost, the family find the solution in the most unlikely place.",
+        "production_code": "",
+        "runtime": 30,
+        "season_number": 1,
+        "show_id": 42193,
+        "still_path": "/vNhetysp7O8fhkBmv46mYjNkkQ0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "The Bleak Old Shop of Stuff",
+    "networks": [
+        {
+            "id": 332,
+            "logo_path": "/7HVPn1p2w1nC5oRKBehXVHpss7e.png",
+            "name": "BBC Two",
+            "origin_country": "GB"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 3,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "The Bleak Old Shop of Stuff",
+    "overview": "Shop owner Jedrington Secret-Past teams up with a seemingly charming new business partner, Harmswell Grimstone. As the Secret-Past family's fortunes rise, it looks like they're built on crumbling foundations indeed, especially when it becomes evident that Conceptiva too has a secret that turns out to be even darker than Jedrington's own.",
+    "popularity": 2.2804,
+    "poster_path": "/3niUCkhNBccOw2JKXy6P573PS8U.jpg",
+    "production_companies": [
+        {
+            "id": 3324,
+            "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+            "name": "BBC",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2011-12-19",
+            "episode_count": 5,
+            "id": 52047,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2012-02-20",
+            "episode_count": 3,
+            "id": 52048,
+            "name": "Miniseries",
+            "overview": "Shop owner Jedrington Secret-Past teams up with a seemingly charming new business partner, Harmswell Grimstone. As the Secret-Past family's fortunes rise, it looks like they're built on crumbling foundations indeed, especially when it becomes evident that Conceptiva too has a secret that turns out to be even darker than Jedrington's own.",
+            "poster_path": "/3JaDuM8HJ1IcQ9cSharyKG5GAUt.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 6.9,
+    "vote_count": 9,
+    "youtube_theme_added": 1798830977,
+    "youtube_theme_added_by": "734644",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "leRDMoGhIQ0"
+    },
+    "youtube_theme_edited": 1798830977,
+    "youtube_theme_edited_by": "734644",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=leRDMoGhIQ0"
+}
