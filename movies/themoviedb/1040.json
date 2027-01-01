@@ -1,0 +1,95 @@
+{
+    "adult": false,
+    "backdrop_path": "/myikoqu8Z2gtE7TaBgk9r6fB9MF.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 1040,
+    "imdb_id": "tt0057091",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Il gattopardo",
+    "overview": "As Garibaldi's troops begin the unification of Italy in the 1860s, an aristocratic Sicilian family grudgingly adapts to the sweeping social changes undermining their way of life.",
+    "popularity": 4.8251,
+    "poster_path": "/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
+    "production_companies": [
+        {
+            "id": 641,
+            "logo_path": "/w8flpSJntsxVCMkIU1qeg1kJcJh.png",
+            "name": "Titanus",
+            "origin_country": "IT"
+        },
+        {
+            "id": 642,
+            "logo_path": null,
+            "name": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale de Cin\u00e9matographie (S.G.C.)",
+            "origin_country": "FR"
+        },
+        {
+            "id": 643,
+            "logo_path": null,
+            "name": "Soci\u00e9t\u00e9 Nouvelle Path\u00e9 Cin\u00e9ma",
+            "origin_country": "FR"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "1963-03-27",
+    "revenue": 0,
+    "runtime": 186,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Latin",
+            "iso_639_1": "la",
+            "name": "Latin"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Luchino Visconti's enduring romantic adventure",
+    "title": "The Leopard",
+    "video": false,
+    "vote_average": 7.717,
+    "vote_count": 1007,
+    "youtube_theme_added": 1798831813,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "X4YELxn7f3s"
+    },
+    "youtube_theme_edited": 1798831813,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=X4YELxn7f3s"
+}
