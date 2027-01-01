@@ -1,0 +1,104 @@
+{
+    "adult": false,
+    "backdrop_path": "/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 1419406,
+    "imdb_id": "tt34610311",
+    "origin_country": [
+        "CN",
+        "HK"
+    ],
+    "original_language": "zh",
+    "original_title": "\u6355\u98ce\u8ffd\u5f71",
+    "overview": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
+    "popularity": 30.5154,
+    "poster_path": "/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
+    "production_companies": [
+        {
+            "id": 122699,
+            "logo_path": "/rNuZaO3S54yNb2inykTHBg8meCe.png",
+            "name": "iQIYI Pictures \uff08\u91cd\u590d \u540c iQiyi Motion Pictures\uff09",
+            "origin_country": "CN"
+        },
+        {
+            "id": 197030,
+            "logo_path": "/z9xtT1e3HunOnZUm3uGYb59eL7v.png",
+            "name": "Tao Piao Piao \u6dd8\u7968\u7968",
+            "origin_country": "CN"
+        },
+        {
+            "id": 25657,
+            "logo_path": "/nR1OM1kwQ1ZrtbUb6sSfV0Ldynk.png",
+            "name": "Hairun Pictures Company",
+            "origin_country": "CN"
+        },
+        {
+            "id": 250765,
+            "logo_path": "/pl14N2WxiYBDNUrPaFBhzyKoO8Z.png",
+            "name": "Dong Fang Chen Xiang",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        },
+        {
+            "iso_3166_1": "HK",
+            "name": "Hong Kong SAR China"
+        }
+    ],
+    "release_date": "2025-08-16",
+    "revenue": 174400000,
+    "runtime": 142,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "He's training a new generation of law enforcers for a dangerous mission to save the world from ruthless criminals.",
+    "title": "The Shadow's Edge",
+    "video": false,
+    "vote_average": 8.347,
+    "vote_count": 1672,
+    "youtube_theme_added": 1798829019,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "dWUUj-sP2ws"
+    },
+    "youtube_theme_edited": 1798829019,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=dWUUj-sP2ws"
+}
