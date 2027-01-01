@@ -1,0 +1,118 @@
+{
+    "adult": false,
+    "backdrop_path": "/4GAmr9BWRfVjZ3GAntm7yjVf82i.jpg",
+    "created_by": [
+        {
+            "credit_id": "67a4992d5088b945972fcb72",
+            "gender": 2,
+            "id": 2257065,
+            "name": "Benjamin Gutsche",
+            "original_name": "Benjamin Gutsche",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2025-02-06",
+    "genres": [
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        }
+    ],
+    "homepage": "https://www.netflix.com/title/81621534",
+    "id": 248982,
+    "in_production": false,
+    "languages": [
+        "de"
+    ],
+    "last_air_date": "2025-02-06",
+    "last_episode_to_air": {
+        "air_date": "2025-02-06",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 5727145,
+        "name": "Merry Christmas",
+        "overview": "Convinced that her family is in danger, Samira attempts to return home. Meanwhile, Cassandra asserts full control over the house.",
+        "production_code": "",
+        "runtime": 53,
+        "season_number": 1,
+        "show_id": 248982,
+        "still_path": "/832Auh53aTsCVjnFBLPeg1HIqxb.jpg",
+        "vote_average": 5.733,
+        "vote_count": 15
+    },
+    "name": "Cassandra",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_name": "Cassandra",
+    "overview": "A family moves into a vintage smart home and discovers that it's under the control of a virtual assistant \u2014 who will stop at nothing to keep them there.",
+    "popularity": 7.411,
+    "poster_path": "/62TJdt6GlzdRbyWY9RYWjljgg3b.jpg",
+    "production_companies": [
+        {
+            "id": 5754,
+            "logo_path": "/lYPqogOigbGMmErpSBBn2SnVypQ.png",
+            "name": "Rat Pack Filmproduktion",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2025-02-06",
+            "episode_count": 6,
+            "id": 383575,
+            "name": "Limited Series",
+            "overview": "",
+            "poster_path": "/99KkgdFXmhMc7PbxSPTAMae1BuC.jpg",
+            "season_number": 1,
+            "vote_average": 6.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 7.1,
+    "vote_count": 319,
+    "youtube_theme_added": 1798829195,
+    "youtube_theme_added_by": "85480540",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "aQLA_U_DcvQ"
+    },
+    "youtube_theme_edited": 1798829195,
+    "youtube_theme_edited_by": "85480540",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=aQLA_U_DcvQ"
+}
