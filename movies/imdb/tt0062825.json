@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/8AQkjqNtnYYZKa1ByCEA4sA2Y8G.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/jRrIt1do3pUQgs3yaoeqPchb4wF.jpg",
+        "id": 696344,
+        "name": "Cuchillo Collection",
+        "poster_path": "/pZ4aYDmluEnAygkItgQIasdhsCI.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 37,
+            "name": "Western"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        }
+    ],
+    "homepage": "",
+    "id": 18928,
+    "imdb_id": "tt0062825",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Corri uomo corri",
+    "overview": "The legendary Tomas Milian stars as Cuchillo, a knife-throwing thief on the run from murderous bandits, sadistic American agents, his hot-blooded fianc\u00e9e and a sheriff turned bounty hunter, all of whom are gunning for a hidden fortune in gold that could finance the Mexican Revolution.",
+    "popularity": 1.403,
+    "poster_path": "/5j8FLFM3n6SVSQvqPoEmZcyk2l2.jpg",
+    "production_companies": [
+        {
+            "id": 17423,
+            "logo_path": null,
+            "name": "Alvaro Mancori Produzioni Cinematografica",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "1968-08-29",
+    "revenue": 0,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Run, Man, Run",
+    "video": false,
+    "vote_average": 6.5,
+    "vote_count": 60,
+    "youtube_theme_added": 1798831096,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "E0mYMa1NeNI"
+    },
+    "youtube_theme_edited": 1798831096,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=E0mYMa1NeNI"
+}
