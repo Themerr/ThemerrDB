@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/zrwx2GY2mObQl1PvORZttrefwAL.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://cohenmedia.net/product/the-good-boss",
+    "id": 820722,
+    "imdb_id": "tt13066182",
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_title": "El buen patr\u00f3n",
+    "overview": "Julio Blanco is the proprietor of Ba\u0301sculas Blanco, a Spanish company producing industrial scales in a provincial Spanish town, which awaits the imminent visit from a committee that will decide if they merit a local Business Excellence award: everything has to be perfect when the time comes. Working against the clock, Blanco pulls out all the stops to address and resolve issues with his employees, crossing every imaginable line in the process.",
+    "popularity": 2.9524,
+    "poster_path": "/x1OgeRKB8AoOYKt3DzxJelLLpLA.jpg",
+    "production_companies": [
+        {
+            "id": 127522,
+            "logo_path": "/bEeTzk7aLDNHWW2L0L0yRbFegGA.png",
+            "name": "The Mediapro Studio",
+            "origin_country": "ES"
+        },
+        {
+            "id": 669,
+            "logo_path": "/xF8RzTXkvMvYTswudlYMLKm347d.png",
+            "name": "Reposado Producciones",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "2021-10-15",
+    "revenue": 365000,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "The Good Boss",
+    "video": false,
+    "vote_average": 6.942,
+    "vote_count": 505,
+    "youtube_theme_added": 1798828610,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Ey22YpLgMkk"
+    },
+    "youtube_theme_edited": 1798828610,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Ey22YpLgMkk"
+}
