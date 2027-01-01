@@ -1,0 +1,99 @@
+{
+    "adult": false,
+    "backdrop_path": "/7Q2CmqIVJuDAESPPp76rWIiA0AD.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/vG9eCvIfSoucQZ9EFEOrSXhesws.jpg",
+        "id": 8580,
+        "name": "The Karate Kid Collection",
+        "poster_path": "/o6h2F0C5eZOy50Q76fNYzc9mvvw.jpg"
+    },
+    "budget": 45000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://karatekid.movie",
+    "id": 1011477,
+    "imdb_id": "tt1674782",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Karate Kid: Legends",
+    "overview": "After a family tragedy, kung fu prodigy Li Fong is uprooted from his home in Beijing and forced to move to New York City with his mother. When a new friend needs his help, Li enters a karate competition \u2013 but his skills alone aren't enough. Li's kung fu teacher Mr. Han enlists original Karate Kid Daniel LaRusso for help, and Li learns a new way to fight, merging their two styles into one for the ultimate martial arts showdown.",
+    "popularity": 8.5743,
+    "poster_path": "/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
+    "production_companies": [
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 5219,
+            "logo_path": "/4CsPH0vVSsRiScMXpNMcDuUJ1aq.png",
+            "name": "Sunswept Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 22213,
+            "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+            "name": "TSG Entertainment",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2025-05-08",
+    "revenue": 117105466,
+    "runtime": 94,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "When masters unite a new legacy begins.",
+    "title": "Karate Kid: Legends",
+    "video": false,
+    "vote_average": 6.951,
+    "vote_count": 1393,
+    "youtube_theme_added": 1798834326,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "qt9a-pYJS6U"
+    },
+    "youtube_theme_edited": 1798834326,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=qt9a-pYJS6U"
+}
