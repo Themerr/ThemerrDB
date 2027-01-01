@@ -1,6 +1,6 @@
 {
-  "videos_checked": 8209,
-  "videos_total": 8209,
+  "videos_checked": 8253,
+  "videos_total": 8253,
   "items": [
     {
       "item_type": "movie",
@@ -274,15 +274,6 @@
     },
     {
       "item_type": "movie",
-      "id": 587807,
-      "title": "Tom & Jerry",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=jlFIcKI-vWo",
-      "reason": "not_returned",
-      "checked_on": "2026-12-26",
-      "changed_on": "2026-12-18"
-    },
-    {
-      "item_type": "movie",
       "id": 767401,
       "title": "1UP",
       "youtube_theme_url": "https://www.youtube.com/watch?v=Dbvo1mD-Of8",
@@ -298,15 +289,6 @@
       "reason": "not_returned",
       "checked_on": "2026-12-27",
       "changed_on": "2026-12-19"
-    },
-    {
-      "item_type": "movie",
-      "id": 823754,
-      "title": "Bo Burnham: Inside",
-      "youtube_theme_url": "https://www.youtube.com/watch?v=rU5qiFMcGqw",
-      "reason": "not_returned",
-      "checked_on": "2026-12-26",
-      "changed_on": "2026-12-18"
     },
     {
       "item_type": "movie",
