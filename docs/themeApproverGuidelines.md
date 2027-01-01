@@ -21,12 +21,21 @@ submissions.
 - Fan-made themes should be avoided but can be accepted if there are no other alternatives.
 - Trailer music should be avoided but can be accepted if there are no other alternatives.
 - TV show themes should not be season-based, but can be accepted if there are no other alternatives.
-- Collection and franchise themes should be representative of the entire group, not just one item in the group.
 - Theme videos should not be an actual scene from the movie, show, or game.
 - Themes should ideally not be from the opening sequence of the movie.
 - Theme songs should not have extra sound effects other than what is in the song itself. In rare cases, themes with
   sound effects can be accepted if there are no other alternatives.
 - Theme songs should not contain racial slurs.
+
+## Collection and Franchise Themes
+
+A theme from any one member can represent the collection or franchise. Prefer an official series theme, a
+recurring musical motif, or a signature track strongly associated with the series. When installments have distinct
+soundtracks, the main theme from a representative installment can qualify even if it appears only in that
+installment.
+
+Identify the track and its source, then explain why it fits the group. Give more weight to a recognizable main
+theme than to a cue associated primarily with one scene.
 
 ## Exceptions
 
