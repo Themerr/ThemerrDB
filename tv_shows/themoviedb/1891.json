@@ -1,0 +1,290 @@
+{
+    "adult": false,
+    "backdrop_path": "/b2fhZk0xB2TgMsDXT6goR28PoHX.jpg",
+    "created_by": [
+        {
+            "credit_id": "5257184e19c29571140a473a",
+            "gender": 2,
+            "id": 8328,
+            "name": "John Milius",
+            "original_name": "John Milius",
+            "profile_path": "/5e9PS8MtgEqpSAeqgUp7gaVU0gU.jpg"
+        },
+        {
+            "credit_id": "5257184e19c29571140a4734",
+            "gender": 2,
+            "id": 1211883,
+            "name": "Bruno Heller",
+            "original_name": "Bruno Heller",
+            "profile_path": "/k33JqtocSqI13tf8QKTLbGQKrL4.jpg"
+        },
+        {
+            "credit_id": "5257184e19c29571140a4740",
+            "gender": 2,
+            "id": 61820,
+            "name": "William J. MacDonald",
+            "original_name": "William J. MacDonald",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2005-08-28",
+    "genres": [
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "http://www.hbo.com/rome/",
+    "id": 1891,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2007-03-25",
+    "last_episode_to_air": {
+        "air_date": "2007-03-25",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "id": 118874,
+        "name": "De Patre Vostro (About Your Father)",
+        "overview": "Following his naval defeat at Actium, Marc Antony returns to Egypt, where he and Cleopatra settle into a world of debauchery. Octavian tries to use Pullo as leverage to Vorenus to gain acess to the palace, but Vorenus stays loyal to Antony. Finally, it is Cleopatra who dupes Antony, saving her own life by sacrificing her honor. Ceasar Augustus triumphs in Rome.",
+        "production_code": "210",
+        "runtime": 63,
+        "season_number": 2,
+        "show_id": 1891,
+        "still_path": "/tot1oiUfuGtfK0E7MATrZeBFcx.jpg",
+        "vote_average": 7.768,
+        "vote_count": 28
+    },
+    "name": "Rome",
+    "networks": [
+        {
+            "id": 49,
+            "logo_path": "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+            "name": "HBO",
+            "origin_country": "US"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 22,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_name": "Rome",
+    "overview": "A down-to-earth account of the lives of both illustrious and ordinary Romans set in the last days of the Roman Republic.",
+    "popularity": 30.7975,
+    "poster_path": "/1A1BwgWO3Sw379VEhR0vkTuE3XW.jpg",
+    "production_companies": [
+        {
+            "id": 3324,
+            "logo_path": "/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png",
+            "name": "BBC",
+            "origin_country": "GB"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2005-08-11",
+            "episode_count": 9,
+            "id": 5426,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/9lrs4jBGkc7yBHj8GZNImitf3Tx.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2005-08-28",
+            "episode_count": 12,
+            "id": 5424,
+            "name": "Season 1",
+            "overview": "Season one begins in 52 B.C. as Gaius Julius Caesar completes his quest of Gaul after eight years of war and prepares to return with his army to Rome. But while Caesar's self-interested niece Atia and long-lost paramour Servilia anxiously await his return, the ruling patricians despair that Caesar's homecoming will disrupt the status quo. As Caesar's legions move closer to Rome, allegiances are put to the test for both soldiers and civilians \u2014 and the escalating tensions climax with a full-scale conflict destined to change history.",
+            "poster_path": "/iGK1cbNM6gmBLoyWzrcmwG8qazR.jpg",
+            "season_number": 1,
+            "vote_average": 7.8
+        },
+        {
+            "air_date": "2007-01-14",
+            "episode_count": 10,
+            "id": 5425,
+            "name": "Season 2",
+            "overview": "Season two's storyline picks up right where season one left off: with the 44 B.C. assassination of Gaius Julius Caesar and the near-simultaneous death of Niobe, wife of Caesar's faithful bodyguard Lucius Vorenus. Diverted from his post after learning that Lucius, his assumed grandson, was in fact Niobe's illegitimate son, Vorenus now descends into near-madness over his failure to protect Caesar, his role in his spouse's death, and the rumored murder of his estranged daughters.",
+            "poster_path": "/vvwmV0ZdHNjiJy3bHOb62iv3jPD.jpg",
+            "season_number": 2,
+            "vote_average": 7.7
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Every city has its secrets.",
+    "type": "Scripted",
+    "vote_average": 8.2,
+    "vote_count": 1663,
+    "youtube_theme_added": 1798830523,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "allowed": [
+                "AE",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BH",
+                "BM",
+                "BO",
+                "BR",
+                "CA",
+                "CH",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GE",
+                "GF",
+                "GH",
+                "GP",
+                "GR",
+                "GT",
+                "GU",
+                "HK",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MK",
+                "MP",
+                "MQ",
+                "MT",
+                "MX",
+                "MY",
+                "NC",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "SN",
+                "SV",
+                "TC",
+                "TH",
+                "TN",
+                "TR",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VI",
+                "VN",
+                "YE",
+                "YT",
+                "ZA",
+                "ZW"
+            ]
+        },
+        "status": "available",
+        "video_id": "IuSORkPkp90"
+    },
+    "youtube_theme_edited": 1798830523,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IuSORkPkp90"
+}
