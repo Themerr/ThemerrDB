@@ -1,0 +1,145 @@
+{
+    "adult": false,
+    "backdrop_path": "/nslpQg01ZcjzDBUjlgB39fGnJOK.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        25
+    ],
+    "first_air_date": "2007-07-07",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "http://king-cr.jp/special/zetsubou_series/",
+    "id": 42887,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2009-09-26",
+    "last_episode_to_air": {
+        "air_date": "2009-09-26",
+        "episode_number": 13,
+        "episode_type": "finale",
+        "id": 1186305,
+        "name": "Revenge of the Shit / We Are Linus / The Optimism Prize / Kiyohiko Night",
+        "overview": "When Chiri hangs up a painting upside down without noticing, the class are taken through a gallery where involving big mistakes that go unnoticed compared to the minor details. In the second part, Nozomu accidentally causes Kiri's blanket to fly away, and the class go on a search for it. However, it flies onto a government member who decides to mass produce it so people will feel more secure. Soon everyone decides to become civil servants and the world becomes impoverished. In the third part, Nozomu and company discuss buzzword generals and are disturbed by one. Maria then mentions \"Kiyohiko's Night\" (a mispronunciation of Silent Night) and a Kiyohiko shows up, but is unprepared for the abrupt pun.",
+        "production_code": "",
+        "runtime": 25,
+        "season_number": 3,
+        "show_id": 42887,
+        "still_path": "/6ZSoUbepjESNv4W6KoxAssRpWfg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Sayonara Zetsubou Sensei",
+    "networks": [
+        {
+            "id": 792,
+            "logo_path": "/onniCKpgZl8VEVSS8oa08Oas9jT.png",
+            "name": "tvk",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 38,
+    "number_of_seasons": 3,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u3055\u3088\u306a\u3089\u7d76\u671b\u5148\u751f",
+    "overview": "A teacher takes all aspects of life, word and culture in the most negative light possible.",
+    "popularity": 32.4662,
+    "poster_path": "/bOe4F4tWzo2EXcPJHHn5gCp4lTY.jpg",
+    "production_companies": [
+        {
+            "id": 6689,
+            "logo_path": "/l96PFbGQ8kUs030SrkYdK4LQklE.png",
+            "name": "SHAFT",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2008-01-01",
+            "episode_count": 10,
+            "id": 76362,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": "/p0UGRNX4pQdX5RXOjSjhNR6kjMk.jpg",
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "2007-07-07",
+            "episode_count": 12,
+            "id": 76359,
+            "name": "Sayonara Zetsubou Sensei",
+            "overview": "Itoshiki Nozomu is always in despair! Even simple things like paying for the toll on the subway can send him to a despair so deep only attempted suicide is the answer. How Strange is it then, that he should be the teacher of a High School Class filled with students with even more emotional problems than his. This great Comedy will leave you in anything but 'Despair' as you meet each of his students and watch their wacky adventures.",
+            "poster_path": "/5VW34UnsiT3EnvGjO5FWb5eatmF.jpg",
+            "season_number": 1,
+            "vote_average": 4.5
+        },
+        {
+            "air_date": "2008-01-05",
+            "episode_count": 13,
+            "id": 76360,
+            "name": "Zoku Sayonara Zetsubou Sensei",
+            "overview": "More crazy antics abound as Nozomu Itoshiki, a.k.a Zetsubou-sensei, who is the worlds most negative person, tries to teach class 2-F about how life is filled with despair and darkness. A harder task than it first may seem, with his students being far from ordinary themselves, including the likes of the most positive girl he has ever met, his very own stalker, a foreign exchange student with split personalities and a perfectionist acting class president, due to the fact the real class president can't be seen by anyone, among others.",
+            "poster_path": "/wst6ZL6rY0izJ7IKpReIdrRPDaG.jpg",
+            "season_number": 2,
+            "vote_average": 5.0
+        },
+        {
+            "air_date": "2009-07-05",
+            "episode_count": 13,
+            "id": 76361,
+            "name": "Zan Sayonara Zetsubou Sensei",
+            "overview": "Nozomu Itoshiki is still the bizarre teacher of the even stranger Class 2-F. He attempts to teach his students the negative aspects of the world and society, only to have each circumstance thrown at his face whenever he tries. With more students and friends than before, Zetsubo-sensei's life becomes harder and crazier than ever before.",
+            "poster_path": "/mYY6iZddj3xFBPiMZQ4u99foU6Q.jpg",
+            "season_number": 3,
+            "vote_average": 7.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 7.2,
+    "vote_count": 46,
+    "youtube_theme_added": 1798829269,
+    "youtube_theme_added_by": "183860647",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "Woa9WyC7OuI"
+    },
+    "youtube_theme_edited": 1798829269,
+    "youtube_theme_edited_by": "183860647",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=Woa9WyC7OuI"
+}
