@@ -1,0 +1,90 @@
+{
+    "adult": false,
+    "backdrop_path": "/9r9AaYJrV2oIhwPKRUsZdF10Bwy.jpg",
+    "belongs_to_collection": null,
+    "budget": 12000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10752,
+            "name": "War"
+        }
+    ],
+    "homepage": "",
+    "id": 5923,
+    "imdb_id": "tt0060934",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Sand Pebbles",
+    "overview": "Engineer Jake Holman arrives aboard the gunboat USS San Pablo, assigned to patrol a tributary of the Yangtze in the middle of exploited and revolution-torn 1926 China. His iconoclasm and cynical nature soon clash with the 'rice-bowl' system which runs the ship and the uneasy symbiosis between Chinese and foreigner on the river. Hostility towards the gunboat's presence reaches a climax when the boat must crash through a river-boom and rescue missionaries upriver at China Light Mission.",
+    "popularity": 2.753,
+    "poster_path": "/muZyCXWoayEtwVkxc0ql48X1h6L.jpg",
+    "production_companies": [
+        {
+            "id": 6304,
+            "logo_path": null,
+            "name": "Robert Wise Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 599,
+            "logo_path": null,
+            "name": "Solar Productions",
+            "origin_country": ""
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1966-12-20",
+    "revenue": 20000000,
+    "runtime": 196,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "This is the heroic story of the men on the U.S.S. San Pablo who disturbed the sleeping dragon of savage China as the threatened world watched in breathless terror.",
+    "title": "The Sand Pebbles",
+    "video": false,
+    "vote_average": 7.215,
+    "vote_count": 302,
+    "youtube_theme_added": 1798831145,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vcjIWe3v7ZM"
+    },
+    "youtube_theme_edited": 1798831145,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=vcjIWe3v7ZM"
+}
