@@ -1,0 +1,69 @@
+{
+    "adult": false,
+    "backdrop_path": "/ay6qigYQARIOoxZUj0i9YtVlhou.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "https://movies.shochiku.co.jp/tokyotaxi-movie/",
+    "id": 1422404,
+    "imdb_id": "tt35521394",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "TOKYO\u30bf\u30af\u30b7\u30fc",
+    "overview": "One day, taxi driver Koji Usami is tasked with driving 85-year-old Sumire Takano from Shibamata, Tokyo to a senior care facility in Hayama, Kanagawa. Sumire asks Koji to make some detours. Gradually opening up to her, Sumire begins to tell the story of her grand past...",
+    "popularity": 3.3639,
+    "poster_path": "/PaWFgLV1os4yTGVMmaDgyJKPnc.jpg",
+    "production_companies": [
+        {
+            "id": 192,
+            "logo_path": "/93eAKlnQecDdMtucfOprzcjMw9V.png",
+            "name": "Shochiku",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2025-11-21",
+    "revenue": 0,
+    "runtime": 103,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Two lives, one road. Past and future, we ride it together.",
+    "title": "Tokyo Taxi",
+    "video": false,
+    "vote_average": 7.427,
+    "vote_count": 55,
+    "youtube_theme_added": 1798833364,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "cJGsYhUPoo8"
+    },
+    "youtube_theme_edited": 1798833364,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=cJGsYhUPoo8"
+}
