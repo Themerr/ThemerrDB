@@ -1,0 +1,130 @@
+{
+    "adult": false,
+    "backdrop_path": "/tH339xcZPiktjK7uzOdWZ81x7PF.jpg",
+    "created_by": [
+        {
+            "credit_id": "644b7c260c125502fd7adfe3",
+            "gender": 2,
+            "id": 57865,
+            "name": "\u00c1lex de la Iglesia",
+            "original_name": "\u00c1lex de la Iglesia",
+            "profile_path": "/n67diBAoT58ODgqXNHHyPWIE1Nc.jpg"
+        },
+        {
+            "credit_id": "644b7c2d726fb10574060923",
+            "gender": 2,
+            "id": 3788,
+            "name": "Jorge Guerricaechevarr\u00eda",
+            "original_name": "Jorge Guerricaechevarr\u00eda",
+            "profile_path": "/qYQR7mQVKtDe4ojUxaCEK83689q.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2024-12-13",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "https://pokeepsiefilms.com/en/project/1992",
+    "id": 225467,
+    "in_production": false,
+    "languages": [
+        "es"
+    ],
+    "last_air_date": "2024-12-13",
+    "last_episode_to_air": {
+        "air_date": "2024-12-13",
+        "episode_number": 6,
+        "episode_type": "finale",
+        "id": 5817054,
+        "name": "I Did What I Was Told",
+        "overview": "Palacios attempts to buy his safety; but as the killer's bloody vendetta reaches its crescendo, the race to stop him takes a high-speed turn.",
+        "production_code": "",
+        "runtime": 49,
+        "season_number": 1,
+        "show_id": 225467,
+        "still_path": "/nXZiGpgvgFwseSEB3PAOUWfbVPo.jpg",
+        "vote_average": 4.4,
+        "vote_count": 5
+    },
+    "name": "1992",
+    "networks": [
+        {
+            "id": 213,
+            "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+            "name": "Netflix",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 6,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "ES"
+    ],
+    "original_language": "es",
+    "original_name": "1992",
+    "overview": "After the death of her husband, a grieving widow and a tormented ex-cop investigate a series of murders apparently related to the Universal Expo held in Seville in 1992.",
+    "popularity": 3.7064,
+    "poster_path": "/eE9R5piMi0aDAypxxdBqoAosGJX.jpg",
+    "production_companies": [
+        {
+            "id": 32485,
+            "logo_path": "/fVXreZkiJTOq1cCi6htSQlPSy7R.png",
+            "name": "Pokeepsie Films",
+            "origin_country": "ES"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-12-13",
+            "episode_count": 6,
+            "id": 338906,
+            "name": "Miniserie",
+            "overview": "After the death of her husband, a grieving widow and a tormented ex-cop investigate a series of murders apparently related to the Universal Expo held in Seville in 1992.",
+            "poster_path": "/brg7JhfiUDZWsKCMLi7nQK4rAi3.jpg",
+            "season_number": 1,
+            "vote_average": 5.8
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Miniseries",
+    "vote_average": 6.467,
+    "vote_count": 75,
+    "youtube_theme_added": 1798828095,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rxdvDUJ6n4I"
+    },
+    "youtube_theme_edited": 1798828095,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=rxdvDUJ6n4I"
+}
