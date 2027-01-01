@@ -1,0 +1,117 @@
+{
+    "adult": false,
+    "backdrop_path": "/sN1sIv6YZTpdBr7D9mQBxGzRnLL.jpg",
+    "belongs_to_collection": null,
+    "budget": 60000000,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 137116,
+    "imdb_id": "tt2398241",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Smurfs: The Lost Village",
+    "overview": "In this fully animated, all-new take on the Smurfs, a mysterious map sets Smurfette and her friends Brainy, Clumsy and Hefty on an exciting race through the Forbidden Forest leading to the discovery of the biggest secret in Smurf history.",
+    "popularity": 4.8893,
+    "poster_path": "/swt9crREg1UcKgg3wGWfoFNlXOz.jpg",
+    "production_companies": [
+        {
+            "id": 7311,
+            "logo_path": "/j10FfP84cxcRBxVaobA4RZqGmWy.png",
+            "name": "The Kerner Entertainment Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 2251,
+            "logo_path": "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+            "name": "Sony Pictures Animation",
+            "origin_country": "US"
+        },
+        {
+            "id": 34034,
+            "logo_path": null,
+            "name": "LStar Capital",
+            "origin_country": "US"
+        },
+        {
+            "id": 78952,
+            "logo_path": "/zRBHUxapVA1FLR3dSa0xcLvzn1D.png",
+            "name": "Wanda Pictures",
+            "origin_country": "CN"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "CN",
+            "name": "China"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        }
+    ],
+    "release_date": "2017-03-23",
+    "revenue": 197183546,
+    "runtime": 89,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "They were never alone.",
+    "title": "Smurfs: The Lost Village",
+    "video": false,
+    "vote_average": 6.359,
+    "vote_count": 1622,
+    "youtube_theme_added": 1798828248,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "93AkezPa4ks"
+    },
+    "youtube_theme_edited": 1798828248,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=93AkezPa4ks"
+}
