@@ -1,0 +1,92 @@
+{
+    "adult": false,
+    "backdrop_path": "/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/tCn2416CQcLHvDkAL7II20v5YO3.jpg",
+        "id": 39199,
+        "name": "Detective Conan Collection",
+        "poster_path": "/5p6taLutGWiq2QhCswPWgBDcx9w.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://www.ytv.co.jp/conan/30go/",
+    "id": 1777750,
+    "imdb_id": "tt46656123",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u540d\u63a2\u5075\u30b3\u30ca\u30f3 30\u53f7\u6bba\u4eba\u4e8b\u4ef6",
+    "overview": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
+    "popularity": 5.2791,
+    "poster_path": "/io19chlZOFbFcdH1FGguKu1YN77.jpg",
+    "production_companies": [
+        {
+            "id": 7164,
+            "logo_path": "/vHsaqTkQ2ZTbdqrCA272YahoVlg.png",
+            "name": "TMS Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2026-10-22",
+    "revenue": 0,
+    "runtime": 93,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Detective Conan: The Counterfeit Case of Ultra 30",
+    "video": false,
+    "vote_average": 6.0,
+    "vote_count": 6,
+    "youtube_theme_added": 1798827421,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "TyFs87qggaQ"
+    },
+    "youtube_theme_edited": 1798827421,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TyFs87qggaQ"
+}
