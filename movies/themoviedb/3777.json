@@ -1,0 +1,79 @@
+{
+    "adult": false,
+    "backdrop_path": "/rohRr9XqTRF8YwLMGAnTprg3GnL.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 36,
+            "name": "History"
+        }
+    ],
+    "homepage": "",
+    "id": 3777,
+    "imdb_id": "tt0050613",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u8718\u86db\u5de3\u57ce",
+    "overview": "Returning to their lord's castle, samurai warriors Washizu and Miki are waylaid by a spirit who predicts their futures. When the first part of the spirit's prophecy comes true, Washizu's scheming wife, Asaji, presses him to speed up the rest of the spirit's prophecy by murdering his lord and usurping his place. Director Akira Kurosawa's resetting of William Shakespeare's \"Macbeth\" in feudal Japan is one of his most acclaimed films.",
+    "popularity": 7.5132,
+    "poster_path": "/zaZFMNxJST0TtPd68yF7fNt1he8.jpg",
+    "production_companies": [
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2680,
+            "logo_path": "/fUA4tgwQ77tPQplARIZmFq9OScl.png",
+            "name": "Kurosawa Production",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1957-01-15",
+    "revenue": 13422,
+    "runtime": 108,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Throne of Blood",
+    "video": false,
+    "vote_average": 7.929,
+    "vote_count": 1072,
+    "youtube_theme_added": 1798830907,
+    "youtube_theme_added_by": "128658977",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "rd4d1YtP5BI"
+    },
+    "youtube_theme_edited": 1798830907,
+    "youtube_theme_edited_by": "128658977",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=rd4d1YtP5BI"
+}
