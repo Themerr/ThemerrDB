@@ -1,0 +1,87 @@
+{
+    "adult": false,
+    "backdrop_path": "/ffI5k9rPEkEKRTYm4bS4da3Yh20.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/6Hzis2aTSKcHgT6TPFRthBh6ONW.jpg",
+        "id": 155474,
+        "name": "French Connection Collection",
+        "poster_path": "/sRSgkRv3VooFfh2rJxRSLiWBcjV.jpg"
+    },
+    "budget": 4300000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 53,
+            "name": "Thriller"
+        }
+    ],
+    "homepage": "",
+    "id": 10711,
+    "imdb_id": "tt0073018",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "French Connection II",
+    "overview": "\"Popeye\" Doyle travels to Marseilles to find Alain Charnier, the drug smuggler that eluded him in New York.",
+    "popularity": 1.9812,
+    "poster_path": "/55slIJqWAJSd8JdNnmq2oYlqBkX.jpg",
+    "production_companies": [
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1975-05-18",
+    "revenue": 12500000,
+    "runtime": 119,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The French Connection was only the beginning. THIS IS THE CLIMAX.",
+    "title": "French Connection II",
+    "video": false,
+    "vote_average": 6.767,
+    "vote_count": 504,
+    "youtube_theme_added": 1798831494,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ezzhII8k70M"
+    },
+    "youtube_theme_edited": 1798831494,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ezzhII8k70M"
+}
