@@ -20,8 +20,10 @@ and proposed diff. Confirm the latest LizardByte-Bot review reflects the latest 
 approval until the bot has checked the current submission.
 
 Confirm the exact work, year, and scope. Use soundtrack credits, official releases, or other reliable sources to
-identify the music you hear. Explain why it represents the requested work. For a collection or franchise, consider
-how well it represents the group. For replacements, listen to the existing theme when available and weigh the
+identify the music you hear. Explain why it represents the requested work. A collection or franchise can use a
+theme from any one member. Use the
+[collection and franchise criteria](docs/themeApproverGuidelines.md#collection-and-franchise-themes) to judge
+how well the track fits the group. For replacements, listen to the existing theme when available and weigh the
 change in musical fit, recording quality, and regional availability.
 
 ## Listen to the entire upload
