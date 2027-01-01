@@ -1,0 +1,115 @@
+{
+    "adult": false,
+    "backdrop_path": "/uLg9t6c34soxT4UAebbL3Cnlbl5.jpg",
+    "belongs_to_collection": null,
+    "budget": 25000000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 77459,
+    "imdb_id": "tt0961097",
+    "origin_country": [
+        "FR"
+    ],
+    "original_language": "fr",
+    "original_title": "Un monstre \u00e0 Paris",
+    "overview": "Paris, 1910. Emile, a shy movie projectionist, and Raoul, a colourful inventor, find themselves embarked on the hunt for a monster terrorizing citizens. They join forces with Lucille, the big-hearted star of the Bird of Paradise cabaret, an eccentric scientist and his irascible monkey to save the monster, who turns out to be an oversized but harmless flea, from the city's ruthlessly ambitious police chief.",
+    "popularity": 3.2428,
+    "poster_path": "/pkn914pMCIrqppoyHkUzukfD3oa.jpg",
+    "production_companies": [
+        {
+            "id": 6896,
+            "logo_path": "/2Q89KvzxTKB5BAv9RqFIPI1qb7E.png",
+            "name": "EuropaCorp",
+            "origin_country": "FR"
+        },
+        {
+            "id": 8674,
+            "logo_path": null,
+            "name": "Bibo Films",
+            "origin_country": "FR"
+        },
+        {
+            "id": 591,
+            "logo_path": "/q5I5RDwMEiqoNmfaJgd2LraEOJY.png",
+            "name": "France 3 Cin\u00e9ma",
+            "origin_country": "FR"
+        },
+        {
+            "id": 8675,
+            "logo_path": "/nhGrnKdP6GFXLk6fbLARjQNSMET.png",
+            "name": "Walking The Dog",
+            "origin_country": "BE"
+        },
+        {
+            "id": 8676,
+            "logo_path": "/5u4GmXn4QMU39GQxGZoGfNtQ23r.png",
+            "name": "uFilm",
+            "origin_country": "BE"
+        },
+        {
+            "id": 22127,
+            "logo_path": "/lgkXXc4hyHH6WqVMJVUFrhFIjm5.png",
+            "name": "uFund",
+            "origin_country": "BE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "FR",
+            "name": "France"
+        },
+        {
+            "iso_3166_1": "BE",
+            "name": "Belgium"
+        }
+    ],
+    "release_date": "2011-10-12",
+    "revenue": 26611650,
+    "runtime": 90,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        }
+    ],
+    "status": "Released",
+    "tagline": "You can find love anywhere\u2026 even in insects",
+    "title": "A Monster in Paris",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 1431,
+    "youtube_theme_added": 1798834025,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IWq-bYvZIjw"
+    },
+    "youtube_theme_edited": 1798834025,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IWq-bYvZIjw"
+}
