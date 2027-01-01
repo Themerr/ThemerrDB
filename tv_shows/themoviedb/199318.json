@@ -1,0 +1,170 @@
+{
+    "adult": false,
+    "backdrop_path": "/aAVRi7XqkJZE6uUEn2Enbhj8rPx.jpg",
+    "created_by": [
+        {
+            "credit_id": "62fe3858ab1bc700793ee99e",
+            "gender": 1,
+            "id": 21676,
+            "name": "Sharon Horgan",
+            "original_name": "Sharon Horgan",
+            "profile_path": "/mNTtNGqdL8CzOBjCYCjOLRosOTM.jpg"
+        },
+        {
+            "credit_id": "64ed840a1feac1011b2f46af",
+            "gender": 2,
+            "id": 1224201,
+            "name": "Dave Finkel",
+            "original_name": "Dave Finkel",
+            "profile_path": "/2WHYqcDVmwkFFbzQArih7qfMKBy.jpg"
+        },
+        {
+            "credit_id": "64ed840c1feac1011b2f46b3",
+            "gender": 2,
+            "id": 1222786,
+            "name": "Brett Baer",
+            "original_name": "Brett Baer",
+            "profile_path": "/wENPc6rfpsWC4xXDGCq67kTh9nT.jpg"
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2022-08-19",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        }
+    ],
+    "homepage": "https://tv.apple.com/show/umc.cmc.14kr4vv65unannh7doqgvlh20",
+    "id": 199318,
+    "in_production": false,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2024-12-24",
+    "last_episode_to_air": {
+        "air_date": "2024-12-24",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 5539105,
+        "name": "Cliff Hanger",
+        "overview": "As Houlihan discovers shocking revelations, the sisters face an impossible situation.",
+        "production_code": "",
+        "runtime": 53,
+        "season_number": 2,
+        "show_id": 199318,
+        "still_path": "/uZOfM8YbGA5lbF6HIq87J4vo5hr.jpg",
+        "vote_average": 7.2,
+        "vote_count": 11
+    },
+    "name": "Bad Sisters",
+    "networks": [
+        {
+            "id": 2552,
+            "logo_path": "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+            "name": "Apple TV",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 18,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_name": "Bad Sisters",
+    "overview": "The tight-knit Garvey sisters have always looked out for one another. But when the toxic brother-in-law they all wanted dead actually dies, it turns their lives upside down and tests their bond like nothing before.",
+    "popularity": 12.4661,
+    "poster_path": "/z63D1Y8udrrFOhLFCT9YElcTr0w.jpg",
+    "production_companies": [
+        {
+            "id": 81259,
+            "logo_path": "/qCokKkvUfRUoQWqwKdbNp6VHV16.png",
+            "name": "Merman",
+            "origin_country": "GB"
+        },
+        {
+            "id": 178404,
+            "logo_path": "/c0vZ3qicUq3z8WD5EF1oleLtNMf.png",
+            "name": "Caviar",
+            "origin_country": "US"
+        },
+        {
+            "id": 236613,
+            "logo_path": "/9DTggoZARHzATCRewGRs9XSNOWP.png",
+            "name": "ABC Signature",
+            "origin_country": "US"
+        },
+        {
+            "id": 236166,
+            "logo_path": "/8rFlu5iytnjsciYXZDw90ktllCI.png",
+            "name": "20th Television",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        },
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2022-08-19",
+            "episode_count": 10,
+            "id": 289977,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/z63D1Y8udrrFOhLFCT9YElcTr0w.jpg",
+            "season_number": 1,
+            "vote_average": 6.8
+        },
+        {
+            "air_date": "2024-11-13",
+            "episode_count": 8,
+            "id": 407051,
+            "name": "Season 2",
+            "overview": "Two years after the \"accidental death\" of Grace's abusive husband, the close-knit Garvey sisters may have moved on, but when past truths resurface, the ladies are thrust back into the spotlight, suspicions are at an all-time high, lies are told, secrets are revealed and the sisters are forced to work out who they can trust.",
+            "poster_path": "/sqZbL1BfT3mct2lMUAOR8J9uylA.jpg",
+            "season_number": 2,
+            "vote_average": 7.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Canceled",
+    "tagline": "Family. It's a killer.",
+    "type": "Scripted",
+    "vote_average": 7.497,
+    "vote_count": 330,
+    "youtube_theme_added": 1798833932,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "NU9hCSXe4nI"
+    },
+    "youtube_theme_edited": 1798833932,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=NU9hCSXe4nI"
+}
