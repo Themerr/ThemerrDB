@@ -1,0 +1,88 @@
+{
+    "adult": false,
+    "backdrop_path": "/8DERcGzJ8ObUo52rCQD0bgAX85T.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/rJw7mflYzuHXBdRYEJyjAXDru5t.jpg",
+        "id": 43055,
+        "name": "Conan the Barbarian Collection",
+        "poster_path": "/3AIxu9kaaIyeX49pITFBFitQvus.jpg"
+    },
+    "budget": 18000000,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 9610,
+    "imdb_id": "tt0087078",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Conan the Destroyer",
+    "overview": "Conan is commissioned by the evil queen Taramis to safely escort a teen princess and her powerful bodyguard to a far away castle to retrieve the magic Horn of Dagoth. Unknown to Conan, the queen plans to sacrifice the princess when she returns and inherit her kingdom after the bodyguard kills Conan. The queen's plans fail to take into consideration Conan's strength and cunning and the abilities of his sidekicks: the eccentric wizard Akiro, the warrior woman Zula, and the inept Malak. Together the hero and his allies must defeat both mortal and supernatural foes in this voyage to sword-and-sorcery land.",
+    "popularity": 5.1058,
+    "poster_path": "/m5i7S46DT1ESy7URkh2l92awGRr.jpg",
+    "production_companies": [
+        {
+            "id": 10308,
+            "logo_path": "/5AEHeflZe2YavcjL0s99gJA8csi.png",
+            "name": "The De Laurentiis Company",
+            "origin_country": "US"
+        },
+        {
+            "id": 6455,
+            "logo_path": "/mc3rMk0tW5ajjbfqkB8xlp85Cdy.png",
+            "name": "Pressman Film",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1984-06-29",
+    "revenue": 31042035,
+    "runtime": 103,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "The most powerful legend of all is back in a new adventure.",
+    "title": "Conan the Destroyer",
+    "video": false,
+    "vote_average": 6.141,
+    "vote_count": 1812,
+    "youtube_theme_added": 1798829991,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ihf_6XRsjUI"
+    },
+    "youtube_theme_edited": 1798829991,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ihf_6XRsjUI"
+}
