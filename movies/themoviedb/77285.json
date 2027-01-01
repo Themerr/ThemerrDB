@@ -1,0 +1,73 @@
+{
+    "adult": false,
+    "backdrop_path": "/mP1nyyj9TJWPuu8gdWWwGjnDfgC.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        }
+    ],
+    "homepage": "",
+    "id": 77285,
+    "imdb_id": "tt0048757",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6d6e\u96f2",
+    "overview": "A married Japanese forester during WWII is sent to Indochina to manage forests. He meets a young Japanese typist and promises to leave his wife. He doesn't and after the war, she turns up and the affair resumes.",
+    "popularity": 4.3014,
+    "poster_path": "/6nMSSTPvNG9vfyHqIXafWg6RHgU.jpg",
+    "production_companies": [
+        {
+            "id": 882,
+            "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
+            "name": "TOHO",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1955-01-15",
+    "revenue": 0,
+    "runtime": 123,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "So short is the life of a flower, yet so much hardships it suffered.",
+    "title": "Floating Clouds",
+    "video": false,
+    "vote_average": 7.693,
+    "vote_count": 114,
+    "youtube_theme_added": 1798834180,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ZLwP_Qpu47I"
+    },
+    "youtube_theme_edited": 1798834180,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ZLwP_Qpu47I"
+}
