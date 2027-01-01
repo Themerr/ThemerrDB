@@ -1,0 +1,113 @@
+{
+    "adult": false,
+    "backdrop_path": "/k5mNW8qutywD3GhAuaq33qcQR2y.jpg",
+    "belongs_to_collection": null,
+    "budget": 117000000,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 37834,
+    "imdb_id": "tt1013743",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Knight and Day",
+    "overview": "A fugitive couple goes on a glamorous and sometimes deadly adventure where nothing and no one \u2013 even themselves \u2013 are what they seem. Amid shifting alliances and unexpected betrayals, they race across the globe, with their survival ultimately hinging on the battle of truth vs. trust.",
+    "popularity": 9.5821,
+    "poster_path": "/phhp52CZZJiGYmiOTp9ZBDkGHB3.jpg",
+    "production_companies": [
+        {
+            "id": 21845,
+            "logo_path": null,
+            "name": "Pink Machine",
+            "origin_country": ""
+        },
+        {
+            "id": 84,
+            "logo_path": "/ebq2qAbelrsYSSDtTgCj1b92Z4K.png",
+            "name": "Tree Line Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 444,
+            "logo_path": "/vSHqfmf7biSlbPEMiWaxfQ4mvxS.png",
+            "name": "Dune Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 508,
+            "logo_path": "/4sGWXoboEkWPphI6es6rTmqkCBh.png",
+            "name": "Regency Enterprises",
+            "origin_country": "US"
+        },
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        },
+        {
+            "id": 8000,
+            "logo_path": "/f8NwLg72BByt3eav7lX1lcJfe60.png",
+            "name": "Broken Road Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2010-06-15",
+    "revenue": 261989769,
+    "runtime": 109,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Every Hit Man Deserves a Second Shot!",
+    "title": "Knight and Day",
+    "video": false,
+    "vote_average": 6.246,
+    "vote_count": 5192,
+    "youtube_theme_added": 1798829377,
+    "youtube_theme_added_by": "161130355",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "oo0MaZXk_38"
+    },
+    "youtube_theme_edited": 1798829377,
+    "youtube_theme_edited_by": "161130355",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=oo0MaZXk_38"
+}
