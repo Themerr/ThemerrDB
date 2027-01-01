@@ -24,11 +24,11 @@
     ],
     "last_air_date": "2026-12-27",
     "last_episode_to_air": {
-        "air_date": "2026-12-30",
-        "episode_number": 12,
+        "air_date": "2026-12-27",
+        "episode_number": 10,
         "episode_type": "standard",
-        "id": 8228593,
-        "name": "Passing the Naked Test",
+        "id": 8228591,
+        "name": "Main Character Energy",
         "overview": "",
         "production_code": null,
         "runtime": null,
@@ -47,7 +47,21 @@
             "origin_country": "US"
         }
     ],
-    "next_episode_to_air": null,
+    "next_episode_to_air": {
+        "air_date": "2027-01-01",
+        "episode_number": 1,
+        "episode_type": "standard",
+        "id": 8371168,
+        "name": "Passing the Orb Test",
+        "overview": "Two scientists in Atlanta have a new project: buying their first home together. But with wildly different tastes, and some unusual requirements, it could be a challenging experiment.",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 283,
+        "show_id": 6480,
+        "still_path": null,
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
     "number_of_episodes": 1524,
     "number_of_seasons": 284,
     "origin_country": [
@@ -2891,7 +2905,7 @@
         },
         {
             "air_date": "2026-11-20",
-            "episode_count": 10,
+            "episode_count": 13,
             "id": 554597,
             "name": "Season 282",
             "overview": "",
@@ -2900,8 +2914,8 @@
             "vote_average": 0.0
         },
         {
-            "air_date": null,
-            "episode_count": 1,
+            "air_date": "2027-01-01",
+            "episode_count": 4,
             "id": 563055,
             "name": "Season 283",
             "overview": "",
