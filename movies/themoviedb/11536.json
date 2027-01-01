@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/uCH6NY9qstOLbBTGv0rWxB1oJJH.jpg",
+    "belongs_to_collection": null,
+    "budget": 4000000,
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 10749,
+            "name": "Romance"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        }
+    ],
+    "homepage": "",
+    "id": 11536,
+    "imdb_id": "tt0055184",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Misfits",
+    "overview": "While filing for a divorce, beautiful ex-stripper Roslyn Taber ends up meeting aging cowboy-turned-gambler Gay Langland and former World War II aviator Guido Racanelli. The two men instantly become infatuated with Roslyn and, on a whim, the three decide to move into Guido's half-finished desert home together. When grizzled ex-rodeo rider Perce Howland arrives, the unlikely foursome strike up a business capturing wild horses.",
+    "popularity": 3.4846,
+    "poster_path": "/rkIkyPhT5oetT463HxpdIuct30l.jpg",
+    "production_companies": [
+        {
+            "id": 516,
+            "logo_path": "/ibZFDcpmcpY0emmO8mo1HCenlGk.png",
+            "name": "Seven Arts Productions",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1961-02-01",
+    "revenue": 8200000,
+    "runtime": 124,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "It shouts and sings with life ... explodes with love!",
+    "title": "The Misfits",
+    "video": false,
+    "vote_average": 6.974,
+    "vote_count": 469,
+    "youtube_theme_added": 1798834072,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "vXnTHz3ewOw"
+    },
+    "youtube_theme_edited": 1798834072,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=vXnTHz3ewOw"
+}
