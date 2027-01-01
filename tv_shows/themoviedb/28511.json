@@ -1,0 +1,144 @@
+{
+    "adult": false,
+    "backdrop_path": "/1TP1DqP8HQqfN0i0oFJ8cEsESiu.jpg",
+    "created_by": [
+        {
+            "credit_id": "6643fa578ee7f81e2d916e37",
+            "gender": 0,
+            "id": 4714612,
+            "name": "Sakura Kinoshita",
+            "original_name": "Sakura Kinoshita",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [
+        30
+    ],
+    "first_air_date": "2003-04-05",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        }
+    ],
+    "homepage": "",
+    "id": 28511,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2003-09-27",
+    "last_episode_to_air": {
+        "air_date": "2003-09-27",
+        "episode_number": 26,
+        "episode_type": "finale",
+        "id": 708587,
+        "name": "The Trip of the Gods",
+        "overview": "",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 28511,
+        "still_path": "/5kJEruZMrlqgTO7MyaUxjfWOawt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0
+    },
+    "name": "Mythical Detective Loki Ragnarok",
+    "networks": [
+        {
+            "id": 98,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 26,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u9b54\u63a2\u5075\u30ed\u30adRAGNAROK <\u30e9\u30b0\u30ca\u30ed\u30af>",
+    "overview": "Loki, the Norse god of mischief, has been exiled to the human world for what was apparently was a bad joke. Along with being exiled, he\u2019s forced to take the form of a child. He\u2019s told the only way he can get back to the world of the gods is if he can collect auras of evil that take over human hearts, and so to do this he runs a detective agency. Loki is soon joined by a human girl named Mayura who is a maniac for mysteries, and she soon helps out in her own way. However, soon other Norse gods begin to appear, and most have the intent to assassinate Loki for reasons unclear.",
+    "popularity": 10.0578,
+    "poster_path": "/iRksNs3PSDQaPPZOXDz4N2KwXYG.jpg",
+    "production_companies": [
+        {
+            "id": 6075,
+            "logo_path": "/vlfJrLVL1TeNrCeeLBAwJXNv65M.png",
+            "name": "Studio Deen",
+            "origin_country": "JP"
+        },
+        {
+            "id": 15502,
+            "logo_path": null,
+            "name": "Section 23 Films",
+            "origin_country": ""
+        },
+        {
+            "id": 3034,
+            "logo_path": "/jnuO8pZNEBLEq5YaOP1f5OkmG91.png",
+            "name": "TV Tokyo",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2003-04-05",
+            "episode_count": 26,
+            "id": 39759,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/igO7ZYrvB1uEgrJ5wAOZzCfCuoD.jpg",
+            "season_number": 1,
+            "vote_average": 0.0
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.6,
+    "vote_count": 9,
+    "youtube_theme_added": 1798834220,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IsK9S9uNetM"
+    },
+    "youtube_theme_edited": 1798834220,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IsK9S9uNetM"
+}
