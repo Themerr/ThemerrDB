@@ -1,0 +1,106 @@
+{
+    "adult": false,
+    "backdrop_path": "/yH36l9jTeeY69clGiPgtORQRZnG.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/7J3TYZOrKyFlw8GB4wuTh3svUav.jpg",
+        "id": 446015,
+        "name": "Golgo 13 Collection",
+        "poster_path": "/cU9hNpM3gtHo4Gy4OYpUncMJbSD.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 17922,
+    "imdb_id": "tt0086148",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u30b4\u30eb\u30b413",
+    "overview": "Indestructible to his enemies and irresistible to women, the professional assassin codenamed Golgo 13 is shrouded in mystery and anonymity. If you're on his hit list, you're already dead. Always hired on his reputation alone, Golgo never breaks a contract. Can he survive the combined forces of the FBI, CIA, the Pentagon and the U.S. Army? Has the nameless agent finally met his match against the superhuman powers of the Snake and the twin evils of the psychopathic mercenaries, Gold and Silver?",
+    "popularity": 3.1251,
+    "poster_path": "/nOTFmar2FyhDEDFNIMQL97K5Pcg.jpg",
+    "production_companies": [
+        {
+            "id": 27927,
+            "logo_path": null,
+            "name": "Towa Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 568,
+            "logo_path": null,
+            "name": "Saito Entertainment",
+            "origin_country": ""
+        },
+        {
+            "id": 50339,
+            "logo_path": null,
+            "name": "Filmlink International",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9149,
+            "logo_path": "/isLUpud9N56ifftJZ4XvzwBBpoG.png",
+            "name": "Shogakukan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3069,
+            "logo_path": "/tpGaXEBassYaiEBvnJ7K5vchT50.png",
+            "name": "Tokyo Movie Shinsha",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1983-05-28",
+    "revenue": 0,
+    "runtime": 91,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "He shoots...he scores...he'll blow you away!",
+    "title": "Golgo 13: The Professional",
+    "video": false,
+    "vote_average": 6.244,
+    "vote_count": 90,
+    "youtube_theme_added": 1798827481,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "avJqMDaaDNs"
+    },
+    "youtube_theme_edited": 1798827481,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=avJqMDaaDNs"
+}
