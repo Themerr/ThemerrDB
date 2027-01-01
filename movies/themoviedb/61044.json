@@ -1,0 +1,108 @@
+{
+    "adult": false,
+    "backdrop_path": "/f1IVvhl1eRGVkRdSMv31dNyBBMk.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 37,
+            "name": "Western"
+        },
+        {
+            "id": 28,
+            "name": "Action"
+        }
+    ],
+    "homepage": "",
+    "id": 61044,
+    "imdb_id": "tt0066612",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Vamos a matar, compa\u00f1eros",
+    "overview": "Arms dealer Yolaf Peterson aims to make a sale to guerilla Mongo, but the money is locked in a bank safe, the combination known only to Professor Xantos, a prisoner of the Americans. Yolaf agrees to free Xantos, accompanied by reluctant guerilla Basco, but a former business partner of Yolaf's- John 'The Wooden Hand', has other ideas.",
+    "popularity": 1.1787,
+    "poster_path": "/i5pRcXrVo3zcoTCV9iMIf5qgrrk.jpg",
+    "production_companies": [
+        {
+            "id": 1818,
+            "logo_path": null,
+            "name": "Tritone Cinematografica",
+            "origin_country": "IT"
+        },
+        {
+            "id": 10453,
+            "logo_path": null,
+            "name": "Atl\u00e1ntida Films",
+            "origin_country": "ES"
+        },
+        {
+            "id": 619,
+            "logo_path": "/nNKdeGJn88t4vqIEHq4UwTtPGtK.png",
+            "name": "Terra-Filmkunst",
+            "origin_country": "DE"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        },
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        },
+        {
+            "iso_3166_1": "ES",
+            "name": "Spain"
+        }
+    ],
+    "release_date": "1970-12-18",
+    "revenue": 0,
+    "runtime": 120,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Fate brought them together, greed made them inseparable, and violence made them Compa\u00f1eros!",
+    "title": "Compa\u00f1eros",
+    "video": false,
+    "vote_average": 6.492,
+    "vote_count": 127,
+    "youtube_theme_added": 1798830028,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "81Nbo0iVGbU"
+    },
+    "youtube_theme_edited": 1798830028,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=81Nbo0iVGbU"
+}
