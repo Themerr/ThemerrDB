@@ -1,0 +1,77 @@
+{
+    "adult": false,
+    "backdrop_path": "/nGYx6cCKsx8ZR31DUIncHxKemj4.jpg",
+    "belongs_to_collection": null,
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 41394,
+    "imdb_id": "tt0082679",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "The Looney, Looney, Looney Bugs Bunny Movie",
+    "overview": "Bugs Bunny hosts an award show featuring several classic Looney Tunes shorts and characters.",
+    "popularity": 2.9424,
+    "poster_path": "/2hsUFCUVvURJCvxofQaqMN9noDU.jpg",
+    "production_companies": [
+        {
+            "id": 174,
+            "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+            "name": "Warner Bros. Pictures",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "1981-11-20",
+    "revenue": 0,
+    "runtime": 79,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Academy Award Winner Friz Freleng's Greatest Warner Bros. Comedy Classics Plus All New Cartoons For the Big Screen.",
+    "title": "The Looney, Looney, Looney Bugs Bunny Movie",
+    "video": false,
+    "vote_average": 7.3,
+    "vote_count": 170,
+    "youtube_theme_added": 1798828796,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "LLifSVPzFPo"
+    },
+    "youtube_theme_edited": 1798828796,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=LLifSVPzFPo"
+}
