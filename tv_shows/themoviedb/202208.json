@@ -1,0 +1,162 @@
+{
+    "adult": false,
+    "backdrop_path": "/8SqmduaPoPvSpqPUEw0YNXvJoQj.jpg",
+    "created_by": [
+        {
+            "credit_id": "6283c2f7dcf875334cbf68ea",
+            "gender": 2,
+            "id": 1782550,
+            "name": "David Maher",
+            "original_name": "David Maher",
+            "profile_path": null
+        },
+        {
+            "credit_id": "6283c314f5c82400a56c06a5",
+            "gender": 2,
+            "id": 1678791,
+            "name": "David Taylor",
+            "original_name": "David Taylor",
+            "profile_path": null
+        },
+        {
+            "credit_id": "655ab69a53866e0139e469b0",
+            "gender": 2,
+            "id": 4386714,
+            "name": "James McNamara",
+            "original_name": "James McNamara",
+            "profile_path": null
+        }
+    ],
+    "episode_run_time": [],
+    "first_air_date": "2023-11-29",
+    "genres": [
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 80,
+            "name": "Crime"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
+        }
+    ],
+    "homepage": "https://www.disneyplus.com/series/the-artful-dodger/OVaLog2e2EIW",
+    "id": 202208,
+    "in_production": true,
+    "languages": [
+        "en"
+    ],
+    "last_air_date": "2026-02-10",
+    "last_episode_to_air": {
+        "air_date": "2026-02-10",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "id": 6732426,
+        "name": "Change of Heart",
+        "overview": "Lady Jane's secret shocks Belle to her core, Fagin considers a drastic way out of his predicament.",
+        "production_code": "",
+        "runtime": 44,
+        "season_number": 2,
+        "show_id": 202208,
+        "still_path": "/l0PIOLeFpNtSXVqjE25LiyI360x.jpg",
+        "vote_average": 8.143,
+        "vote_count": 7
+    },
+    "name": "The Artful Dodger",
+    "networks": [
+        {
+            "id": 2739,
+            "logo_path": "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+            "name": "Disney+",
+            "origin_country": ""
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 16,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "AU"
+    ],
+    "original_language": "en",
+    "original_name": "The Artful Dodger",
+    "overview": "It's a tale of reinvention, betrayal, redemption, and love with a twist. Jack Dawkins is The Artful Dodger, whose pickpocketing fingers have become the skilled hands of a surgeon. He is torn between an impossible love and the criminal underworld he secretly craves. This will require Artfulness.",
+    "popularity": 17.2954,
+    "poster_path": "/lcyax0pIH6vZWbho2hxsMTt9KpN.jpg",
+    "production_companies": [
+        {
+            "id": 175504,
+            "logo_path": "/wwIc8APHfYjHlhxi0CFx1ZkNoaM.png",
+            "name": "Beach Road Pictures",
+            "origin_country": "AU"
+        },
+        {
+            "id": 175505,
+            "logo_path": "/oByZ2LfD5kMnkb9upJRRCgUrWeX.png",
+            "name": "Curio Pictures",
+            "origin_country": "AU"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "AU",
+            "name": "Australia"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2023-11-28",
+            "episode_count": 8,
+            "id": 294116,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/koQS0vMjneXgXrJt3Z3CZ5uQqI2.jpg",
+            "season_number": 1,
+            "vote_average": 8.6
+        },
+        {
+            "air_date": "2026-02-10",
+            "episode_count": 8,
+            "id": 486087,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/fUr7vLytq9hiP0FevP5lDQHvP2F.jpg",
+            "season_number": 2,
+            "vote_average": 7.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Returning Series",
+    "tagline": "The Dodger is in.",
+    "type": "Scripted",
+    "vote_average": 8.086,
+    "vote_count": 266,
+    "youtube_theme_added": 1798827984,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "jHQawT-UK5I"
+    },
+    "youtube_theme_edited": 1798827984,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jHQawT-UK5I"
+}
