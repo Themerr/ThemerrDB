@@ -1,0 +1,176 @@
+{
+    "adult": false,
+    "backdrop_path": "/cQGq1oRSORK1xHnAvli4qXOBOTJ.jpg",
+    "created_by": [],
+    "episode_run_time": [
+        24
+    ],
+    "first_air_date": "2024-07-02",
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10765,
+            "name": "Sci-Fi & Fantasy"
+        },
+        {
+            "id": 18,
+            "name": "Drama"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "https://bokutsuma-anime.com",
+    "id": 250596,
+    "in_production": false,
+    "languages": [
+        "ja"
+    ],
+    "last_air_date": "2024-09-17",
+    "last_episode_to_air": {
+        "air_date": "2024-09-17",
+        "episode_number": 12,
+        "episode_type": "finale",
+        "id": 5444543,
+        "name": "My Wife Is The Best",
+        "overview": "Takuma learns a lot about interpersonal relationships as he spends time at his parents' house introducing them to his new robot family. Will they each reach the compromise necessary to accept one another's perspectives?",
+        "production_code": "",
+        "runtime": 24,
+        "season_number": 1,
+        "show_id": 250596,
+        "still_path": "/utRWL9T8xfN3zsFpfdXGysP0ue5.jpg",
+        "vote_average": 7.0,
+        "vote_count": 2
+    },
+    "name": "My Wife Has No Emotion",
+    "networks": [
+        {
+            "id": 614,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "TOKYO MX",
+            "origin_country": "JP"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "\u50d5\u306e\u59bb\u306f\u611f\u60c5\u304c\u306a\u3044",
+    "overview": "Takuma isn\u2019t the most exciting guy. He\u2019s awkward, single, and does nothing but go to work and come home. Tired of doing chores, he decides to buy a housekeeping robot named Mina. She can cook and clean perfectly, and the two get to know each other better over time. Soon, Takuma starts to fall for Mina! But could a robot ever love him back?",
+    "popularity": 12.4013,
+    "poster_path": "/ttaknfJP0qjg7kMKwH0w29fcE6d.jpg",
+    "production_companies": [
+        {
+            "id": 4262,
+            "logo_path": "/K1m4DWOObFOKCJp6XGOskEKymE.png",
+            "name": "Tezuka Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 955,
+            "logo_path": "/5xnXD3PJI1HqOJceSAKZ3fDqO1V.png",
+            "name": "Nikkatsu Corporation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 7164,
+            "logo_path": "/vHsaqTkQ2ZTbdqrCA272YahoVlg.png",
+            "name": "TMS Entertainment",
+            "origin_country": "JP"
+        },
+        {
+            "id": 2073,
+            "logo_path": "/tWxRSaKmRJNTcmtlXsmn5R4KOSU.png",
+            "name": "KADOKAWA",
+            "origin_country": "JP"
+        },
+        {
+            "id": 3363,
+            "logo_path": "/sj3vD7n63bTCih7bcf6GnWvRf1Q.png",
+            "name": "MBS",
+            "origin_country": "JP"
+        },
+        {
+            "id": 157002,
+            "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+            "name": "Tokyo MX",
+            "origin_country": "JP"
+        },
+        {
+            "id": 188144,
+            "logo_path": "/tft4KzwjS3okGiN6duB3qwHkIX1.png",
+            "name": "BS Asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 104444,
+            "logo_path": "/oMPR1Xy6FE9Vlr1yWfbeRD1fAfP.png",
+            "name": "81 Produce",
+            "origin_country": "JP"
+        },
+        {
+            "id": 81209,
+            "logo_path": "/4I2wT82jKeHQ7HzmdNqBFYJK44j.png",
+            "name": "Ray",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "2024-07-02",
+            "episode_count": 12,
+            "id": 386152,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/wucHwZFQmLsDkl4Lb1agLTEEkmH.jpg",
+            "season_number": 1,
+            "vote_average": 6.6
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 6.5,
+    "vote_count": 26,
+    "youtube_theme_added": 1798829616,
+    "youtube_theme_added_by": "183860647",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "3jgLG016l2Y"
+    },
+    "youtube_theme_edited": 1798829616,
+    "youtube_theme_edited_by": "183860647",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=3jgLG016l2Y"
+}
