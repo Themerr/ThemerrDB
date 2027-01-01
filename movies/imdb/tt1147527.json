@@ -1,0 +1,102 @@
+{
+    "adult": false,
+    "backdrop_path": "/r32j1J9fPBCFtYNsTUDa2K0Jzcr.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ii3bjKdqurBH8OZAGnKyfsZTde7.jpg",
+        "id": 148065,
+        "name": "Doraemon (Movie) Collection",
+        "poster_path": "/4TLSP1KD1uAlp2q1rTrc6SFlktX.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "",
+    "id": 72565,
+    "imdb_id": "tt1147527",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6620\u753b\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u7adc\u306e\u9a0e\u58eb",
+    "overview": "Nobita tries to prove to Doraemon and his friends that dinosaurs are still alive, and, after finding an underground cave, discovers a hollow earth civilization of knights and saurian steeds that Suneo must be rescued from.",
+    "popularity": 4.0847,
+    "poster_path": "/4AMuQBdwHAGYDRgU8Ao3x4mR7cu.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9300,
+            "logo_path": "/9sSD1XufVCJWAadNiC9Mwu994VD.png",
+            "name": "TV Asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9149,
+            "logo_path": "/isLUpud9N56ifftJZ4XvzwBBpoG.png",
+            "name": "Shogakukan",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1987-03-14",
+    "revenue": 23400000,
+    "runtime": 99,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Doraemon: Nobita and the Knights on Dinosaurs",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 40,
+    "youtube_theme_added": 1798834543,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "iX7klbLP89E"
+    },
+    "youtube_theme_edited": 1798834543,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=iX7klbLP89E"
+}
