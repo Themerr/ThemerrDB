@@ -1,0 +1,67 @@
+{
+    "backdrop_path": "/AdU1UJdrLeTHehmAnS270nTB99A.jpg",
+    "id": 107688,
+    "name": "3 Men Collection",
+    "original_language": "en",
+    "original_name": "3 Men Collection",
+    "overview": "Tom Selleck double bill. In 'Three Men and a Baby', bachelors Peter Mitchell (Tom Selleck), Jack Holden (Ted Danson) and Michael Kellam (Steve Guttenberg) live together in an opulent Manhattan penthouse. While Jack is away, a 'package' arrives for him: a baby girl. Peter and Michael are forced to cope with the rigours of childcare until Jack returns to explain. In the sequel 'Three Men and a Little Lady', Mary is now five years old and her mother, Sylvia, wants to find a 'real' father for her child - who is still living with the three bachelors. When Edward (Christopher Cazenove) proposes, Sylvia accepts - much to the fury of the three dads and Mary.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/rVp4XrInBkLC37n64nk5g5Wpf7F.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 12154,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "3 Men and a Baby",
+            "overview": "Three bachelors find themselves forced to take care of a baby left by one of the guy's girlfriends.",
+            "popularity": 3.0458,
+            "poster_path": "/oYetboAljWR2N5A7MU3i63DvUtd.jpg",
+            "release_date": "1987-11-25",
+            "softcore": false,
+            "title": "3 Men and a Baby",
+            "video": false,
+            "vote_average": 6.17,
+            "vote_count": 1179
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xaf8UrRPRrMJG327u1eRmK6F1mp.jpg",
+            "genre_ids": [
+                10751,
+                35
+            ],
+            "id": 11630,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "3 Men and a Little Lady",
+            "overview": "Sylvia's work increasingly takes her away from the three men who help bring up Mary, her daughter. When she decides to move to England and take Mary with her, the three men are heartbroken at losing the two most important women in their lives.",
+            "popularity": 2.5413,
+            "poster_path": "/4VWWEnhX0zddRKwZWGtIdDcV5U7.jpg",
+            "release_date": "1990-11-21",
+            "softcore": false,
+            "title": "3 Men and a Little Lady",
+            "video": false,
+            "vote_average": 5.838,
+            "vote_count": 618
+        }
+    ],
+    "poster_path": "/i9r1NfMHA9PFGAl6jFCRdblde34.jpg",
+    "youtube_theme_added": 1798836287,
+    "youtube_theme_added_by": "268195536",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KjdMwgdnZS4"
+    },
+    "youtube_theme_edited": 1798836287,
+    "youtube_theme_edited_by": "268195536",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=KjdMwgdnZS4"
+}
