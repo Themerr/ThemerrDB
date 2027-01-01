@@ -1,0 +1,98 @@
+{
+    "adult": false,
+    "backdrop_path": "/rF3SdbIQbVhBoCGxW1oPYksFfAL.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/j82lEJUxFlXC35Pi75P3sAbkTUq.jpg",
+        "id": 201576,
+        "name": "Cabin Fever Collection",
+        "poster_path": "/vtWpkuminuCsxpCMaldU8CqxSB6.jpg"
+    },
+    "budget": 1500000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 11547,
+    "imdb_id": "tt0303816",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Cabin Fever",
+    "overview": "A group of five college graduates rent a cabin in the woods and begin to fall victim to a horrifying flesh-eating virus, which attracts the unwanted attention of the homicidal locals.",
+    "popularity": 3.1683,
+    "poster_path": "/vaUkSL7PbeeKfdFKOh9TYR9M1ds.jpg",
+    "production_companies": [
+        {
+            "id": 2763,
+            "logo_path": null,
+            "name": "Tonic Films",
+            "origin_country": "US"
+        },
+        {
+            "id": 22953,
+            "logo_path": null,
+            "name": "Down Home Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 22954,
+            "logo_path": null,
+            "name": "Cabin Pictures",
+            "origin_country": "US"
+        },
+        {
+            "id": 22955,
+            "logo_path": null,
+            "name": "Black Sky Entertainment",
+            "origin_country": "US"
+        },
+        {
+            "id": 22956,
+            "logo_path": null,
+            "name": "Deer Path Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        }
+    ],
+    "release_date": "2003-08-15",
+    "revenue": 30600000,
+    "runtime": 98,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Terror\u2026 in the flesh.",
+    "title": "Cabin Fever",
+    "video": false,
+    "vote_average": 5.684,
+    "vote_count": 1546,
+    "youtube_theme_added": 1798830760,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "ptfnEl3820s"
+    },
+    "youtube_theme_edited": 1798830760,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=ptfnEl3820s"
+}
