@@ -1,0 +1,71 @@
+{
+    "adult": false,
+    "backdrop_path": "/sUn6oSCoITpbirbyoGn81zQE3Hv.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": null,
+        "id": 873383,
+        "name": "Doraemon (Short Film) Collection",
+        "poster_path": "/hwIV7mw365P4SfDbVm0ofPm1V0D.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        }
+    ],
+    "homepage": "",
+    "id": 326148,
+    "imdb_id": "tt12354740",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u5e30\u3063\u3066\u304d\u305f\u30c9\u30e9\u3048\u3082\u3093",
+    "overview": "A short film released in 1998 between Nobita's Great Adventure in the South Seas and The Great Operating of Springing Insects.  About Doraemon leaving Nobita to go back to the future.",
+    "popularity": 3.0686,
+    "poster_path": "/3RF3n75HLIPtOaCZGqdt5OzkbFB.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1998-03-07",
+    "revenue": 0,
+    "runtime": 27,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Doraemon Comes Back",
+    "video": false,
+    "vote_average": 6.692,
+    "vote_count": 13,
+    "youtube_theme_added": 1798828914,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "jypzpY7Xxfg"
+    },
+    "youtube_theme_edited": 1798828914,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=jypzpY7Xxfg"
+}
