@@ -84,12 +84,12 @@
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {
         "age_restricted": false,
-        "changed_on": "2026-12-16",
-        "checked_on": "2026-12-31",
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
         "embeddable": true,
-        "privacy_status": "unlisted",
+        "privacy_status": "public",
         "region_restriction": {
-            "blocked": [
+            "allowed": [
                 "AD",
                 "AE",
                 "AF",
@@ -342,9 +342,9 @@
             ]
         },
         "status": "available",
-        "video_id": "UUIx5WQeiCA"
+        "video_id": "TLvJZz4Hmaw"
     },
-    "youtube_theme_edited": 1719576341,
-    "youtube_theme_edited_by": "118304977",
-    "youtube_theme_url": "https://www.youtube.com/watch?v=UUIx5WQeiCA"
+    "youtube_theme_edited": 1798829910,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=TLvJZz4Hmaw"
 }
