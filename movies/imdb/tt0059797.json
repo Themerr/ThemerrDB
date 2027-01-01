@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/ilxJjPUHcHAkHbQExzEQyPnPE61.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/3KT5B5jJ1JILCEDRiNoSvhfZXKy.jpg",
+        "id": 752614,
+        "name": "Those Magnificent Men in Their...Collection",
+        "poster_path": "/6hUyeMuDlnagNO6IuhB3Z1ih3xs.jpg"
+    },
+    "budget": 5600000,
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 10338,
+    "imdb_id": "tt0059797",
+    "origin_country": [
+        "GB"
+    ],
+    "original_language": "en",
+    "original_title": "Those Magnificent Men in Their Flying Machines or How I Flew from London to Paris in 25 Hours 11 Minutes",
+    "overview": "In order to boost circulation of his newspaper, Lord Rawnsley announces an air race and offers \u00a310,000 to the first person who can fly across the English Channel. But one of the participants, Percy, plots to sabotage his competitor's planes. Will Percy triumph?",
+    "popularity": 1.9733,
+    "poster_path": "/wcGELNaQ8TbiMUpAnkKLl5g09OO.jpg",
+    "production_companies": [
+        {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "GB",
+            "name": "United Kingdom"
+        }
+    ],
+    "release_date": "1965-06-16",
+    "revenue": 29950000,
+    "runtime": 138,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "fran\u00e7ais"
+        },
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "20th Century-Fox Presents The Motion Picture That Sets Comedy Ahead 100 Years!",
+    "title": "Those Magnificent Men in Their Flying Machines or How I Flew from London to Paris in 25 Hours 11 Minutes",
+    "video": false,
+    "vote_average": 6.8,
+    "vote_count": 217,
+    "youtube_theme_added": 1798828212,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "UPgS26ZhqZs"
+    },
+    "youtube_theme_edited": 1798828212,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=UPgS26ZhqZs"
+}
