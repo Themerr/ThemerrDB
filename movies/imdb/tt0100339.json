@@ -1,0 +1,98 @@
+{
+    "adult": false,
+    "backdrop_path": "/h1iPLE2jTWFPKdM8YIDiTgEgbAf.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/owvE3lxUTk37jnwDRPbfc0DvELN.jpg",
+        "id": 98435,
+        "name": "Patlabor Collection",
+        "poster_path": "/nyvcnmR73RCDX45mhVyd7RjEpvL.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
+        }
+    ],
+    "homepage": "",
+    "id": 14571,
+    "imdb_id": "tt0100339",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6a5f\u52d5\u8b66\u5bdf\u30d1\u30c8\u30ec\u30a4\u30d0\u30fc \u5287\u5834\u7248",
+    "overview": "A mysterious suicide and a series of unmanned robot run-aways sparks off a Police investigation into the suspicious software on-board thousands of industrial robots around Tokyo.",
+    "popularity": 5.3464,
+    "poster_path": "/dp3CNNo7Oj704cQKiwM4MJqlW0I.jpg",
+    "production_companies": [
+        {
+            "id": 6075,
+            "logo_path": "/vlfJrLVL1TeNrCeeLBAwJXNv65M.png",
+            "name": "Studio Deen",
+            "origin_country": "JP"
+        },
+        {
+            "id": 1780,
+            "logo_path": "/4Qzhr7FxVtaMwmsh7118G3yvOhO.png",
+            "name": "TFC",
+            "origin_country": "JP"
+        },
+        {
+            "id": 155586,
+            "logo_path": "/rogLuRSNdqLI9r29ZCzD0i0kfJW.png",
+            "name": "Bandai",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "1989-07-15",
+    "revenue": 0,
+    "runtime": 100,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Patlabor: The Movie",
+    "video": false,
+    "vote_average": 6.918,
+    "vote_count": 208,
+    "youtube_theme_added": 1798828323,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "J9Qhkal00s4"
+    },
+    "youtube_theme_edited": 1798828323,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=J9Qhkal00s4"
+}
