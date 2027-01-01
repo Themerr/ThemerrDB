@@ -1,0 +1,82 @@
+{
+    "adult": false,
+    "backdrop_path": "/z2EYbXNON8bQDgE0YY1SdRe5C4j.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/FzjWIXu3n714sYxQHq3TPEWz16.jpg",
+        "id": 583555,
+        "name": "Trinity Collection",
+        "poster_path": "/8C9OZdEAgxNyqsZRqxyoIrD86vv.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 28,
+            "name": "Action"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 37,
+            "name": "Western"
+        }
+    ],
+    "homepage": "",
+    "id": 9394,
+    "imdb_id": "tt0067355",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Lo chiamavano Trinit\u00e0...",
+    "overview": "The simple story has the pair coming to the rescue of peace-loving Mormons when land-hungry Major Harriman sends his bullies to harass them into giving up their fertile valley. Trinity and Bambino manage to save the Mormons and send the bad guys packing with slapstick humor instead of excessive violence, saving the day.",
+    "popularity": 5.0639,
+    "poster_path": "/9wpvCdjqqz3VxYkMn5QwDUXhQW6.jpg",
+    "production_companies": [
+        {
+            "id": 4241,
+            "logo_path": null,
+            "name": "West Film",
+            "origin_country": "IT"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "1970-12-22",
+    "revenue": 0,
+    "runtime": 115,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        }
+    ],
+    "status": "Released",
+    "tagline": "Look out! Here comes Trinity...",
+    "title": "They Call Me Trinity",
+    "video": false,
+    "vote_average": 7.538,
+    "vote_count": 1543,
+    "youtube_theme_added": 1798827823,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "15V-bx1hg2Y"
+    },
+    "youtube_theme_edited": 1798827823,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=15V-bx1hg2Y"
+}
