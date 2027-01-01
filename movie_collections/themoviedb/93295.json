@@ -1,0 +1,70 @@
+{
+    "backdrop_path": "/53SfXzq0CuBMQNAJMnrvwePbRLN.jpg",
+    "id": 93295,
+    "name": "48 Hrs. Collection",
+    "original_language": "en",
+    "original_name": "48 Hrs. Collection",
+    "overview": "'48 Hrs.' and 'Another 48 Hrs.' is a series of two films about Jack Cates, a hard-nosed cop, who reluctantly teams up with Reggie Hammond, a wise-cracking criminal, in order to solve crimes.  '48 Hrs.' is often credited as being the first film to pioneer the \"buddy cop\" genre.",
+    "parts": [
+        {
+            "adult": false,
+            "backdrop_path": "/6x7yvYQjVvqGHf9fkLUUlHAFo9R.jpg",
+            "genre_ids": [
+                28,
+                35,
+                80
+            ],
+            "id": 11595,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "Another 48 Hrs.",
+            "overview": "For the past four years, San Francisco cop Jack Cates has been after an unidentified drug kingpin who calls himself the Ice Man. Jack finds a picture that proves that the Ice Man has put a price on the head of Reggie Hammond, who is scheduled to be released from prison on the next day.",
+            "popularity": 3.3186,
+            "poster_path": "/ixeygHHDsuzsg67H1IPTc3Qp8cR.jpg",
+            "release_date": "1990-06-08",
+            "softcore": false,
+            "title": "Another 48 Hrs.",
+            "video": false,
+            "vote_average": 5.987,
+            "vote_count": 1077
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xQTSGz5dvIAYFssPWhD160AcR7Z.jpg",
+            "genre_ids": [
+                80,
+                28,
+                35
+            ],
+            "id": 150,
+            "media_type": "movie",
+            "original_language": "en",
+            "original_title": "48 Hrs.",
+            "overview": "A hard-nosed cop reluctantly teams up with a wise-cracking criminal temporarily paroled to him, in order to track down a killer.",
+            "popularity": 8.3839,
+            "poster_path": "/rvvjXHzEDBIvIVDBHNOwHS7hVPu.jpg",
+            "release_date": "1982-12-07",
+            "softcore": false,
+            "title": "48 Hrs.",
+            "video": false,
+            "vote_average": 6.672,
+            "vote_count": 1854
+        }
+    ],
+    "poster_path": "/cyj3NL0JotRMPajf0lJxMHknfK4.jpg",
+    "youtube_theme_added": 1798827122,
+    "youtube_theme_added_by": "268195536",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "KxN2ETYQ7Mk"
+    },
+    "youtube_theme_edited": 1798827122,
+    "youtube_theme_edited_by": "268195536",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=KxN2ETYQ7Mk"
+}
