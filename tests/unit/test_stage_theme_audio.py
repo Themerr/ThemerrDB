@@ -3,6 +3,7 @@
 # standard imports
 from contextlib import nullcontext
 import importlib.util
+import json
 from pathlib import Path
 import socket
 import sys
@@ -596,3 +597,187 @@ def test_cli_download_failure_reports_an_error(monkeypatch, tmp_path, capsys):
     captured = capsys.readouterr()
     assert captured.out == ''
     assert 'unavailable' in captured.err
+
+
+def test_cli_loads_repository_file_and_downloads_each_video_once(monkeypatch, tmp_path, capsys, encoded_audio):
+    repository = tmp_path / 'repository'
+    repository.mkdir()
+    review_file = repository / 'theme-review-urls.json'
+    other_url = 'https://www.youtube.com/watch?v=123456789_-'
+    review_file.write_text(json.dumps({
+        _URL: [
+            123,
+            456,
+            123,
+        ],
+        other_url: [789],
+    }), encoding='utf-8-sig')
+    working_directory = tmp_path / 'working'
+    working_directory.mkdir()
+    (working_directory / review_file.name).write_text('invalid JSON', encoding='utf-8')
+    assert stage_theme_audio._REVIEW_URLS_PATH == _SCRIPT.parents[1] / review_file.name
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', review_file)
+    monkeypatch.chdir(working_directory)
+    staging_dir = tmp_path / 'staging'
+    downloads = []
+    video = {
+        'duration': 2,
+        'formats': [encoded_audio['format']],
+    }
+    seen = mock_download(monkeypatch, video, encoded_audio['payload'])
+    extract_info = stage_theme_audio.yt_dlp.YoutubeDL.extract_info
+
+    def extract(self, **kwargs):
+        downloads.append(kwargs['url'])
+        return extract_info(self, **kwargs)
+
+    monkeypatch.setattr(stage_theme_audio.yt_dlp.YoutubeDL, 'extract_info', extract)
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '--staging-dir',
+        str(staging_dir),
+        '--no-prefer-mp4a',
+    ])
+
+    stage_theme_audio.main()
+
+    extension = encoded_audio['format']['ext']
+    destinations = [
+        staging_dir / f'{_BASENAME}.{extension}',
+        staging_dir / f'456-abcdefghijk.{extension}',
+        staging_dir / f'789-123456789_-.{extension}',
+    ]
+    assert downloads == [
+        _URL,
+        other_url,
+    ]
+    assert capsys.readouterr().out.splitlines() == [str(path) for path in destinations]
+    assert set(staging_dir.iterdir()) == set(destinations)
+    for destination in destinations:
+        assert destination.read_bytes() == encoded_audio['payload']
+    assert not seen['path'].parent.exists()
+
+
+@pytest.mark.parametrize('contents', [
+    'invalid JSON',
+    '[]',
+    '{}',
+    'null',
+    json.dumps({'https://www.youtube.com/watch?v=../../file': [123]}),
+    json.dumps({_URL: 123}),
+    json.dumps({_URL: []}),
+    json.dumps({_URL: [0]}),
+    json.dumps({_URL: [-1]}),
+    json.dumps({_URL: [True]}),
+    json.dumps({_URL: ['123']}),
+    json.dumps({_URL: [1.5]}),
+    json.dumps({_URL: [None]}),
+    json.dumps({
+        _URL: [123],
+        'https://www.youtube.com/watch?v=123456789_-': [False],
+    }),
+])
+def test_cli_validates_entire_review_file_before_downloading(monkeypatch, tmp_path, capsys, contents):
+    review_file = tmp_path / 'theme-review-urls.json'
+    review_file.write_text(contents, encoding='utf-8')
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', review_file)
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '--staging-dir',
+        str(tmp_path / 'staging'),
+    ])
+
+    def unexpected_download(*args):
+        pytest.fail('Invalid review input must be rejected before downloading')
+
+    monkeypatch.setattr(stage_theme_audio, '_download_audio', unexpected_download)
+
+    with pytest.raises(SystemExit) as error:
+        stage_theme_audio.main()
+
+    assert error.value.code == 2
+    assert capsys.readouterr().out == ''
+    assert not (tmp_path / 'staging').exists()
+
+
+def test_cli_requires_arguments_when_review_file_is_missing(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', tmp_path / 'theme-review-urls.json')
+    monkeypatch.setattr(sys, 'argv', ['stage_theme_audio.py'])
+
+    with pytest.raises(SystemExit) as error:
+        stage_theme_audio.main()
+
+    assert error.value.code == 2
+    assert 'theme-review-urls.json' in capsys.readouterr().err
+
+
+def test_cli_requires_both_explicit_arguments_even_with_review_file(monkeypatch, tmp_path, capsys):
+    review_file = tmp_path / 'theme-review-urls.json'
+    review_file.write_text(json.dumps({_URL: [123]}), encoding='utf-8')
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', review_file)
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '123',
+    ])
+
+    with pytest.raises(SystemExit) as error:
+        stage_theme_audio.main()
+
+    assert error.value.code == 2
+    assert 'must be provided together' in capsys.readouterr().err
+
+
+def test_cli_explicit_arguments_ignore_review_file(monkeypatch, tmp_path, capsys):
+    review_file = tmp_path / 'theme-review-urls.json'
+    review_file.write_text('invalid JSON', encoding='utf-8')
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', review_file)
+    monkeypatch.chdir(tmp_path)
+    source = tmp_path / 'source.m4a'
+    source.write_bytes(b'local audio')
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '123',
+        _URL,
+        str(source),
+        '--staging-dir',
+        str(tmp_path / 'staging'),
+    ])
+
+    stage_theme_audio.main()
+
+    destination = tmp_path / 'staging' / f'{_BASENAME}.m4a'
+    assert capsys.readouterr().out.strip() == str(destination)
+    assert destination.read_bytes() == source.read_bytes()
+
+
+def test_cli_batch_copies_refuse_to_overwrite(monkeypatch, tmp_path, capsys, encoded_audio):
+    review_file = tmp_path / 'theme-review-urls.json'
+    review_file.write_text(json.dumps({_URL: [
+        123,
+        456,
+    ]}), encoding='utf-8')
+    monkeypatch.setattr(stage_theme_audio, '_REVIEW_URLS_PATH', review_file)
+    staging_dir = tmp_path / 'staging'
+    staging_dir.mkdir()
+    extension = encoded_audio['format']['ext']
+    existing = staging_dir / f'456-abcdefghijk.{extension}'
+    existing.write_bytes(b'previous review')
+    mock_download(monkeypatch, {
+        'duration': 2,
+        'formats': [encoded_audio['format']],
+    }, encoded_audio['payload'])
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '--staging-dir',
+        str(staging_dir),
+    ])
+
+    with pytest.raises(SystemExit) as error:
+        stage_theme_audio.main()
+
+    assert error.value.code == 1
+    first_destination = staging_dir / f'{_BASENAME}.{extension}'
+    assert capsys.readouterr().out.strip() == str(first_destination)
+    assert first_destination.read_bytes() == encoded_audio['payload']
+    assert existing.read_bytes() == b'previous review'
+    assert list(staging_dir.glob('.theme-audio-*')) == []

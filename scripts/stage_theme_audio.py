@@ -2,6 +2,7 @@
 
 # standard imports
 import argparse
+import json
 import math
 import os
 from pathlib import Path
@@ -13,6 +14,8 @@ import tempfile
 import av
 import yt_dlp
 
+
+_REVIEW_URLS_PATH = Path(__file__).resolve().parents[1] / 'theme-review-urls.json'
 
 _AUDIO_EXTENSIONS = {
     'm4a': '.m4a',
@@ -142,10 +145,49 @@ def _download_audio(url: str, staging_dir: Path, basename: str, prefer_mp4a: boo
     return destination
 
 
+def _video_id(theme_url: str) -> str:
+    """Validate a canonical theme URL before using its video ID in a filename."""
+    match = re.fullmatch(r'https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})', theme_url)
+    if match is None:
+        raise ValueError('theme_url must be a canonical YouTube watch URL')
+    return match.group(1)
+
+
+def _load_review_urls() -> dict[str, list[int]]:
+    """Validate the complete repository URL-to-issues mapping before staging."""
+    with _REVIEW_URLS_PATH.open(encoding='utf-8-sig') as review_file:
+        review_urls = json.load(review_file)
+    if not isinstance(review_urls, dict) or not review_urls:
+        raise ValueError('theme-review-urls.json must contain a nonempty object mapping URLs to issue lists')
+    for theme_url, issue_numbers in review_urls.items():
+        _video_id(theme_url)
+        if not isinstance(issue_numbers, list) or not issue_numbers:
+            raise ValueError('Each theme URL must map to a nonempty list of issue numbers')
+        if any(type(issue_number) is not int or issue_number < 1 for issue_number in issue_numbers):
+            raise ValueError('Issue numbers in theme-review-urls.json must be positive integers')
+        review_urls[theme_url] = list(dict.fromkeys(issue_numbers))
+    return review_urls
+
+
+def _resolve_review_urls(issue_number: int | None, theme_url: str | None) -> dict[str, list[int]]:
+    """Resolve explicit arguments or the repository mapping into validated review inputs."""
+    if (issue_number is None) != (theme_url is None):
+        raise ValueError('issue_number and theme_url must be provided together')
+    if issue_number is None:
+        return _load_review_urls()
+    if issue_number < 1:
+        raise ValueError('issue_number must be positive')
+    _video_id(theme_url)
+    return {theme_url: [issue_number]}
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('issue_number', type=int, help='GitHub issue number')
-    parser.add_argument('theme_url', help='canonical YouTube URL from the bot comment')
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        epilog='Omit issue_number and theme_url to load theme-review-urls.json from the repository root.',
+    )
+    parser.add_argument('issue_number', nargs='?', type=int, help='GitHub issue number')
+    parser.add_argument('theme_url', nargs='?', help='canonical YouTube URL from the bot comment')
     parser.add_argument(
         'audio_file',
         nargs='?',
@@ -161,11 +203,13 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    if args.issue_number < 1:
-        parser.error('issue_number must be positive')
-    match = re.fullmatch(r'https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})', args.theme_url)
-    if match is None:
-        parser.error('theme_url must be a canonical YouTube watch URL')
+    try:
+        review_urls = _resolve_review_urls(args.issue_number, args.theme_url)
+    except (
+        OSError,
+        ValueError,
+    ) as error:
+        parser.error(str(error))
     if args.audio_file is not None and not args.audio_file.suffix:
         parser.error('audio_file must have a file extension')
 
@@ -174,14 +218,21 @@ def main() -> None:
         documents = Path(os.environ.get('DOCUMENTS') or Path.home() / 'Documents')
         staging_dir = documents / 'Codex' / 'ThemerrDB' / 'theme-review-audio'
     staging_dir = staging_dir.expanduser().resolve()
-    basename = f'{args.issue_number}-{match.group(1)}'
 
     try:
-        if args.audio_file is None:
-            destination = _download_audio(args.theme_url, staging_dir, basename, args.prefer_mp4a)
-        else:
-            destination = staging_dir / f'{basename}{args.audio_file.suffix}'
-            _copy_audio(args.audio_file, destination, source_directory=Path.cwd())
+        for theme_url, issue_numbers in review_urls.items():
+            video_id = _video_id(theme_url)
+            basename = f'{issue_numbers[0]}-{video_id}'
+            if args.audio_file is None:
+                destination = _download_audio(theme_url, staging_dir, basename, args.prefer_mp4a)
+            else:
+                destination = staging_dir / f'{basename}{args.audio_file.suffix}'
+                _copy_audio(args.audio_file, destination, source_directory=Path.cwd())
+            print(destination)
+            for issue_number in issue_numbers[1:]:
+                issue_destination = staging_dir / f'{issue_number}-{video_id}{destination.suffix}'
+                _copy_audio(destination, issue_destination, source_directory=staging_dir)
+                print(issue_destination)
     except (
         yt_dlp.utils.DownloadError,
         av.FFmpegError,
@@ -190,8 +241,6 @@ def main() -> None:
         TypeError,
     ) as error:
         parser.exit(1, f'{error}\n')
-
-    print(destination)
 
 
 if __name__ == '__main__':
