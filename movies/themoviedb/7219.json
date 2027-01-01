@@ -1,0 +1,84 @@
+{
+    "adult": false,
+    "backdrop_path": "/fL9ca2p8wCW0FwT0tCNCzGiHw1x.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/teezeR1NvZ2r8LHvnCc8owrMLmJ.jpg",
+        "id": 133923,
+        "name": "Zombi Collection",
+        "poster_path": "/vIODccWTLdc9BODmr7t4r2Z3E4A.jpg"
+    },
+    "budget": 497000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        }
+    ],
+    "homepage": "",
+    "id": 7219,
+    "imdb_id": "tt0080057",
+    "origin_country": [
+        "IT"
+    ],
+    "original_language": "it",
+    "original_title": "Zombi 2",
+    "overview": "After an abandoned boat sails into New York harbor with a zombie aboard, a reporter teams up with the daughter of the boat's missing captain to investigate the island where he was last seen conducting research\u2014the site of an alleged zombie outbreak.",
+    "popularity": 3.7293,
+    "poster_path": "/jc17a3PqDnQeBzT7GbK0dp8TDvx.jpg",
+    "production_companies": [
+        {
+            "id": 2187,
+            "logo_path": null,
+            "name": "Variety Film Production",
+            "origin_country": ""
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "IT",
+            "name": "Italy"
+        }
+    ],
+    "release_date": "1979-08-25",
+    "revenue": 1925000,
+    "runtime": 91,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Spanish",
+            "iso_639_1": "es",
+            "name": "Espa\u00f1ol"
+        }
+    ],
+    "status": "Released",
+    "tagline": "We are going to eat you!",
+    "title": "Zombie Flesh Eaters",
+    "video": false,
+    "vote_average": 6.7,
+    "vote_count": 725,
+    "youtube_theme_added": 1798829834,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "IxkrCveQbhE"
+    },
+    "youtube_theme_edited": 1798829834,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=IxkrCveQbhE"
+}
