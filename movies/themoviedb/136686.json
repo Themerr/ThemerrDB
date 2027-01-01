@@ -1,0 +1,94 @@
+{
+    "adult": false,
+    "backdrop_path": "/23iuAYNwT6yBxrBUX2l47CjrT1d.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ii3bjKdqurBH8OZAGnKyfsZTde7.jpg",
+        "id": 148065,
+        "name": "Doraemon (Movie) Collection",
+        "poster_path": "/4TLSP1KD1uAlp2q1rTrc6SFlktX.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 35,
+            "name": "Comedy"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 136686,
+    "imdb_id": "tt1180304",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6620\u753b\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u7dd1\u306e\u5de8\u4eba\u4f1d",
+    "overview": "A sapling Nobita discovers is turned into a plant-boy with help from Doraemon, and becomes Earth's only hope at passing judgment from the dryadic aliens of the Green Planet.",
+    "popularity": 5.3618,
+    "poster_path": "/jY2c8s4s8YyGxuxX8ymmzGUdnwZ.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2008-03-08",
+    "revenue": 31684949,
+    "runtime": 112,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Doraemon: Nobita and the Green Giant Legend",
+    "video": false,
+    "vote_average": 6.9,
+    "vote_count": 55,
+    "youtube_theme_added": 1798827326,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "MtdQ5Eu6x3M"
+    },
+    "youtube_theme_edited": 1798827326,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=MtdQ5Eu6x3M"
+}
