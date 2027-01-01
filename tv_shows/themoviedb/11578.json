@@ -1,0 +1,139 @@
+{
+    "adult": false,
+    "backdrop_path": "/8ME36qU5OmWFUjidIYaNfIL5g7s.jpg",
+    "created_by": [
+        {
+            "credit_id": "538b83d00e0a266705002596",
+            "gender": 2,
+            "id": 26298,
+            "name": "Wolfgang Menge",
+            "original_name": "Wolfgang Menge",
+            "profile_path": "/bsieuOGYWchXluFpO5d4znyp0s0.jpg"
+        }
+    ],
+    "episode_run_time": [
+        44
+    ],
+    "first_air_date": "1973-01-15",
+    "genres": [
+        {
+            "id": 35,
+            "name": "Comedy"
+        }
+    ],
+    "homepage": "",
+    "id": 11578,
+    "in_production": false,
+    "languages": [
+        "de"
+    ],
+    "last_air_date": "1976-11-22",
+    "last_episode_to_air": {
+        "air_date": "1976-11-22",
+        "episode_number": 4,
+        "episode_type": "finale",
+        "id": 455514,
+        "name": "Closing words",
+        "overview": "",
+        "production_code": "",
+        "runtime": 44,
+        "season_number": 2,
+        "show_id": 11578,
+        "still_path": "/15Cv0P30Q6ouZBMgnVLgBQtOBD0.jpg",
+        "vote_average": 8.5,
+        "vote_count": 2
+    },
+    "name": "Ein Herz und eine Seele",
+    "networks": [
+        {
+            "id": 1162,
+            "logo_path": "/f3WRCoSDZyXYmG6mcg3adgSAnfe.png",
+            "name": "SWR Fernsehen",
+            "origin_country": "DE"
+        },
+        {
+            "id": 1135,
+            "logo_path": "/xtK4PjzICkOEB2JSD9hgeQLow9K.png",
+            "name": "WDR Fernsehen",
+            "origin_country": "DE"
+        }
+    ],
+    "next_episode_to_air": null,
+    "number_of_episodes": 25,
+    "number_of_seasons": 2,
+    "origin_country": [
+        "DE"
+    ],
+    "original_language": "de",
+    "original_name": "Ein Herz und eine Seele",
+    "overview": "Ein Herz und eine Seele is a German cult sitcom based on the British sitcom Till Death Us Do Part by Johnny Speight. The show premiered on January 15, 1973 and lasted for about twenty episodes, airing its last on November 4, 1974. In 1976, the show had a short-lived revival with another four episodes. Ein Herz und eine Seele was written by Wolfgang Menge.\n\nThe show was extremely successful during its initial run and it still proves very popular in reruns. Two episodes in particular, Silvesterpunsch and Rosenmontagszug have gained such popularity that they are now shown traditionally on German TV on New Year's Eve and Rosenmontag, respectively.",
+    "popularity": 2.7873,
+    "poster_path": "/g5WSnBLjnO4R8n8qJc9JCN1Fvx6.jpg",
+    "production_companies": [],
+    "production_countries": [
+        {
+            "iso_3166_1": "DE",
+            "name": "Germany"
+        }
+    ],
+    "seasons": [
+        {
+            "air_date": "1974-12-27",
+            "episode_count": 2,
+            "id": 365575,
+            "name": "Specials",
+            "overview": "",
+            "poster_path": null,
+            "season_number": 0,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": "1973-01-15",
+            "episode_count": 21,
+            "id": 22096,
+            "name": "Season 1",
+            "overview": "",
+            "poster_path": "/cJakcqAR6U2sqErdTWU9DF58V6v.jpg",
+            "season_number": 1,
+            "vote_average": 8.5
+        },
+        {
+            "air_date": "1976-05-31",
+            "episode_count": 4,
+            "id": 22097,
+            "name": "Season 2",
+            "overview": "",
+            "poster_path": "/58D8m2kZ0IXZPiHzwbLqnn4nZTq.jpg",
+            "season_number": 2,
+            "vote_average": 7.4
+        }
+    ],
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+        }
+    ],
+    "status": "Ended",
+    "tagline": "",
+    "type": "Scripted",
+    "vote_average": 8.639,
+    "vote_count": 36,
+    "youtube_theme_added": 1798833976,
+    "youtube_theme_added_by": "168332544",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "bum6X7Q-C-w"
+    },
+    "youtube_theme_edited": 1798833976,
+    "youtube_theme_edited_by": "168332544",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=bum6X7Q-C-w"
+}
