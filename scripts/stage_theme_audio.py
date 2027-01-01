@@ -63,8 +63,14 @@ def _validate_audio(path: Path, expected_duration: float, codec: str) -> None:
         raise ValueError(f'Incomplete theme audio: decoded {duration:.2f}s; expected {expected_duration:.2f}s')
 
 
-def _copy_audio(source: Path, destination: Path) -> None:
-    """Preserve existing staged files and remove partial copies on failure."""
+def _copy_audio(source: Path, destination: Path, *, source_directory: Path) -> None:
+    """Copy audio within a trusted source directory without replacing staged files."""
+    root = source_directory.resolve(strict=True)
+    source = source.resolve(strict=True)
+    if not source.is_relative_to(root):
+        raise ValueError('Audio source must be inside its permitted directory')
+    if not source.is_file():
+        raise ValueError('Audio source must be a regular file')
     with source.open('rb') as incoming:
         destination.parent.mkdir(parents=True, exist_ok=True)
         output = destination.open('xb')
@@ -132,7 +138,7 @@ def _download_audio(url: str, staging_dir: Path, basename: str, prefer_mp4a: boo
         if fmt.get('filesize') and size != fmt['filesize']:
             raise ValueError('Incomplete theme audio: download size does not match the source')
         _validate_audio(path, duration, fmt['acodec'].split('.')[0])
-        _copy_audio(path, destination)
+        _copy_audio(path, destination, source_directory=Path(directory))
     return destination
 
 
@@ -140,7 +146,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('issue_number', type=int, help='GitHub issue number')
     parser.add_argument('theme_url', help='canonical YouTube URL from the bot comment')
-    parser.add_argument('audio_file', nargs='?', type=Path, help='stage a local audio file instead of downloading')
+    parser.add_argument(
+        'audio_file',
+        nargs='?',
+        type=Path,
+        help='stage a local audio file within the working directory instead of downloading',
+    )
     parser.add_argument('--staging-dir', type=Path, help='override the output directory')
     parser.add_argument(
         '--prefer-mp4a',
@@ -170,7 +181,7 @@ def main() -> None:
             destination = _download_audio(args.theme_url, staging_dir, basename, args.prefer_mp4a)
         else:
             destination = staging_dir / f'{basename}{args.audio_file.suffix}'
-            _copy_audio(args.audio_file, destination)
+            _copy_audio(args.audio_file, destination, source_directory=Path.cwd())
     except (
         yt_dlp.utils.DownloadError,
         av.FFmpegError,

@@ -366,9 +366,87 @@ def test_copy_failure_removes_only_its_partial_file(monkeypatch, tmp_path):
 
     monkeypatch.setattr(stage_theme_audio.shutil, 'copyfileobj', failed_copy)
     with pytest.raises(OSError, match='disk full'):
-        stage_theme_audio._copy_audio(source, destination)
+        stage_theme_audio._copy_audio(source, destination, source_directory=tmp_path)
     assert not destination.exists()
     assert source.read_bytes() == b'audio'
+
+
+@pytest.mark.parametrize('relative_source', [
+    False,
+    True,
+])
+def test_copy_accepts_audio_within_source_directory(monkeypatch, tmp_path, relative_source):
+    source_directory = tmp_path / 'allowed'
+    source = source_directory / 'nested' / 'source.m4a'
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b'local audio')
+    destination = tmp_path / 'staging' / 'review.m4a'
+    monkeypatch.chdir(source_directory)
+    source_argument = source.relative_to(source_directory) if relative_source else source
+
+    stage_theme_audio._copy_audio(source_argument, destination, source_directory=source_directory)
+
+    assert destination.read_bytes() == b'local audio'
+
+
+@pytest.mark.parametrize('relative_source', [
+    False,
+    True,
+])
+def test_copy_rejects_source_outside_permitted_directory(monkeypatch, tmp_path, relative_source):
+    source_directory = tmp_path / 'allowed'
+    source_directory.mkdir()
+    sibling = tmp_path / 'allowed-sibling'
+    sibling.mkdir()
+    source = sibling / 'source.m4a'
+    source.write_bytes(b'outside audio')
+    destination = tmp_path / 'staging' / 'review.m4a'
+    monkeypatch.chdir(source_directory)
+    source_argument = Path('..') / sibling.name / source.name if relative_source else source
+
+    with pytest.raises(ValueError, match='inside its permitted directory'):
+        stage_theme_audio._copy_audio(source_argument, destination, source_directory=source_directory)
+
+    assert not destination.parent.exists()
+    assert source.read_bytes() == b'outside audio'
+
+
+@pytest.mark.parametrize('inside', [
+    False,
+    True,
+])
+def test_copy_checks_canonical_directory_link_target(tmp_path, inside):
+    source_directory = tmp_path / 'allowed'
+    source_directory.mkdir()
+    target = source_directory / 'nested' if inside else tmp_path / 'allowed-sibling'
+    target.mkdir()
+    source = target / 'source.m4a'
+    source.write_bytes(b'linked audio')
+    link = source_directory / 'link'
+    if sys.platform == 'win32':
+        import _winapi
+        _winapi.CreateJunction(str(target), str(link))
+    else:
+        link.symlink_to(target, target_is_directory=True)
+    destination = tmp_path / 'staging' / 'review.m4a'
+
+    if inside:
+        stage_theme_audio._copy_audio(link / source.name, destination, source_directory=source_directory)
+        assert destination.read_bytes() == b'linked audio'
+    else:
+        with pytest.raises(ValueError, match='inside its permitted directory'):
+            stage_theme_audio._copy_audio(link / source.name, destination, source_directory=source_directory)
+        assert not destination.parent.exists()
+    assert source.read_bytes() == b'linked audio'
+
+
+def test_copy_rejects_directory_source(tmp_path):
+    source = tmp_path / 'directory.m4a'
+    source.mkdir()
+    destination = tmp_path / 'staging' / 'review.m4a'
+    with pytest.raises(ValueError, match='regular file'):
+        stage_theme_audio._copy_audio(source, destination, source_directory=tmp_path)
+    assert not destination.parent.exists()
 
 
 def test_cli_download_defaults_and_override(monkeypatch, tmp_path, capsys):
@@ -451,6 +529,7 @@ def test_cli_rejects_invalid_identifiers(monkeypatch, issue, url):
 
 
 def test_cli_keeps_local_file_support_and_refuses_overwrite(monkeypatch, tmp_path, capsys):
+    monkeypatch.chdir(tmp_path)
     source = tmp_path / 'source.m4a'
     source.write_bytes(b'local audio')
     staging_dir = tmp_path / 'staging'
@@ -470,6 +549,33 @@ def test_cli_keeps_local_file_support_and_refuses_overwrite(monkeypatch, tmp_pat
         stage_theme_audio.main()
     assert error.value.code == 1
     assert destination.read_bytes() == b'local audio'
+
+
+def test_cli_rejects_local_source_outside_working_directory(monkeypatch, tmp_path, capsys):
+    source = tmp_path / 'source.m4a'
+    source.write_bytes(b'outside audio')
+    working_directory = tmp_path / 'working'
+    working_directory.mkdir()
+    monkeypatch.chdir(working_directory)
+    destination_directory = tmp_path / 'staging'
+    monkeypatch.setattr(sys, 'argv', [
+        'stage_theme_audio.py',
+        '123',
+        _URL,
+        str(source),
+        '--staging-dir',
+        str(destination_directory),
+    ])
+
+    with pytest.raises(SystemExit) as error:
+        stage_theme_audio.main()
+
+    assert error.value.code == 1
+    captured = capsys.readouterr()
+    assert captured.out == ''
+    assert 'inside its permitted directory' in captured.err
+    assert not destination_directory.exists()
+    assert source.read_bytes() == b'outside audio'
 
 
 def test_cli_download_failure_reports_an_error(monkeypatch, tmp_path, capsys):
