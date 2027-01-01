@@ -1,0 +1,97 @@
+{
+    "adult": false,
+    "backdrop_path": "/uOuGN0x0S71eZNTFEkvVl8GPVG1.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/oOZpLQaVyoWDgQ41lGlToRlH1aB.jpg",
+        "id": 10721,
+        "name": "Mimic Collection",
+        "poster_path": "/wu9bW6MiaT5LFIEwyplr1D9wnAk.jpg"
+    },
+    "budget": 30000000,
+    "genres": [
+        {
+            "id": 27,
+            "name": "Horror"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        }
+    ],
+    "homepage": "",
+    "id": 4961,
+    "imdb_id": "tt0119675",
+    "origin_country": [
+        "US"
+    ],
+    "original_language": "en",
+    "original_title": "Mimic",
+    "overview": "A disease carried by common cockroaches is killing Manhattan children. In an effort to stop the epidemic an entomologist, Susan Tyler, creates a mutant breed of insect that secretes a fluid to kill the roaches. This mutant breed was engineered to die after one generation, but three years later Susan finds out that the species has survived and evolved into a large, gruesome monster that can mimic human form.",
+    "popularity": 4.1439,
+    "poster_path": "/ieRRo78f8JzEKxfiCKqJyFg6l8o.jpg",
+    "production_companies": [
+        {
+            "id": 7405,
+            "logo_path": "/rfnws0uY8rsNAsrLbx3gEIcYXx3.png",
+            "name": "Dimension Films",
+            "origin_country": "US"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "US",
+            "name": "United States"
+        },
+        {
+            "iso_3166_1": "CA",
+            "name": "Canada"
+        }
+    ],
+    "release_date": "1997-08-22",
+    "revenue": 25480490,
+    "runtime": 105,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+        },
+        {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+        },
+        {
+            "english_name": "Chinese",
+            "iso_639_1": "zh",
+            "name": "\u6c49\u8bed"
+        }
+    ],
+    "status": "Released",
+    "tagline": "For thousands of years, man has been evolution's greatest creation... until now.",
+    "title": "Mimic",
+    "video": false,
+    "vote_average": 6.075,
+    "vote_count": 1359,
+    "youtube_theme_added": 1798830633,
+    "youtube_theme_added_by": "127653581",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {
+            "blocked": [
+                "BY",
+                "RU"
+            ]
+        },
+        "status": "available",
+        "video_id": "fmXzvT992j0"
+    },
+    "youtube_theme_edited": 1798830633,
+    "youtube_theme_edited_by": "127653581",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=fmXzvT992j0"
+}
