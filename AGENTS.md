@@ -31,14 +31,20 @@ Use GPT-6.3 Astra or a newer model with
 Before reviewing a batch, confirm the current session can hear audio clips returned by the tool. If it receives
 only transcripts or cannot hear the clips, stop and report the limitation before taking any GitHub action.
 
-1. From the repository root, use the project's uv environment to fetch only the audio. Replace the placeholders
-   with a task-owned temporary directory and the canonical URL. Use FFmpeg to prepare clips at the original
-   speed and level.
+1. From the repository root, use [the staging script](scripts/stage_theme_audio.py) in the project's uv
+   environment. Replace the placeholders with the issue number and the canonical URL from the current bot
+   comment's `youtube_theme_url` row.
 
    ```sh
-   uv run --locked --extra dev yt-dlp --ignore-config --no-playlist --js-runtimes node \
-     -f bestaudio -P "<temporary-directory>" "<youtube_url>"
+   uv run --locked --extra dev python scripts/stage_theme_audio.py <issue_number> "<youtube_url>"
    ```
+
+   Use the file path printed by the script as the review's audio source. By default, it stages audio beneath
+   `Documents/Codex/ThemerrDB/theme-review-audio` as `<issue_number>-<video_id>.<ext>`; append
+   `--staging-dir "<task-owned-directory>"` to use an isolated staging directory. The script follows Themerr's
+   default AAC preference with Opus fallback, validates the complete audio, and refuses to overwrite existing
+   files. If staging fails, mark the listening review incomplete. Use FFmpeg to prepare temporary clips at the
+   original speed and level.
 
 2. Feed the actual audio to the model through its native audio input. For example, return MP3 clips with
    `audio(dataUrl)` in the JavaScript tool. Use short, slightly overlapping clips, track their offsets, and cover
@@ -49,7 +55,8 @@ only transcripts or cannot hear the clips, stop and report the limitation before
    replay that passage against an official recording of the same cut when available.
 4. Note when the theme ends and what follows. Check for silence, unrelated music, narration, or promotional
    audio. Report the duration of any significant post-roll.
-5. Remove temporary media and other review scratch files when finished.
+5. Remove this review's staged audio, temporary clips, and other review scratch files when finished. Preserve
+   files belonging to other reviews.
 
 Waveforms, transcripts, metadata, and silence detection can help locate problems. They cannot establish what was
 heard. If audio is unavailable, omitted by the tool, or only partly reviewed, identify the gap and mark the
