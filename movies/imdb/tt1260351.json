@@ -1,0 +1,120 @@
+{
+    "adult": false,
+    "backdrop_path": "/5aQ4Bp33lKkotneGeCIzmLciTep.jpg",
+    "belongs_to_collection": {
+        "backdrop_path": "/ii3bjKdqurBH8OZAGnKyfsZTde7.jpg",
+        "id": 148065,
+        "name": "Doraemon (Movie) Collection",
+        "poster_path": "/4TLSP1KD1uAlp2q1rTrc6SFlktX.jpg"
+    },
+    "budget": 0,
+    "genres": [
+        {
+            "id": 10751,
+            "name": "Family"
+        },
+        {
+            "id": 12,
+            "name": "Adventure"
+        },
+        {
+            "id": 16,
+            "name": "Animation"
+        },
+        {
+            "id": 878,
+            "name": "Science Fiction"
+        },
+        {
+            "id": 14,
+            "name": "Fantasy"
+        }
+    ],
+    "homepage": "",
+    "id": 52795,
+    "imdb_id": "tt1260351",
+    "origin_country": [
+        "JP"
+    ],
+    "original_language": "ja",
+    "original_title": "\u6620\u753b\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u306e\u65b0\u9b54\u754c\u5927\u5192\u967a \u301c7\u4eba\u306e\u9b54\u6cd5\u4f7f\u3044\u301c",
+    "overview": "Nobita wishes the world into a magic-reliant one with Doraemon's Moshimo-Box, and, along with his friends, must stop an asteroid from hitting the planet with help from a sorcerer-in-training.",
+    "popularity": 8.8237,
+    "poster_path": "/2PlFFcAq9PcFEGgA0Znvut3kmVL.jpg",
+    "production_companies": [
+        {
+            "id": 5141,
+            "logo_path": "/fK2QKfHdSdw42Xx4MiD7KhDufBV.png",
+            "name": "Shin-Ei Animation",
+            "origin_country": "JP"
+        },
+        {
+            "id": 15329,
+            "logo_path": "/syX05FyAOUjs618Q3bMlDhIjgwE.png",
+            "name": "Fujiko Productions",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9149,
+            "logo_path": "/isLUpud9N56ifftJZ4XvzwBBpoG.png",
+            "name": "Shogakukan",
+            "origin_country": "JP"
+        },
+        {
+            "id": 9300,
+            "logo_path": "/9sSD1XufVCJWAadNiC9Mwu994VD.png",
+            "name": "TV Asahi",
+            "origin_country": "JP"
+        },
+        {
+            "id": 4720,
+            "logo_path": "/7wQgZTA4FCkFMDedBYVZiVE87c7.png",
+            "name": "ADK",
+            "origin_country": "JP"
+        },
+        {
+            "id": 5261,
+            "logo_path": null,
+            "name": "Shogakukan Production",
+            "origin_country": "JP"
+        }
+    ],
+    "production_countries": [
+        {
+            "iso_3166_1": "JP",
+            "name": "Japan"
+        }
+    ],
+    "release_date": "2007-03-10",
+    "revenue": 32787846,
+    "runtime": 112,
+    "softcore": false,
+    "spoken_languages": [
+        {
+            "english_name": "Japanese",
+            "iso_639_1": "ja",
+            "name": "\u65e5\u672c\u8a9e"
+        }
+    ],
+    "status": "Released",
+    "tagline": "",
+    "title": "Doraemon: Nobita's New Great Adventure Into the Underworld - The Seven Magic Users",
+    "video": false,
+    "vote_average": 7.2,
+    "vote_count": 98,
+    "youtube_theme_added": 1798834481,
+    "youtube_theme_added_by": "196570696",
+    "youtube_theme_availability": {
+        "age_restricted": false,
+        "changed_on": "2027-01-01",
+        "checked_on": "2027-01-01",
+        "embeddable": true,
+        "privacy_status": "public",
+        "region_restriction": {},
+        "status": "available",
+        "video_id": "CJnZX4nWAD0"
+    },
+    "youtube_theme_edited": 1798834481,
+    "youtube_theme_edited_by": "196570696",
+    "youtube_theme_url": "https://www.youtube.com/watch?v=CJnZX4nWAD0"
+}
