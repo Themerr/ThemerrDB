@@ -584,23 +584,15 @@ def test_load_issue_submission_values_reads_missing_values(monkeypatch):
     )
 
 
-def test_match_database_url_returns_item_and_prior_misses():
-    """Test database URL matching returns the first supported item type."""
-    item_type, item_id, exceptions = updater._match_database_url(
-        database_url='https://www.themoviedb.org/movie/710-goldeneye',
-    )
-
-    assert (item_type, item_id) == ('movie', '710')
-    assert [exception[0] for exception in exceptions] == ['game', 'game_collection', 'game_franchise']
-
-
-def test_match_database_url_returns_all_misses_for_unsupported_url():
-    """Test unsupported database URLs expose every failed pattern."""
-    item_type, item_id, exceptions = updater._match_database_url(database_url='https://example.com/nope')
-
-    assert item_type is None
-    assert item_id is None
-    assert [exception[0] for exception in exceptions] == list(updater.DATABASE_URL_PATTERNS)
+@pytest.mark.parametrize('database_url, item_type, item_id', [
+    ('https://www.themoviedb.org/movie/710-goldeneye', 'movie', '710'),
+    ('https://themoviedb.org/movie/710-goldeneye', 'movie', '710'),
+    ('https://themoviedb.org/collection/645?language=en-US', 'movie_collection', '645'),
+    ('https://themoviedb.org/tv/11285', 'tv_show', '11285'),
+])
+def test_match_database_url_accepts_tmdb_hostnames(database_url, item_type, item_id):
+    """TMDB item links resolve with or without the www prefix."""
+    assert updater._match_database_url(database_url) == (item_type, item_id)
 
 
 @pytest.mark.parametrize('db_url, db_type, expected_labels', [
@@ -615,6 +607,7 @@ def test_match_database_url_returns_all_misses_for_unsupported_url():
      ['type:MOVIE COLLECTION', 'rating:8']),
     ('https://www.themoviedb.org/tv/1930-the-beverly-hillbillies', 'tv_show',
      ['type:TV SHOW', 'country:US', 'rating:0']),
+    ('https://themoviedb.org/tv/1930', 'tv_show', ['type:TV SHOW', 'country:US', 'rating:0']),
 ])
 def test_process_issue_update(
         db_url,
@@ -1859,20 +1852,31 @@ def test_update_contributor_info_increments_existing_edit(tmp_path, monkeypatch)
     }
 
 
-def test_process_issue_update_reports_unsupported_database_url(tmp_path, monkeypatch, mock_youtube_api, youtube_url):
-    """Test that unsupported database URLs report every regex miss."""
+@pytest.mark.parametrize('database_url', [
+    'https://www.imdb.com/title/tt0055662/',
+    'https://www.youtube.com/watch?v=WXdHU28e3mM',
+    'https://example.com/?url=https://www.themoviedb.org/tv/1930',
+    'https://themoviedb.org/tv/1930invalid',
+])
+def test_process_issue_update_reports_unsupported_database_url(
+        tmp_path, monkeypatch, mock_youtube_api, youtube_url, database_url):
+    """The workflow reports one actionable error and omits item metadata for invalid links."""
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(updater, 'process_item_id', lambda **kwargs: pytest.fail('unexpected database lookup'))
 
     result = updater.process_issue_update(
-        database_url='https://example.com/nope',
+        database_url=database_url,
         youtube_url=youtube_url,
     )
 
     assert result is False
     exceptions = (tmp_path / 'exceptions.md').read_text()
     comment = (tmp_path / 'comment.md').read_text(encoding='utf-8')
-    assert exceptions.count('Exception Occurred') == 6
-    assert comment.count('Exception Occurred') == 6
+    assert exceptions.count('Exception Occurred') == 1
+    assert comment.count('Exception Occurred') == 1
+    assert 'Invalid Database URL. Use an HTTPS link to a TMDB' in exceptions
+    assert 'examples in the request form.' in comment
+    assert '| youtube_theme_url |' not in comment
 
 
 def test_process_issue_update_writes_author_badges_first(tmp_path, monkeypatch, mock_youtube_api, youtube_url):
