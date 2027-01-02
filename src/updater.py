@@ -251,9 +251,9 @@ DATABASE_URL_PATTERNS = {
     'game': r'https://www\.igdb\.com/games/(.+)/*.*',
     'game_collection': r'https://www\.igdb\.com/collections/(.+)/*.*',
     'game_franchise': r'https://www\.igdb\.com/franchises/(.+)/*.*',
-    'movie': r'https://www\.themoviedb\.org/movie/(\d+)-*.*',
-    'movie_collection': r'https://www\.themoviedb\.org/collection/(\d+)-*.*',
-    'tv_show': r'https://www\.themoviedb\.org/tv/(\d+)-*.*',
+    'movie': r'https://(?:www\.)?themoviedb\.org/movie/(\d+)(?=[-/?#]|$)',
+    'movie_collection': r'https://(?:www\.)?themoviedb\.org/collection/(\d+)(?=[-/?#]|$)',
+    'tv_show': r'https://(?:www\.)?themoviedb\.org/tv/(\d+)(?=[-/?#]|$)',
 }
 
 # setup queue
@@ -1932,18 +1932,15 @@ def _load_issue_submission_values(database_url: Optional[str],
     return database_url, youtube_url, issue_submission
 
 
-def _match_database_url(database_url: str) -> tuple[Optional[str], Optional[str], list]:
-    """Match a database URL against supported database item types."""
-    exceptions = []
+def _match_database_url(database_url: str) -> tuple[Optional[str], Optional[str]]:
+    """Return the item type and ID for a supported database link, if any."""
+    database_url = database_url.strip()
     for item_type, regex in DATABASE_URL_PATTERNS.items():
-        try:
-            item_id = re.search(regex, database_url).group(1)
-        except AttributeError as e:
-            exceptions.append((item_type, e))
-        else:
-            return item_type, item_id, exceptions
+        match = re.match(regex, database_url)
+        if match:
+            return item_type, match.group(1)
 
-    return None, None, exceptions
+    return None, None
 
 
 def process_issue_update(database_url: Optional[str] = None, youtube_url: Optional[str] = None) -> str | bool:
@@ -1962,7 +1959,7 @@ def process_issue_update(database_url: Optional[str] = None, youtube_url: Option
             name='youtube',
         )
 
-    item_type, item_id, exceptions = _match_database_url(database_url=database_url)
+    item_type, item_id = _match_database_url(database_url=database_url)
     if item_type:
         data = process_item_id(
             item_type=item_type,
@@ -1973,11 +1970,13 @@ def process_issue_update(database_url: Optional[str] = None, youtube_url: Option
         return item_type if data else False
 
     _write_youtube_review(submitted=youtube_review)
-    for exception in exceptions:
-        exception_writer(
-            error=exception[1],
-            name=exception[0],
-        )
+    exception_writer(
+        error=ValueError(
+            'Invalid Database URL. Use an HTTPS link to a TMDB movie, collection, or TV show, or an IGDB game, '
+            'collection, or franchise. See the examples in the request form.'
+        ),
+        name='database URL',
+    )
     return False
 
 
