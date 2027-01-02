@@ -88,7 +88,7 @@
     ],
     "next_episode_to_air": null,
     "number_of_episodes": 219,
-    "number_of_seasons": 6,
+    "number_of_seasons": 7,
     "origin_country": [
         "CN"
     ],
@@ -204,6 +204,16 @@
             "overview": "All members reunite for a brand-new adventure! With fresh energy and plenty of surprises ahead, they\u2019ll take on exciting challenges. Stay tuned for the fun journey of HaHaHaHaHa S6!",
             "poster_path": "/5UAXMi9OZeDiYgUufiD0tZH5V7t.jpg",
             "season_number": 6,
+            "vote_average": 0.0
+        },
+        {
+            "air_date": null,
+            "episode_count": 0,
+            "id": 569004,
+            "name": "Season 7",
+            "overview": "",
+            "poster_path": "/aBzDFSOU3ZKhZ2GEUoTKhLO0Onx.jpg",
+            "season_number": 7,
             "vote_average": 0.0
         }
     ],

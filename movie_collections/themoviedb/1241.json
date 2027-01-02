@@ -24,8 +24,8 @@
             "softcore": false,
             "title": "Harry Potter and the Philosopher's Stone",
             "video": false,
-            "vote_average": 7.901,
-            "vote_count": 31006
+            "vote_average": 7.902,
+            "vote_count": 31010
         },
         {
             "adult": false,
@@ -46,7 +46,7 @@
             "title": "Harry Potter and the Chamber of Secrets",
             "video": false,
             "vote_average": 7.707,
-            "vote_count": 24693
+            "vote_count": 24696
         },
         {
             "adult": false,
@@ -67,7 +67,7 @@
             "title": "Harry Potter and the Goblet of Fire",
             "video": false,
             "vote_average": 7.801,
-            "vote_count": 23229
+            "vote_count": 23230
         },
         {
             "adult": false,
@@ -108,8 +108,8 @@
             "softcore": false,
             "title": "Harry Potter and the Prisoner of Azkaban",
             "video": false,
-            "vote_average": 8.0,
-            "vote_count": 24292
+            "vote_average": 8.013,
+            "vote_count": 24294
         },
         {
             "adult": false,
@@ -172,7 +172,7 @@
             "title": "Harry Potter and the Deathly Hallows: Part 2",
             "video": false,
             "vote_average": 8.078,
-            "vote_count": 23029
+            "vote_count": 23030
         }
     ],
     "poster_path": "/eVPs2Y0LyvTLZn6AP5Z6O2rtiGB.jpg",
