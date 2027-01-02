@@ -51,8 +51,8 @@
             "softcore": false,
             "title": "The Lego Movie 2: The Second Part",
             "video": false,
-            "vote_average": 6.6,
-            "vote_count": 2609
+            "vote_average": 6.631,
+            "vote_count": 2610
         }
     ],
     "poster_path": "/h5QkbvuLl6R1g9ugn8QfL48Zj49.jpg",
@@ -61,7 +61,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-19",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

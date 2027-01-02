@@ -26,7 +26,7 @@
             "title": "Deadpool",
             "video": false,
             "vote_average": 7.625,
-            "vote_count": 33961
+            "vote_count": 33967
         },
         {
             "adult": false,
@@ -48,7 +48,7 @@
             "title": "Deadpool 2",
             "video": false,
             "vote_average": 7.485,
-            "vote_count": 20186
+            "vote_count": 20189
         },
         {
             "adult": false,
@@ -69,8 +69,8 @@
             "softcore": false,
             "title": "Deadpool & Wolverine",
             "video": false,
-            "vote_average": 7.575,
-            "vote_count": 10153
+            "vote_average": 7.6,
+            "vote_count": 10156
         }
     ],
     "poster_path": "/30c5jO7YEXuF8KiWXLg9m28GWDA.jpg",
@@ -79,7 +79,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-19",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "unlisted",
         "region_restriction": {},

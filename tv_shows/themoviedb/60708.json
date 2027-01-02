@@ -48,8 +48,8 @@
         "season_number": 5,
         "show_id": 60708,
         "still_path": "/x5yBjV3yqO2og0tBPAE1OdZ8fqC.jpg",
-        "vote_average": 8.1,
-        "vote_count": 27
+        "vote_average": 8.107,
+        "vote_count": 28
     },
     "name": "Gotham",
     "networks": [
@@ -132,7 +132,7 @@
             "overview": "The stakes are higher than ever as Gotham explores the origin stories of some of the most ambitious and depraved Super Villains, including The Riddler, The Joker and Mr. Freeze, and Bruce Wayne uncovers more secrets from his father's past.",
             "poster_path": "/8SaXrtKanONwycmWqPiCZWliJbQ.jpg",
             "season_number": 2,
-            "vote_average": 7.6
+            "vote_average": 7.7
         },
         {
             "air_date": "2016-09-19",
@@ -152,7 +152,7 @@
             "overview": "With the Court of Owls decimated, the aftermath of the Tetch virus crippling the city, and every (surviving) villain in Gotham's underworld jockeying for power, Jim Gordon and the GCPD have their hands full. What threat does Ra's al Ghul pose, and will Penguin regain his title as the King of Gotham? What new villains are in store for season four, and what does Bruce Wayne's season finale reveal mean for Gotham City \u2014 and his ultimate destiny?",
             "poster_path": "/5FueTUiR5DIzAKJ9Sjc1xQ9YXHJ.jpg",
             "season_number": 4,
-            "vote_average": 7.5
+            "vote_average": 7.6
         },
         {
             "air_date": "2019-01-03",
@@ -162,7 +162,7 @@
             "overview": "Following the epic events of last season, the Legend of the Dark Knight resumes as Gotham City is divided between Gordon's GCPD jurisdiction and some of the city's most notorious villains. As the city's heroes try to gain control and salvage what's left of the deteriorating city, it teeters between good and evil, even as new villains, including the iconic Bane are introduced.",
             "poster_path": "/4XddcRDtnNjYmLRMYpbrhFxsbuq.jpg",
             "season_number": 5,
-            "vote_average": 7.5
+            "vote_average": 7.6
         }
     ],
     "softcore": false,
@@ -177,7 +177,7 @@
     "tagline": "Before Batman, there was Gotham.",
     "type": "Scripted",
     "vote_average": 7.596,
-    "vote_count": 3894,
+    "vote_count": 3896,
     "youtube_theme_added": 1721675160,
     "youtube_theme_added_by": "9526631",
     "youtube_theme_availability": {

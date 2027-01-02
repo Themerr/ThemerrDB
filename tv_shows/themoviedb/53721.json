@@ -34,7 +34,7 @@
         "id": 1099278,
         "name": "May Everyone's Dream Come True!",
         "overview": "Today is graduation. Having finally finished her farewell address, Honoka heads to school in high spirits. At the gates she meets Rin and her friends. They head to the club room together, where they find a trophy and flag.",
-        "production_code": "",
+        "production_code": null,
         "runtime": 24,
         "season_number": 2,
         "show_id": 53721,
@@ -150,7 +150,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

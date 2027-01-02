@@ -25,7 +25,7 @@
             "title": "Beetlejuice",
             "video": false,
             "vote_average": 7.364,
-            "vote_count": 8971
+            "vote_count": 8972
         },
         {
             "adult": false,
@@ -47,7 +47,7 @@
             "title": "Beetlejuice Beetlejuice",
             "video": false,
             "vote_average": 6.896,
-            "vote_count": 3552
+            "vote_count": 3553
         },
         {
             "adult": false,
@@ -78,7 +78,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},

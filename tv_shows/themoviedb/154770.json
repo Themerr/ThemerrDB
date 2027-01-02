@@ -18,7 +18,7 @@
     "languages": [
         "zh"
     ],
-    "last_air_date": "2026-12-19",
+    "last_air_date": "2026-12-26",
     "last_episode_to_air": {
         "air_date": "2026-12-26",
         "episode_number": 50,
@@ -56,11 +56,11 @@
         "id": 8298264,
         "name": "Episode 1",
         "overview": "",
-        "production_code": "",
-        "runtime": null,
+        "production_code": null,
+        "runtime": 95,
         "season_number": 6,
         "show_id": 154770,
-        "still_path": null,
+        "still_path": "/28VOxR8Ut6fS75tWKd5LBG1cy4G.jpg",
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -91,7 +91,7 @@
     "seasons": [
         {
             "air_date": "2022-08-14",
-            "episode_count": 346,
+            "episode_count": 352,
             "id": 352717,
             "name": "Specials",
             "overview": "",
@@ -151,7 +151,7 @@
         },
         {
             "air_date": "2027-01-02",
-            "episode_count": 3,
+            "episode_count": 13,
             "id": 565640,
             "name": "Season 6",
             "overview": "",

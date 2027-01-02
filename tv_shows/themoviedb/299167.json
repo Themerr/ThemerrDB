@@ -44,8 +44,8 @@
         "season_number": 1,
         "show_id": 299167,
         "still_path": "/yR9CRcKrGM85omkkHAy35o5vSIz.jpg",
-        "vote_average": 8.409,
-        "vote_count": 22
+        "vote_average": 8.643,
+        "vote_count": 21
     },
     "name": "Dutton Ranch",
     "networks": [
@@ -138,14 +138,14 @@
     "status": "Returning Series",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 9.093,
-    "vote_count": 691,
+    "vote_average": 9.102,
+    "vote_count": 690,
     "youtube_theme_added": 1790209002,
     "youtube_theme_added_by": "50698568",
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {

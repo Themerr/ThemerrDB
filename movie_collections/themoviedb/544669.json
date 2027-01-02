@@ -27,7 +27,7 @@
             "title": "Minions",
             "video": false,
             "vote_average": 6.426,
-            "vote_count": 11547
+            "vote_count": 11546
         },
         {
             "adult": false,
@@ -74,8 +74,8 @@
             "softcore": false,
             "title": "Minions & Monsters",
             "video": false,
-            "vote_average": 7.463,
-            "vote_count": 1521
+            "vote_average": 7.462,
+            "vote_count": 1522
         }
     ],
     "poster_path": "/lqU48HkuPDpbumwHk9syT7FbxpC.jpg",
@@ -84,7 +84,7 @@
     "youtube_theme_availability": {
         "age_restricted": false,
         "changed_on": "2026-12-18",
-        "checked_on": "2026-12-26",
+        "checked_on": "2027-01-02",
         "embeddable": true,
         "privacy_status": "public",
         "region_restriction": {},
