@@ -11,18 +11,12 @@
             "profile_path": null
         }
     ],
-    "episode_run_time": [
-        53
-    ],
+    "episode_run_time": [],
     "first_air_date": "2025-11-06",
     "genres": [
         {
             "id": 18,
             "name": "Drama"
-        },
-        {
-            "id": 80,
-            "name": "Crime"
         }
     ],
     "homepage": "https://www.netflix.com/title/81438325",
@@ -65,13 +59,31 @@
     "original_language": "en",
     "original_name": "Death by Lightning",
     "overview": "The story of James Garfield, who rose from obscurity to become America's 20th President \u2014 and Charles Guiteau, the man who assassinated him.",
-    "popularity": 6.6746,
+    "popularity": 6.2863,
     "poster_path": "/d9w6mjuFkVTaMyuIc9Y3deNDHvw.jpg",
     "production_companies": [
         {
             "id": 12526,
             "logo_path": "/ij3uTl7xhJ97RX4dpTODMK9TW9V.png",
             "name": "Bighead Littlehead",
+            "origin_country": "US"
+        },
+        {
+            "id": 325287,
+            "logo_path": null,
+            "name": "Pixie Skye",
+            "origin_country": ""
+        },
+        {
+            "id": 132844,
+            "logo_path": null,
+            "name": "Slater Hall",
+            "origin_country": "US"
+        },
+        {
+            "id": 178464,
+            "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
+            "name": "Netflix",
             "origin_country": "US"
         }
     ],
@@ -104,7 +116,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Miniseries",
-    "vote_average": 7.261,
+    "vote_average": 7.3,
     "vote_count": 119,
     "youtube_theme_added": 1788547424,
     "youtube_theme_added_by": "188840204",

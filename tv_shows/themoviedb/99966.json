@@ -33,12 +33,12 @@
     "first_air_date": "2022-01-28",
     "genres": [
         {
-            "id": 10759,
-            "name": "Action & Adventure"
-        },
-        {
             "id": 18,
             "name": "Drama"
+        },
+        {
+            "id": 10759,
+            "name": "Action & Adventure"
         },
         {
             "id": 10765,
@@ -65,8 +65,8 @@
         "season_number": 1,
         "show_id": 99966,
         "still_path": "/qXf3fb6dXPOIUWRtnMvCAxA9MUN.jpg",
-        "vote_average": 8.2,
-        "vote_count": 75
+        "vote_average": 8.184,
+        "vote_count": 76
     },
     "name": "All of Us Are Dead",
     "networks": [
@@ -86,7 +86,7 @@
     "original_language": "ko",
     "original_name": "\uc9c0\uae08 \uc6b0\ub9ac \ud559\uad50\ub294",
     "overview": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out \u2014 or turn into one of the rabid infected.",
-    "popularity": 33.6774,
+    "popularity": 31.8827,
     "poster_path": "/738vdQ3diENL2NJ7XvST6kMd6D7.jpg",
     "production_companies": [
         {
@@ -165,7 +165,7 @@
     "tagline": "Hope is the most painful torture for people who want to despair.",
     "type": "Scripted",
     "vote_average": 8.286,
-    "vote_count": 4558,
+    "vote_count": 4560,
     "youtube_theme_added": 1715360548,
     "youtube_theme_added_by": "9715435",
     "youtube_theme_availability": {

@@ -29,30 +29,6 @@
     ],
     "last_air_date": "2025-11-14",
     "last_episode_to_air": {
-        "air_date": "2025-11-14",
-        "episode_number": 12,
-        "episode_type": "finale",
-        "id": 6527107,
-        "name": "Episode 12",
-        "overview": "",
-        "production_code": "",
-        "runtime": 88,
-        "season_number": 9,
-        "show_id": 88580,
-        "still_path": "/1vo2e0cmC5yE4lo9jLjJoT83tji.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
-    },
-    "name": "Trump Card",
-    "networks": [
-        {
-            "id": 989,
-            "logo_path": "/wjsSZVTf5oQDZEnW62rJ3OVCn1L.png",
-            "name": "Zhejiang Television",
-            "origin_country": "CN"
-        }
-    ],
-    "next_episode_to_air": {
         "air_date": "2027-01-01",
         "episode_number": 1,
         "episode_type": "standard",
@@ -67,6 +43,16 @@
         "vote_average": 0.0,
         "vote_count": 0
     },
+    "name": "Trump Card",
+    "networks": [
+        {
+            "id": 989,
+            "logo_path": "/wjsSZVTf5oQDZEnW62rJ3OVCn1L.png",
+            "name": "Zhejiang Television",
+            "origin_country": "CN"
+        }
+    ],
+    "next_episode_to_air": null,
     "number_of_episodes": 156,
     "number_of_seasons": 10,
     "origin_country": [
@@ -75,7 +61,7 @@
     "original_language": "zh",
     "original_name": "\u738b\u724c\u5bf9\u738b\u724c",
     "overview": "",
-    "popularity": 84.2956,
+    "popularity": 75.7323,
     "poster_path": "/kogycCzsTOcR6B6i0sGOdlVmXgb.jpg",
     "production_companies": [],
     "production_countries": [

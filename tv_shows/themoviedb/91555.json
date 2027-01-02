@@ -24,19 +24,19 @@
     ],
     "last_air_date": "2026-12-23",
     "last_episode_to_air": {
-        "air_date": "2026-12-30",
-        "episode_number": 52,
+        "air_date": "2027-01-01",
+        "episode_number": 1,
         "episode_type": "standard",
-        "id": 8370170,
-        "name": "Best of Dynamite 2026",
-        "overview": "Best of Dynamite 2026: a look back at the top matches and moments from AEW Dynamite's 2026 season, airing in Dynamite's regular Wednesday slot.",
-        "production_code": null,
-        "runtime": 96,
-        "season_number": 8,
+        "id": 8117390,
+        "name": "January 1, 2027: New Year's Smash 2027",
+        "overview": "",
+        "production_code": "",
+        "runtime": null,
+        "season_number": 9,
         "show_id": 91555,
-        "still_path": "/ylAetb5T9D1qJSBoXVMdNuR0Rk6.jpg",
-        "vote_average": 0.0,
-        "vote_count": 0
+        "still_path": "/1G1vSTdEGOEemyQYUIXaeSf1v9D.jpg",
+        "vote_average": 9.0,
+        "vote_count": 1
     },
     "name": "All Elite Wrestling: Dynamite",
     "networks": [
@@ -54,17 +54,17 @@
         }
     ],
     "next_episode_to_air": {
-        "air_date": "2027-01-01",
-        "episode_number": 1,
+        "air_date": "2027-01-06",
+        "episode_number": 2,
         "episode_type": "standard",
-        "id": 8117390,
-        "name": "January 1, 2027: New Year's Smash 2027",
+        "id": 8158257,
+        "name": "January 6, 2027",
         "overview": "",
         "production_code": "",
         "runtime": null,
         "season_number": 9,
         "show_id": 91555,
-        "still_path": "/1G1vSTdEGOEemyQYUIXaeSf1v9D.jpg",
+        "still_path": null,
         "vote_average": 0.0,
         "vote_count": 0
     },
@@ -76,7 +76,7 @@
     "original_language": "en",
     "original_name": "All Elite Wrestling: Dynamite",
     "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
-    "popularity": 90.7301,
+    "popularity": 80.4929,
     "poster_path": "/uXst536FXtszhbUJzFikifRKvrK.jpg",
     "production_companies": [
         {
@@ -111,7 +111,7 @@
             "overview": "",
             "poster_path": "/x9FLFcbTUVzdr0QB3XniMJMVNN8.jpg",
             "season_number": 1,
-            "vote_average": 7.7
+            "vote_average": 8.4
         },
         {
             "air_date": "2020-01-01",
@@ -121,7 +121,7 @@
             "overview": "",
             "poster_path": "/c4LYK0dY2ffT4MP45P6owPZ2EpX.jpg",
             "season_number": 2,
-            "vote_average": 7.3
+            "vote_average": 8.1
         },
         {
             "air_date": "2021-01-06",
@@ -131,7 +131,7 @@
             "overview": "",
             "poster_path": "/2fvSLYVosu7yhvHU85S1V8Sad1k.jpg",
             "season_number": 3,
-            "vote_average": 7.3
+            "vote_average": 8.2
         },
         {
             "air_date": "2022-01-05",
@@ -141,7 +141,7 @@
             "overview": "",
             "poster_path": "/9Fpv6uaez8WsVIi0kG1a1iPi1HF.jpg",
             "season_number": 4,
-            "vote_average": 8.0
+            "vote_average": 9.3
         },
         {
             "air_date": "2023-01-03",
@@ -151,7 +151,7 @@
             "overview": "",
             "poster_path": "/17pMJwrsyvu320p4mbd3MHoXbXF.jpg",
             "season_number": 5,
-            "vote_average": 7.9
+            "vote_average": 8.9
         },
         {
             "air_date": "2024-01-02",
@@ -161,7 +161,7 @@
             "overview": "",
             "poster_path": "/dHvZITPqxACRvT3ibNxJGFbOphF.jpg",
             "season_number": 6,
-            "vote_average": 8.1
+            "vote_average": 8.2
         },
         {
             "air_date": "2024-12-31",
@@ -181,7 +181,7 @@
             "overview": "",
             "poster_path": "/j5M4bTggyrCDJR9xarGl4FtkSR6.jpg",
             "season_number": 8,
-            "vote_average": 8.9
+            "vote_average": 9.0
         },
         {
             "air_date": "2027-01-01",
@@ -191,7 +191,7 @@
             "overview": "",
             "poster_path": "/5Xig2o9ovCy4PD6bBHHNP6ZB2Uh.jpg",
             "season_number": 9,
-            "vote_average": 0.0
+            "vote_average": 9.0
         }
     ],
     "softcore": false,

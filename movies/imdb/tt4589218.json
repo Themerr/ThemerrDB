@@ -14,10 +14,6 @@
             "name": "Horror"
         },
         {
-            "id": 9648,
-            "name": "Mystery"
-        },
-        {
             "id": 53,
             "name": "Thriller"
         }
@@ -31,7 +27,7 @@
     "original_language": "en",
     "original_title": "Five Nights at Freddy's",
     "overview": "Recently fired and desperate for work, a troubled young man named Mike agrees to take a position as a night security guard at an abandoned theme restaurant: Freddy Fazbear's Pizzeria. But he soon discovers that nothing at Freddy's is what it seems.",
-    "popularity": 9.9117,
+    "popularity": 10.4115,
     "poster_path": "/h3hhfWdBhdb2JLMZprQ1IvBe90h.jpg",
     "production_companies": [
         {
@@ -68,8 +64,8 @@
     "tagline": "Can you survive five nights?",
     "title": "Five Nights at Freddy's",
     "video": false,
-    "vote_average": 7.225,
-    "vote_count": 5361,
+    "vote_average": 7.224,
+    "vote_count": 5363,
     "youtube_theme_added": 1701629489,
     "youtube_theme_added_by": "118304977",
     "youtube_theme_availability": {

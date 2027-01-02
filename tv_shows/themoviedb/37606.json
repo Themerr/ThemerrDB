@@ -71,7 +71,7 @@
     "original_language": "en",
     "original_name": "The Amazing World of Gumball",
     "overview": "The life of Gumball Watterson, a 12-year old cat who attends middle school in Elmore. Accompanied by his pet, adoptive brother, and best friend Darwin Watterson, he frequently finds himself involved in various shenanigans around the city, during which he interacts with various family members: Anais, Richard, and Nicole Watterson, and other various citizens.",
-    "popularity": 144.5374,
+    "popularity": 120.5115,
     "poster_path": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
     "production_companies": [
         {
@@ -102,6 +102,12 @@
             "id": 67225,
             "logo_path": "/qcAMYtd1bN2rjhChzlvvu7Akcr.png",
             "name": "Cartoon Network Studios Europe",
+            "origin_country": "GB"
+        },
+        {
+            "id": 197829,
+            "logo_path": "/gMFCUCKEcQCrkojSoS5iLKqKFQm.png",
+            "name": "Warner Bros. International Television Production",
             "origin_country": "GB"
         }
     ],
@@ -202,7 +208,7 @@
     "status": "Ended",
     "tagline": "",
     "type": "Scripted",
-    "vote_average": 8.531,
+    "vote_average": 8.5,
     "vote_count": 1851,
     "youtube_theme_added": 1721674370,
     "youtube_theme_added_by": "63771825",

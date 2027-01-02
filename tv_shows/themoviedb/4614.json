@@ -54,8 +54,8 @@
         "season_number": 24,
         "show_id": 4614,
         "still_path": "/n7va5BgYWZJTSRNdMiPX1TrRvcu.jpg",
-        "vote_average": 9.563,
-        "vote_count": 8
+        "vote_average": 8.611,
+        "vote_count": 9
     },
     "name": "NCIS",
     "networks": [
@@ -89,7 +89,7 @@
     "original_language": "en",
     "original_name": "NCIS",
     "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-    "popularity": 227.0756,
+    "popularity": 213.3094,
     "poster_path": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
     "production_companies": [
         {
@@ -356,7 +356,7 @@
             "overview": "",
             "poster_path": "/tUgA3SSYS2eX1bUEhAFl5Brbtww.jpg",
             "season_number": 23,
-            "vote_average": 8.1
+            "vote_average": 8.0
         },
         {
             "air_date": "2026-10-06",
@@ -366,7 +366,7 @@
             "overview": "",
             "poster_path": "/oy8CuB0chcBmnAuzJZA5pB1yEc1.jpg",
             "season_number": 24,
-            "vote_average": 8.9
+            "vote_average": 7.7
         }
     ],
     "softcore": false,
@@ -380,8 +380,8 @@
     "status": "Returning Series",
     "tagline": "Back in force.",
     "type": "Scripted",
-    "vote_average": 7.595,
-    "vote_count": 2651,
+    "vote_average": 7.6,
+    "vote_count": 2654,
     "youtube_theme_added": 1717383878,
     "youtube_theme_added_by": "67849115",
     "youtube_theme_availability": {

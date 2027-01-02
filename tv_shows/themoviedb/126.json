@@ -27,16 +27,16 @@
     "first_air_date": "1988-10-05",
     "genres": [
         {
-            "id": 9648,
-            "name": "Mystery"
-        },
-        {
-            "id": 18,
-            "name": "Drama"
+            "id": 99,
+            "name": "Documentary"
         },
         {
             "id": 80,
             "name": "Crime"
+        },
+        {
+            "id": 9648,
+            "name": "Mystery"
         }
     ],
     "homepage": "http://unsolved.com/",
@@ -97,7 +97,7 @@
     "original_language": "en",
     "original_name": "Unsolved Mysteries",
     "overview": "Combines four to five segments of dramatic re-enactments, interviews and updates of real human and paranormal mysteries. An audience interactive call-to-action request allowed viewers to call in with tips to help solve the cases.",
-    "popularity": 9.7373,
+    "popularity": 8.2643,
     "poster_path": "/1bOXbWqNsRU2ykPiE586I18coLf.jpg",
     "production_companies": [
         {
@@ -276,8 +276,8 @@
     ],
     "status": "Ended",
     "tagline": "",
-    "type": "Reality",
-    "vote_average": 7.717,
+    "type": "Documentary",
+    "vote_average": 7.7,
     "vote_count": 159,
     "youtube_theme_added": 1797132499,
     "youtube_theme_added_by": "367127266",

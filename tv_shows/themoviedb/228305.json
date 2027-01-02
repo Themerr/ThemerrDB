@@ -42,8 +42,8 @@
         "season_number": 1,
         "show_id": 228305,
         "still_path": "/cLNSgC8tWdMvzA1r4jzGLokOdAD.jpg",
-        "vote_average": 7.0,
-        "vote_count": 40
+        "vote_average": 7.098,
+        "vote_count": 41
     },
     "name": "Task",
     "networks": [
@@ -63,7 +63,7 @@
     "original_language": "en",
     "original_name": "Task",
     "overview": "In the working-class suburbs of Philadelphia, an FBI agent heads a task force assembled to put an end to a string of violent robberies led by an unsuspecting family man.",
-    "popularity": 14.0331,
+    "popularity": 14.2986,
     "poster_path": "/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
     "production_companies": [
         {
@@ -106,7 +106,7 @@
             "overview": "In season 1, FBI agent Tom Brandis heads a task force formed to track down a crew of masked robbers in the Philadelphia area, led by a working-class family man.",
             "poster_path": "/cMWin1QGWiP23chn8GpDlSyaxsJ.jpg",
             "season_number": 1,
-            "vote_average": 6.5
+            "vote_average": 6.6
         },
         {
             "air_date": null,
@@ -130,8 +130,8 @@
     "status": "Returning Series",
     "tagline": "Every force has its equal.",
     "type": "Scripted",
-    "vote_average": 7.02,
-    "vote_count": 445,
+    "vote_average": 7.027,
+    "vote_count": 446,
     "youtube_theme_added": 1797035809,
     "youtube_theme_added_by": "220218854",
     "youtube_theme_availability": {
